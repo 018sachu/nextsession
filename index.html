@@ -190,6 +190,13 @@ footer .legal{border-top:1px solid rgba(230,245,200,.18);margin-top:28px;padding
 .mini b{font-weight:600}
 .mini small{grid-column:1/-1;color:var(--mute);font-size:13px}
 .mini .p{font-variant-numeric:tabular-nums;white-space:nowrap}
+
+.gloss{margin-top:14px;border-top:0;padding-top:0}
+.gloss summary{font-size:14px;color:var(--mute);font-weight:500}
+.gloss dl{display:grid;grid-template-columns:11em minmax(0,1fr);gap:8px 14px;margin:12px 0 0;font-size:14px}
+.gloss dt{font-weight:600}
+.gloss dd{margin:0;color:var(--mute)}
+@media(max-width:520px){.gloss dl{grid-template-columns:minmax(0,1fr)}.gloss dt{margin-top:6px}}
 /* ---- minimal pass ---- */
 :root{--rule:light-dark(#ececec,#22302c);--panel:transparent;--band:var(--bg)}
 body{font-size:15.5px}
@@ -294,6 +301,18 @@ footer .legal{border-color:var(--rule)}
       <h2>Overnight cues</h2>
       <p class="sub">Last available reading and the time it was taken.</p>
       <div class="scroll"><table class="cues"><thead><tr><th>Market</th><th class="num">Level</th><th class="num">Change</th><th>As of</th></tr></thead><tbody id="cuebody"></tbody></table></div>
+      <details class="gloss">
+        <summary>What do these labels mean?</summary>
+        <dl>
+          <dt>Provisional</dt><dd>A same-day figure reported right after trading ends. The final number can differ a little: a few paise for the rupee, sometimes more for FII/DII flows, whose final figures come later.</dd>
+          <dt>Half-day</dt><dd>The market closed early, as US markets do the day after Thanksgiving. Fewer traders take part, so a big move on a half-day is a weaker signal than the same move on a full day.</dd>
+          <dt>Close</dt><dd>The last price of that market's most recent session, in its own time zone.</dd>
+          <dt>GIFT Nifty (Dec futures)</dt><dd>NIFTY futures traded in GIFT City almost round the clock. It normally sits 85–105 points above the NIFTY index, so compare it with that gap, not with the index alone, to judge the likely open.</dd>
+          <dt>— in Level</dt><dd>Only the percentage change was available from the source.</dd>
+          <dt>Colours</dt><dd>Green means good for Indian markets, red means bad. A fall in crude, the dollar or the rupee rate (USD/INR) shows green; a rise shows red.</dd>
+          <dt>Max pain</dt><dd>The strike price where option buyers as a group would lose the most at expiry. The index sometimes drifts towards it near expiry, but that's a tendency, not a rule.</dd>
+        </dl>
+      </details>
     </div>
     <div>
       <h2>Key levels</h2>
