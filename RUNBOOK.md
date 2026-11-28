@@ -157,14 +157,19 @@ search index instead:
   `SEBI board meeting <month year>`.
 Then confirm and summarise from reliable secondary sources (TaxGuru,
 Corplaw Updates, CAalley, Lexology, Business Standard, Moneycontrol). Use a
-sebi.gov.in page as `source_url` whenever one turned up in search.
+sebi.gov.in page as `source_url` whenever one turned up in search, and
+then **always add `alt_source` and `alt_url`**: a reliable copy or explainer
+on another site (TaxGuru, CAclubindia, Corplaw Updates, Moneylife, Lexology,
+Business Standard) that still opens when sebi.gov.in is down. In
+`events.json`, which has one link per row, prefer the non-SEBI source.
 
 - Keep only items that could affect trading, F&O or commodity rules,
   margins, FPI or MF flows, IPOs/listings, or listed market infrastructure
   (BSE, MCX, CDSL, CAMS, KFin, brokers). Skip purely administrative ones.
 - Each `{id, date: "YYYY-MM-DD", type: Circular | Consultation paper |
   Board decision | Press release | Advisory, title, summary, affects,
-  effective, impact: High | Medium | Background, source, source_url}`.
+  effective, impact: High | Medium | Background, source, source_url,
+  alt_source?, alt_url?}`.
   `summary` is 1–2 sentences in your own words.
 - `High` = changes F&O/cash-market trading rules or margins, FPI access, or
   is a board decision on these; `Medium` = narrower rules for a segment or a

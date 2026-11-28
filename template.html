@@ -594,7 +594,7 @@ $('glance').innerHTML = [
 const regRows = (D.regulatory || []).slice().sort((a, c) => ({High: 0, Medium: 1, Background: 2}[a.impact] - {High: 0, Medium: 1, Background: 2}[c.impact]) || c.date.localeCompare(a.date));
 const fmtLong = (s) => new Date(s + 'T00:00:00Z').toLocaleDateString('en-IN', {day: 'numeric', month: 'short', year: 'numeric', timeZone: 'UTC'});
 const drawReg = (f) => { const rows = regRows.filter((r) => f === 'all' || r.impact === f);
-  $('reglist').innerHTML = rows.length ? rows.map((r) => `<li id="reg-${esc(r.id)}"><span class="d">${esc(fmtLong(r.date))}<b>${esc(r.type)}</b></span><div><h3>${esc(r.title)}<span class="chip ${esc(r.impact)}">${esc(r.impact)}</span></h3><p>${esc(r.summary)}</p><div class="m">Affects: ${esc(r.affects)} · Effective: ${esc(r.effective)} · ${link(r.source_url, r.source)}</div></div></li>`).join('') : '<li><span></span><p class="sub">No items at this level.</p></li>'; };
+  $('reglist').innerHTML = rows.length ? rows.map((r) => `<li id="reg-${esc(r.id)}"><span class="d">${esc(fmtLong(r.date))}<b>${esc(r.type)}</b></span><div><h3>${esc(r.title)}<span class="chip ${esc(r.impact)}">${esc(r.impact)}</span></h3><p>${esc(r.summary)}</p><div class="m">Affects: ${esc(r.affects)} · Effective: ${esc(r.effective)} · ${link(r.source_url, r.source)}${url(r.alt_url) ? ' · Also: ' + link(r.alt_url, r.alt_source || 'copy') : ''}</div></div></li>`).join('') : '<li><span></span><p class="sub">No items at this level.</p></li>'; };
 document.querySelectorAll('.regf button').forEach((btn) => btn.addEventListener('click', () => { document.querySelectorAll('.regf button').forEach((x) => x.setAttribute('aria-pressed', x === btn ? 'true' : 'false')); drawReg(btn.dataset.f); }));
 drawReg('all');
 

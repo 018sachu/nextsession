@@ -9,7 +9,9 @@
   "effective": "1 Jun 2027",
   "impact": "High",
   "source": "TaxGuru (circular text); Marketcalls",
-  "source_url": "https://taxguru.in/sebi/sebi-fpis-physically-settled-commodity-derivatives-june-2027.html"
+  "source_url": "https://taxguru.in/sebi/sebi-fpis-physically-settled-commodity-derivatives-june-2027.html",
+  "alt_source": "CAclubindia (full circular text)",
+  "alt_url": "https://www.caclubindia.com/notice_circulars/sebi-circular-no-ho-47-16-13-17-2026-mrd-pod1-i-26650-2026-fpis-allowed-in-physically-settled-non-agri-commodity-derivatives-11729.asp"
  },
  {
   "id": "r2",
@@ -45,7 +47,9 @@
   "effective": "1 Dec 2026",
   "impact": "Medium",
   "source": "SEBI",
-  "source_url": "https://www.sebi.gov.in/legal/circulars/nov-2026/review-of-margin-framework-for-commodity-derivatives-segment_105799.html"
+  "source_url": "https://www.sebi.gov.in/legal/circulars/nov-2026/review-of-margin-framework-for-commodity-derivatives-segment_105799.html",
+  "alt_source": "TaxGuru explainer",
+  "alt_url": "https://taxguru.in/sebi/sebi-commodity-derivatives-margins-1-december-2026-clearing-corporation-implementation-guide.html"
  },
  {
   "id": "r5",
@@ -57,7 +61,9 @@
   "effective": "In force",
   "impact": "Medium",
   "source": "SEBI circulars list",
-  "source_url": "https://www.sebi.gov.in/sebiweb/home/HomeAction.do?doListing=yes&sid=1&ssid=7&smid=0"
+  "source_url": "https://www.sebi.gov.in/sebiweb/home/HomeAction.do?doListing=yes&sid=1&ssid=7&smid=0",
+  "alt_source": "Moneylife",
+  "alt_url": "https://www.moneylife.in/article/sebi-revises-us5mn-limit-for-unhedged-currency-derivative-positions/82143.html"
  },
  {
   "id": "r6",
@@ -105,18 +111,22 @@
   "effective": "—",
   "impact": "Background",
   "source": "SEBI (all listings)",
-  "source_url": "https://www.sebi.gov.in/sebiweb/home/HomeAction.do?doListingAll=yes"
+  "source_url": "https://www.sebi.gov.in/sebiweb/home/HomeAction.do?doListingAll=yes",
+  "alt_source": "TaxGuru (May 2026 circular that set up the review)",
+  "alt_url": "https://taxguru.in/?p=1041865"
  },
  {
   "id": "r10",
   "date": "2026-11-05",
   "type": "Circular",
   "title": "Net settlement of funds for mutual fund trades in the cash market",
-  "summary": "A framework letting mutual fund schemes settle cash-market trades on a net basis, which eases funding for fund houses.",
+  "summary": "Lets each mutual fund scheme net the money side of its buy and sell trades in the cash market within a settlement cycle, while shares still settle trade by trade. This reduces temporary funding needs.",
   "affects": "Mutual funds, clearing corporations",
-  "effective": "Per circular",
+  "effective": "1 Apr 2027",
   "impact": "Background",
   "source": "SEBI circulars list",
-  "source_url": "https://www.sebi.gov.in/sebiweb/home/HomeAction.do?doListing=yes&sid=1&ssid=7&smid=0"
+  "source_url": "https://www.sebi.gov.in/sebiweb/home/HomeAction.do?doListing=yes&sid=1&ssid=7&smid=0",
+  "alt_source": "Corplaw Updates",
+  "alt_url": "https://www.corplawupdates.in/updates/sebi-mutual-fund-net-settlement-cash-market-2026"
  }
 ]
