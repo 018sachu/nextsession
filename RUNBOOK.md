@@ -127,7 +127,9 @@ Economic Times, Upstox, Angel One).
 - **GIFT Nifty** (row `gift`): last price, change vs previous close and
   as-of time. Keep the note about the contract's usual premium over spot.
 - **US close** (`spx`, `ixic`, `dji`), **Asia** (`kospi`, `nikkei`, `hsi`,
-  `shcomp`; for the pre-open run use the same morning's Asian moves if
+  `shcomp`; always fill `level` as well as `change_pct` (AP's daily markets
+  story and Yonhap/Reuters give closing levels), never leave it null if a
+  source has it; for the pre-open run use the same morning's Asian moves if
   available and say so in `as_of`), **Brent** (`brent`), **USD/INR**
   (`usdinr`), and `extra.json → extra_cues` (`us10y`, `dxy`, `gold`,
   `usvix`).
