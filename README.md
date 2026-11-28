@@ -1,6 +1,6 @@
 # nextsession
 
-Pre-open briefing for NIFTY and BANK NIFTY, live at https://nextsession.netlify.app.
+Pre-open briefing for NIFTY and BANK NIFTY, live at https://018sachu.github.io/nextsession/ (GitHub Pages).
 
 - `index.html`: the published page. It's generated, so don't edit it by hand.
 - `template.html`: layout, styles and scripts, with `__DATA__` / `__EXTRA__` placeholders.

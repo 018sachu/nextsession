@@ -86,6 +86,12 @@ def main():
     out = tpl.replace("__DATA__", dump(D)).replace("__EXTRA__", dump(extra))
     body = out[out.index("<script>") + len("<script>"):out.rindex("</script>")]
     digest = "sha256-" + __import__("base64").b64encode(hashlib.sha256(body.encode("utf-8")).digest()).decode()
+    csp = ("default-src 'none'; script-src '" + digest + "'; style-src 'unsafe-inline' https://fonts.googleapis.com; "
+           "font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'none'; base-uri 'none'; "
+           "form-action 'none'; object-src 'none'; upgrade-insecure-requests")
+    if out.count("__CSP__") != 1:
+        sys.exit("template.html must contain the __CSP__ placeholder once")
+    out = out.replace("__CSP__", csp)
     (ROOT / "index.html").write_text(out, encoding="utf-8")
     (ROOT / "_headers").write_text(HEADERS.replace("{script_hash}", digest), encoding="utf-8")
     print(f"index.html written ({len(out):,} bytes), snapshot {market['snapshot']}")
