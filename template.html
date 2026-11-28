@@ -411,10 +411,11 @@ D.cues = D.cues.concat(D.extra.extra_cues);
 const $ = (id) => document.getElementById(id);
 const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const url = (u) => typeof u === 'string' && (u.startsWith('https://') || u.startsWith('http://')) ? u : null;
-const link = (u, t) => url(u) ? `<a href="${esc(u)}" target="_blank" rel="noopener">${esc(t)}</a>` : esc(t);
-const f2 = (v) => v == null ? '—' : v.toLocaleString('en-IN', {minimumFractionDigits: 2, maximumFractionDigits: 2});
-const f0 = (v) => Math.round(v).toLocaleString('en-IN');
-const pct = (v) => v == null ? '—' : (v > 0 ? '+' : v < 0 ? '−' : '') + Math.abs(v).toFixed(2) + '%';
+const link = (u, t) => url(u) ? `<a href="${esc(u)}" target="_blank" rel="noopener noreferrer">${esc(t)}</a>` : esc(t);
+const num_ = (v) => (typeof v === 'number' && isFinite(v)) ? v : (v == null || v === '' || !isFinite(Number(v)) ? null : Number(v));
+const f2 = (v) => { const n = num_(v); return n == null ? '—' : n.toLocaleString('en-IN', {minimumFractionDigits: 2, maximumFractionDigits: 2}); };
+const f0 = (v) => { const n = num_(v); return n == null ? '—' : Math.round(n).toLocaleString('en-IN'); };
+const pct = (v) => { const n = num_(v); return n == null ? '—' : (n > 0 ? '+' : n < 0 ? '−' : '') + Math.abs(n).toFixed(2) + '%'; };
 const cls = (v, inv) => v == null || v === 0 ? '' : ((v > 0) !== !!inv ? 'up' : 'dn');
 
 const b = D.brief[0];
@@ -482,7 +483,7 @@ $('cuebody').innerHTML = D.cues.map((r) => { let h = ''; if (r.group !== grp) { 
   return h + `<tr><td title="${esc(r.note || '')}">${esc(r.name)}<small class="keep" style="font-size:12px">${link(r.source_url, r.source)}</small></td><td class="num">${lvl}</td><td class="num ${cls(r.change_pct, r.good_when === 'down')}">${pct(r.change_pct)}</td><td style="font-size:13px;white-space:nowrap">${esc(r.as_of)}</td></tr>`; }).join('');
 
 const mx = Math.max(...secs.map((r) => Math.abs(r.pct)));
-$('bars').innerHTML = secs.map((r) => { const w = Math.abs(r.pct) / mx * 50; return `<div class="bar"><span>${nm(r.symbol)}</span><span class="trk"><span class="fill" style="width:${w}%;left:${r.pct >= 0 ? 50 : 50 - w}%;background:${r.pct >= 0 ? 'var(--up)' : 'var(--coral)'}"></span></span><span class="p ${cls(r.pct)}">${pct(r.pct)}</span></div>`; }).join('');
+$('bars').innerHTML = secs.map((r) => { const w = Math.abs(r.pct) / mx * 50; return `<div class="bar"><span>${esc(nm(r.symbol))}</span><span class="trk"><span class="fill" style="width:${w}%;left:${r.pct >= 0 ? 50 : 50 - w}%;background:${r.pct >= 0 ? 'var(--up)' : 'var(--coral)'}"></span></span><span class="p ${cls(r.pct)}">${pct(r.pct)}</span></div>`; }).join('');
 $('bars').setAttribute('aria-label', 'Sector changes: ' + secs.map((r) => nm(r.symbol) + ' ' + pct(r.pct)).join(', '));
 
 $('evlist').innerHTML = evs.map((r) => `<li class="${r.date === b.session_date ? 'next' : ''}"><span class="d">${esc(r.day)}</span><span class="t">${esc(r.time_ist)}</span><span class="e">${esc(r.event)}<span class="chip ${esc(r.priority)}">${esc(r.priority)}</span><small>Affects: ${esc(r.affects)} · ${link(r.source_url, r.source)}</small></span></li>`).join('');
