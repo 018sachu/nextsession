@@ -445,12 +445,13 @@ $('ticker').innerHTML = one + one;
 const lastBar = D.nifty[D.nifty.length - 1].date;
 const closeLbl = new Date(lastBar + 'T00:00:00Z').toLocaleDateString('en-IN', {weekday: 'short', day: 'numeric', month: 'short', timeZone: 'UTC'});
 $('pill').textContent = 'Prices: ' + closeLbl + ' close · Updated ' + b.prepared_at.replace(/^[A-Za-z]{3} /, '').replace(/ \d{4},/, ',');
+$('legal').textContent = 'Prices as of the ' + closeLbl.replace(',', '') + ' close (Kite, ' + D.snapshot.split(', ').pop() + '). Briefing updated ' + b.prepared_at + '. Market information only, not investment advice. Prices can move sharply before the open.';
 
 // footer
 const seen = new Set(); const fs = [];
 for (const r of [].concat(D.cues, D.stories, D.events)) { const u = url(r.source_url); if (!u) continue; const h = new URL(u).hostname.replace('www.', ''); if (seen.has(h) || fs.length >= 6) continue; seen.add(h); fs.push(`<li>${link(u, h)}</li>`); }
 $('fsrc').innerHTML = fs.join('');
-$('legal').textContent = 'Market data snapshot ' + D.snapshot + '. Market information only, not investment advice. Prices can move sharply before the open.';
+
 
 
 // ---- F&O, breadth, flows ----
