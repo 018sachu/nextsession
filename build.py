@@ -11,7 +11,7 @@ DATA = ROOT / "data"
 
 REQUIRED = {
     "brief.json": list, "cues.json": list, "events.json": list, "stories.json": list,
-    "market.json": dict, "extra.json": dict,
+    "market.json": dict, "extra.json": dict, "regulatory.json": list,
 }
 
 def load(name):
@@ -23,13 +23,14 @@ def load(name):
 def main():
     brief, cues, events, stories = (load(n) for n in ["brief.json", "cues.json", "events.json", "stories.json"])
     market, extra = load("market.json"), load("extra.json")
+    regulatory = load("regulatory.json") if (DATA / "regulatory.json").exists() else []
     for k in ["snapshot", "indices", "nifty", "bank"]:
         if k not in market: sys.exit(f"market.json missing {k}")
     for k in ["deriv", "vix", "flows", "flows_src", "movers", "extra_cues"]:
         if k not in extra: sys.exit(f"extra.json missing {k}")
     if len(market["nifty"]) < 20 or len(market["bank"]) < 20:
         sys.exit("market.json needs at least 20 daily candles for each index")
-    D = {"brief": brief, "cues": cues, "events": events, "stories": stories, **market}
+    D = {"brief": brief, "cues": cues, "events": events, "stories": stories, "regulatory": regulatory, **market}
     dump = lambda o: json.dumps(o, ensure_ascii=False).replace("</", "<\\/")
     tpl = (ROOT / "template.html").read_text(encoding="utf-8")
     if "__DATA__" not in tpl or "__EXTRA__" not in tpl:

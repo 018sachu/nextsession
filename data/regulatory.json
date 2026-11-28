@@ -1,0 +1,98 @@
+[
+ {
+  "id": "r1",
+  "date": "2026-11-27",
+  "type": "Circular",
+  "title": "FPIs allowed in physically settled non-agri commodity derivatives",
+  "summary": "Foreign portfolio investors can trade physically settled non-agricultural commodity futures (not options in goods) from 1 June 2027, with exchanges required to standardise FPI onboarding terms and safeguards.",
+  "affects": "MCX, commodity brokers, bullion and base-metal contracts",
+  "effective": "1 Jun 2027",
+  "impact": "High",
+  "source": "TaxGuru (circular text); Marketcalls",
+  "source_url": "https://taxguru.in/sebi/sebi-fpis-physically-settled-commodity-derivatives-june-2027.html"
+ },
+ {
+  "id": "r2",
+  "date": "2026-11-20",
+  "type": "Consultation paper",
+  "title": "Proposal to scrap the additional disclosure framework for FPIs",
+  "summary": "SEBI proposes removing the extra look-through disclosure requirement that applies to some concentrated foreign portfolio investors. Comments are due by 11 Dec 2026.",
+  "affects": "FPI flows, large-cap stocks with high FPI holding",
+  "effective": "Proposal (comments by 11 Dec)",
+  "impact": "High",
+  "source": "Corplaw Updates",
+  "source_url": "https://www.corplawupdates.in/updates/sebi-consultation-paper-additional-disclosure-framework-fpis"
+ },
+ {
+  "id": "r3",
+  "date": "2026-11-20",
+  "type": "Consultation paper",
+  "title": "Governance norms for exchanges, clearing corporations and depositories",
+  "summary": "Proposes capping a managing director's tenure at 12 years and lowering the age limit for public-interest directors to 70. Comments are due by 11 Dec 2026.",
+  "affects": "Listed market infrastructure: BSE, MCX, CDSL",
+  "effective": "Proposal (comments by 11 Dec)",
+  "impact": "Medium",
+  "source": "Corplaw Updates",
+  "source_url": "https://www.corplawupdates.in/updates/sebi-consultation-paper-mii-governance-tenure-caps"
+ },
+ {
+  "id": "r4",
+  "date": "2026-11-17",
+  "type": "Circular",
+  "title": "Revised margin framework for commodity derivatives",
+  "summary": "Replaces the minimum initial-margin and margin-period-of-risk table, removing the higher floors that applied to agricultural commodities. Takes effect on 1 Dec 2026.",
+  "affects": "MCX, NCDEX, agri commodity traders",
+  "effective": "1 Dec 2026",
+  "impact": "Medium",
+  "source": "SEBI",
+  "source_url": "https://www.sebi.gov.in/legal/circulars/nov-2026/review-of-margin-framework-for-commodity-derivatives-segment_105799.html"
+ },
+ {
+  "id": "r5",
+  "date": "2026-11-05",
+  "type": "Circular",
+  "title": "Lower limit for currency derivatives without underlying exposure",
+  "summary": "Cuts the amount participants can trade in INR currency derivatives without showing an underlying exposure from USD 100 million to USD 5 million, across all INR pairs and exchanges.",
+  "affects": "Rupee futures and options volumes, NSE and BSE currency segments",
+  "effective": "In force",
+  "impact": "Medium",
+  "source": "Corplaw Updates; SEBI circulars list",
+  "source_url": "https://www.corplawupdates.in/category/sebi"
+ },
+ {
+  "id": "r6",
+  "date": "2026-10-30",
+  "type": "Circular",
+  "title": "Simpler periodic KYC for foreign portfolio investors",
+  "summary": "Reduces how often most FPIs must go through KYC reviews and drops the no-change declaration at renewal. Depositories and custodians must update systems before it applies.",
+  "affects": "FPIs, custodians, depositories",
+  "effective": "1 Dec 2026",
+  "impact": "Background",
+  "source": "Lexology",
+  "source_url": "https://www.lexology.com/library/detail.aspx?g=e44e43e2-a310-4dab-b403-3767aac1d1b1"
+ },
+ {
+  "id": "r7",
+  "date": "2026-11-25",
+  "type": "Circular",
+  "title": "KYC details centralised at KYC registration agencies",
+  "summary": "Common client information is to be held centrally at KRAs, so investors shouldn't need to resubmit the same details to each intermediary.",
+  "affects": "Brokers, KRAs (CDSL Ventures, CAMS), new account openings",
+  "effective": "24 Dec 2026",
+  "impact": "Background",
+  "source": "Corplaw Updates",
+  "source_url": "https://www.corplawupdates.in/updates/sebi-kra-client-onboarding-simplification-circular-2026"
+ },
+ {
+  "id": "r8",
+  "date": "2026-11-23",
+  "type": "Advisory",
+  "title": "Investors warned against relying on IPO grey-market premiums",
+  "summary": "SEBI cautioned investors that grey-market premiums are unofficial and are not a signal of listing prices.",
+  "affects": "IPO subscriptions and listings",
+  "effective": "—",
+  "impact": "Background",
+  "source": "Corplaw Updates",
+  "source_url": "https://www.corplawupdates.in/updates/sebi-gmp-advisory-grey-market-premium-ipos-2026"
+ }
+]

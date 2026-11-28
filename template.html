@@ -133,7 +133,7 @@ summary{cursor:pointer;font-weight:600;min-height:32px}
 @media(max-width:520px){.mv{grid-template-columns:1fr}}
 .mv table td{padding:7px 8px 7px 0}
 .page[hidden]{display:none}
-@media(max-width:700px){.site{position:static}.pill{display:none}.menu a{padding:10px 10px}}
+@media(max-width:700px){.site{position:static}.pill{display:none}.menu{flex-wrap:nowrap;overflow-x:auto;width:100%;scrollbar-width:none}.menu::-webkit-scrollbar{display:none}.menu a{padding:10px 9px;flex:none}}
 .hero .kick{font-size:14px;opacity:.85;margin:0 0 10px}
 .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
 .card{border:1px solid var(--rule);border-radius:12px;padding:18px;background:var(--bg);text-decoration:none;color:inherit;display:block}
@@ -154,6 +154,19 @@ footer a{color:var(--lime)}
 footer .legal{border-top:1px solid rgba(230,245,200,.18);margin-top:28px;padding-top:16px;opacity:.85}
 @media(prefers-reduced-motion:no-preference){.line{stroke-dasharray:var(--len);stroke-dashoffset:var(--len);animation:draw 1.2s ease-out forwards}@keyframes draw{to{stroke-dashoffset:0}}}
 
+
+.regf{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 8px}
+.regf button{font:inherit;font-size:14px;min-height:40px;padding:0 14px;border-radius:999px;border:1px solid var(--rule);background:var(--bg);color:var(--mute);cursor:pointer}
+.regf button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.regf button:focus-visible{outline:2px solid var(--g);outline-offset:2px}
+.reg{list-style:none;margin:0;padding:0}
+.reg li{display:grid;grid-template-columns:7.5em minmax(0,1fr);gap:4px 18px;padding:18px 0;border-top:1px solid var(--rule)}
+.reg .d{color:var(--mute);font-size:13.5px;font-variant-numeric:tabular-nums;padding-top:3px}
+.reg .d b{display:block;font-weight:500;color:var(--ink);font-size:12.5px}
+.reg h3{font:600 16.5px/1.35 "Inter Tight",sans-serif;margin:0 0 4px}
+.reg p{margin:0 0 6px;font-size:14.5px}
+.reg .m{font-size:13px;color:var(--mute)}
+@media(max-width:560px){.reg li{grid-template-columns:minmax(0,1fr)}}
 /* ---- minimal pass ---- */
 :root{--rule:light-dark(#ececec,#22302c);--panel:transparent;--band:var(--bg)}
 body{font-size:15.5px}
@@ -210,7 +223,7 @@ footer .legal{border-color:var(--rule)}
 <body>
 <header class="site"><div class="in">
   <a class="brand" href="#today" aria-label="NextSession home"><svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true"><rect width="30" height="30" rx="8" fill="#e6f5c8"/><path d="M6 20l6-6 4 4 8-9" fill="none" stroke="#00463c" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><circle cx="24" cy="9" r="2.6" fill="#ff6f59"/></svg>NextSession</a>
-  <nav class="menu" aria-label="Main"><a href="#today">Today</a><a href="#markets">Markets</a><a href="#fno">F&amp;O</a><a href="#calendar">Calendar</a><a href="#about">About</a></nav>
+  <nav class="menu" aria-label="Main"><a href="#today">Today</a><a href="#markets">Markets</a><a href="#fno">F&amp;O</a><a href="#sebi">SEBI</a><a href="#calendar">Calendar</a><a href="#about">About</a></nav>
   <span class="pill" id="pill"></span>
 </div></header>
 <div class="ticker" aria-label="Market ticker"><div class="track" id="ticker"></div></div>
@@ -308,6 +321,16 @@ footer .legal{border-color:var(--rule)}
   </div></div>
 </section>
 
+<!-- SEBI -->
+<section class="page" id="p-sebi" hidden>
+  <div class="phead band"><div class="wrap"><h1>SEBI and regulation</h1><p>Recent SEBI circulars, consultation papers and advisories that could affect trading, flows or listed market infrastructure, ranked by likely market impact.</p></div></div>
+  <div class="band"><div class="wrap">
+    <div class="regf" role="group" aria-label="Filter by impact"><button type="button" data-f="all" aria-pressed="true">All</button><button type="button" data-f="High" aria-pressed="false">High</button><button type="button" data-f="Medium" aria-pressed="false">Medium</button><button type="button" data-f="Background" aria-pressed="false">Background</button></div>
+    <ol class="reg" id="reglist"></ol>
+    <p class="sub" style="margin-top:20px">Summaries are in our own words. Read the linked source or the <a href="https://www.sebi.gov.in/sebiweb/home/HomeAction.do?doListing=yes&amp;sid=1&amp;ssid=7&amp;smid=0" target="_blank" rel="noopener">SEBI circulars page</a> for the full text.</p>
+  </div></div>
+</section>
+
 <!-- CALENDAR -->
 <section class="page" id="p-calendar" hidden>
   <div class="phead band"><div class="wrap"><h1>Calendar</h1><p>Scheduled events for the next session and the rest of the week, with what each could move.</p></div></div>
@@ -344,7 +367,7 @@ footer .legal{border-color:var(--rule)}
 <footer class="sitef band"><div class="wrap">
   <div class="cols">
     <div><a class="brand" href="#today" style="margin-bottom:10px">NextSession</a><p style="margin:0">A pre-open briefing for NIFTY and BANK NIFTY traders.</p><p style="margin:8px 0 0"><a href="https://nextsession.netlify.app">nextsession.netlify.app</a></p></div>
-    <div><h4>Briefing</h4><ul><li><a href="#today">Today</a></li><li><a href="#markets">Markets</a></li><li><a href="#fno">F&amp;O</a></li><li><a href="#calendar">Calendar</a></li><li><a href="#about">About</a></li></ul></div>
+    <div><h4>Briefing</h4><ul><li><a href="#today">Today</a></li><li><a href="#markets">Markets</a></li><li><a href="#fno">F&amp;O</a></li><li><a href="#sebi">SEBI</a></li><li><a href="#calendar">Calendar</a></li><li><a href="#about">About</a></li></ul></div>
     <div><h4>Key sources</h4><ul id="fsrc"></ul></div>
   </div>
   <p class="legal" id="legal"></p>
@@ -511,10 +534,19 @@ $('glance').innerHTML = [
   ['India VIX', X2.vix[X2.vix.length - 1].close.toFixed(2), '30-session range ' + Math.min(...X2.vix.map((r) => r.close)).toFixed(1) + '–' + Math.max(...X2.vix.map((r) => r.close)).toFixed(1) + '.'],
   ['FII, November to date', crore(X2.flows_src.mtd_fii), 'DII ' + crore(X2.flows_src.mtd_dii) + '.'],
   ['NIFTY 50 breadth', adv + ' / ' + dec, 'Stocks up / down in the last session.']
-].map(([k, v, n]) => `<div><span class="k">${k}</span><span class="v">${v}</span><small>${esc(n)}</small></div>`).join('') + `<div style="grid-column:1/-1;border-right:0"><a href="#fno">Open the F&amp;O page →</a></div>`;
+].map(([k, v, n]) => `<div><span class="k">${k}</span><span class="v">${v}</span><small>${esc(n)}</small></div>`).join('') + `<div style="grid-column:1/-1;border-right:0"><a href="#fno">Open the F&amp;O page →</a> &nbsp;·&nbsp; <a href="#sebi">${(D.regulatory || []).filter((r) => r.impact === 'High').length} high-impact SEBI updates →</a></div>`;
+
+
+// ---- SEBI ----
+const regRows = (D.regulatory || []).slice().sort((a, c) => ({High: 0, Medium: 1, Background: 2}[a.impact] - {High: 0, Medium: 1, Background: 2}[c.impact]) || c.date.localeCompare(a.date));
+const fmtLong = (s) => new Date(s + 'T00:00:00Z').toLocaleDateString('en-IN', {day: 'numeric', month: 'short', year: 'numeric', timeZone: 'UTC'});
+const drawReg = (f) => { const rows = regRows.filter((r) => f === 'all' || r.impact === f);
+  $('reglist').innerHTML = rows.length ? rows.map((r) => `<li id="reg-${esc(r.id)}"><span class="d">${esc(fmtLong(r.date))}<b>${esc(r.type)}</b></span><div><h3>${esc(r.title)}<span class="chip ${esc(r.impact)}">${esc(r.impact)}</span></h3><p>${esc(r.summary)}</p><div class="m">Affects: ${esc(r.affects)} · Effective: ${esc(r.effective)} · ${link(r.source_url, r.source)}</div></div></li>`).join('') : '<li><span></span><p class="sub">No items at this level.</p></li>'; };
+document.querySelectorAll('.regf button').forEach((btn) => btn.addEventListener('click', () => { document.querySelectorAll('.regf button').forEach((x) => x.setAttribute('aria-pressed', x === btn ? 'true' : 'false')); drawReg(btn.dataset.f); }));
+drawReg('all');
 
 // pages
-const pages = ['today', 'markets', 'fno', 'calendar', 'about'];
+const pages = ['today', 'markets', 'fno', 'sebi', 'calendar', 'about'];
 const route = () => { const h = location.hash.slice(1); const cur = pages.includes(h) ? h : (document.getElementById(h) && document.getElementById(h).closest('.page') ? document.getElementById(h).closest('.page').id.slice(2) : 'today');
   pages.forEach((p) => { document.getElementById('p-' + p).hidden = p !== cur; });
   document.querySelectorAll('.menu a').forEach((a) => { if (a.getAttribute('href') === '#' + cur) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current'); });

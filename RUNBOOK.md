@@ -112,6 +112,31 @@ Economic Times, Upstox, Angel One).
   up|down|none, as_of, note, source, source_url}`. Keep the existing ids and
   groups.
 
+## 2b. SEBI and regulation (`regulatory.json`)
+
+Check for SEBI circulars, consultation papers, board-meeting decisions,
+press releases and investor advisories issued since the newest item in the
+file. Search "SEBI circular <month year>", "SEBI consultation paper", "SEBI
+board meeting"; try the SEBI circulars listing
+(https://www.sebi.gov.in/sebiweb/home/HomeAction.do?doListing=yes&sid=1&ssid=7&smid=0);
+and use reliable secondary sources (TaxGuru, Corplaw Updates, CAalley,
+Lexology, Business Standard, Moneycontrol) when sebi.gov.in can't be fetched.
+
+- Keep only items that could affect trading, F&O or commodity rules,
+  margins, FPI or MF flows, IPOs/listings, or listed market infrastructure
+  (BSE, MCX, CDSL, CAMS, KFin, brokers). Skip purely administrative ones.
+- Each `{id, date: "YYYY-MM-DD", type: Circular | Consultation paper |
+  Board decision | Press release | Advisory, title, summary, affects,
+  effective, impact: High | Medium | Background, source, source_url}`.
+  `summary` is 1–2 sentences in your own words.
+- `High` = changes F&O/cash-market trading rules or margins, FPI access, or
+  is a board decision on these; `Medium` = narrower rules for a segment or a
+  consultation on them; `Background` = process, KYC, advisories.
+- Keep roughly the last 30 days and at most 12 items, dropping the oldest
+  Background ones first. Add each upcoming effective date or comment deadline
+  that matters to `events.json`. If a new High item could move markets in
+  the target session, also make it one of the top-5 stories.
+
 ## 3. Stories (`stories.json`)
 
 Rebuild the list for the target session:
@@ -143,7 +168,7 @@ brief" | "Pre-open refresh" | "Weekend brief", prepared_at: "Sat 28 Nov 2026,
 
 1. `python3 build.py`. Fix any error it reports.
 2. Load `index.html` in headless Chromium (Playwright is available) at 1280px
-   and 390px, visiting `#today`, `#markets`, `#fno`, `#calendar` and `#about`.
+   and 390px, visiting `#today`, `#markets`, `#fno`, `#sebi`, `#calendar` and `#about`.
    There must be no page errors and no horizontal scroll
    (`document.documentElement.scrollWidth` equals the viewport width).
 3. Spot-check: NIFTY close, change and PCR on the page match the data you
