@@ -167,6 +167,27 @@ footer .legal{border-top:1px solid rgba(230,245,200,.18);margin-top:28px;padding
 .reg p{margin:0 0 6px;font-size:14.5px}
 .reg .m{font-size:13px;color:var(--mute)}
 @media(max-width:560px){.reg li{grid-template-columns:minmax(0,1fr)}}
+
+.stk{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:14px;margin-top:8px}
+@media(max-width:400px){.stk{grid-template-columns:minmax(0,1fr)}}
+.sc{scroll-margin-top:84px;border:1px solid var(--rule);border-radius:10px;padding:16px 18px;display:grid;gap:6px;align-content:start}
+.sc .top{display:flex;justify-content:space-between;align-items:baseline;gap:10px;flex-wrap:wrap}
+.sc .sym{font:600 17px "Inter Tight",sans-serif}
+.sc .nm{color:var(--mute);font-size:13px;margin-left:6px;font-weight:400}
+.sc .px{font-variant-numeric:tabular-nums;white-space:nowrap;font-size:14.5px}
+.sc h3{font:600 15.5px/1.35 "Inter Tight",sans-serif;margin:2px 0 0}
+.sc p{margin:0;font-size:14px;line-height:1.5}
+.sc .w{font-size:13.5px}
+.sc .w b{font-weight:500}
+.sc .m{font-size:12.5px;color:var(--mute)}
+.tags{display:flex;gap:6px;flex-wrap:wrap}
+.chip.ban{background:light-dark(#fdeeea,#3a1f1a);color:#c43c26}
+.mini{list-style:none;margin:0;padding:0}
+.mini li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 12px;padding:10px 0;border-top:1px solid var(--rule)}
+.mini a{text-decoration:none;color:inherit}
+.mini b{font-weight:600}
+.mini small{grid-column:1/-1;color:var(--mute);font-size:13px}
+.mini .p{font-variant-numeric:tabular-nums;white-space:nowrap}
 /* ---- minimal pass ---- */
 :root{--rule:light-dark(#ececec,#22302c);--panel:transparent;--band:var(--bg)}
 body{font-size:15.5px}
@@ -255,6 +276,10 @@ footer .legal{border-color:var(--rule)}
       <p class="sub">Next session first. Times in IST.</p>
       <div class="cards" id="soon" style="grid-template-columns:minmax(0,1fr)"></div>
       <p><a href="#calendar">Full calendar →</a></p>
+      <h2 style="margin-top:36px">F&amp;O stocks in focus</h2>
+      <p class="sub">Stock-specific moves to watch at the open.</p>
+      <ul class="mini" id="stkmini"></ul>
+      <p><a href="#stocks">All stocks in focus →</a></p>
     </div>
   </div></div>
 </section>
@@ -302,7 +327,13 @@ footer .legal{border-color:var(--rule)}
 <!-- F&O -->
 <section class="page" id="p-fno" hidden>
   <div class="phead band"><div class="wrap"><h1>F&amp;O positioning</h1><p>Open interest by strike shows where option writers have built positions: heavy call OI above spot often acts as resistance, heavy put OI below as support. Max pain is the strike where option buyers as a group would lose the most at expiry.</p></div></div>
-  <div class="band"><div class="wrap two">
+  <div class="band" id="stocks"><div class="wrap">
+    <h2>F&amp;O stocks in focus</h2>
+    <p class="sub">Stocks in the F&amp;O segment with news, positioning or index events that could drive a bigger move in the next session. Prices are the last close.</p>
+    <div class="regf" role="group" aria-label="Filter stocks"><button type="button" data-s="all" aria-pressed="true">All</button><button type="button" data-s="High" aria-pressed="false">High impact</button><button type="button" data-s="ban" aria-pressed="false">F&amp;O ban</button><button type="button" data-s="news" aria-pressed="false">News &amp; events</button><button type="button" data-s="oi" aria-pressed="false">OI build-up</button></div>
+    <div class="stk" id="stklist"></div>
+  </div></div>
+  <div class="band alt"><div class="wrap two">
     <div id="oi-nifty"></div>
     <div id="oi-bank"></div>
   </div></div>
@@ -534,7 +565,7 @@ $('glance').innerHTML = [
   ['India VIX', X2.vix[X2.vix.length - 1].close.toFixed(2), '30-session range ' + Math.min(...X2.vix.map((r) => r.close)).toFixed(1) + '–' + Math.max(...X2.vix.map((r) => r.close)).toFixed(1) + '.'],
   ['FII, November to date', crore(X2.flows_src.mtd_fii), 'DII ' + crore(X2.flows_src.mtd_dii) + '.'],
   ['NIFTY 50 breadth', adv + ' / ' + dec, 'Stocks up / down in the last session.']
-].map(([k, v, n]) => `<div><span class="k">${k}</span><span class="v">${v}</span><small>${esc(n)}</small></div>`).join('') + `<div style="grid-column:1/-1;border-right:0"><a href="#fno">Open the F&amp;O page →</a> &nbsp;·&nbsp; <a href="#sebi">${(D.regulatory || []).filter((r) => r.impact === 'High').length} high-impact SEBI updates →</a></div>`;
+].map(([k, v, n]) => `<div><span class="k">${k}</span><span class="v">${v}</span><small>${esc(n)}</small></div>`).join('') + `<div style="grid-column:1/-1;border-right:0"><a href="#fno">Open the F&amp;O page →</a> &nbsp;·&nbsp; <a href="#stocks">${(D.stocks || []).length} F&amp;O stocks in focus →</a> &nbsp;·&nbsp; <a href="#sebi">${(D.regulatory || []).filter((r) => r.impact === 'High').length} high-impact SEBI updates →</a></div>`;
 
 
 // ---- SEBI ----
@@ -545,12 +576,24 @@ const drawReg = (f) => { const rows = regRows.filter((r) => f === 'all' || r.imp
 document.querySelectorAll('.regf button').forEach((btn) => btn.addEventListener('click', () => { document.querySelectorAll('.regf button').forEach((x) => x.setAttribute('aria-pressed', x === btn ? 'true' : 'false')); drawReg(btn.dataset.f); }));
 drawReg('all');
 
+
+// ---- F&O stocks in focus ----
+const STK = (D.stocks || []).slice().sort((a, c) => ({High: 0, Medium: 1, Background: 2}[a.impact] - {High: 0, Medium: 1, Background: 2}[c.impact]));
+const isBan = (s) => s.tags.some((g) => /F&O ban/.test(g));
+const isOI = (s) => s.tags.some((g) => /build-up/.test(g));
+const stkCard = (s) => `<article class="sc" id="stk-${esc(s.symbol)}"><div class="top"><span><span class="sym">${esc(s.symbol)}</span><span class="nm">${esc(s.name)}</span></span><span class="px">${f2(s.last)} <span class="${cls(s.pct)}">${pct(s.pct)}</span></span></div><div class="tags"><span class="chip ${esc(s.impact)}" style="margin:0">${esc(s.impact)}</span>${s.tags.map((g) => `<span class="chip ${/F&O ban/.test(g) ? 'ban' : ''}" style="margin:0">${esc(g)}</span>`).join('')}</div><h3>${esc(s.headline)}</h3><p>${esc(s.detail)}</p><p class="w"><b>Watch:</b> ${esc(s.watch)}</p><div class="m">${link(s.source_url, s.source)}</div></article>`;
+const drawStk = (f) => { const rows = STK.filter((s) => f === 'all' || (f === 'High' && s.impact === 'High') || (f === 'ban' && isBan(s)) || (f === 'oi' && isOI(s)) || (f === 'news' && !isOI(s) && !(isBan(s) && s.tags.length === 1)));
+  $('stklist').innerHTML = rows.length ? rows.map(stkCard).join('') : '<p class="sub">Nothing in this group for the next session.</p>'; };
+document.querySelectorAll('[data-s]').forEach((btn) => btn.addEventListener('click', () => { document.querySelectorAll('[data-s]').forEach((x) => x.setAttribute('aria-pressed', x === btn ? 'true' : 'false')); drawStk(btn.dataset.s); }));
+drawStk('all');
+$('stkmini').innerHTML = STK.filter((s) => s.impact !== 'Background').slice(0, 5).map((s) => `<li><a href="#stk-${esc(s.symbol)}"><b>${esc(s.symbol)}</b> · ${esc(s.headline)}</a><span class="p ${cls(s.pct)}">${pct(s.pct)}</span><small>${esc(s.tags.join(' · '))}</small></li>`).join('');
+
 // pages
 const pages = ['today', 'markets', 'fno', 'sebi', 'calendar', 'about'];
-const route = () => { const h = location.hash.slice(1); const cur = pages.includes(h) ? h : (document.getElementById(h) && document.getElementById(h).closest('.page') ? document.getElementById(h).closest('.page').id.slice(2) : 'today');
+const route = () => { const h = location.hash.slice(1); if (h.startsWith('stk-') && !document.getElementById(h)) { const all = document.querySelector('[data-s="all"]'); if (all) all.click(); } const cur = pages.includes(h) ? h : (document.getElementById(h) && document.getElementById(h).closest('.page') ? document.getElementById(h).closest('.page').id.slice(2) : 'today');
   pages.forEach((p) => { document.getElementById('p-' + p).hidden = p !== cur; });
   document.querySelectorAll('.menu a').forEach((a) => { if (a.getAttribute('href') === '#' + cur) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current'); });
-  if (pages.includes(h) || !h) setTimeout(() => window.scrollTo(0, 0), 0); };
+  if (pages.includes(h) || !h) setTimeout(() => window.scrollTo(0, 0), 0); else { const el = document.getElementById(h); if (el) setTimeout(() => el.scrollIntoView({block: 'start'}), 0); } };
 addEventListener('hashchange', route); route();
 
 $('foot').innerHTML = `Market data: Kite (Zerodha) quotes and daily candles, snapshot ${esc(D.snapshot)}. Calendar: ${link(b.calendar_url, b.calendar_source)}. ${esc(b.calendar_note)} Not investment advice.`;

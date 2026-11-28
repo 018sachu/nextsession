@@ -1,0 +1,247 @@
+[
+ {
+  "symbol": "APLAPOLLO",
+  "name": "APL Apollo Tubes",
+  "tags": [
+   "Deal",
+   "Regulatory",
+   "In F&O ban"
+  ],
+  "impact": "High",
+  "headline": "₹28,000 cr Tata Steel deal under SEBI's eye; stock in F&O ban",
+  "detail": "Tata Steel is selling its tubes and colour-coated businesses to APL Apollo for up to ₹28,000 crore, and will buy a 26.6% promoter stake followed by an open offer. The stock fell about 22% on 23 Nov and hit a 52-week low on 25 Nov after four brokerages downgraded it. On 27 Nov SEBI's chair said the regulator is looking into minority shareholders' concerns, and Smallcap World Fund cut its stake from 5.04% to 3.01%.",
+  "watch": "Any SEBI action or deal changes; ban exit needs open interest below 80% of the limit (89.9% on 27 Nov). No new F&O positions until then.",
+  "source": "Business Today; Business Standard; ScanX",
+  "source_url": "https://www.businesstoday.in/markets/stocks/story/sebi-looking-at-tata-steel-apl-apollo-tubes-deal-report-569928-2026-11-27",
+  "last": 1509.5,
+  "prev": 1481.5,
+  "pct": 1.89
+ },
+ {
+  "symbol": "TATASTEEL",
+  "name": "Tata Steel",
+  "tags": [
+   "Deal",
+   "Regulatory"
+  ],
+  "impact": "Medium",
+  "headline": "Other side of the APL Apollo deal",
+  "detail": "Tata Steel sells two downstream businesses to APL Apollo and becomes its largest shareholder. Minority-shareholder concerns now being looked at by SEBI could affect the deal's terms or timing. Metals led Friday's sectors.",
+  "watch": "SEBI comments; metal prices after copper and base metals rose on Friday.",
+  "source": "Business Standard",
+  "source_url": "https://www.business-standard.com/companies/news/tata-steel-apl-apollo-tubes-deal-business-sale-stake-acquisition-open-offer-126112300739_1.html",
+  "last": 163.94,
+  "prev": 163.54,
+  "pct": 0.24
+ },
+ {
+  "symbol": "ZYDUSLIFE",
+  "name": "Zydus Lifesciences",
+  "tags": [
+   "US FDA"
+  ],
+  "impact": "High",
+  "headline": "US FDA decision on saroglitazar was due 27 Nov",
+  "detail": "The FDA's target action date for Zydus's saroglitazar for primary biliary cholangitis (a rare liver disease) was 27 Nov 2026, under Priority Review. Zydus plans a US launch in Q4 FY27 if approved. We found no announcement of the outcome as of Saturday morning. The stock fell 3.1% on Friday.",
+  "watch": "A company filing on the FDA outcome over the weekend or before Monday's open could move the stock sharply either way.",
+  "source": "Zydus press release (May 2026)",
+  "source_url": "https://www.zyduslife.com/investor/admin/uploads/21/83/Press-Release_Zydus-Therapeutics-NDA-for-Saroglitazar-to-treat.pdf",
+  "last": 1156.9,
+  "prev": 1194.2,
+  "pct": -3.12
+ },
+ {
+  "symbol": "SHRIRAMFIN",
+  "name": "Shriram Finance",
+  "tags": [
+   "Short build-up"
+  ],
+  "impact": "Medium",
+  "headline": "Biggest NIFTY loser with fresh short positions",
+  "detail": "Fell 4% on Friday while futures open interest rose about 23%, a pattern traders read as new short positions. NBFCs face higher funding costs if the RBI raises rates on 4 Dec.",
+  "watch": "Whether prices keep falling with rising OI, or short covering starts.",
+  "source": "NiftyTrader F&O buildup report",
+  "source_url": "https://www.niftytrader.in/markets/fo-buildup-report-nov-27-101-short-signals/",
+  "last": 923.5,
+  "prev": 961.85,
+  "pct": -3.99
+ },
+ {
+  "symbol": "SBICARD",
+  "name": "SBI Cards",
+  "tags": [
+   "Short build-up"
+  ],
+  "impact": "Medium",
+  "headline": "Short build-up into an RBI week",
+  "detail": "Down 3.5% on Friday with futures OI up about 21%. Card issuers are sensitive to funding costs ahead of the expected rate hike.",
+  "watch": "RBI decision on Fri 4 Dec; bond yields.",
+  "source": "NiftyTrader F&O buildup report",
+  "source_url": "https://www.niftytrader.in/markets/fo-buildup-report-nov-27-101-short-signals/",
+  "last": 565.8,
+  "prev": 586.1,
+  "pct": -3.46
+ },
+ {
+  "symbol": "HYUNDAI",
+  "name": "Hyundai Motor India",
+  "tags": [
+   "Short build-up",
+   "Auto sales"
+  ],
+  "impact": "Medium",
+  "headline": "Down 4.7% with futures OI up 18% ahead of November sales",
+  "detail": "One of Friday's sharpest falls among F&O stocks, with rising open interest. November auto sales are due on Tue 1 Dec.",
+  "watch": "Monthly sales numbers on 1 Dec.",
+  "source": "NiftyTrader F&O buildup report",
+  "source_url": "https://www.niftytrader.in/markets/fo-buildup-report-nov-27-101-short-signals/",
+  "last": 2006,
+  "prev": 2104.2,
+  "pct": -4.67
+ },
+ {
+  "symbol": "ASHOKLEY",
+  "name": "Ashok Leyland",
+  "tags": [
+   "Short build-up",
+   "Auto sales"
+  ],
+  "impact": "Medium",
+  "headline": "Short build-up before commercial-vehicle sales data",
+  "detail": "Fell 3% on Friday with futures OI up about 15%.",
+  "watch": "November CV sales on Tue 1 Dec.",
+  "source": "NiftyTrader F&O buildup report",
+  "source_url": "https://www.niftytrader.in/markets/fo-buildup-report-nov-27-101-short-signals/",
+  "last": 151.42,
+  "prev": 156.15,
+  "pct": -3.03
+ },
+ {
+  "symbol": "MANAPPURAM",
+  "name": "Manappuram Finance",
+  "tags": [
+   "In F&O ban"
+  ],
+  "impact": "Medium",
+  "headline": "Still in the F&O ban period",
+  "detail": "Open interest stood at 84% of the market-wide limit on 27 Nov, above the 80% needed to exit the ban. New F&O positions aren't allowed; existing ones can only be reduced.",
+  "watch": "Ban exit once OI falls below 80% of the limit.",
+  "source": "Equitypandit",
+  "source_url": "https://www.equitypandit.com/stocks-under-fo-ban-manappuram-finance-and-others-7/",
+  "last": 278.4,
+  "prev": 270,
+  "pct": 3.11
+ },
+ {
+  "symbol": "KAYNES",
+  "name": "Kaynes Technology",
+  "tags": [
+   "Near F&O ban"
+  ],
+  "impact": "Medium",
+  "headline": "At 99.7% of its position limit, likely to enter the ban",
+  "detail": "Open interest jumped about 12 percentage points to 99.74% of the market-wide limit, the highest among possible entrants. A stock enters the ban when it crosses 95%.",
+  "watch": "NSE's ban list for Monday, published after Friday's close.",
+  "source": "ScanX F&O ban list, 27 Nov",
+  "source_url": "https://scanx.trade/stock-market-news/equity-markets/f-o-ban-list-27-november-2026-stocks-ban-mwpl-watchlist-kaynes/57290445",
+  "last": 2725,
+  "prev": 2703.3,
+  "pct": 0.8
+ },
+ {
+  "symbol": "LICI",
+  "name": "LIC",
+  "tags": [
+   "MSCI inclusion"
+  ],
+  "impact": "Medium",
+  "headline": "Joins MSCI India at Monday's close",
+  "detail": "LIC, Coforge, Adani Green and Meesho are being added to the MSCI India Standard index and PI Industries removed, effective after the close on 30 Nov. Nuvama estimates about $1.75 billion of passive inflows into the four additions.",
+  "watch": "Heavy volumes in the closing session on Monday.",
+  "source": "Angel One; Business Upturn",
+  "source_url": "https://businessupturn.com/finance/stock-market/msci-november-review-coforge-lic-adani-green-and-meesho-added-to-india-index-pi-industries-out-nuvama-table-implies-1-7-billion-net-inflow/",
+  "last": 405.4,
+  "prev": 410,
+  "pct": -1.12
+ },
+ {
+  "symbol": "COFORGE",
+  "name": "Coforge",
+  "tags": [
+   "MSCI inclusion"
+  ],
+  "impact": "Medium",
+  "headline": "Joins MSCI India at Monday's close",
+  "detail": "Rose 3.6% on Friday even as IT stocks fell, ahead of passive buying linked to its MSCI inclusion.",
+  "watch": "Closing-session volumes on 30 Nov; reversal risk after the rebalance.",
+  "source": "Angel One",
+  "source_url": "https://www.angelone.in/news/market-updates/msci-november-2026-rejig-lic-adani-green-coforge-meesho-added",
+  "last": 2071,
+  "prev": 2000,
+  "pct": 3.55
+ },
+ {
+  "symbol": "ADANIGREEN",
+  "name": "Adani Green Energy",
+  "tags": [
+   "MSCI inclusion"
+  ],
+  "impact": "Medium",
+  "headline": "Joins MSCI India at Monday's close",
+  "detail": "One of four additions to the MSCI India Standard index taking effect after Monday's close.",
+  "watch": "Closing-session volumes on 30 Nov.",
+  "source": "Angel One",
+  "source_url": "https://www.angelone.in/news/market-updates/msci-november-2026-rejig-lic-adani-green-coforge-meesho-added",
+  "last": 1327.6,
+  "prev": 1348.8,
+  "pct": -1.57
+ },
+ {
+  "symbol": "PIIND",
+  "name": "PI Industries",
+  "tags": [
+   "MSCI exclusion"
+  ],
+  "impact": "Medium",
+  "headline": "Leaves MSCI India at Monday's close",
+  "detail": "The only Indian deletion in MSCI's November review; passive funds tracking the index sell at the close on 30 Nov.",
+  "watch": "Closing-session selling on 30 Nov.",
+  "source": "Zee Business",
+  "source_url": "https://www.zeebiz.com/market-news/news-msci-nov-2026-rejig-lic-coforge-meesho-among-4-stocks-added-pi-industries-out-405466",
+  "last": 1606,
+  "prev": 1591.2,
+  "pct": 0.93
+ },
+ {
+  "symbol": "HINDALCO",
+  "name": "Hindalco",
+  "tags": [
+   "Long build-up"
+  ],
+  "impact": "Background",
+  "headline": "Metals saw fresh long positions on Friday",
+  "detail": "Rose 0.8% with futures OI up about 3.5%; nine of ten tracked metal stocks showed long build-up as base metals rallied.",
+  "watch": "Whether the metal rebound holds after a 3.2% weekly fall in the Nifty Metal index.",
+  "source": "NiftyTrader F&O buildup report",
+  "source_url": "https://www.niftytrader.in/markets/fo-buildup-report-nov-27-101-short-signals/",
+  "last": 923,
+  "prev": 915.5,
+  "pct": 0.82
+ },
+ {
+  "symbol": "NATIONALUM",
+  "name": "National Aluminium",
+  "tags": [
+   "Long build-up"
+  ],
+  "impact": "Background",
+  "headline": "Long build-up with aluminium prices firm",
+  "detail": "Up 3.3% on Friday with futures OI up about 2.7%.",
+  "watch": "LME aluminium at Monday's open.",
+  "source": "NiftyTrader F&O buildup report",
+  "source_url": "https://www.niftytrader.in/markets/fo-buildup-report-nov-27-101-short-signals/",
+  "last": 304.55,
+  "prev": 294.95,
+  "pct": 3.25
+ }
+]

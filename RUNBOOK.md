@@ -137,6 +137,47 @@ Lexology, Business Standard, Moneycontrol) when sebi.gov.in can't be fetched.
   that matters to `events.json`. If a new High item could move markets in
   the target session, also make it one of the top-5 stories.
 
+## 2c. F&O stocks in focus (`stocks.json`)
+
+Build a list of 8–15 **stocks in the NSE F&O segment** that could make an
+outsized move in the target session. Confirm a stock is in F&O with Kite
+`mode: "search", search_mode: "search", filter_on: "underlying", query:
+"NFO:<SYMBOL>"` (it returns contracts if it is). Leave out stocks that aren't.
+
+Look for, in this order:
+1. **Company news and filings:** results, large orders, M&A and deals,
+   block/bulk deals and stake sales, promoter actions, management exits,
+   USFDA approvals, rejections or inspection outcomes (check known target
+   action dates), credit-rating changes, fund raising, regulatory or legal
+   action, clarifications on rumours. Search "stocks to watch <date>",
+   "stocks in news today", "<company> exchange filing", and check
+   Business Standard, Moneycontrol, Economic Times, Zee Business, HDFC Sky,
+   Upstox, ScanX and Business Today.
+2. **F&O ban list** for the target session (NSE publishes it after the
+   close; search "F&O ban list <date>"). Include every stock in ban and any
+   possible entrant above about 90% of its market-wide position limit, with
+   the MWPL %. A stock leaves the ban only below 80%.
+3. **OI build-up from the last session:** the largest short build-up (price
+   down, futures OI up) and long build-up (price up, OI up) names, from
+   sources such as NiftyTrader or exchange data.
+4. **Index events:** MSCI/FTSE/NSE inclusions and exclusions taking effect,
+   and large lock-in expiries.
+
+For each, `mode: "ohlc"` on Kite for `last` and `prev` (`ohlc.close`), and
+`pct = round((last-prev)/prev*100, 2)`. Each row: `{symbol, name, tags: [...],
+impact: High|Medium|Background, headline, detail, watch, source, source_url,
+last, prev, pct}`. Tags are short labels such as `Deal`, `Results`,
+`Order win`, `US FDA`, `Block deal`, `Regulatory`, `In F&O ban`,
+`Near F&O ban`, `Short build-up`, `Long build-up`, `MSCI inclusion`,
+`MSCI exclusion`, `Auto sales`. The page's filters look for `F&O ban` and
+`build-up` in the tags, so keep those words.
+
+`High` = news that can move the stock several percent (big deals, FDA
+outcomes, results surprises, regulatory action). Write `detail` in your own
+words: what happened, with dates and figures from the source. Never call a
+direction or give a trade idea; `watch` says what to look for, not what to do.
+If a High stock also matters for the index, it can be one of the top-5 stories.
+
 ## 3. Stories (`stories.json`)
 
 Rebuild the list for the target session:
