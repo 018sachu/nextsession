@@ -1,0 +1,112 @@
+[
+ {
+  "id": "e1",
+  "date": "2026-11-29",
+  "day": "Sun 29 Nov",
+  "time_ist": "Weekend",
+  "event": "OPEC+ full ministerial meeting on the 2027 production framework",
+  "affects": "Crude, IOC, ONGC, GAIL, rupee",
+  "priority": "High",
+  "source": "World Oil / Bloomberg",
+  "source_url": "https://worldoil.com/news/2026/11/1/opec-subgroup-keeps-oil-production-quotas-unchanged-for-december/"
+ },
+ {
+  "id": "e2",
+  "date": "2026-11-30",
+  "day": "Mon 30 Nov",
+  "time_ist": "09:15",
+  "event": "NSE opens (pre-open 09:00–09:08)",
+  "affects": "All",
+  "priority": "Medium",
+  "source": "NSE trading holidays 2026",
+  "source_url": "https://nsearchives.nseindia.com/content/circulars/FAOP71777.pdf"
+ },
+ {
+  "id": "e3",
+  "date": "2026-11-30",
+  "day": "Mon 30 Nov",
+  "time_ist": "During day",
+  "event": "Power Grid board meets on fundraising",
+  "affects": "Power Grid, NIFTY",
+  "priority": "Background",
+  "source": "Marketcalls pre-market report",
+  "source_url": "https://www.marketcalls.in/futures-and-options/pre-market-report-27-november-2026.html"
+ },
+ {
+  "id": "e4",
+  "date": "2026-11-30",
+  "day": "Mon 30 Nov",
+  "time_ist": "At close",
+  "event": "MSCI November review takes effect: LIC, Adani Green, Coforge, Meesho added; PI Industries removed",
+  "affects": "Those five stocks; closing-session volumes",
+  "priority": "High",
+  "source": "Angel One; Business Upturn (Nuvama flow estimate)",
+  "source_url": "https://www.angelone.in/news/market-updates/msci-november-2026-rejig-lic-adani-green-coforge-meesho-added"
+ },
+ {
+  "id": "e5",
+  "date": "2026-11-30",
+  "day": "Mon 30 Nov",
+  "time_ist": "After close",
+  "event": "India Q2 FY27 (Jul–Sep) GDP estimate from MoSPI",
+  "affects": "NIFTY, BANK NIFTY, RBI expectations",
+  "priority": "High",
+  "source": "5paisa market events calendar",
+  "source_url": "https://www.5paisa.com/blog/important-market-events-november-2026"
+ },
+ {
+  "id": "e6",
+  "date": "2026-12-01",
+  "day": "Tue 1 Dec",
+  "time_ist": "Market hours",
+  "event": "Nifty weekly options expiry",
+  "affects": "NIFTY",
+  "priority": "High",
+  "source": "Marketcalls pre-market report",
+  "source_url": "https://www.marketcalls.in/futures-and-options/pre-market-report-27-november-2026.html"
+ },
+ {
+  "id": "e7",
+  "date": "2026-12-01",
+  "day": "Tue 1 Dec",
+  "time_ist": "During day",
+  "event": "November auto sales; India manufacturing PMI",
+  "affects": "NIFTY AUTO",
+  "priority": "Medium",
+  "source": "Marketcalls weekly roundup",
+  "source_url": "https://www.marketcalls.in/futures-and-options/weekly-market-roundup-21-november-2026.html"
+ },
+ {
+  "id": "e8",
+  "date": "2026-12-02",
+  "day": "Wed 2 Dec",
+  "time_ist": "—",
+  "event": "RBI MPC meeting begins (2–4 Dec)",
+  "affects": "BANK NIFTY, NBFCs",
+  "priority": "Medium",
+  "source": "Potoos Research (RBI schedule)",
+  "source_url": "https://www.potoosresearch.in/news/rbi-mpc-meeting-2-to-4-december-2026/"
+ },
+ {
+  "id": "e9",
+  "date": "2026-12-04",
+  "day": "Fri 4 Dec",
+  "time_ist": "10:00",
+  "event": "RBI policy decision; 25 bp hike to 5.75% is the consensus",
+  "affects": "BANK NIFTY, NBFCs, rate-sensitive stocks",
+  "priority": "High",
+  "source": "Newsquawk week ahead",
+  "source_url": "https://www.newsquawk.com/headlines/week-in-focus-nov-30th-dec-4th-2026-highlights-include-us-nfp-ism-pmis-nvda-hearings-and-the-spanish-election"
+ },
+ {
+  "id": "e10",
+  "date": "2026-12-04",
+  "day": "Fri 4 Dec",
+  "time_ist": "19:00",
+  "event": "US November nonfarm payrolls",
+  "affects": "Global risk, NIFTY IT, rupee",
+  "priority": "Medium",
+  "source": "Newsquawk week ahead",
+  "source_url": "https://www.newsquawk.com/headlines/week-in-focus-nov-30th-dec-4th-2026-highlights-include-us-nfp-ism-pmis-nvda-hearings-and-the-spanish-election"
+ }
+]

@@ -1,0 +1,525 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="NextSession: a pre-open briefing for NIFTY and BANK NIFTY traders. Overnight cues, key levels, F&amp;O positioning, flows and the week's events.">
+<link rel="canonical" href="https://nextsession.netlify.app/">
+<title>NextSession · Pre-open briefing</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: a dealer's pre-open run sheet — terse, sourced, calm
+   IDEA: the departures board of a market morning: what leaves at 09:15
+   PICTURE: wide NIFTY trend with yesterday's range and pivot, on the green band
+   COLOUR and TYPE: deep green ground, lime-white text, coral for trouble; Inter Tight + Inter
+   LAYOUT: finding across the top, wide chart, ruled figure row; white sections below */
+:root{color-scheme:light dark;
+--g:#00463c;--lime:#e6f5c8;--coral:#ff6f59;--up:#1f8a5b;
+--bg:light-dark(#ffffff,#0d1a17);--ink:light-dark(#10201c,#e7efe9);--mute:light-dark(#5a6b66,#9fb2ab);
+--rule:light-dark(#dfe6e3,#24352f);--panel:light-dark(#f4f8f5,#13241f);--band:light-dark(#00463c,#062a24)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+a{color:inherit}
+.band{padding:clamp(24px,4vw,56px) max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.hero{background:var(--band);color:var(--lime)}
+.hero .kick{font-size:14px;opacity:.85;margin:0 0 10px}
+.hero h1{font:700 clamp(30px,4.6vw,50px)/1.05 "Inter Tight",Inter,sans-serif;margin:0 0 14px;max-width:22ch;text-wrap:balance;color:#fff}
+.hero .lede{max-width:68ch;font-size:17px;margin:0 0 24px;color:var(--lime)}
+.fig{position:relative;min-height:300px;margin:8px 0 18px}
+.fig>svg{position:absolute;inset:0;width:100%;height:100%}
+.fig text{font:12px Inter,sans-serif;fill:var(--lime)}
+.tip{position:absolute;pointer-events:none;background:#fff;color:#10201c;border-radius:6px;padding:4px 8px;font-size:13px;white-space:nowrap;box-shadow:0 4px 14px rgba(0,0,0,.25);font-variant-numeric:tabular-nums}
+.figs{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));border-top:1px solid rgba(230,245,200,.35)}
+.figs div{padding:14px 12px 4px 0;border-right:1px solid rgba(230,245,200,.18)}
+.figs div:last-child{border-right:0}
+.figs .k{font-size:13px;opacity:.8;display:block}
+.figs .v{font:600 clamp(22px,2.6vw,28px)/1.2 "Inter Tight",sans-serif;color:#fff;font-variant-numeric:tabular-nums;white-space:nowrap}
+.figs .c{font-size:13px;font-variant-numeric:tabular-nums;white-space:nowrap}
+.figs .c.dn{color:var(--coral)}.figs .c.up{color:#a8f0c6}
+/*old*/.navx{display:flex;gap:6px 18px;flex-wrap:wrap;border-bottom:1px solid var(--rule);padding:12px max(5vw,16px);position:sticky;top:0;background:var(--bg);z-index:2;font-size:14px}
+.nav a{text-decoration:none;color:var(--mute);padding:8px 0}
+.nav a:hover,.nav a:focus-visible{color:var(--ink)}
+@media(max-width:900px){.nav{position:static}}
+h2{font:700 clamp(24px,3vw,32px)/1.1 "Inter Tight",sans-serif;margin:0 0 6px}
+.sub{color:var(--mute);margin:0 0 20px;max-width:70ch}
+.two{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:start}
+@media(max-width:860px){.two{grid-template-columns:minmax(0,1fr)}}
+.top{list-style:none;margin:0;padding:0;counter-reset:t}
+.top li{display:grid;grid-template-columns:2.2em minmax(0,1fr);gap:4px 12px;padding:18px 0;border-top:1px solid var(--rule)}
+.top .n{font:700 28px/1 "Inter Tight",sans-serif;color:var(--g)}
+:root[data-theme=dark] .top .n{color:var(--lime)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .top .n{color:var(--lime)}}
+.top h3{font:600 19px/1.25 "Inter Tight",sans-serif;margin:0 0 6px}
+.chip{display:inline-block;font-size:12px;padding:1px 8px;border-radius:999px;border:1px solid var(--rule);margin-left:6px;vertical-align:2px;white-space:nowrap}
+.chip.High{border-color:var(--coral);color:var(--coral)}
+dl.w{display:grid;grid-template-columns:7.2em minmax(0,1fr);gap:4px 12px;margin:0;font-size:15px}
+dl.w dt{color:var(--mute);font-size:13px;padding-top:2px}dl.w dd{margin:0}
+@media(max-width:520px){dl.w{grid-template-columns:minmax(0,1fr)}dl.w dt{padding-top:6px}}
+.src{font-size:13px;color:var(--mute);margin-top:8px}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th{text-align:left;font-weight:500;color:var(--mute);font-size:13px;border-bottom:1px solid var(--ink);padding:6px 8px 6px 0}
+td{padding:9px 8px 9px 0;border-bottom:1px solid var(--rule);vertical-align:top}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+td small{display:block;color:var(--mute);font-size:12.5px;line-height:1.4;margin-top:2px}
+tr.grp td{font-weight:600;font-size:13px;padding-top:18px;border-bottom:0}
+.up{color:var(--up)}.dn{color:#d2412b}
+:root[data-theme=dark] .dn{color:var(--coral)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .dn{color:var(--coral)}}
+.scroll{overflow-x:auto}
+.bars{display:grid;gap:8px}
+.bar{display:grid;grid-template-columns:7.5em minmax(0,1fr) 4.2em;gap:10px;align-items:center;font-size:15px}
+.trk{position:relative;height:16px}
+.trk::before{content:"";position:absolute;left:50%;top:-4px;bottom:-4px;border-left:1px solid var(--mute)}
+.fill{position:absolute;top:0;height:100%;border-radius:2px}
+.bar .p{text-align:right;font-variant-numeric:tabular-nums}
+.ev{list-style:none;margin:0;padding:0}
+.ev li{display:grid;grid-template-columns:6.5em 6.5em minmax(0,1fr);gap:12px;padding:12px 0;border-top:1px solid var(--rule)}
+.ev li.next .e{font-weight:600}
+.ev .d,.ev .t{color:var(--mute);font-variant-numeric:tabular-nums;white-space:nowrap}
+.ev small{display:block;color:var(--mute);font-weight:400;font-size:13px}
+@media(max-width:560px){.ev li{grid-template-columns:5.6em minmax(0,1fr)}.ev .t{grid-column:1}.ev .e{grid-column:2;grid-row:1/span 2}}
+.alt{background:var(--panel)}
+details{border-top:1px solid var(--rule);padding:14px 0}
+summary{cursor:pointer;font-weight:600;min-height:32px}
+.foot{font-size:13px;color:var(--mute)}
+@media(max-width:600px){table{font-size:14px}}
+
+.site{position:sticky;top:0;z-index:5;background:var(--band);color:var(--lime);border-bottom:1px solid rgba(230,245,200,.15)}
+.site .in{max-width:1240px;margin:0 auto;display:flex;align-items:center;gap:20px;padding:10px max(5vw,16px);flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:#fff;font:700 20px/1 "Inter Tight",sans-serif;margin-right:auto}
+.brand svg{flex:none}
+.menu{display:flex;gap:4px;flex-wrap:wrap}
+.menu a{color:var(--lime);text-decoration:none;padding:10px 12px;border-radius:8px;font-size:15px;min-height:44px;display:inline-flex;align-items:center}
+.menu a[aria-current=page]{background:rgba(230,245,200,.14);color:#fff}
+.menu a:focus-visible{outline:2px solid var(--lime)}
+.pill{font-size:12.5px;border:1px solid rgba(230,245,200,.35);border-radius:999px;padding:4px 10px;white-space:nowrap}
+.ticker{background:#00362e;color:var(--lime);overflow:hidden;white-space:nowrap;font-size:13.5px;border-bottom:1px solid rgba(230,245,200,.12)}
+.ticker .track{display:inline-flex;gap:36px;padding:9px 0;animation:none}
+.ticker b{color:#fff;font-weight:600;margin-right:6px}
+.ticker .up{color:#a8f0c6}.ticker .dn{color:var(--coral)}
+@media(prefers-reduced-motion:no-preference){.ticker .track{animation:tick 90s linear infinite}.ticker:hover .track{animation-play-state:paused}@keyframes tick{to{transform:translateX(-50%)}}}
+@media(max-width:600px){.cues thead{display:none}.cues tbody tr:not(.grp){display:grid;grid-template-columns:auto auto minmax(0,1fr);gap:2px 14px;border-bottom:1px solid var(--rule);padding:10px 0}.cues td{border:0;padding:0}.cues td:first-child{grid-column:1/-1;margin-bottom:4px}.cues td:last-child{text-align:right;color:var(--mute)}.cues tr.grp td{text-align:left;color:var(--ink)}}
+
+.glance{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:0;border:1px solid var(--rule);border-radius:12px;overflow:hidden}
+.glance div{padding:16px 18px;border-right:1px solid var(--rule);border-bottom:1px solid var(--rule)}
+.glance .k{font-size:13px;color:var(--mute);display:block}
+.glance .v{font:600 clamp(19px,1.9vw,24px)/1.25 "Inter Tight",sans-serif;font-variant-numeric:tabular-nums;white-space:nowrap}
+.glance small{display:block;color:var(--mute);font-size:12.5px;line-height:1.4}
+.oi{display:grid;gap:3px;font-size:13px;font-variant-numeric:tabular-nums}
+.oi .r{display:grid;grid-template-columns:minmax(0,1fr) 5.2em minmax(0,1fr);align-items:center;gap:8px}
+.oi .r.spot .s{background:var(--g);color:#fff;border-radius:4px}
+.oi .r.mp .s{outline:1.5px dashed var(--mute);border-radius:4px}
+.oi .s{text-align:center;padding:1px 0}
+.oi .pe{display:flex;justify-content:flex-end;align-items:center;gap:6px}
+.oi .ce{display:flex;align-items:center;gap:6px}
+.oi .b{height:12px;border-radius:2px;min-width:1px}
+.oi .pe .b{background:var(--up)}.oi .ce .b{background:var(--coral)}
+.oi .n{color:var(--mute);font-size:11.5px;white-space:nowrap}
+.oi .hd{color:var(--mute);font-size:12.5px}
+.legend{display:flex;gap:16px;flex-wrap:wrap;font-size:13px;color:var(--mute);margin:0 0 12px}
+.legend i{display:inline-block;width:12px;height:12px;border-radius:2px;vertical-align:-1px;margin-right:6px}
+.stat{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px;margin:0 0 18px}
+.stat div{border:1px solid var(--rule);border-radius:10px;padding:12px 14px}
+.stat .k{font-size:12.5px;color:var(--mute);display:block}
+.stat .v{font:600 20px/1.3 "Inter Tight",sans-serif;font-variant-numeric:tabular-nums;white-space:nowrap}
+.fig2{position:relative;min-height:240px}
+.fig2>svg{position:absolute;inset:0;width:100%;height:100%}
+.fig2 text{font:12px Inter,sans-serif;fill:var(--mute)}
+.ad{display:flex;height:14px;border-radius:7px;overflow:hidden;margin:8px 0 6px}
+.mv{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+@media(max-width:520px){.mv{grid-template-columns:1fr}}
+.mv table td{padding:7px 8px 7px 0}
+.page[hidden]{display:none}
+@media(max-width:700px){.site{position:static}.pill{display:none}.menu a{padding:10px 10px}}
+.hero .kick{font-size:14px;opacity:.85;margin:0 0 10px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+.card{border:1px solid var(--rule);border-radius:12px;padding:18px;background:var(--bg);text-decoration:none;color:inherit;display:block}
+a.card:hover{border-color:var(--ink)}
+.card .lab{font-size:13px;color:var(--mute)}
+.card h3{font:600 18px/1.3 "Inter Tight",sans-serif;margin:6px 0}
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:999px;background:var(--lime);color:var(--g);font-weight:600;text-decoration:none;margin-right:10px}
+.btn.ghost{background:transparent;color:var(--lime);border:1px solid rgba(230,245,200,.5)}
+.phead{background:var(--band);color:var(--lime)}
+.phead h1{font:700 clamp(28px,4vw,44px)/1.08 "Inter Tight",sans-serif;color:#fff;margin:0 0 8px}
+.phead p{margin:0;max-width:68ch}
+.fig.light text{fill:var(--mute)}
+footer.sitef{background:#00362e;color:var(--lime);font-size:14px}
+footer .cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:28px}
+footer h4{font:600 15px "Inter Tight",sans-serif;color:#fff;margin:0 0 10px}
+footer ul{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+footer a{color:var(--lime)}
+footer .legal{border-top:1px solid rgba(230,245,200,.18);margin-top:28px;padding-top:16px;opacity:.85}
+@media(prefers-reduced-motion:no-preference){.line{stroke-dasharray:var(--len);stroke-dashoffset:var(--len);animation:draw 1.2s ease-out forwards}@keyframes draw{to{stroke-dashoffset:0}}}
+
+/* ---- minimal pass ---- */
+:root{--rule:light-dark(#ececec,#22302c);--panel:transparent;--band:var(--bg)}
+body{font-size:15.5px}
+.band{padding:clamp(28px,4vw,52px) max(5vw,16px)}
+.site{background:var(--bg);color:var(--ink);border-bottom:1px solid var(--rule)}
+.brand{color:var(--ink);font-size:18px}
+.menu a{color:var(--mute);font-size:14.5px}
+.menu a[aria-current=page]{background:transparent;color:var(--ink);box-shadow:inset 0 -2px 0 var(--g)}
+:root[data-theme=dark] .menu a[aria-current=page]{box-shadow:inset 0 -2px 0 var(--lime)}
+.pill{border-color:var(--rule);color:var(--mute)}
+.ticker{background:var(--bg);color:var(--mute);border-bottom:1px solid var(--rule);font-size:13px}
+.ticker b{color:var(--ink);font-weight:500}
+.ticker .up{color:var(--up)}.ticker .dn{color:#d2412b}
+.hero,.phead{background:var(--bg);color:var(--ink)}
+.hero h1,.phead h1{color:var(--ink);font-weight:600;letter-spacing:-.01em}
+.hero h1{font-size:clamp(28px,3.6vw,40px);max-width:24ch}
+.phead h1{font-size:clamp(26px,3vw,34px)}
+.hero .lede,.phead p{color:var(--mute);font-size:16px}
+.hero .kick{color:var(--mute);opacity:1}
+.phead{padding-bottom:0}
+.fig text{fill:var(--mute)}
+.figs{border-top:1px solid var(--rule)}
+.figs div{border-right:1px solid var(--rule)}
+.figs .k{color:var(--mute);opacity:1}
+.figs .v{color:var(--ink);font-weight:600}
+.figs .c.up{color:var(--up)}.figs .c.dn{color:#d2412b}
+.btn{background:var(--g);color:#fff;font-size:14.5px;min-height:40px}
+.btn.ghost{background:transparent;color:var(--ink);border:1px solid var(--rule)}
+h2{font-weight:600;font-size:clamp(21px,2.3vw,26px);letter-spacing:-.01em}
+.sub{font-size:14px}
+.alt{background:transparent;border-top:1px solid var(--rule)}
+.chip{border:0;background:light-dark(#f1f3f2,#1b2a26);color:var(--mute);font-size:11.5px}
+.chip.High{background:light-dark(#fdeeea,#3a1f1a);color:#c43c26}
+.chip.Medium{background:light-dark(#f6f1e3,#2f2a1a);color:light-dark(#8a6a12,#e3c66e)}
+.top li{padding:16px 0}
+.top .n{font-size:20px;font-weight:600;color:var(--mute)!important}
+.top h3{font-size:17px}
+dl.w{font-size:14.5px}
+td small{display:none}
+td small.keep{display:block}
+.cues td:first-child a{font-size:12px}
+.glance{border-color:var(--rule)}
+.glance div{border-color:var(--rule)}
+.card{border-color:var(--rule);border-radius:10px;padding:14px 16px}
+.card h3{font-size:15.5px;font-weight:500}
+.stat div{border-color:var(--rule)}
+footer.sitef{background:var(--bg);color:var(--mute);border-top:1px solid var(--rule)}
+footer h4{color:var(--ink)}
+footer a{color:var(--mute)}
+footer .brand{color:var(--ink)}
+footer .legal{border-color:var(--rule)}
+</style>
+</head>
+<body>
+<header class="site"><div class="in">
+  <a class="brand" href="#today" aria-label="NextSession home"><svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true"><rect width="30" height="30" rx="8" fill="#e6f5c8"/><path d="M6 20l6-6 4 4 8-9" fill="none" stroke="#00463c" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><circle cx="24" cy="9" r="2.6" fill="#ff6f59"/></svg>NextSession</a>
+  <nav class="menu" aria-label="Main"><a href="#today">Today</a><a href="#markets">Markets</a><a href="#fno">F&amp;O</a><a href="#calendar">Calendar</a><a href="#about">About</a></nav>
+  <span class="pill" id="pill"></span>
+</div></header>
+<div class="ticker" aria-label="Market ticker"><div class="track" id="ticker"></div></div>
+
+<main>
+<!-- TODAY -->
+<section class="page" id="p-today">
+  <div class="hero band"><div class="wrap">
+    <p class="kick">Pre-open briefing · For <b id="sess"></b> · <span id="prep"></span></p>
+    <h1>IT-led selling meets a firmer global open</h1>
+    <p class="lede" id="lede"></p>
+    <div class="fig" id="fig" role="img" aria-label="NIFTY 50 daily closes for the last 30 sessions with the previous session's high, low and pivot"></div>
+    <div class="figs" id="figs"></div>
+    <p style="margin:22px 0 0"><a class="btn" href="#markets">Levels and cues</a><a class="btn ghost" href="#calendar">This week's events</a></p>
+  </div></div>
+  <div class="band" style="padding-bottom:0"><div class="wrap">
+    <h2>Positioning at a glance</h2>
+    <p class="sub">What derivatives, flows and breadth said at Friday's close.</p>
+    <div class="glance" id="glance"></div>
+  </div></div>
+  <div class="band"><div class="wrap two">
+    <div>
+      <h2>Top 5 things to know</h2>
+      <p class="sub">Ranked by likely impact on NIFTY and BANK NIFTY, then by timing.</p>
+      <ol class="top" id="toplist"></ol>
+    </div>
+    <div>
+      <h2>Coming up</h2>
+      <p class="sub">Next session first. Times in IST.</p>
+      <div class="cards" id="soon" style="grid-template-columns:minmax(0,1fr)"></div>
+      <p><a href="#calendar">Full calendar →</a></p>
+    </div>
+  </div></div>
+</section>
+
+<!-- MARKETS -->
+<section class="page" id="p-markets" hidden>
+  <div class="phead band"><div class="wrap"><h1>Markets</h1><p>Where things closed, what moved overnight, and the levels traders will watch at the open.</p></div></div>
+  <div class="band"><div class="wrap two">
+    <div>
+      <h2>Overnight cues</h2>
+      <p class="sub">Last available reading and the time it was taken.</p>
+      <div class="scroll"><table class="cues"><thead><tr><th>Market</th><th class="num">Level</th><th class="num">Change</th><th>As of</th></tr></thead><tbody id="cuebody"></tbody></table></div>
+    </div>
+    <div>
+      <h2>Key levels</h2>
+      <p class="sub">From the last completed session (<span id="lvlsess"></span>). Pivot = (high + low + close) ÷ 3; R1 = 2 × pivot − low; S1 = 2 × pivot − high.</p>
+      <div class="scroll"><table><thead><tr><th>Level</th><th class="num">NIFTY 50</th><th class="num">BANK NIFTY</th></tr></thead><tbody id="lvlbody"></tbody></table></div>
+      <h2 style="margin-top:40px">Sector moves</h2>
+      <p class="sub">Change from the prior close in the last session.</p>
+      <div class="bars" id="bars" role="img"></div>
+    </div>
+  </div></div>
+  <div class="band alt"><div class="wrap two">
+    <div>
+      <h2>NIFTY 50 breadth and movers</h2>
+      <p class="sub">How the 50 index stocks moved in the last session.</p>
+      <div id="breadth"></div>
+      <div class="mv" id="movers"></div>
+    </div>
+    <div>
+      <h2>FII and DII flows, November</h2>
+      <p class="sub">Daily net buying (+) or selling (−) in the cash market, ₹ crore, NSE provisional.</p>
+      <div class="legend"><span><i style="background:var(--g)"></i>FII/FPI</span><span><i style="background:var(--coral)"></i>DII</span></div>
+      <div class="fig2" id="flowfig" role="img"></div>
+      <div class="stat" id="flowstat" style="margin-top:14px"></div>
+    </div>
+  </div></div>
+  <div class="band"><div class="wrap">
+    <h2>BANK NIFTY, last 30 sessions</h2>
+    <p class="sub">Daily closes with the previous session's high, low and pivot.</p>
+    <div class="fig light" id="figb" role="img" aria-label="BANK NIFTY daily closes for the last 30 sessions"></div>
+  </div></div>
+</section>
+
+<!-- F&O -->
+<section class="page" id="p-fno" hidden>
+  <div class="phead band"><div class="wrap"><h1>F&amp;O positioning</h1><p>Open interest by strike shows where option writers have built positions: heavy call OI above spot often acts as resistance, heavy put OI below as support. Max pain is the strike where option buyers as a group would lose the most at expiry.</p></div></div>
+  <div class="band"><div class="wrap two">
+    <div id="oi-nifty"></div>
+    <div id="oi-bank"></div>
+  </div></div>
+  <div class="band alt"><div class="wrap two">
+    <div>
+      <h2>India VIX, last 30 sessions</h2>
+      <p class="sub">Expected 30-day NIFTY volatility. Higher means option premiums are richer and swings wider.</p>
+      <div class="fig2" id="vixfig" role="img"></div>
+    </div>
+    <div>
+      <h2>Index futures</h2>
+      <p class="sub">Premium over spot and open interest for the December contracts.</p>
+      <div class="scroll"><table><thead><tr><th>Contract</th><th class="num">Last</th><th class="num">Change</th><th class="num">Premium</th><th class="num">OI</th></tr></thead><tbody id="futbody"></tbody></table></div>
+      <p class="sub" style="margin-top:14px" id="fnoasof"></p>
+    </div>
+  </div></div>
+</section>
+
+<!-- CALENDAR -->
+<section class="page" id="p-calendar" hidden>
+  <div class="phead band"><div class="wrap"><h1>Calendar</h1><p>Scheduled events for the next session and the rest of the week, with what each could move.</p></div></div>
+  <div class="band"><div class="wrap">
+    <ul class="ev" id="evlist"></ul>
+    <h2 style="margin-top:48px">Background feed</h2>
+    <p class="sub">Lower-priority items worth knowing about.</p>
+    <ol class="top" id="bglist"></ol>
+  </div></div>
+</section>
+
+<!-- ABOUT -->
+<section class="page" id="p-about" hidden>
+  <div class="phead band"><div class="wrap"><h1>About this briefing</h1><p>Three questions before 09:15: what changed since the last close, what could move the market today, and what to watch at the open.</p></div></div>
+  <div class="band"><div class="wrap two">
+    <div>
+      <h2>How items are ranked</h2>
+      <p><b>High</b>: a confirmed event that could move a major index or sector in the next session.</p>
+      <p><b>Medium</b>: a meaningful overnight move or a sector update worth monitoring.</p>
+      <p><b>Background</b>: repeat coverage or items with little direct bearing. Several reports of one event are merged into one card.</p>
+      <h2 style="margin-top:36px">When it's published</h2>
+      <p>An evening brief after the Indian close, and a pre-open refresh that adds overnight and early-morning updates. On weekends and holidays it targets the next session on the NSE calendar.</p>
+    </div>
+    <div>
+      <h2>Where the numbers come from</h2>
+      <p id="foot"></p>
+      <p>Every news item and cue links to its source with the time of the event and of the last update. Figures are a snapshot and don't update between briefs.</p>
+      <p class="sub">This is market information, not investment advice.</p>
+    </div>
+  </div></div>
+</section>
+</main>
+
+<footer class="sitef band"><div class="wrap">
+  <div class="cols">
+    <div><a class="brand" href="#today" style="margin-bottom:10px">NextSession</a><p style="margin:0">A pre-open briefing for NIFTY and BANK NIFTY traders.</p><p style="margin:8px 0 0"><a href="https://nextsession.netlify.app">nextsession.netlify.app</a></p></div>
+    <div><h4>Briefing</h4><ul><li><a href="#today">Today</a></li><li><a href="#markets">Markets</a></li><li><a href="#fno">F&amp;O</a></li><li><a href="#calendar">Calendar</a></li><li><a href="#about">About</a></li></ul></div>
+    <div><h4>Key sources</h4><ul id="fsrc"></ul></div>
+  </div>
+  <p class="legal" id="legal"></p>
+</div></footer>
+<script>
+{
+const D = __DATA__;
+D.extra = __EXTRA__;
+D.cues = D.cues.concat(D.extra.extra_cues);
+const $ = (id) => document.getElementById(id);
+const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const url = (u) => typeof u === 'string' && (u.startsWith('https://') || u.startsWith('http://')) ? u : null;
+const link = (u, t) => url(u) ? `<a href="${esc(u)}" target="_blank" rel="noopener">${esc(t)}</a>` : esc(t);
+const f2 = (v) => v == null ? '—' : v.toLocaleString('en-IN', {minimumFractionDigits: 2, maximumFractionDigits: 2});
+const f0 = (v) => Math.round(v).toLocaleString('en-IN');
+const pct = (v) => v == null ? '—' : (v > 0 ? '+' : v < 0 ? '−' : '') + Math.abs(v).toFixed(2) + '%';
+const cls = (v, inv) => v == null || v === 0 ? '' : ((v > 0) !== !!inv ? 'up' : 'dn');
+
+const b = D.brief[0];
+const evs = D.events.slice().sort((a, c) => a.date.localeCompare(c.date));
+$('sess').textContent = b.session; $('prep').textContent = b.run + ' prepared ' + b.prepared_at;
+
+const idx = Object.fromEntries(D.indices.map((r) => [r.symbol, r]));
+const cue = Object.fromEntries(D.cues.map((r) => [r.id, r]));
+const n = idx['NIFTY 50'];
+const secs = D.indices.filter((r) => !['NIFTY 50', 'NIFTY BANK', 'INDIA VIX'].includes(r.symbol)).sort((a, c) => c.pct - a.pct);
+const nm = (s) => ({'NIFTY IT':'IT','NIFTY AUTO':'Auto','NIFTY FMCG':'FMCG','NIFTY METAL':'Metal','NIFTY PHARMA':'Pharma','NIFTY ENERGY':'Energy','NIFTY REALTY':'Realty','NIFTY PSU BANK':'PSU Bank','NIFTY FIN SERVICE':'Fin services','NIFTY MIDCAP 100':'Midcap 100'}[s] || s);
+$('lede').textContent = `NIFTY 50 fell ${pct(n.pct).replace('−','')} in the last session to ${f2(n.last)}, with ${nm(secs[secs.length-1].symbol)} the weakest sector (${pct(secs[secs.length-1].pct)}) and ${nm(secs[0].symbol)} the strongest (${pct(secs[0].pct)}). Overnight, Wall Street rallied and GIFT Nifty closed its night session at ${f2(cue.gift.level)} — but that contract usually trades 85–105 points above spot, and crude and Friday's RBI decision cloud the week.`;
+
+// levels from completed candles
+const lv = (rows) => { const p = rows[rows.length - 1]; const P = (p.high + p.low + p.close) / 3; const l5 = rows.slice(-5), l20 = rows.slice(-20);
+  return {session: p.date, high: p.high, low: p.low, close: p.close, pivot: P, r1: 2 * P - p.low, s1: 2 * P - p.high, hi5: Math.max(...l5.map((c) => c.high)), lo5: Math.min(...l5.map((c) => c.low)), sma20: l20.reduce((a, c) => a + c.close, 0) / l20.length}; };
+const LN = lv(D.nifty), LB = lv(D.bank);
+$('lvlsess').textContent = new Date(LN.session + 'T00:00:00Z').toLocaleDateString('en-IN', {day: 'numeric', month: 'short', year: 'numeric', timeZone: 'UTC'});
+$('lvlbody').innerHTML = [['Prev high','high'],['Prev low','low'],['Prev close','close'],['R1','r1'],['Pivot','pivot'],['S1','s1'],['5-day high','hi5'],['5-day low','lo5'],['20-day average','sma20']].map(([l, k]) => `<tr><td>${l}</td><td class="num">${f2(LN[k])}</td><td class="num">${f2(LB[k])}</td></tr>`).join('');
+
+$('figs').innerHTML = [
+  ['NIFTY 50', f2(n.last), n.pct, false, 'vs prev close'],
+  ['BANK NIFTY', f2(idx['NIFTY BANK'].last), idx['NIFTY BANK'].pct, false],
+  ['India VIX', f2(idx['INDIA VIX'].last), idx['INDIA VIX'].pct, true],
+  ['GIFT Nifty (Dec)', f2(cue.gift.level), cue.gift.change_pct, false],
+  ['Brent, $/bbl', f2(cue.brent.level), cue.brent.change_pct, true],
+  ['USD/INR', f2(cue.usdinr.level), cue.usdinr.change_pct, true]
+].map(([k, v, c, inv]) => `<div><span class="k">${k}</span><span class="v">${v}</span><br><span class="c ${cls(c, inv)}">${pct(c)}</span></div>`).join('');
+
+// charts
+const chart = (fig, rows, LV, light) => {
+  const W = fig.clientWidth, H = fig.clientHeight; if (!W) return; const narrow = W < 520;
+  const ink = light ? 'var(--ink)' : '#fff', grid = light ? 'var(--rule)' : 'rgba(230,245,200,.16)', piv = light ? 'var(--mute)' : '#e6f5c8';
+  const m = {t: narrow ? 46 : 16, r: narrow ? 8 : 120, b: 26, l: 58};
+  const vals = rows.map((r) => r.close).concat([LV.high, LV.low]);
+  const span = Math.max(...vals) - Math.min(...vals), step0 = span > 6000 ? 2000 : span > 3000 ? 1000 : 500;
+  const lo = Math.floor(Math.min(...vals) / step0) * step0, hi = Math.ceil(Math.max(...vals) / step0) * step0;
+  const X = (i) => m.l + i * (W - m.l - m.r) / (rows.length - 1), Y = (v) => m.t + (hi - v) * (H - m.t - m.b) / (hi - lo);
+  let g = '';
+  for (let v = lo; v <= hi; v += step0) g += `<line x1="${m.l}" x2="${W - m.r}" y1="${Y(v)}" y2="${Y(v)}" stroke="${grid}"/><text x="${m.l - 8}" y="${Y(v) + 4}" text-anchor="end">${f0(v)}</text>`;
+  [['Prev high', LV.high, -6], ['Pivot', LV.pivot, 4], ['Prev low', LV.low, 14]].forEach(([t, v, dy]) => { g += `<line x1="${m.l}" x2="${W - m.r}" y1="${Y(v)}" y2="${Y(v)}" stroke="${t === 'Pivot' ? piv : '#ff6f59'}" stroke-dasharray="4 4" opacity=".85"/>`; if (!narrow) g += `<text x="${W - m.r + 8}" y="${Y(v) + dy}">${t} ${f0(v)}</text>`; });
+  const d = rows.map((r, i) => (i ? 'L' : 'M') + X(i).toFixed(1) + ' ' + Y(r.close).toFixed(1)).join('');
+  const fmt = (s) => new Date(s + 'T00:00:00Z').toLocaleDateString('en-IN', {day: 'numeric', month: 'short', timeZone: 'UTC'});
+  g += `<text x="${X(0)}" y="${H - 6}">${fmt(rows[0].date)}</text><text x="${X(rows.length - 1)}" y="${H - 6}" text-anchor="end">${fmt(rows[rows.length - 1].date)}</text>`;
+  const last = rows[rows.length - 1];
+  fig.innerHTML = `<svg viewBox="0 0 ${W} ${H}" aria-hidden="true">${g}<path class="line" d="${d}" fill="none" stroke="${ink}" stroke-width="2.5" style="--len:${W * 2}"/><circle cx="${X(rows.length - 1)}" cy="${Y(last.close)}" r="5" fill="#ff6f59"/><circle class="dot" r="5" fill="${ink}" opacity="0"/><rect class="hit" x="${m.l}" y="0" width="${W - m.l - m.r}" height="${H}" fill="transparent"/></svg><div class="tip" hidden></div>`;
+  if (narrow) fig.insertAdjacentHTML('beforeend', `<div style="position:absolute;right:0;top:0;font-size:12px;text-align:right;line-height:1.5"><span style="color:#ff6f59">— —</span> prev high ${f0(LV.high)} / low ${f0(LV.low)}<br><span>— —</span> pivot ${f0(LV.pivot)}</div>`);
+  const tip = fig.querySelector('.tip'), dot = fig.querySelector('.dot'), hit = fig.querySelector('.hit');
+  hit.addEventListener('pointermove', (e) => { const r = fig.getBoundingClientRect(); const i = Math.max(0, Math.min(rows.length - 1, Math.round((e.clientX - r.left - m.l) / ((W - m.l - m.r) / (rows.length - 1))))); const p = rows[i];
+    dot.setAttribute('cx', X(i)); dot.setAttribute('cy', Y(p.close)); dot.setAttribute('opacity', 1); tip.hidden = false; tip.textContent = fmt(p.date) + ' · close ' + f2(p.close);
+    tip.style.left = Math.min(W - 160, Math.max(0, X(i) - 70)) + 'px'; tip.style.top = Math.max(0, Y(p.close) - 40) + 'px'; });
+  hit.addEventListener('pointerleave', () => { tip.hidden = true; dot.setAttribute('opacity', 0); });
+};
+const figN = $('fig'), figB = $('figb');
+const ro = new ResizeObserver(() => { chart(figN, D.nifty.slice(-30), LN, true); chart(figB, D.bank.slice(-30), LB, true); });
+ro.observe(figN); ro.observe(figB);
+
+const card = (s, i, num) => `<li id="story-${esc(s.id)}">${num ? `<span class="n">${i + 1}</span>` : '<span></span>'}<div><h3>${esc(s.headline)}<span class="chip ${esc(s.priority)}">${esc(s.priority)}</span></h3><dl class="w">${[['What happened', s.what], ['Who is affected', s.who], ['Why it matters', s.why], ['When to watch', s.watch]].filter((x) => x[1]).map(([k, v]) => `<dt>${k}</dt><dd>${esc(v)}</dd>`).join('')}</dl><div class="src">Source: ${link(s.source_url, s.source)} · Event: ${esc(s.event_time)} · Updated: ${esc(s.updated)}</div></div></li>`;
+$('toplist').innerHTML = D.stories.filter((s) => s.section === 'top').sort((a, c) => a.rank - c.rank).map((s, i) => card(s, i, true)).join('');
+$('bglist').innerHTML = D.stories.filter((s) => s.section === 'background').sort((a, c) => a.rank - c.rank).map((s, i) => card(s, i, false)).join('');
+
+let grp = null;
+$('cuebody').innerHTML = D.cues.map((r) => { let h = ''; if (r.group !== grp) { grp = r.group; h += `<tr class="grp"><td colspan="4">${esc(grp)}</td></tr>`; }
+  const lvl = r.level == null ? '—' : f2(r.level);
+  return h + `<tr><td title="${esc(r.note || '')}">${esc(r.name)}<small class="keep" style="font-size:12px">${link(r.source_url, r.source)}</small></td><td class="num">${lvl}</td><td class="num ${cls(r.change_pct, r.good_when === 'down')}">${pct(r.change_pct)}</td><td style="font-size:13px;white-space:nowrap">${esc(r.as_of)}</td></tr>`; }).join('');
+
+const mx = Math.max(...secs.map((r) => Math.abs(r.pct)));
+$('bars').innerHTML = secs.map((r) => { const w = Math.abs(r.pct) / mx * 50; return `<div class="bar"><span>${nm(r.symbol)}</span><span class="trk"><span class="fill" style="width:${w}%;left:${r.pct >= 0 ? 50 : 50 - w}%;background:${r.pct >= 0 ? 'var(--up)' : 'var(--coral)'}"></span></span><span class="p ${cls(r.pct)}">${pct(r.pct)}</span></div>`; }).join('');
+$('bars').setAttribute('aria-label', 'Sector changes: ' + secs.map((r) => nm(r.symbol) + ' ' + pct(r.pct)).join(', '));
+
+$('evlist').innerHTML = evs.map((r) => `<li class="${r.date === b.session_date ? 'next' : ''}"><span class="d">${esc(r.day)}</span><span class="t">${esc(r.time_ist)}</span><span class="e">${esc(r.event)}<span class="chip ${esc(r.priority)}">${esc(r.priority)}</span><small>Affects: ${esc(r.affects)} · ${link(r.source_url, r.source)}</small></span></li>`).join('');
+
+
+// coming up
+$('soon').innerHTML = evs.filter((r) => r.date >= b.session_date).slice(0, 4).map((r) => `<a class="card" href="#calendar"><span class="lab">${esc(r.day)} · ${esc(r.time_ist)}</span><h3>${esc(r.event)}</h3><span class="chip ${esc(r.priority)}" style="margin:0">${esc(r.priority)}</span></a>`).join('');
+
+// ticker
+const tk = [['NIFTY 50', n.last, n.pct, false], ['BANK NIFTY', idx['NIFTY BANK'].last, idx['NIFTY BANK'].pct, false], ['India VIX', idx['INDIA VIX'].last, idx['INDIA VIX'].pct, true]]
+  .concat(D.cues.filter((r) => r.change_pct != null).map((r) => [r.name.replace(' ($/bbl)', ''), r.level, r.change_pct, r.good_when === 'down']));
+const one = tk.map(([k, v, c, inv]) => `<span><b>${esc(k)}</b>${v == null ? '' : f2(v) + ' '}<span class="${cls(c, inv)}">${pct(c)}</span></span>`).join('');
+$('ticker').innerHTML = one + one;
+$('pill').textContent = 'Snapshot ' + D.snapshot;
+
+// footer
+const seen = new Set(); const fs = [];
+for (const r of [].concat(D.cues, D.stories, D.events)) { const u = url(r.source_url); if (!u) continue; const h = new URL(u).hostname.replace('www.', ''); if (seen.has(h) || fs.length >= 6) continue; seen.add(h); fs.push(`<li>${link(u, h)}</li>`); }
+$('fsrc').innerHTML = fs.join('');
+$('legal').textContent = 'Market data snapshot ' + D.snapshot + '. Market information only, not investment advice. Prices can move sharply before the open.';
+
+
+// ---- F&O, breadth, flows ----
+const X2 = D.extra, lakh = (v) => (v / 1e5).toLocaleString('en-IN', {maximumFractionDigits: 1}) + ' L';
+const crore = (v) => (v > 0 ? '+' : v < 0 ? '−' : '') + '₹' + Math.abs(Math.round(v)).toLocaleString('en-IN') + ' cr';
+const otm = (o) => { const calls = o.rows.filter((r) => r.strike > o.spot).sort((a, c) => c.ce - a.ce), puts = o.rows.filter((r) => r.strike < o.spot).sort((a, c) => c.pe - a.pe); return {call: calls[0], put: puts[0], calls, puts}; };
+const oiBlock = (el, o) => {
+  const t = otm(o), mx = Math.max(...o.rows.map((r) => Math.max(r.ce, r.pe)));
+  const near = o.rows.reduce((a, r) => Math.abs(r.strike - o.spot) < Math.abs(a.strike - o.spot) ? r : a);
+  const prem = o.fut.last - o.spot;
+  el.innerHTML = `<h2>${esc(o.name)} options</h2><p class="sub">Expiry ${esc(o.expiry)} · spot ${f2(o.spot)}</p>
+  <div class="stat"><div><span class="k">Put-call ratio (OI)</span><span class="v">${o.pcr.toFixed(2)}</span></div><div><span class="k">Max pain</span><span class="v">${f0(o.max_pain)}</span></div><div><span class="k">Biggest call OI above spot</span><span class="v">${f0(t.call.strike)}</span></div><div><span class="k">Biggest put OI below spot</span><span class="v">${f0(t.put.strike)}</span></div></div>
+  <div class="legend"><span><i style="background:var(--up)"></i>Put OI (support)</span><span><i style="background:var(--coral)"></i>Call OI (resistance)</span><span><i style="background:var(--g)"></i>Nearest strike to spot</span><span><i style="outline:1.5px dashed var(--mute);background:transparent"></i>Max pain</span></div>
+  <div class="oi" role="img" aria-label="${esc(o.name)} open interest by strike"><div class="r hd"><span style="text-align:right">Puts</span><span class="s">Strike</span><span>Calls</span></div>${o.rows.slice().reverse().map((r) => `<div class="r ${r.strike === near.strike ? 'spot' : ''} ${r.strike === o.max_pain ? 'mp' : ''}" title=""><span class="pe"><span class="n">${lakh(r.pe)}</span><span class="b" style="width:${r.pe / mx * 80}%"></span></span><span class="s">${f0(r.strike)}</span><span class="ce"><span class="b" style="width:${r.ce / mx * 80}%"></span><span class="n">${lakh(r.ce)}</span></span></div>`).join('')}</div>
+  <p class="sub" style="margin-top:10px">OI in lakh units (contracts × lot size). PCR covers ${esc(o.pcr_note)}.</p>`;
+};
+oiBlock($('oi-nifty'), X2.deriv.nifty); oiBlock($('oi-bank'), X2.deriv.bank);
+$('futbody').innerHTML = [X2.deriv.nifty, X2.deriv.bank].map((o) => { const c = (o.fut.last - o.fut.prev) / o.fut.prev * 100; return `<tr><td>${esc(o.fut.label)}</td><td class="num">${f2(o.fut.last)}</td><td class="num ${cls(c)}">${pct(c)}</td><td class="num">+${f2(o.fut.last - o.spot)}</td><td class="num">${lakh(o.fut.oi)}</td></tr>`; }).join('');
+$('fnoasof').textContent = 'Kite market data, ' + X2.deriv.as_of + '. Premium = futures last price − index close.';
+
+const mv = X2.movers.slice().sort((a, c) => c.pct - a.pct), adv = mv.filter((m) => m.pct > 0).length, dec = mv.filter((m) => m.pct < 0).length, unch = mv.length - adv - dec;
+$('breadth').innerHTML = `<div class="ad" role="img" aria-label="${adv} advancers and ${dec} decliners"><span style="width:${adv / mv.length * 100}%;background:var(--up)"></span><span style="width:${unch / mv.length * 100}%;background:var(--rule)"></span><span style="width:${dec / mv.length * 100}%;background:var(--coral)"></span></div><p style="margin:0 0 18px"><b class="up">${adv} up</b> · <b class="dn">${dec} down</b>${unch ? ' · ' + unch + ' flat' : ''} · advance/decline ratio ${(adv / Math.max(1, dec)).toFixed(2)}</p>`;
+const mvt = (title, rows) => `<div><h3 style="font:600 16px 'Inter Tight',sans-serif;margin:0 0 6px">${title}</h3><table><tbody>${rows.map((m) => `<tr><td>${esc(m.symbol)}</td><td class="num">${f2(m.last)}</td><td class="num ${cls(m.pct)}">${pct(m.pct)}</td></tr>`).join('')}</tbody></table></div>`;
+$('movers').innerHTML = mvt('Top gainers', mv.slice(0, 5)) + mvt('Top losers', mv.slice(-5).reverse());
+
+const fl = X2.flows, fx = $('flowfig');
+$('flowstat').innerHTML = `<div><span class="k">FII, November to date</span><span class="v up">${crore(X2.flows_src.mtd_fii)}</span></div><div><span class="k">DII, November to date</span><span class="v dn">${crore(X2.flows_src.mtd_dii)}</span></div><div><span class="k">FII net-buying days</span><span class="v">${fl.filter((r) => r.date !== '2026-11-08' && r.fii > 0).length} of ${fl.filter((r) => r.date !== '2026-11-08').length}</span><small style="color:var(--mute);font-size:12px">Regular November sessions (excludes the 8 Nov Muhurat hour).</small></div>`;
+fx.setAttribute('aria-label', 'Daily FII and DII net flows in November');
+const drawFlows = () => { const W = fx.clientWidth, H = fx.clientHeight; if (!W) return; const m = {t: 10, r: 6, b: 24, l: 52};
+  const mxv = Math.max(...fl.map((r) => Math.max(Math.abs(r.fii), Math.abs(r.dii)))), lim = Math.ceil(mxv / 5000) * 5000;
+  const Y = (v) => m.t + (lim - v) * (H - m.t - m.b) / (2 * lim), bw = (W - m.l - m.r) / fl.length, w = Math.max(2, bw * 0.36);
+  let g = ''; for (let v = -lim; v <= lim; v += lim / 2) g += `<line x1="${m.l}" x2="${W - m.r}" y1="${Y(v)}" y2="${Y(v)}" stroke="var(--rule)"/><text x="${m.l - 6}" y="${Y(v) + 4}" text-anchor="end">${(v / 1000).toLocaleString('en-IN')}k</text>`;
+  fl.forEach((r, i) => { const x = m.l + i * bw + bw * 0.12; g += `<rect x="${x}" width="${w}" y="${Math.min(Y(0), Y(r.fii))}" height="${Math.abs(Y(r.fii) - Y(0))}" fill="var(--g)" style="fill:light-dark(#00463c,#a8f0c6)"/><rect x="${x + w}" width="${w}" y="${Math.min(Y(0), Y(r.dii))}" height="${Math.abs(Y(r.dii) - Y(0))}" fill="var(--coral)"/>`; });
+  const fmt = (s) => new Date(s + 'T00:00:00Z').toLocaleDateString('en-IN', {day: 'numeric', month: 'short', timeZone: 'UTC'});
+  g += `<text x="${m.l}" y="${H - 6}">${fmt(fl[0].date)}</text><text x="${W - m.r}" y="${H - 6}" text-anchor="end">${fmt(fl[fl.length - 1].date)}</text>`;
+  fx.innerHTML = `<svg viewBox="0 0 ${W} ${H}" aria-hidden="true">${g}<rect class="hit" x="${m.l}" y="0" width="${W - m.l - m.r}" height="${H}" fill="transparent"/></svg><div class="tip" hidden></div>`;
+  const tip = fx.querySelector('.tip'); fx.querySelector('.hit').addEventListener('pointermove', (e) => { const rc = fx.getBoundingClientRect(); const i = Math.max(0, Math.min(fl.length - 1, Math.floor((e.clientX - rc.left - m.l) / bw))); const r = fl[i]; tip.hidden = false; tip.textContent = `${fmt(r.date)} · FII ${crore(r.fii)} · DII ${crore(r.dii)}`; tip.style.left = Math.min(W - 250, Math.max(0, m.l + i * bw - 60)) + 'px'; tip.style.top = '0px'; });
+  fx.querySelector('.hit').addEventListener('pointerleave', () => { tip.hidden = true; }); };
+const vx = $('vixfig'); vx.setAttribute('aria-label', 'India VIX closes over the last 30 sessions, latest ' + X2.vix[X2.vix.length - 1].close);
+const drawVix = () => { const W = vx.clientWidth, H = vx.clientHeight; if (!W) return; const rows = X2.vix, m = {t: 12, r: 10, b: 24, l: 40};
+  const lo = Math.floor(Math.min(...rows.map((r) => r.close)) - 1), hi = Math.ceil(Math.max(...rows.map((r) => r.close)) + 1);
+  const X = (i) => m.l + i * (W - m.l - m.r) / (rows.length - 1), Y = (v) => m.t + (hi - v) * (H - m.t - m.b) / (hi - lo);
+  let g = ''; for (let v = Math.ceil(lo / 2) * 2; v <= hi; v += 2) g += `<line x1="${m.l}" x2="${W - m.r}" y1="${Y(v)}" y2="${Y(v)}" stroke="var(--rule)"/><text x="${m.l - 6}" y="${Y(v) + 4}" text-anchor="end">${v}</text>`;
+  const fmt = (s) => new Date(s + 'T00:00:00Z').toLocaleDateString('en-IN', {day: 'numeric', month: 'short', timeZone: 'UTC'});
+  g += `<text x="${m.l}" y="${H - 6}">${fmt(rows[0].date)}</text><text x="${W - m.r}" y="${H - 6}" text-anchor="end">${fmt(rows[rows.length - 1].date)}</text>`;
+  const d = rows.map((r, i) => (i ? 'L' : 'M') + X(i).toFixed(1) + ' ' + Y(r.close).toFixed(1)).join('');
+  vx.innerHTML = `<svg viewBox="0 0 ${W} ${H}" aria-hidden="true">${g}<path d="${d}" fill="none" stroke="var(--ink)" stroke-width="2"/><circle cx="${X(rows.length - 1)}" cy="${Y(rows[rows.length - 1].close)}" r="4.5" fill="#ff6f59"/><circle class="dot" r="4.5" fill="var(--ink)" opacity="0"/><rect class="hit" x="${m.l}" y="0" width="${W - m.l - m.r}" height="${H}" fill="transparent"/></svg><div class="tip" hidden></div>`;
+  const tip = vx.querySelector('.tip'), dot = vx.querySelector('.dot'); vx.querySelector('.hit').addEventListener('pointermove', (e) => { const rc = vx.getBoundingClientRect(); const i = Math.max(0, Math.min(rows.length - 1, Math.round((e.clientX - rc.left - m.l) / ((W - m.l - m.r) / (rows.length - 1))))); const r = rows[i]; dot.setAttribute('cx', X(i)); dot.setAttribute('cy', Y(r.close)); dot.setAttribute('opacity', 1); tip.hidden = false; tip.textContent = fmt(r.date) + ' · VIX ' + r.close.toFixed(2); tip.style.left = Math.min(W - 130, Math.max(0, X(i) - 55)) + 'px'; tip.style.top = Math.max(0, Y(r.close) - 38) + 'px'; });
+  vx.querySelector('.hit').addEventListener('pointerleave', () => { tip.hidden = true; dot.setAttribute('opacity', 0); }); };
+const ro2 = new ResizeObserver(() => { drawFlows(); drawVix(); }); ro2.observe(fx); ro2.observe(vx);
+
+const N = X2.deriv.nifty, tn = otm(N);
+$('glance').innerHTML = [
+  ['NIFTY put-call ratio', N.pcr.toFixed(2), 'Weekly expiry, ' + N.expiry.split(' (')[0] + '. Below 0.7 means call writing dominates.'],
+  ['NIFTY max pain', f0(N.max_pain), 'Spot ' + f2(N.spot) + '; call wall ' + f0(tn.call.strike) + ', put base ' + f0(tn.put.strike) + '.'],
+  ['NIFTY futures premium', '+' + f2(N.fut.last - N.spot), 'Dec contract over spot.'],
+  ['India VIX', X2.vix[X2.vix.length - 1].close.toFixed(2), '30-session range ' + Math.min(...X2.vix.map((r) => r.close)).toFixed(1) + '–' + Math.max(...X2.vix.map((r) => r.close)).toFixed(1) + '.'],
+  ['FII, November to date', crore(X2.flows_src.mtd_fii), 'DII ' + crore(X2.flows_src.mtd_dii) + '.'],
+  ['NIFTY 50 breadth', adv + ' / ' + dec, 'Stocks up / down in the last session.']
+].map(([k, v, n]) => `<div><span class="k">${k}</span><span class="v">${v}</span><small>${esc(n)}</small></div>`).join('') + `<div style="grid-column:1/-1;border-right:0"><a href="#fno">Open the F&amp;O page →</a></div>`;
+
+// pages
+const pages = ['today', 'markets', 'fno', 'calendar', 'about'];
+const route = () => { const h = location.hash.slice(1); const cur = pages.includes(h) ? h : (document.getElementById(h) && document.getElementById(h).closest('.page') ? document.getElementById(h).closest('.page').id.slice(2) : 'today');
+  pages.forEach((p) => { document.getElementById('p-' + p).hidden = p !== cur; });
+  document.querySelectorAll('.menu a').forEach((a) => { if (a.getAttribute('href') === '#' + cur) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current'); });
+  if (pages.includes(h) || !h) setTimeout(() => window.scrollTo(0, 0), 0); };
+addEventListener('hashchange', route); route();
+
+$('foot').innerHTML = `Market data: Kite (Zerodha) quotes and daily candles, snapshot ${esc(D.snapshot)}. Calendar: ${link(b.calendar_url, b.calendar_source)}. ${esc(b.calendar_note)} Not investment advice.`;
+}
+</script>
+</body>
+</html>
