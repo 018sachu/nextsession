@@ -116,11 +116,18 @@ Economic Times, Upstox, Angel One).
 
 Check for SEBI circulars, consultation papers, board-meeting decisions,
 press releases and investor advisories issued since the newest item in the
-file. Search "SEBI circular <month year>", "SEBI consultation paper", "SEBI
-board meeting"; try the SEBI circulars listing
-(https://www.sebi.gov.in/sebiweb/home/HomeAction.do?doListing=yes&sid=1&ssid=7&smid=0);
-and use reliable secondary sources (TaxGuru, Corplaw Updates, CAalley,
-Lexology, Business Standard, Moneycontrol) when sebi.gov.in can't be fetched.
+file. sebi.gov.in usually refuses direct fetches, so read it through the
+search index instead:
+- `site:sebi.gov.in legal circulars <mon>-<yyyy>` (for example `nov-2026`)
+  returns individual circular pages with number, title and date;
+- `site:sebi.gov.in HomeAction doListing` returns snapshots of the
+  circulars listing and the "all listings" page (circulars, board meeting
+  press releases, consultation papers);
+- `site:sebi.gov.in consultation paper <month year>` and
+  `SEBI board meeting <month year>`.
+Then confirm and summarise from reliable secondary sources (TaxGuru,
+Corplaw Updates, CAalley, Lexology, Business Standard, Moneycontrol). Use a
+sebi.gov.in page as `source_url` whenever one turned up in search.
 
 - Keep only items that could affect trading, F&O or commodity rules,
   margins, FPI or MF flows, IPOs/listings, or listed market infrastructure

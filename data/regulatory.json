@@ -56,8 +56,8 @@
   "affects": "Rupee futures and options volumes, NSE and BSE currency segments",
   "effective": "In force",
   "impact": "Medium",
-  "source": "Corplaw Updates; SEBI circulars list",
-  "source_url": "https://www.corplawupdates.in/category/sebi"
+  "source": "SEBI circulars list",
+  "source_url": "https://www.sebi.gov.in/sebiweb/home/HomeAction.do?doListing=yes&sid=1&ssid=7&smid=0"
  },
  {
   "id": "r6",
@@ -94,5 +94,29 @@
   "impact": "Background",
   "source": "Corplaw Updates",
   "source_url": "https://www.corplawupdates.in/updates/sebi-gmp-advisory-grey-market-premium-ipos-2026"
+ },
+ {
+  "id": "r9",
+  "date": "2026-11-25",
+  "type": "Circular",
+  "title": "Half-yearly review of 'significant indices' under the Index Providers Regulations",
+  "summary": "Sets out SEBI's periodic review of which benchmark indices count as significant and fall under its index-provider rules.",
+  "affects": "Index providers, index funds and ETFs",
+  "effective": "—",
+  "impact": "Background",
+  "source": "SEBI (all listings)",
+  "source_url": "https://www.sebi.gov.in/sebiweb/home/HomeAction.do?doListingAll=yes"
+ },
+ {
+  "id": "r10",
+  "date": "2026-11-05",
+  "type": "Circular",
+  "title": "Net settlement of funds for mutual fund trades in the cash market",
+  "summary": "A framework letting mutual fund schemes settle cash-market trades on a net basis, which eases funding for fund houses.",
+  "affects": "Mutual funds, clearing corporations",
+  "effective": "Per circular",
+  "impact": "Background",
+  "source": "SEBI circulars list",
+  "source_url": "https://www.sebi.gov.in/sebiweb/home/HomeAction.do?doListing=yes&sid=1&ssid=7&smid=0"
  }
 ]
