@@ -442,7 +442,9 @@ const tk = [['NIFTY 50', n.last, n.pct, false], ['BANK NIFTY', idx['NIFTY BANK']
   .concat(D.cues.filter((r) => r.change_pct != null).map((r) => [r.name.replace(' ($/bbl)', ''), r.level, r.change_pct, r.good_when === 'down']));
 const one = tk.map(([k, v, c, inv]) => `<span><b>${esc(k)}</b>${v == null ? '' : f2(v) + ' '}<span class="${cls(c, inv)}">${pct(c)}</span></span>`).join('');
 $('ticker').innerHTML = one + one;
-$('pill').textContent = 'Snapshot ' + D.snapshot;
+const lastBar = D.nifty[D.nifty.length - 1].date;
+const closeLbl = new Date(lastBar + 'T00:00:00Z').toLocaleDateString('en-IN', {weekday: 'short', day: 'numeric', month: 'short', timeZone: 'UTC'});
+$('pill').textContent = 'Prices: ' + closeLbl + ' close · Updated ' + b.prepared_at.replace(/^[A-Za-z]{3} /, '').replace(/ \d{4},/, ',');
 
 // footer
 const seen = new Set(); const fs = [];
