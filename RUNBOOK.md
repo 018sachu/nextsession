@@ -12,7 +12,7 @@ when the owner asks for a design or layout change.
 
 There are two runs:
 
-- **Evening brief** — weekdays after the Indian close (~16:45 IST).
+- **Evening brief** — weekdays after the Indian close (~17:00 IST).
 - **Pre-open refresh** — weekdays ~08:05 IST.
 
 All times are IST (Asia/Kolkata, UTC+05:30).
