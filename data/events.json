@@ -1,8 +1,8 @@
 [
  {
-  "id": "e2",
-  "date": "2026-11-30",
-  "day": "Mon 30 Nov",
+  "id": "e1",
+  "date": "2026-12-01",
+  "day": "Tue 1 Dec",
   "time_ist": "09:15",
   "event": "NSE opens (pre-open 09:00–09:08)",
   "affects": "All",
@@ -11,48 +11,15 @@
   "source_url": "https://nsearchives.nseindia.com/content/circulars/FAOP71777.pdf"
  },
  {
-  "id": "e3",
-  "date": "2026-11-30",
-  "day": "Mon 30 Nov",
-  "time_ist": "During day",
-  "event": "Power Grid board meets on fundraising",
-  "affects": "Power Grid, NIFTY",
-  "priority": "Background",
-  "source": "Marketcalls pre-market report",
-  "source_url": "https://www.marketcalls.in/futures-and-options/pre-market-report-27-november-2026.html"
- },
- {
-  "id": "e13",
-  "date": "2026-11-30",
-  "day": "Mon 30 Nov",
-  "time_ist": "During day",
-  "event": "Tata Sons board meets on listing and governance disputes after the Bombay High Court let the meeting go ahead",
-  "affects": "Tata group stocks (TCS, Tata Steel, Tata Motors, Tata Power)",
-  "priority": "Medium",
-  "source": "ImpressiveTimes stocks to watch",
-  "source_url": "https://impressivetimes.com/latest/suzlon-tata-group-and-zee-entertainment-among-stocks-to-watch-on-november-30/"
- },
- {
-  "id": "e4",
-  "date": "2026-11-30",
-  "day": "Mon 30 Nov",
-  "time_ist": "At close",
-  "event": "MSCI November review takes effect: LIC, Adani Green, Coforge, Meesho added; PI Industries removed",
-  "affects": "Those five stocks; closing-session volumes",
+  "id": "e6",
+  "date": "2026-12-01",
+  "day": "Tue 1 Dec",
+  "time_ist": "Market hours",
+  "event": "Nifty weekly options expiry",
+  "affects": "NIFTY",
   "priority": "High",
-  "source": "Angel One; Business Upturn (Nuvama flow estimate)",
-  "source_url": "https://www.angelone.in/news/market-updates/msci-november-2026-rejig-lic-adani-green-coforge-meesho-added"
- },
- {
-  "id": "e5",
-  "date": "2026-11-30",
-  "day": "Mon 30 Nov",
-  "time_ist": "After close",
-  "event": "India Q2 FY27 (Jul–Sep) GDP estimate and October IIP",
-  "affects": "NIFTY, BANK NIFTY, RBI expectations",
-  "priority": "High",
-  "source": "DSIJ pre-market update",
-  "source_url": "https://insights.dsij.in/dsijarticledetail/pre-market-update-gift-nifty-signals-higher-opening-for-indian-benchmarks-gdp-iip-data-rbi-policy-in-focus-60683"
+  "source": "Marketcalls post-market report",
+  "source_url": "https://www.marketcalls.in/futures-and-options/post-market-report-30-november-2026.html"
  },
  {
   "id": "e11",
@@ -66,15 +33,15 @@
   "source_url": "https://taxguru.in/sebi/sebi-commodity-derivatives-margins-1-december-2026-clearing-corporation-implementation-guide.html"
  },
  {
-  "id": "e6",
+  "id": "e7",
   "date": "2026-12-01",
   "day": "Tue 1 Dec",
-  "time_ist": "Market hours",
-  "event": "Nifty weekly options expiry",
-  "affects": "NIFTY",
-  "priority": "High",
-  "source": "Marketcalls pre-market report",
-  "source_url": "https://www.marketcalls.in/futures-and-options/pre-market-report-27-november-2026.html"
+  "time_ist": "During day",
+  "event": "November auto sales; HSBC India manufacturing PMI",
+  "affects": "NIFTY AUTO",
+  "priority": "Medium",
+  "source": "Marketcalls post-market report",
+  "source_url": "https://www.marketcalls.in/futures-and-options/post-market-report-30-november-2026.html"
  },
  {
   "id": "e14",
@@ -88,15 +55,15 @@
   "source_url": "https://insights.dsij.in/dsijarticledetail/pre-market-update-gift-nifty-signals-higher-opening-for-indian-benchmarks-gdp-iip-data-rbi-policy-in-focus-60683"
  },
  {
-  "id": "e7",
+  "id": "e15",
   "date": "2026-12-01",
   "day": "Tue 1 Dec",
-  "time_ist": "During day",
-  "event": "November auto sales; India manufacturing PMI",
-  "affects": "NIFTY AUTO",
-  "priority": "Medium",
-  "source": "Marketcalls weekly roundup",
-  "source_url": "https://www.marketcalls.in/futures-and-options/weekly-market-roundup-21-november-2026.html"
+  "time_ist": "~20:30",
+  "event": "US ISM manufacturing index (November); Eurozone flash CPI earlier",
+  "affects": "Global risk, NIFTY IT",
+  "priority": "Background",
+  "source": "NordFX week ahead",
+  "source_url": "https://nordfx.com/market-news/market-pulse-november-30-2026"
  },
  {
   "id": "e8",
@@ -108,6 +75,28 @@
   "priority": "Medium",
   "source": "Potoos Research (RBI schedule)",
   "source_url": "https://www.potoosresearch.in/news/rbi-mpc-meeting-2-to-4-december-2026/"
+ },
+ {
+  "id": "e16",
+  "date": "2026-12-03",
+  "day": "Thu 3 Dec",
+  "time_ist": "From open",
+  "event": "SEBI: digital KYC for NRI and foreign clients from FATF-compliant countries becomes usable",
+  "affects": "Brokers, NRI investors",
+  "priority": "Background",
+  "source": "ETV Bharat (IANS)",
+  "source_url": "https://www.etvbharat.com/en/business/december-2026-financial-changes-sbi-credit-card-charges-sebi-margin-rules-aadhaar-updates-and-more-enn26112804395"
+ },
+ {
+  "id": "e17",
+  "date": "2026-12-03",
+  "day": "Thu 3 Dec",
+  "time_ist": "~20:30",
+  "event": "US ISM services index (November)",
+  "affects": "Global risk, NIFTY IT",
+  "priority": "Background",
+  "source": "NordFX week ahead",
+  "source_url": "https://nordfx.com/market-news/market-pulse-november-30-2026"
  },
  {
   "id": "e9",
@@ -125,11 +114,33 @@
   "date": "2026-12-04",
   "day": "Fri 4 Dec",
   "time_ist": "19:00",
-  "event": "US November nonfarm payrolls",
+  "event": "US November nonfarm payrolls (forecasts about 85,000–90,000)",
   "affects": "Global risk, NIFTY IT, rupee",
   "priority": "Medium",
-  "source": "Newsquawk week ahead",
-  "source_url": "https://www.newsquawk.com/headlines/week-in-focus-nov-30th-dec-4th-2026-highlights-include-us-nfp-ism-pmis-nvda-hearings-and-the-spanish-election"
+  "source": "TipRanks; Newsquawk",
+  "source_url": "https://www.tipranks.com/news/stock-market-today-nov-30-markets-brace-for-huangs-testimony-and-jobs-report"
+ },
+ {
+  "id": "e18",
+  "date": "2026-12-07",
+  "day": "Mon 7 Dec",
+  "time_ist": "Market hours",
+  "event": "Zee Entertainment buyback tender closes",
+  "affects": "ZEEL",
+  "priority": "Background",
+  "source": "DSIJ pre-market update",
+  "source_url": "https://insights.dsij.in/dsijarticledetail/pre-market-update-gift-nifty-signals-higher-opening-for-indian-benchmarks-gdp-iip-data-rbi-policy-in-focus-60683"
+ },
+ {
+  "id": "e19",
+  "date": "2026-12-08",
+  "day": "Tue 8 Dec",
+  "time_ist": "Deadline",
+  "event": "Extended deadline for Tata Steel's open offer for APL Apollo Tubes; Nifty weekly expiry",
+  "affects": "APLAPOLLO, TATASTEEL, NIFTY",
+  "priority": "Medium",
+  "source": "ImpressiveTimes stocks to watch",
+  "source_url": "https://impressivetimes.com/latest/suzlon-tata-group-and-zee-entertainment-among-stocks-to-watch-on-november-30/"
  },
  {
   "id": "e12",
