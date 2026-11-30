@@ -2,10 +2,10 @@
  {
   "session": "Mon 30 Nov 2026",
   "session_date": "2026-11-30",
-  "run": "Weekend brief",
-  "prepared_at": "Sat 28 Nov 2026, 10:30 IST",
-  "next_refresh": "Pre-open refresh, Mon 30 Nov, ~08:00 IST",
-  "calendar_note": "Weekend; NSE's next listed holiday in 2026 is Fri 25 Dec (Christmas), so Monday is a normal session.",
+  "run": "Pre-open refresh",
+  "prepared_at": "Mon 30 Nov 2026, 08:25 IST",
+  "next_refresh": "Evening brief, Mon 30 Nov, ~17:00 IST",
+  "calendar_note": "Normal session today; NSE's next listed holiday in 2026 is Fri 25 Dec (Christmas). The Kite login had expired at this refresh, so index, options, movers and stock prices are still the 27 Nov 17:35 IST snapshot; global cues, news and the ban list were updated this morning.",
   "calendar_source": "NSE trading holidays 2026 (circular FAOP71777)",
   "calendar_url": "https://nsearchives.nseindia.com/content/circulars/FAOP71777.pdf"
  }
