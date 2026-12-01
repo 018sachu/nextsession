@@ -696,14 +696,14 @@
    "id": "dxy",
    "group": "Global macro",
    "name": "US dollar index",
-   "level": 104.39,
-   "change": null,
-   "change_pct": null,
+   "level": 104.62,
+   "change": 0.23,
+   "change_pct": 0.22,
    "good_when": "down",
-   "as_of": "1 Dec, Asian session",
-   "note": "Touched a 20-month high of 104.59 on Monday; up 2.4% in November (Reuters).",
-   "source": "PiQ Markets (Reuters-based summary)",
-   "source_url": "https://piqmarkets.com/story/asian-stocks-mixed-as-treasury-yields-rise-and-dollar-holds-near-20-month-high"
+   "as_of": "1 Dec, US session",
+   "note": "Near its 20-month high of 104.59 touched Monday; up 2.4% in November (Reuters).",
+   "source": "Trading Economics",
+   "source_url": "https://tradingeconomics.com/commodity/brent-crude-oil"
   },
   {
    "id": "gold",

@@ -126,5 +126,21 @@
   "source_url": "https://bytewire.news/asian-markets-split-as-sk-exports-hit-record-trump-warning-hits-hong-kong-shanghai/",
   "event_time": "Tue 1 Dec",
   "updated": "1 Dec, 16:15 IST"
+ },
+ {
+  "id": "brent-jump-1dec",
+  "section": "background",
+  "rank": 4,
+  "priority": "Medium",
+  "headline": "Brent jumps about 4.5% toward $95 on Hormuz tanker attacks",
+  "what": "Brent crude climbed from around $90 in Asian trade to about $94.5 during the US session on Tuesday, as reports of continued attacks on tankers in the Strait of Hormuz revived supply worries.",
+  "who": "Oil marketing companies, paint, aviation and chemical firms, and the rupee, which already slipped back past 92 on Tuesday.",
+  "why": "India imports most of its crude, so a sharp rise lifts the import bill and can pressure the currency and inflation just before Friday's RBI decision.",
+  "watch": "Brent's level at the Indian open and any further Gulf shipping incidents.",
+  "symbols": "",
+  "source": "Trading Economics",
+  "source_url": "https://tradingeconomics.com/commodity/brent-crude-oil",
+  "event_time": "1 Dec, US session",
+  "updated": "1 Dec, 22:15 IST"
  }
 ]

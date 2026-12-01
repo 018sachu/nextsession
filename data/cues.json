@@ -3,14 +3,14 @@
   "id": "gift",
   "group": "India pre-open",
   "name": "GIFT Nifty (Dec futures)",
-  "level": 26093.5,
-  "change": -41.7,
-  "change_pct": -0.16,
+  "level": 25931.5,
+  "change": -57,
+  "change_pct": -0.22,
   "good_when": "up",
-  "as_of": "1 Dec, ~07:36 IST (morning quote; not yet refreshed)",
-  "note": "This is Tuesday morning's pre-open quote, before Nifty fell 0.98% to 25,893.25; no evening quote was found at 16:15 IST. The Dec contract usually trades 85–105 pts above spot. The overnight runs refresh it for Wednesday's open.",
-  "source": "Business Today; DSIJ; premium range from HDFC Sky",
-  "source_url": "https://www.businesstoday.in/markets/trending-stocks/story/gift-nifty-down-71-pts-igi-tata-firms-dr-reddys-power-grid-rbl-bank-among-top-stocks-in-focus-570380-2026-12-01"
+  "as_of": "1 Dec, evening session (TradingView; quote time not shown)",
+  "note": "Down about 160 pts from the 26,093.5 morning quote. The change shown is TradingView's 1-day figure; the reference close it uses is not stated, so it may understate the move from Monday. Spot Nifty closed at 25,893.25, so the Dec contract is about 38 pts above spot, below its usual 85–105 pt premium. The overnight runs refresh it before Wednesday's open.",
+  "source": "TradingView (NSE IX NIFTY1!)",
+  "source_url": "https://www.tradingview.com/symbols/NSEIX-NIFTY1%21"
  },
  {
   "id": "spx",
@@ -107,14 +107,14 @@
   "id": "brent",
   "group": "Commodities & FX",
   "name": "Brent crude ($/bbl)",
-  "level": 90.76,
-  "change": 0.32,
-  "change_pct": 0.35,
+  "level": 94.55,
+  "change": 4.11,
+  "change_pct": 4.55,
   "good_when": "down",
-  "as_of": "1 Dec, Asian session (Feb futures)",
-  "note": "WTI near $82.61. Brent fell about 18.7% in November on the expired January contract (Saxo). Strait of Hormuz incidents remain a supply risk.",
-  "source": "PiQ Markets (Reuters-based summary)",
-  "source_url": "https://piqmarkets.com/story/asian-stocks-mixed-as-treasury-yields-rise-and-dollar-holds-near-20-month-high"
+  "as_of": "1 Dec, US session",
+  "note": "Jumped from near $90 in Asian trade as attacks on tankers in the Strait of Hormuz continued; it was at $93.35 (+3%) by 8:35 ET (TokenPost). US crude about $86.40. Higher Saudi and Russian supply had weighed on prices in November.",
+  "source": "Trading Economics; TokenPost",
+  "source_url": "https://tradingeconomics.com/commodity/brent-crude-oil"
  },
  {
   "id": "usdinr",
