@@ -263,7 +263,7 @@ footer .legal{border-color:var(--rule)}
 <section class="page" id="p-today">
   <div class="hero band"><div class="wrap">
     <p class="kick">Pre-open briefing · For <b id="sess"></b> · <span id="prep"></span></p>
-    <h1>IT-led selling meets a firmer global open</h1>
+    <h1 id="hero">IT-led selling meets a firmer global open</h1>
     <p class="lede" id="lede"></p>
     <div class="fig" id="fig" role="img" aria-label="NIFTY 50 daily closes for the last 30 sessions with the previous session's high, low and pivot"></div>
     <div class="figs" id="figs"></div>
@@ -442,6 +442,7 @@ const cls = (v, inv) => v == null || v === 0 ? '' : ((v > 0) !== !!inv ? 'up' : 
 const b = D.brief[0];
 const evs = D.events.slice().sort((a, c) => a.date.localeCompare(c.date));
 $('sess').textContent = b.session; $('prep').textContent = b.run + ' prepared ' + b.prepared_at;
+if (b.headline) $('hero').textContent = b.headline; // written by each briefing run (RUNBOOK section 4)
 
 const idx = Object.fromEntries(D.indices.map((r) => [r.symbol, r]));
 const cue = Object.fromEntries(D.cues.map((r) => [r.id, r]));

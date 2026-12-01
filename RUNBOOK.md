@@ -211,14 +211,21 @@ Rebuild the list for the target session:
 - On the pre-open run, put anything new since the evening brief in the top
   five if it ranks there, and set `updated` to the time you checked.
 
-Update the hero headline in `template.html` only if the owner asks. The lede
-sentence and every figure are generated from data automatically.
+Write the page's main headline in `brief.json → headline` (section 4) on every
+run. The lede sentence and every figure are generated from data automatically.
 
 ## 4. Brief metadata (`brief.json`, one row)
 
 `{session: "Mon 30 Nov 2026", session_date: "2026-11-30", run: "Evening
 brief" | "Pre-open refresh" | "Weekend brief", prepared_at: "Sat 28 Nov 2026,
-10:30 IST", next_refresh, calendar_note, calendar_source, calendar_url}`.
+10:30 IST", headline, next_refresh, calendar_note, calendar_source, calendar_url}`.
+
+`headline`: the page's main headline, rewritten on every run for the target
+session. Plain text, 40–70 characters, no full stop, sentence case. It sums up
+the one or two biggest things in this brief, taken from the top stories and the
+market data (for example `Nifty's 2% jump meets a softer GIFT Nifty`). Facts
+only: no prediction of where the market will go, no buy/sell call, nothing the
+stories don't support, and no figures that aren't in the data files.
 
 ## 5. Build, check, publish
 
