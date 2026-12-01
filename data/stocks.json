@@ -46,9 +46,9 @@
   "watch": "Split between domestic and export tractors and SUV volumes in the full release.",
   "source": "Business Standard live blog",
   "source_url": "https://www.business-standard.com/markets/news/stock-market-live-december-1-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-ipo-today-126120100091_1.html",
-  "last": null,
-  "prev": null,
-  "pct": null
+  "last": 3500.0,
+  "prev": 3450.0,
+  "pct": 1.45
  },
  {
   "symbol": "ICICIBANK",
@@ -337,8 +337,8 @@
   "watch": "Domestic vs export mix against Maruti and Tata.",
   "source": "Business Standard live blog",
   "source_url": "https://www.business-standard.com/markets/news/stock-market-live-december-1-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-ipo-today-126120100091_1.html",
-  "last": null,
-  "prev": null,
-  "pct": null
+  "last": 1986.0,
+  "prev": 2006.0,
+  "pct": -1.0
  }
 ]
