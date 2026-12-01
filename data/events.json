@@ -40,8 +40,8 @@
   "event": "November auto sales; HSBC India manufacturing PMI",
   "affects": "NIFTY AUTO",
   "priority": "Medium",
-  "source": "Marketcalls post-market report",
-  "source_url": "https://www.marketcalls.in/futures-and-options/post-market-report-30-november-2026.html"
+  "source": "Upstox pre-market",
+  "source_url": "https://upstox.com/news/market-news/stocks/weak-start-for-indian-markets-today-gift-nifty-futures-hint-subdued-open-on-dec-1-key-things-investors-need-to-track/article-204205/"
  },
  {
   "id": "e14",
@@ -59,11 +59,11 @@
   "date": "2026-12-01",
   "day": "Tue 1 Dec",
   "time_ist": "~20:30",
-  "event": "US ISM manufacturing index (November); Eurozone flash CPI earlier",
+  "event": "US ISM manufacturing index and JOLTS job openings (November/October)",
   "affects": "Global risk, NIFTY IT",
   "priority": "Background",
-  "source": "NordFX week ahead",
-  "source_url": "https://nordfx.com/market-news/market-pulse-november-30-2026"
+  "source": "Motley Fool",
+  "source_url": "https://www.fool.com/coverage/stock-market-today/2026/11/30/stock-market-today-nov-30-ai-stocks-rebound-but-s-and-p-500-and-nasdaq-post-worst-november-since-2008/"
  },
  {
   "id": "e8",
@@ -99,6 +99,17 @@
   "source_url": "https://nordfx.com/market-news/market-pulse-november-30-2026"
  },
  {
+  "id": "e20",
+  "date": "2026-12-03",
+  "day": "Thu 3 Dec",
+  "time_ist": "Evening",
+  "event": "Nvidia CEO Jensen Huang testifies before the US Senate Banking Committee",
+  "affects": "Global tech, NIFTY IT",
+  "priority": "Background",
+  "source": "Reuters via AsiaOne",
+  "source_url": "https://www.asiaone.com/money/asia-stocks-pause-dollar-supported-ai-fed-risks-focus"
+ },
+ {
   "id": "e9",
   "date": "2026-12-04",
   "day": "Fri 4 Dec",
@@ -119,6 +130,17 @@
   "priority": "Medium",
   "source": "TipRanks; Newsquawk",
   "source_url": "https://www.tipranks.com/news/stock-market-today-nov-30-markets-brace-for-huangs-testimony-and-jobs-report"
+ },
+ {
+  "id": "e21",
+  "date": "2026-12-04",
+  "day": "Fri 4 Dec",
+  "time_ist": "—",
+  "event": "Indigo Paints board considers a share buyback",
+  "affects": "INDIGOPNTS",
+  "priority": "Background",
+  "source": "Upstox pre-market",
+  "source_url": "https://upstox.com/news/market-news/stocks/weak-start-for-indian-markets-today-gift-nifty-futures-hint-subdued-open-on-dec-1-key-things-investors-need-to-track/article-204205/"
  },
  {
   "id": "e18",
@@ -152,5 +174,16 @@
   "priority": "Medium",
   "source": "Corplaw Updates",
   "source_url": "https://www.corplawupdates.in/updates/sebi-consultation-paper-additional-disclosure-framework-fpis"
+ },
+ {
+  "id": "e22",
+  "date": "2026-12-11",
+  "day": "Fri 11 Dec",
+  "time_ist": "Deadline",
+  "event": "Reported RBI deadline for Tata Sons' listing plan",
+  "affects": "Tata group stocks",
+  "priority": "Medium",
+  "source": "ANI",
+  "source_url": "https://www.aninews.in/news/business/tata-sons-board-clears-ipo-roadmap-despite-noel-tatas-dissent-ahead-of-december-11-rbi-deadline20261130190003/"
  }
 ]

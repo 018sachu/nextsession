@@ -468,13 +468,18 @@
    "date": "2026-11-27",
    "fii": 1634.33,
    "dii": -556.42
+  },
+  {
+   "date": "2026-11-30",
+   "fii": 6305.37,
+   "dii": -2305.55
   }
  ],
  "flows_src": {
   "name": "Kotak Neo FII/DII data (NSE provisional)",
   "url": "https://www.kotakneo.com/share-market-today/fii-dii-data/",
-  "mtd_fii": 129578.87,
-  "mtd_dii": -55454.13
+  "mtd_fii": 135884.24,
+  "mtd_dii": -57759.68
  },
  "movers": [
   {
@@ -783,40 +788,40 @@
    "id": "us10y",
    "group": "Global macro",
    "name": "US 10-year yield (%)",
-   "level": 4.95,
+   "level": 4.96,
    "change": null,
    "change_pct": null,
    "good_when": "none",
-   "as_of": "30 Nov, 07:00 IST",
-   "note": "Up about 1.4 bp in Asian trade; markets price a Fed hike at the December meeting.",
-   "source": "DSIJ pre-market update",
-   "source_url": "https://insights.dsij.in/dsijarticledetail/pre-market-update-gift-nifty-signals-higher-opening-for-indian-benchmarks-gdp-iip-data-rbi-policy-in-focus-60683"
+   "as_of": "30 Nov close; 4.958% early Tue",
+   "note": "Up about 2 bp on Monday after a firm US business-activity reading; a 25 bp Fed hike on 9 Dec is seen as fully priced (Saxo).",
+   "source": "Saxo; DSIJ",
+   "source_url": "https://www.home.saxo/en-sg/content/articles/macro/asia-market-quick-take-1-december-2026-01122026"
   },
   {
    "id": "dxy",
    "group": "Global macro",
    "name": "US dollar index",
-   "level": 104.2,
+   "level": 104.39,
    "change": null,
-   "change_pct": 0.22,
+   "change_pct": null,
    "good_when": "down",
-   "as_of": "30 Nov, Indian session",
-   "note": "A firmer dollar capped the rupee's gain.",
-   "source": "PTI via Metrovaartha",
-   "source_url": "https://english.metrovaartha.com/economy/market/rupee-rebounds-65-paise-to-close-at-9235-against-us-dollar"
+   "as_of": "1 Dec, Asian morning",
+   "note": "Touched a 20-month high of 104.59 on Monday; up 2.4% in November (Reuters).",
+   "source": "Reuters via AsiaOne",
+   "source_url": "https://www.asiaone.com/money/asia-stocks-pause-dollar-supported-ai-fed-risks-focus"
   },
   {
    "id": "gold",
    "group": "Global macro",
    "name": "Gold ($/oz)",
-   "level": 3656,
+   "level": 3594.83,
    "change": null,
-   "change_pct": 0.1,
+   "change_pct": -0.87,
    "good_when": "none",
-   "as_of": "30 Nov, ~11:05 IST",
-   "note": "Little changed; MCX gold Dec futures were down 0.68% near the Indian close.",
-   "source": "NordFX; Kotak Neo",
-   "source_url": "https://nordfx.com/market-news/market-pulse-november-30-2026"
+   "as_of": "1 Dec, early (DSIJ)",
+   "note": "Quotes vary by source and time; Saxo put spot near $3,655 at Monday's US close.",
+   "source": "DSIJ; Saxo",
+   "source_url": "https://insights.dsij.in/dsijarticledetail/pre-market-update-gift-nifty-signals-muted-start-gdp-growth-at-79-rbi-policy-in-focus-60701"
   },
   {
    "id": "usvix",
@@ -827,7 +832,7 @@
    "change_pct": -11.16,
    "good_when": "down",
    "as_of": "27 Nov close",
-   "note": "Fear gauge eased as stocks rallied.",
+   "note": "Fear gauge eased as stocks rallied. No Monday close found in the sources read this morning.",
    "source": "The Weekend Spread; Rio Times",
    "source_url": "https://www.riotimesonline.com/gold-silver-precious-metals-friday-november-27-2026/"
   }

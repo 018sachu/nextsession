@@ -1,5 +1,17 @@
 [
  {
+  "id": "r11",
+  "date": "2026-11-25",
+  "type": "Consultation paper",
+  "title": "Early pay-out for farmer producer organisations in commodity derivatives",
+  "summary": "SEBI proposes letting farmer producer organisations receive up to 80% of the sale value early, up to 30 days before contract expiry, after they make early pay-in of goods. Comments are due by 16 Dec 2026.",
+  "affects": "NCDEX, MCX agri contracts, commodity brokers",
+  "effective": "Proposal (comments by 16 Dec)",
+  "impact": "Background",
+  "source": "Corplaw Updates",
+  "source_url": "https://www.corplawupdates.in/updates/sebi-consultation-early-pay-out-fpos-2026"
+ },
+ {
   "id": "r1",
   "date": "2026-11-27",
   "type": "Circular",
