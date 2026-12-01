@@ -11,5 +11,7 @@ and https://018sachu.github.io/nextsession/ (GitHub Pages). Both publish automat
 - `data/*.json`: the numbers and stories for each brief.
 - `build.py`: rebuilds `index.html` from the template and data.
 - `RUNBOOK.md`: the steps the scheduled evening and pre-open updates follow.
+- `market_data.py` + `.github/workflows/market.yml`: fill index levels, charts, VIX, options, futures,
+  movers and stock prices from NSE's public end-of-day files after every push (no Kite login needed).
 
 Market information only, not investment advice.

@@ -448,7 +448,7 @@ const cue = Object.fromEntries(D.cues.map((r) => [r.id, r]));
 const n = idx['NIFTY 50'];
 const secs = D.indices.filter((r) => !['NIFTY 50', 'NIFTY BANK', 'INDIA VIX'].includes(r.symbol)).sort((a, c) => c.pct - a.pct);
 const nm = (s) => ({'NIFTY IT':'IT','NIFTY AUTO':'Auto','NIFTY FMCG':'FMCG','NIFTY METAL':'Metal','NIFTY PHARMA':'Pharma','NIFTY ENERGY':'Energy','NIFTY REALTY':'Realty','NIFTY PSU BANK':'PSU Bank','NIFTY FIN SERVICE':'Fin services','NIFTY MIDCAP 100':'Midcap 100'}[s] || s);
-$('lede').textContent = `NIFTY 50 fell ${pct(n.pct).replace('−','')} in the last session to ${f2(n.last)}, with ${nm(secs[secs.length-1].symbol)} the weakest sector (${pct(secs[secs.length-1].pct)}) and ${nm(secs[0].symbol)} the strongest (${pct(secs[0].pct)}). Overnight, Wall Street rallied and GIFT Nifty closed its night session at ${f2(cue.gift.level)} — but that contract usually trades 85–105 points above spot, and crude and Friday's RBI decision cloud the week.`;
+$('lede').textContent = `NIFTY 50 ${n.pct >= 0 ? 'rose' : 'fell'} ${pct(n.pct).replace(/^[+−-]/, '')} in the last session to ${f2(n.last)}, with ${nm(secs[secs.length-1].symbol)} the weakest sector (${pct(secs[secs.length-1].pct)}) and ${nm(secs[0].symbol)} the strongest (${pct(secs[0].pct)}). GIFT Nifty was last at ${f2(cue.gift.level)}; that contract usually trades 85–105 points above spot.`;
 
 // levels from completed candles
 const lv = (rows) => { const p = rows[rows.length - 1]; const P = (p.high + p.low + p.close) / 3; const l5 = rows.slice(-5), l20 = rows.slice(-20);
@@ -521,7 +521,7 @@ $('ticker').innerHTML = one + one;
 const lastBar = D.nifty[D.nifty.length - 1].date;
 const closeLbl = new Date(lastBar + 'T00:00:00Z').toLocaleDateString('en-IN', {weekday: 'short', day: 'numeric', month: 'short', timeZone: 'UTC'});
 $('pill').textContent = 'Prices: ' + closeLbl + ' close · Updated ' + b.prepared_at.replace(/^[A-Za-z]{3} /, '').replace(/ \d{4},/, ',');
-$('legal').textContent = 'Prices as of the ' + closeLbl.replace(',', '') + ' close (Kite, ' + D.snapshot.split(', ').pop() + '). Briefing updated ' + b.prepared_at + '. Market information only, not investment advice. Prices can move sharply before the open.';
+$('legal').textContent = 'Prices as of the ' + closeLbl.replace(',', '') + ' close (NSE end-of-day data). Briefing updated ' + b.prepared_at + '. Market information only, not investment advice. Prices can move sharply before the open.';
 
 // footer
 const seen = new Set(); const fs = [];
@@ -546,7 +546,7 @@ const oiBlock = (el, o) => {
 };
 oiBlock($('oi-nifty'), X2.deriv.nifty); oiBlock($('oi-bank'), X2.deriv.bank);
 $('futbody').innerHTML = [X2.deriv.nifty, X2.deriv.bank].map((o) => { const c = (o.fut.last - o.fut.prev) / o.fut.prev * 100; return `<tr><td>${esc(o.fut.label)}</td><td class="num">${f2(o.fut.last)}</td><td class="num ${cls(c)}">${pct(c)}</td><td class="num">+${f2(o.fut.last - o.spot)}</td><td class="num">${lakh(o.fut.oi)}</td></tr>`; }).join('');
-$('fnoasof').textContent = 'Kite market data, ' + X2.deriv.as_of + '. Premium = futures last price − index close.';
+$('fnoasof').textContent = 'NSE F&O bhavcopy: ' + X2.deriv.as_of + '. Premium = futures last price − index close.';
 
 const mv = X2.movers.slice().sort((a, c) => c.pct - a.pct), adv = mv.filter((m) => m.pct > 0).length, dec = mv.filter((m) => m.pct < 0).length, unch = mv.length - adv - dec;
 $('breadth').innerHTML = `<div class="ad" role="img" aria-label="${adv} advancers and ${dec} decliners"><span style="width:${adv / mv.length * 100}%;background:var(--up)"></span><span style="width:${unch / mv.length * 100}%;background:var(--rule)"></span><span style="width:${dec / mv.length * 100}%;background:var(--coral)"></span></div><p style="margin:0 0 18px"><b class="up">${adv} up</b> · <b class="dn">${dec} down</b>${unch ? ' · ' + unch + ' flat' : ''} · advance/decline ratio ${(adv / Math.max(1, dec)).toFixed(2)}</p>`;
@@ -618,7 +618,7 @@ const route = () => { const h = location.hash.slice(1); if (h.startsWith('stk-')
   if (pages.includes(h) || !h) setTimeout(() => window.scrollTo(0, 0), 0); else { const el = document.getElementById(h); if (el) setTimeout(() => el.scrollIntoView({block: 'start'}), 0); } };
 addEventListener('hashchange', route); route();
 
-$('foot').innerHTML = `Market data: Kite (Zerodha) quotes and daily candles, snapshot ${esc(D.snapshot)}. Calendar: ${link(b.calendar_url, b.calendar_source)}. ${esc(b.calendar_note)} Not investment advice.`;
+$('foot').innerHTML = `Market data: NSE's public end-of-day files (index closes, F&O and equity bhavcopies), ${esc(D.snapshot)}. Calendar: ${link(b.calendar_url, b.calendar_source)}. ${esc(b.calendar_note)} Not investment advice.`;
 }
 </script>
 </body>

@@ -13,9 +13,9 @@
   "watch": "No fresh F&O positions while in ban; any SEBI action on the deal.",
   "source": "Kotak Neo F&O ban list",
   "source_url": "https://www.kotakneo.com/futures-and-options/nse-fno-ban-list/",
-  "last": null,
-  "prev": null,
-  "pct": null
+  "last": 1603.8,
+  "prev": 1509.5,
+  "pct": 6.25
  },
  {
   "symbol": "ZYDUSLIFE",
@@ -30,9 +30,9 @@
   "watch": "Deal value and funding in the exchange filing; any FDA announcement.",
   "source": "Marketcalls post-market report",
   "source_url": "https://www.marketcalls.in/futures-and-options/post-market-report-30-november-2026.html",
-  "last": null,
-  "prev": null,
-  "pct": null
+  "last": 1177.4,
+  "prev": 1156.9,
+  "pct": 1.77
  },
  {
   "symbol": "ICICIBANK",
@@ -48,7 +48,7 @@
   "source": "Marketcalls post-market report",
   "source_url": "https://www.marketcalls.in/futures-and-options/post-market-report-30-november-2026.html",
   "last": 1685.1,
-  "prev": null,
+  "prev": 1593.4,
   "pct": 5.75
  },
  {
@@ -64,9 +64,9 @@
   "watch": "The exchange filing for markets and volumes affected.",
   "source": "Business Today",
   "source_url": "https://www.businesstoday.in/markets/trending-stocks/story/gift-nifty-down-71-pts-igi-tata-firms-dr-reddys-power-grid-rbl-bank-among-top-stocks-in-focus-570380-2026-12-01",
-  "last": null,
-  "prev": null,
-  "pct": null
+  "last": 1366.9,
+  "prev": 1381.7,
+  "pct": -1.07
  },
  {
   "symbol": "BPCL",
@@ -80,9 +80,9 @@
   "watch": "Funding plan and timelines in the filing.",
   "source": "Business Today",
   "source_url": "https://www.businesstoday.in/markets/trending-stocks/story/gift-nifty-down-71-pts-igi-tata-firms-dr-reddys-power-grid-rbl-bank-among-top-stocks-in-focus-570380-2026-12-01",
-  "last": null,
-  "prev": null,
-  "pct": null
+  "last": 311.5,
+  "prev": 308.55,
+  "pct": 0.96
  },
  {
   "symbol": "RBLBANK",
@@ -97,9 +97,9 @@
   "watch": "Any change to the deal's other terms.",
   "source": "Business Today",
   "source_url": "https://www.businesstoday.in/markets/trending-stocks/story/gift-nifty-down-71-pts-igi-tata-firms-dr-reddys-power-grid-rbl-bank-among-top-stocks-in-focus-570380-2026-12-01",
-  "last": null,
-  "prev": null,
-  "pct": null
+  "last": 394.1,
+  "prev": 390.0,
+  "pct": 1.05
  },
  {
   "symbol": "AMBUJACEM",
@@ -113,9 +113,9 @@
   "watch": "Whether open interest crosses 95% today.",
   "source": "Kotak Neo F&O ban list",
   "source_url": "https://www.kotakneo.com/futures-and-options/nse-fno-ban-list/",
-  "last": null,
-  "prev": null,
-  "pct": null
+  "last": 393.0,
+  "prev": 385.3,
+  "pct": 2.0
  },
  {
   "symbol": "KAYNES",
@@ -129,9 +129,9 @@
   "watch": "Open interest through the day.",
   "source": "Kotak Neo F&O ban list",
   "source_url": "https://www.kotakneo.com/futures-and-options/nse-fno-ban-list/",
-  "last": null,
-  "prev": null,
-  "pct": null
+  "last": 2736.5,
+  "prev": 2725.0,
+  "pct": 0.42
  },
  {
   "symbol": "MANAPPURAM",
@@ -145,9 +145,9 @@
   "watch": "NSE's ban list for 1 Dec.",
   "source": "Kotak Neo F&O ban list",
   "source_url": "https://www.kotakneo.com/futures-and-options/nse-fno-ban-list/",
-  "last": null,
-  "prev": null,
-  "pct": null
+  "last": 265.0,
+  "prev": 278.4,
+  "pct": -4.81
  },
  {
   "symbol": "AXISBANK",
@@ -161,9 +161,9 @@
   "watch": "Analyst reactions and any detail on deposit costs.",
   "source": "Marketcalls post-market report",
   "source_url": "https://www.marketcalls.in/futures-and-options/post-market-report-30-november-2026.html",
-  "last": null,
-  "prev": null,
-  "pct": null
+  "last": 1391.0,
+  "prev": 1380.1,
+  "pct": 0.79
  },
  {
   "symbol": "TATACONSUM",
@@ -178,7 +178,7 @@
   "source": "Marketcalls post-market report",
   "source_url": "https://www.marketcalls.in/futures-and-options/post-market-report-30-november-2026.html",
   "last": 1112.2,
-  "prev": null,
+  "prev": 1155.0,
   "pct": -3.71
  },
  {
@@ -193,9 +193,9 @@
   "watch": "Details on capital, timing and regulatory approvals.",
   "source": "Marketcalls post-market report",
   "source_url": "https://www.marketcalls.in/futures-and-options/post-market-report-30-november-2026.html",
-  "last": null,
-  "prev": null,
-  "pct": null
+  "last": 109.32,
+  "prev": 110.9,
+  "pct": -1.42
  },
  {
   "symbol": "INDIGO",
@@ -209,9 +209,9 @@
   "watch": "Any Adani group confirmation; Brent.",
   "source": "Kotak Neo closing bell (related headline); Business Today (July 2026)",
   "source_url": "https://www.kotakneo.com/news/market-news/sensex-nifty-close-in-green-as-bulls-return-to-dalal-street/",
-  "last": null,
-  "prev": null,
-  "pct": null
+  "last": 5644.1,
+  "prev": 5659.6,
+  "pct": -0.27
  },
  {
   "symbol": "LICI",
@@ -225,9 +225,9 @@
   "watch": "Volumes after the index trade; ban-list status.",
   "source": "Stockpil (citing BusinessLine and Mint)",
   "source_url": "https://stockpil.com/msci-november-2026-rejig-coforge-lic-meesho-adani-green",
-  "last": null,
-  "prev": null,
-  "pct": null
+  "last": 410.0,
+  "prev": 405.4,
+  "pct": 1.13
  },
  {
   "symbol": "COFORGE",
@@ -241,9 +241,9 @@
   "watch": "Whether volumes normalise after the index trade.",
   "source": "Stockpil (citing BusinessLine and Mint)",
   "source_url": "https://stockpil.com/msci-november-2026-rejig-coforge-lic-meesho-adani-green",
-  "last": null,
-  "prev": null,
-  "pct": null
+  "last": 2099.9,
+  "prev": 2071.0,
+  "pct": 1.4
  },
  {
   "symbol": "ADANIGREEN",
@@ -257,9 +257,9 @@
   "watch": "Volumes after the index trade.",
   "source": "Stockpil (citing BusinessLine and Mint)",
   "source_url": "https://stockpil.com/msci-november-2026-rejig-coforge-lic-meesho-adani-green",
-  "last": null,
-  "prev": null,
-  "pct": null
+  "last": 1274.8,
+  "prev": 1327.6,
+  "pct": -3.98
  },
  {
   "symbol": "PIIND",
@@ -273,9 +273,9 @@
   "watch": "Volumes after the index trade.",
   "source": "Stockpil (citing Mint)",
   "source_url": "https://stockpil.com/msci-november-2026-rejig-coforge-lic-meesho-adani-green",
-  "last": null,
-  "prev": null,
-  "pct": null
+  "last": 1629.0,
+  "prev": 1606.0,
+  "pct": 1.43
  },
  {
   "symbol": "MARUTI",
@@ -289,9 +289,9 @@
   "watch": "Domestic and export volumes against October and last November.",
   "source": "Marketcalls post-market report",
   "source_url": "https://www.marketcalls.in/futures-and-options/post-market-report-30-november-2026.html",
-  "last": null,
-  "prev": null,
-  "pct": null
+  "last": 13880.0,
+  "prev": 13765.0,
+  "pct": 0.84
  },
  {
   "symbol": "POWERGRID",
@@ -305,8 +305,8 @@
   "watch": "Bond issue timing.",
   "source": "Business Today",
   "source_url": "https://www.businesstoday.in/markets/trending-stocks/story/gift-nifty-down-71-pts-igi-tata-firms-dr-reddys-power-grid-rbl-bank-among-top-stocks-in-focus-570380-2026-12-01",
-  "last": null,
-  "prev": null,
-  "pct": null
+  "last": 279.75,
+  "prev": 268.2,
+  "pct": 4.31
  }
 ]
