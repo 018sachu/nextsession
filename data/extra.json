@@ -778,14 +778,14 @@
    "id": "us10y",
    "group": "Global macro",
    "name": "US 10-year yield (%)",
-   "level": 4.96,
+   "level": 4.97,
    "change": null,
    "change_pct": null,
    "good_when": "none",
-   "as_of": "30 Nov close; 4.958% early Tue",
-   "note": "Up about 2 bp on Monday after a firm US business-activity reading; a 25 bp Fed hike on 9 Dec is seen as fully priced (Saxo).",
-   "source": "Saxo; DSIJ",
-   "source_url": "https://www.home.saxo/en-sg/content/articles/macro/asia-market-quick-take-1-december-2026-01122026"
+   "as_of": "1 Dec, Asian session",
+   "note": "Up as much as 3 bp on Tuesday; 2-year near 4.77%. A 25 bp Fed hike on 9 Dec is seen as fully priced (Saxo).",
+   "source": "PiQ Markets (Reuters-based summary)",
+   "source_url": "https://piqmarkets.com/story/asian-stocks-mixed-as-treasury-yields-rise-and-dollar-holds-near-20-month-high"
   },
   {
    "id": "dxy",
@@ -795,23 +795,23 @@
    "change": null,
    "change_pct": null,
    "good_when": "down",
-   "as_of": "1 Dec, Asian morning",
+   "as_of": "1 Dec, Asian session",
    "note": "Touched a 20-month high of 104.59 on Monday; up 2.4% in November (Reuters).",
-   "source": "Reuters via AsiaOne",
-   "source_url": "https://www.asiaone.com/money/asia-stocks-pause-dollar-supported-ai-fed-risks-focus"
+   "source": "PiQ Markets (Reuters-based summary)",
+   "source_url": "https://piqmarkets.com/story/asian-stocks-mixed-as-treasury-yields-rise-and-dollar-holds-near-20-month-high"
   },
   {
    "id": "gold",
    "group": "Global macro",
    "name": "Gold ($/oz)",
-   "level": 3594.83,
+   "level": 3605,
    "change": null,
-   "change_pct": -0.87,
+   "change_pct": -0.6,
    "good_when": "none",
-   "as_of": "1 Dec, early (DSIJ)",
-   "note": "Quotes vary by source and time; Saxo put spot near $3,655 at Monday's US close.",
-   "source": "DSIJ; Saxo",
-   "source_url": "https://insights.dsij.in/dsijarticledetail/pre-market-update-gift-nifty-signals-muted-start-gdp-growth-at-79-rbi-policy-in-focus-60701"
+   "as_of": "1 Dec, Asian session",
+   "note": "Lower on a firm dollar and Fed rate-hike expectations.",
+   "source": "PiQ Markets (Reuters-based summary)",
+   "source_url": "https://piqmarkets.com/story/asian-stocks-mixed-as-treasury-yields-rise-and-dollar-holds-near-20-month-high"
   },
   {
    "id": "usvix",

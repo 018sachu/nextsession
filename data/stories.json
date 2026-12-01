@@ -4,16 +4,16 @@
   "section": "top",
   "rank": 1,
   "priority": "High",
-  "headline": "GIFT Nifty points lower after Monday's 2.1% jump",
-  "what": "GIFT Nifty's December contract was at 26,093.50 around 07:36 IST, down about 42 points; allowing for its usual premium, that is roughly 55–60 points below Monday's Nifty close of 26,150.55. On Monday, NIFTY 50 rose 2.12% and BANK NIFTY 2.77%, with the index crossing 26,000 in the closing auction on MSCI rebalancing flows. Overnight, the S&P 500 rose 0.65% and the Nasdaq 1.45%; Asia was mixed this morning, with Kospi higher and Nikkei and Hang Seng lower.",
-  "who": "NIFTY 50, BANK NIFTY",
-  "why": "A quieter global lead and a firm dollar follow Monday's broad rally, with today's weekly expiry and Friday's RBI decision ahead.",
-  "watch": "Pre-open discovery 09:00–09:08 IST; whether banks hold Monday's gains.",
+  "headline": "Nifty slips below 26,000 as IT and autos give back gains",
+  "what": "After Monday's 2.1% jump, NIFTY 50 was down about 254 points (0.97%) at 25,896 at 13:00 IST and the Sensex was down about 650 points, per Business Standard's live blog. Nifty IT fell about 2%, with Tech Mahindra, Persistent and Infosys among the weakest, and Nifty Auto was down close to 2%. Bank Nifty was 0.84% lower at 64,242 around 10:09 IST (Univest). Small caps held up better than the Nifty.",
+  "who": "NIFTY 50, BANK NIFTY, NIFTY IT, NIFTY AUTO",
+  "why": "Reports tie the fall to profit-taking after Monday's rally, a stronger rupee weighing on IT exporters, and caution before Friday's RBI decision. It comes on weekly expiry day.",
+  "watch": "The close relative to 26,000 and Monday's 26,150.55; FII figures after the close.",
   "symbols": "",
-  "source": "Business Today; DSIJ pre-market update",
-  "source_url": "https://www.businesstoday.in/markets/trending-stocks/story/gift-nifty-down-71-pts-igi-tata-firms-dr-reddys-power-grid-rbl-bank-among-top-stocks-in-focus-570380-2026-12-01",
-  "event_time": "Tue 1 Dec, pre-open",
-  "updated": "1 Dec, 08:10 IST"
+  "source": "Business Standard live blog; Univest",
+  "source_url": "https://www.business-standard.com/markets/news/stock-market-live-december-1-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-ipo-today-126120100091_1.html",
+  "event_time": "Tue 1 Dec, market hours",
+  "updated": "1 Dec, 13:20 IST"
  },
  {
   "id": "t2",
@@ -29,7 +29,7 @@
   "source": "The Tribune (MoSPI data); Marketcalls",
   "source_url": "https://www.tribuneindia.com/news/economic-growth/indias-gdp-grows-7-9-in-q2-fy27-nominal-gdp-expands-12-5",
   "event_time": "Mon 30 Nov, after close",
-  "updated": "1 Dec, 08:10 IST"
+  "updated": "1 Dec, 13:20 IST"
  },
  {
   "id": "t3",
@@ -45,12 +45,44 @@
   "source": "Marketcalls post-market report; Marketcalls FII positioning",
   "source_url": "https://www.marketcalls.in/futures-and-options/post-market-report-30-november-2026.html",
   "event_time": "Tue 1 Dec, market hours",
-  "updated": "1 Dec, 08:10 IST"
+  "updated": "1 Dec, 13:20 IST"
  },
  {
   "id": "t4",
   "section": "top",
   "rank": 4,
+  "priority": "Medium",
+  "headline": "Factory PMI rises to a nine-month high of 55.7",
+  "what": "The HSBC India manufacturing PMI rose to 55.7 in November from 54.7 in October. New orders grew at the quickest pace since February, output at the fastest in six months and hiring at the strongest since April, while input-cost inflation slowed to an 11-month low and selling-price increases were the mildest in over six years.",
+  "who": "NIFTY 50, rate-sensitive sectors, bond market",
+  "why": "It adds to last week's 7.9% GDP print as RBI weighs Friday's decision; easing price pressure is a data point policymakers watch.",
+  "watch": "Services PMI later this week; RBI policy on Fri 4 Dec at 10:00 IST.",
+  "symbols": "",
+  "source": "Business Standard",
+  "source_url": "https://www.business-standard.com/economy/news/india-manufacturing-pmi-november-2026-orders-output-hiring-126120100230_1.html",
+  "event_time": "Tue 1 Dec, 10:30 IST",
+  "updated": "1 Dec, 13:20 IST"
+ },
+ {
+  "id": "t5",
+  "section": "top",
+  "rank": 5,
+  "priority": "Medium",
+  "headline": "November auto sales mixed; M&M falls on weak tractor sales",
+  "what": "Maruti Suzuki sold 2,35,478 vehicles in November, up 2.8% from a year earlier, as domestic passenger-car sales rose 10.6% but exports fell 23.3%. M&M's total sales rose about 14% to roughly 1.1 lakh units, but tractor sales fell 9% to 40,592, and the stock was down about 3.5% around 12:40 IST. Hyundai reported a 5.6% rise to 70,550 units.",
+  "who": "NIFTY AUTO, MARUTI, M&M, HYUNDAI",
+  "why": "Nifty Auto was among the weakest sectors today, down close to 2% at midday.",
+  "watch": "Remaining company releases (Tata Motors, Bajaj, TVS, Eicher, Hero) through the day.",
+  "symbols": "MARUTI, M&M, HYUNDAI",
+  "source": "RushLane; Business Standard live blog",
+  "source_url": "https://www.rushlane.com/maruti-suzuki-sales-nov-2026-domestic-grows-exports-decline-12562469.html",
+  "event_time": "Tue 1 Dec",
+  "updated": "1 Dec, 13:20 IST"
+ },
+ {
+  "id": "b1",
+  "section": "background",
+  "rank": 1,
   "priority": "Medium",
   "headline": "Tata Sons board backs IPO plan for RBI; Noel Tata dissents",
   "what": "At Monday's meeting, the Tata Sons board approved sending an IPO implementation plan to the RBI, passed on chairman N Chandrasekaran's casting vote, with Noel Tata's dissent recorded. It rejected Noel Tata's reorganisation proposal and unanimously agreed to provide liquidity to the Shapoorji Pallonji group. ANI reported an RBI deadline of 11 Dec. Separately, Tata Sons approved a capital infusion into Tejas Networks, terms not disclosed (DSIJ).",
@@ -61,14 +93,14 @@
   "source": "Business Today; ANI; DSIJ",
   "source_url": "https://www.businesstoday.in/markets/trending-stocks/story/gift-nifty-down-71-pts-igi-tata-firms-dr-reddys-power-grid-rbl-bank-among-top-stocks-in-focus-570380-2026-12-01",
   "event_time": "Mon 30 Nov, evening",
-  "updated": "1 Dec, 08:10 IST"
+  "updated": "1 Dec, 13:20 IST"
  },
  {
-  "id": "t5",
-  "section": "top",
-  "rank": 5,
+  "id": "b2",
+  "section": "background",
+  "rank": 2,
   "priority": "Medium",
-  "headline": "Brent near $90.6 after a sharp November fall; dollar near 20-month high",
+  "headline": "Brent near $90.8 after a sharp November fall; dollar near 20-month high",
   "what": "Brent's February contract was at $90.62 at 07:08 IST, little changed; the January contract expired on Monday at $95.66, down about 18.7% for the month, and WTI fell about 21% in November. The US dollar index hit a 20-month high of 104.59 on Monday and was near 104.4 this morning. The rupee closed Monday at 92.29, up 69 paise.",
   "who": "Oil marketers (IOC, BPCL, HPCL), paints, aviation, the rupee, importers",
   "why": "Cheaper crude eases India's import bill and inflation ahead of Friday's RBI decision, while a firmer dollar can pull the other way on the rupee; Hormuz shipping incidents keep supply risk alive.",
@@ -77,28 +109,12 @@
   "source": "Upstox; Saxo; Reuters via AsiaOne",
   "source_url": "https://upstox.com/news/market-news/stocks/weak-start-for-indian-markets-today-gift-nifty-futures-hint-subdued-open-on-dec-1-key-things-investors-need-to-track/article-204205/",
   "event_time": "Tue 1 Dec, morning",
-  "updated": "1 Dec, 08:10 IST"
+  "updated": "1 Dec, 13:20 IST"
  },
  {
-  "id": "b1",
+  "id": "b3",
   "section": "background",
-  "rank": 1,
-  "priority": "Medium",
-  "headline": "November auto sales and factory PMI due today",
-  "what": "Carmakers and two-wheeler makers report November sales from today, and the HSBC India manufacturing PMI for November is also due. Overseas, US ISM manufacturing and JOLTS job openings come out this evening, and Nvidia's Jensen Huang testifies before the Senate Banking Committee on Thursday.",
-  "who": "NIFTY AUTO (Maruti, M&M, Tata Motors, Bajaj Auto, Hero, Eicher, TVS, Ashok Leyland), NIFTY IT",
-  "why": "Monthly sales numbers often move individual auto stocks; global tech news has driven recent swings in Asian markets.",
-  "watch": "Company sales releases through the day; US ISM at about 20:30 IST.",
-  "symbols": "",
-  "source": "Upstox; Motley Fool; Reuters via AsiaOne",
-  "source_url": "https://upstox.com/news/market-news/stocks/weak-start-for-indian-markets-today-gift-nifty-futures-hint-subdued-open-on-dec-1-key-things-investors-need-to-track/article-204205/",
-  "event_time": "Tue 1 Dec",
-  "updated": "1 Dec, 08:10 IST"
- },
- {
-  "id": "b2",
-  "section": "background",
-  "rank": 2,
+  "rank": 3,
   "priority": "Medium",
   "headline": "First session on MSCI's new India weights",
   "what": "LIC, Adani Green, Coforge and Meesho joined the MSCI India Standard Index and PI Industries left it at Monday's close. Combined NSE and BSE closing-auction turnover hit a record ₹47,791 cr, per DSIJ. Brokerage estimates put passive inflows at about $2 bn in total.",
@@ -109,12 +125,12 @@
   "source": "DSIJ; Stockpil (citing BusinessLine and Mint)",
   "source_url": "https://insights.dsij.in/dsijarticledetail/pre-market-update-gift-nifty-signals-muted-start-gdp-growth-at-79-rbi-policy-in-focus-60701",
   "event_time": "Tue 1 Dec",
-  "updated": "1 Dec, 08:10 IST"
+  "updated": "1 Dec, 13:20 IST"
  },
  {
-  "id": "b3",
+  "id": "b4",
   "section": "background",
-  "rank": 3,
+  "rank": 4,
   "priority": "Background",
   "headline": "FIIs net buyers for a 20th straight session",
   "what": "Foreign investors bought a net ₹6,305 cr of Indian shares on Monday (NSE provisional), while domestic institutions sold ₹2,306 cr. That takes November's daily provisional FII total to about ₹1.36 lakh cr.",
@@ -125,22 +141,6 @@
   "source": "AIR News; Marketcalls",
   "source_url": "https://www.airnews.in/articles/9625418252-fiis-pump-6-305-crore-into-indian-equities-as-diis-offload-2-306-crore?feed=stocks",
   "event_time": "Mon 30 Nov",
-  "updated": "1 Dec, 08:10 IST"
- },
- {
-  "id": "b4",
-  "section": "background",
-  "rank": 4,
-  "priority": "Background",
-  "headline": "Dr Reddy's resumes semaglutide supplies; BPCL details Andhra project",
-  "what": "Dr Reddy's said it resolved a quality issue on certain semaglutide batches and resumed commercial supplies. BPCL gave details of its Andhra Pradesh project: about ₹1.27 lakh cr of investment, 65% debt-funded, with an expected IRR of 12.5%. Power Grid's board approved up to ₹45,000 cr of borrowing for FY27.",
-  "who": "DRREDDY, BPCL, POWERGRID",
-  "why": "Company news in Nifty stocks; see the F&O stocks page for detail.",
-  "watch": "Exchange filings and opening moves.",
-  "symbols": "",
-  "source": "Business Today",
-  "source_url": "https://www.businesstoday.in/markets/trending-stocks/story/gift-nifty-down-71-pts-igi-tata-firms-dr-reddys-power-grid-rbl-bank-among-top-stocks-in-focus-570380-2026-12-01",
-  "event_time": "Mon 30 Nov, evening",
-  "updated": "1 Dec, 08:10 IST"
+  "updated": "1 Dec, 13:20 IST"
  }
 ]

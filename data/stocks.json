@@ -35,6 +35,22 @@
   "pct": 1.77
  },
  {
+  "symbol": "M&M",
+  "name": "Mahindra & Mahindra",
+  "tags": [
+   "Auto sales"
+  ],
+  "impact": "High",
+  "headline": "Tractor sales fall 9% in November; stock down about 3.5%",
+  "detail": "M&M said tractor sales fell 9% from a year earlier to 40,592 units, while total vehicle sales rose about 14% to roughly 1.1 lakh units. The shares were down 3.54% at 12:42 IST, per Business Standard.",
+  "watch": "Split between domestic and export tractors and SUV volumes in the full release.",
+  "source": "Business Standard live blog",
+  "source_url": "https://www.business-standard.com/markets/news/stock-market-live-december-1-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-ipo-today-126120100091_1.html",
+  "last": null,
+  "prev": null,
+  "pct": null
+ },
+ {
   "symbol": "ICICIBANK",
   "name": "ICICI Bank",
   "tags": [
@@ -76,9 +92,9 @@
   ],
   "impact": "Medium",
   "headline": "Details ₹1.27 lakh cr Andhra Pradesh project",
-  "detail": "BPCL said its Andhra Pradesh project will cost about ₹1.27 lakh crore, funded 65% by debt and 35% by equity, with expected annual sales of ₹9,000–11,000 crore and an IRR of about 12.5%. It said it will keep a 30% dividend payout.",
+  "detail": "BPCL said its Andhra Pradesh project will cost about ₹1.27 lakh crore, funded 65% by debt and 35% by equity, with expected annual sales of ₹9,000–11,000 crore and an IRR of about 12.5%. It said it will keep a 30% dividend payout. The stock was down more than 2% around 10:30 IST on Tuesday, per Business Standard.",
   "watch": "Funding plan and timelines in the filing.",
-  "source": "Business Today",
+  "source": "Business Today; Business Standard live blog",
   "source_url": "https://www.businesstoday.in/markets/trending-stocks/story/gift-nifty-down-71-pts-igi-tata-firms-dr-reddys-power-grid-rbl-bank-among-top-stocks-in-focus-570380-2026-12-01",
   "last": 311.5,
   "prev": 308.55,
@@ -157,9 +173,9 @@
   ],
   "impact": "Medium",
   "headline": "Guides to flat margins in coming quarters",
-  "detail": "Axis Bank said it expects its net interest margin to stay flat in the coming quarters, dropping an earlier path of improvement, per Marketcalls. The comment comes days before an RBI decision where a rate hike is expected.",
+  "detail": "Axis Bank said it expects its net interest margin to stay flat in the coming quarters, dropping an earlier path of improvement, per Marketcalls. The comment comes days before an RBI decision where a rate hike is expected. On Tuesday the stock was up about 2% around 12:20 IST after its analyst meet, per Business Standard.",
   "watch": "Analyst reactions and any detail on deposit costs.",
-  "source": "Marketcalls post-market report",
+  "source": "Marketcalls; Business Standard live blog",
   "source_url": "https://www.marketcalls.in/futures-and-options/post-market-report-30-november-2026.html",
   "last": 1391.0,
   "prev": 1380.1,
@@ -283,12 +299,12 @@
   "tags": [
    "Auto sales"
   ],
-  "impact": "Background",
-  "headline": "November sales due Tuesday",
-  "detail": "Automakers start reporting November sales on 1 Dec. NIFTY AUTO's monthly numbers often move individual stocks on the day.",
-  "watch": "Domestic and export volumes against October and last November.",
-  "source": "Marketcalls post-market report",
-  "source_url": "https://www.marketcalls.in/futures-and-options/post-market-report-30-november-2026.html",
+  "impact": "Medium",
+  "headline": "November sales up 2.8%; exports down 23%",
+  "detail": "Maruti sold 2,35,478 units in November against 2,29,021 a year earlier. Domestic passenger vehicles rose 10.6% to 1,89,123, while exports fell 23.3% to 35,319. Total volumes were about 15% below October's 2,76,120.",
+  "watch": "How the domestic and export split compares with peers' releases.",
+  "source": "RushLane",
+  "source_url": "https://www.rushlane.com/maruti-suzuki-sales-nov-2026-domestic-grows-exports-decline-12562469.html",
   "last": 13880.0,
   "prev": 13765.0,
   "pct": 0.84
@@ -308,5 +324,21 @@
   "last": 279.75,
   "prev": 268.2,
   "pct": 4.31
+ },
+ {
+  "symbol": "HYUNDAI",
+  "name": "Hyundai Motor India",
+  "tags": [
+   "Auto sales"
+  ],
+  "impact": "Background",
+  "headline": "November sales rise 5.6% to 70,550 units",
+  "detail": "Hyundai Motor India reported November sales of 70,550 units, up 5.6% from a year earlier, with exports up 13%, per Business Standard.",
+  "watch": "Domestic vs export mix against Maruti and Tata.",
+  "source": "Business Standard live blog",
+  "source_url": "https://www.business-standard.com/markets/news/stock-market-live-december-1-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-ipo-today-126120100091_1.html",
+  "last": null,
+  "prev": null,
+  "pct": null
  }
 ]

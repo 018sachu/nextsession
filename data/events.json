@@ -1,16 +1,5 @@
 [
  {
-  "id": "e1",
-  "date": "2026-12-01",
-  "day": "Tue 1 Dec",
-  "time_ist": "09:15",
-  "event": "NSE opens (pre-open 09:00–09:08)",
-  "affects": "All",
-  "priority": "Medium",
-  "source": "NSE trading holidays 2026",
-  "source_url": "https://nsearchives.nseindia.com/content/circulars/FAOP71777.pdf"
- },
- {
   "id": "e6",
   "date": "2026-12-01",
   "day": "Tue 1 Dec",
@@ -20,28 +9,6 @@
   "priority": "High",
   "source": "Marketcalls post-market report",
   "source_url": "https://www.marketcalls.in/futures-and-options/post-market-report-30-november-2026.html"
- },
- {
-  "id": "e11",
-  "date": "2026-12-01",
-  "day": "Tue 1 Dec",
-  "time_ist": "From open",
-  "event": "SEBI: revised commodity derivatives margins and simpler FPI KYC take effect",
-  "affects": "MCX, NCDEX, FPIs",
-  "priority": "Medium",
-  "source": "TaxGuru (SEBI circular, 17 Nov 2026)",
-  "source_url": "https://taxguru.in/sebi/sebi-commodity-derivatives-margins-1-december-2026-clearing-corporation-implementation-guide.html"
- },
- {
-  "id": "e7",
-  "date": "2026-12-01",
-  "day": "Tue 1 Dec",
-  "time_ist": "During day",
-  "event": "November auto sales; HSBC India manufacturing PMI",
-  "affects": "NIFTY AUTO",
-  "priority": "Medium",
-  "source": "Upstox pre-market",
-  "source_url": "https://upstox.com/news/market-news/stocks/weak-start-for-indian-markets-today-gift-nifty-futures-hint-subdued-open-on-dec-1-key-things-investors-need-to-track/article-204205/"
  },
  {
   "id": "e14",
