@@ -10,10 +10,11 @@ live on both in about a minute; there is nothing extra to deploy. The page is `i
 then commit `data/` and `index.html` together.** Change `template.html` only
 when the owner asks for a design or layout change.
 
-There are two runs:
+There are two runs, every 3 hours, every day:
 
-- **Evening brief** — weekdays after the Indian close (~17:00 IST).
-- **Pre-open refresh** — weekdays ~08:05 IST.
+- **Pre-open refresh** — 01:00, 04:00, 07:00, 10:00 and 13:00 IST: the brief for that day's session
+  (the 10:00 and 13:00 runs refresh it during market hours).
+- **Evening brief** — 16:00, 19:00 and 22:00 IST, after the Indian close: the brief for the next session.
 
 All times are IST (Asia/Kolkata, UTC+05:30).
 
