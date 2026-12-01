@@ -1,13 +1,13 @@
 [
  {
-  "session": "Tue 1 Dec 2026",
-  "session_date": "2026-12-01",
-  "run": "Pre-open refresh",
-  "prepared_at": "Tue 1 Dec 2026, 13:20 IST",
-  "next_refresh": "Evening brief, Tue 1 Dec, ~16:00 IST",
-  "calendar_note": "Today (Tue 1 Dec) is a normal NSE session; NSE's next listed 2026 holiday is Fri 25 Dec (Christmas). This is a midday refresh during market hours: index cards, charts, option data and stock prices show Monday's 30 Nov NSE close (filled from NSE's end-of-day files), not live prices. Intraday moves quoted in the stories come from news live blogs and are approximate.",
+  "session": "Wed 2 Dec 2026",
+  "session_date": "2026-12-02",
+  "run": "Evening brief",
+  "prepared_at": "Tue 1 Dec 2026, 16:15 IST",
+  "next_refresh": "Evening brief, Tue 1 Dec, ~19:00 IST",
+  "calendar_note": "Tue 1 Dec was a normal NSE session and Wed 2 Dec is the next one; NSE's next listed 2026 holiday is Fri 25 Dec (Christmas). Index cards, charts, option data and stock prices are filled from NSE's end-of-day files shortly after this update; until then they may still show Monday's 30 Nov close.",
   "calendar_source": "NSE trading holidays 2026 (circular FAOP71777)",
   "calendar_url": "https://nsearchives.nseindia.com/content/circulars/FAOP71777.pdf",
-  "headline": "Nifty gives back part of Monday's jump as IT and autos slide"
+  "headline": "Nifty slips 1% as autos drag; RBI meeting starts Wednesday"
  }
 ]

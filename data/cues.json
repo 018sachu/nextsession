@@ -7,8 +7,8 @@
   "change": -41.7,
   "change_pct": -0.16,
   "good_when": "up",
-  "as_of": "1 Dec, ~07:36 IST",
-  "note": "DSIJ had 26,102.50 at 07:01 IST. The Dec contract usually trades 85–105 pts above spot, so this level sits roughly 55–60 pts below Monday's Nifty close of 26,150.55; check the live quote before 09:00 IST.",
+  "as_of": "1 Dec, ~07:36 IST (morning quote; not yet refreshed)",
+  "note": "This is Tuesday morning's pre-open quote, before Nifty fell 0.98% to 25,893.25; no evening quote was found at 16:15 IST. The Dec contract usually trades 85–105 pts above spot. The overnight runs refresh it for Wednesday's open.",
   "source": "Business Today; DSIJ; premium range from HDFC Sky",
   "source_url": "https://www.businesstoday.in/markets/trending-stocks/story/gift-nifty-down-71-pts-igi-tata-firms-dr-reddys-power-grid-rbl-bank-among-top-stocks-in-focus-570380-2026-12-01"
  },
@@ -81,14 +81,14 @@
   "id": "hsi",
   "group": "Asia (Tue morning)",
   "name": "Hang Seng",
-  "level": 22725,
-  "change": -176,
-  "change_pct": -0.77,
+  "level": 22724.23,
+  "change": null,
+  "change_pct": -0.8,
   "good_when": "up",
-  "as_of": "1 Dec, midday break",
-  "note": "Hang Seng Tech was down about 2.5% at the break. Monday's close was 22,902.43.",
-  "source": "Chip Dispatch",
-  "source_url": "https://chipdispatch.com/articles/kospi-closes-up-1-2-after-fading-from-3-jump-as-chip-stocks-retrench"
+  "as_of": "1 Dec close",
+  "note": "Fell on a new US warning to American companies about operating in China (AP-based report). 24/7 Wall St put the fall at 0.65%.",
+  "source": "ByteWire (AP-based)",
+  "source_url": "https://bytewire.news/asian-markets-split-as-sk-exports-hit-record-trump-warning-hits-hong-kong-shanghai/"
  },
  {
   "id": "shcomp",
@@ -98,10 +98,10 @@
   "change": null,
   "change_pct": -0.3,
   "good_when": "up",
-  "as_of": "1 Dec, afternoon trade",
-  "note": "Slightly lower after Monday's 1.89% rise to 3,674.49.",
-  "source": "Chip Dispatch",
-  "source_url": "https://chipdispatch.com/articles/kospi-closes-up-1-2-after-fading-from-3-jump-as-chip-stocks-retrench"
+  "as_of": "1 Dec close",
+  "note": "Slipped after Monday's 1.89% rise to 3,674.49.",
+  "source": "ByteWire (AP-based)",
+  "source_url": "https://bytewire.news/asian-markets-split-as-sk-exports-hit-record-trump-warning-hits-hong-kong-shanghai/"
  },
  {
   "id": "brent",
@@ -120,14 +120,14 @@
   "id": "usdinr",
   "group": "Commodities & FX",
   "name": "USD/INR",
-  "level": 92.05,
-  "change": -0.24,
-  "change_pct": -0.26,
+  "level": 91.7,
+  "change": -0.7,
+  "change_pct": -0.76,
   "good_when": "down",
-  "as_of": "1 Dec, opening",
-  "note": "The rupee opened at 92.05, its strongest in over eight months, after Monday's 69-paise gain. Business Standard's blog cited the stronger rupee as a drag on IT stocks today. Record low close: 96.88 on 8 Oct.",
-  "source": "Univest",
-  "source_url": "https://univest.in/blogs/sensex-today-1-december-2026-sensex-falls-450-points-nifty-below-26000"
+  "as_of": "1 Dec, early trade",
+  "note": "Touched 91.55, an eight-month high, after closing Monday at 92.40 (per PTI-based report). Tuesday's closing level was not available at 16:15 IST. Record low close: 96.88 on 8 Oct.",
+  "source": "BozokMedia (PTI)",
+  "source_url": "https://www.bozokmedia.com/en/business/2026/12/01/rupee-strengthens-70-paise-to-91-70-against-u-s-dollar-450993/"
  },
  {
   "id": "fii",
@@ -158,14 +158,14 @@
  {
   "id": "maxpain",
   "group": "Flows & positioning",
-  "name": "Nifty max pain, 1 Dec expiry",
-  "level": 25700,
+  "name": "Nifty max pain, next weekly expiry",
+  "level": null,
   "change": null,
   "change_pct": null,
   "good_when": "none",
-  "as_of": "Max pain from Friday's positions (Quantsapp, 30 Nov 07:34 IST)",
-  "note": "Marketcalls' post-close read for today's expiry: put-call ratio 1.25, largest call open interest at 27,000 and 26,500, largest put base at 25,800 then 25,000. FIIs held 22% long in index futures as of 27 Nov. The Kite option chain on the F&O page is still Friday's.",
-  "source": "Quantsapp; Marketcalls",
-  "source_url": "https://www.marketcalls.in/futures-and-options/post-market-report-30-november-2026.html"
+  "as_of": "See the F&O page (filled from NSE after the close)",
+  "note": "Tuesday's weekly expiry is done; the next NIFTY weekly expiry is Tue 8 Dec. Option open interest, PCR and max pain on the F&O page update from NSE's bhavcopy after the close.",
+  "source": "NSE F&O bhavcopy",
+  "source_url": "https://www.nseindia.com/all-reports"
  }
 ]

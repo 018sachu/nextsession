@@ -8,31 +8,62 @@
    "Regulatory"
   ],
   "impact": "High",
-  "headline": "In the F&O ban today; Tata Steel deal under SEBI review",
-  "detail": "Kotak Neo's list for 1 Dec shows APL Apollo in the F&O ban at 97.73% of its market-wide position limit; the stock rose about 6.3% on Monday. Tata Steel is selling its tubes and colour-coated businesses to APL Apollo for up to ₹28,000 crore and will buy a 26.6% promoter stake, followed by an open offer whose deadline SEBI extended to 8 Dec. SEBI said last week it is looking into minority shareholders' concerns.",
-  "watch": "No fresh F&O positions while in ban; any SEBI action on the deal.",
-  "source": "Kotak Neo F&O ban list",
-  "source_url": "https://www.kotakneo.com/futures-and-options/nse-fno-ban-list/",
+  "headline": "In the F&O ban; Tata Steel open offer deadline 8 Dec",
+  "detail": "APL Apollo was in the F&O ban on 1 Dec (Angel One). Tapetide's 30 Nov data put it at 93.8% of its market-wide position limit, above the 80% level it must fall below to exit. Tata Steel is selling its tubes and colour-coated businesses to APL Apollo for up to ₹28,000 crore and will take a 26.6% promoter stake, followed by an open offer whose deadline SEBI extended to 8 Dec; SEBI is also examining minority shareholders' concerns.",
+  "watch": "NSE's ban list for Wednesday; any SEBI action on the deal.",
+  "source": "Angel One; Tapetide",
+  "source_url": "https://www.angelone.in/news/market-updates/nifty-weekly-expiry-today-apl-apollo-tubes-and-manappuram-finance-under-f-o-ban-on-december-1-2026",
   "last": 1603.8,
   "prev": 1509.5,
   "pct": 6.25
  },
  {
-  "symbol": "ZYDUSLIFE",
-  "name": "Zydus Lifesciences",
+  "symbol": "BAJAJ-AUTO",
+  "name": "Bajaj Auto",
   "tags": [
-   "Deal",
-   "US FDA"
+   "Auto sales"
   ],
   "impact": "High",
-  "headline": "Agrees to buy Swiss injectables maker Sintetica; FDA outcome still pending",
-  "detail": "Zydus agreed to acquire all of Sintetica SA, a Swiss maker of sterile injectables; Marketcalls did not report the price. Separately, the US FDA's target date for saroglitazar in primary biliary cholangitis was 27 Nov, and we found no company announcement of the outcome by Monday evening.",
-  "watch": "Deal value and funding in the exchange filing; any FDA announcement.",
-  "source": "Marketcalls post-market report",
-  "source_url": "https://www.marketcalls.in/futures-and-options/post-market-report-30-november-2026.html",
-  "last": 1177.4,
-  "prev": 1156.9,
-  "pct": 1.77
+  "headline": "Top Nifty loser after flat November sales",
+  "detail": "Bajaj Auto's total November sales rose just 0.36% to 4,54,935 units from 4,53,273, with domestic volumes reported lower and exports higher. The stock fell 3%, the worst in the Nifty on Tuesday.",
+  "watch": "Domestic two-wheeler trend against TVS and Hero.",
+  "source": "Upstox auto sales live blog; Upstox market wrap",
+  "source_url": "https://upstox.com/news/market-news/stocks/november-auto-sales-2026-live-updates-maruti-suzuki-hyundai-m-and-m-tata-motors-pv-eicher-motors-force-tvs-hero-moto-corp-share-price/liveblog-204209/",
+  "last": null,
+  "prev": null,
+  "pct": null
+ },
+ {
+  "symbol": "TVSMOTOR",
+  "name": "TVS Motor",
+  "tags": [
+   "Auto sales"
+  ],
+  "impact": "High",
+  "headline": "Falls about 5–6% despite 12% sales growth",
+  "detail": "TVS Motor sold 5,81,063 units in November, up 12% from 5,19,508. The shares were still down around 5–6% in the afternoon, per Upstox and Trendlyne.",
+  "watch": "Domestic vs export split in the full release.",
+  "source": "Upstox auto sales live blog",
+  "source_url": "https://upstox.com/news/market-news/stocks/november-auto-sales-2026-live-updates-maruti-suzuki-hyundai-m-and-m-tata-motors-pv-eicher-motors-force-tvs-hero-moto-corp-share-price/liveblog-204209/",
+  "last": null,
+  "prev": null,
+  "pct": null
+ },
+ {
+  "symbol": "TMPV",
+  "name": "Tata Motors Passenger Vehicles",
+  "tags": [
+   "Auto sales"
+  ],
+  "impact": "Medium",
+  "headline": "Best Nifty stock, up 3.45%, after 5% sales rise",
+  "detail": "Tata Motors' passenger vehicle sales rose 5% to 62,158 units in November, and cumulative EV sales passed 4 lakh. The stock was the top Nifty gainer on Tuesday, up 3.45%.",
+  "watch": "EV volumes and margins commentary.",
+  "source": "Upstox auto sales live blog; Upstox market wrap",
+  "source_url": "https://upstox.com/news/market-news/stocks/november-auto-sales-2026-live-updates-maruti-suzuki-hyundai-m-and-m-tata-motors-pv-eicher-motors-force-tvs-hero-moto-corp-share-price/liveblog-204209/",
+  "last": null,
+  "prev": null,
+  "pct": null
  },
  {
   "symbol": "M&M",
@@ -40,82 +71,47 @@
   "tags": [
    "Auto sales"
   ],
-  "impact": "High",
-  "headline": "Tractor sales fall 9% in November; stock down about 3.5%",
-  "detail": "M&M said tractor sales fell 9% from a year earlier to 40,592 units, while total vehicle sales rose about 14% to roughly 1.1 lakh units. The shares were down 3.54% at 12:42 IST, per Business Standard.",
-  "watch": "Split between domestic and export tractors and SUV volumes in the full release.",
-  "source": "Business Standard live blog",
-  "source_url": "https://www.business-standard.com/markets/news/stock-market-live-december-1-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-ipo-today-126120100091_1.html",
+  "impact": "Medium",
+  "headline": "Vehicle sales up 14%; domestic tractors down 8.8%",
+  "detail": "M&M sold 1,05,624 vehicles in November, up 14%, with domestic UVs at 56,424. Domestic tractor sales fell 8.8% to 38,558 (total tractors 40,592). The stock fell with the auto sector on Tuesday.",
+  "watch": "Rural demand commentary.",
+  "source": "Upstox auto sales live blog",
+  "source_url": "https://upstox.com/news/market-news/stocks/november-auto-sales-2026-live-updates-maruti-suzuki-hyundai-m-and-m-tata-motors-pv-eicher-motors-force-tvs-hero-moto-corp-share-price/liveblog-204209/",
   "last": 3500.0,
   "prev": 3450.0,
   "pct": 1.45
  },
  {
-  "symbol": "ICICIBANK",
-  "name": "ICICI Bank",
+  "symbol": "LT",
+  "name": "Larsen & Toubro",
   "tags": [
-   "Price move",
-   "Deal"
+   "Order win"
   ],
-  "impact": "Medium",
-  "headline": "Top Nifty gainer, up 5.75%",
-  "detail": "ICICI Bank rose 5.75% to ₹1,685.10 on Monday, the biggest gain in the NIFTY 50, as BANK NIFTY climbed 2.77%. The sources gave no company-specific reason. Zaggle separately signed a five-year virtual-card agreement with the bank for corporate clients.",
-  "watch": "Whether the move holds after Monday's GDP data and ahead of Friday's RBI decision.",
-  "source": "Marketcalls post-market report",
-  "source_url": "https://www.marketcalls.in/futures-and-options/post-market-report-30-november-2026.html",
-  "last": 1685.1,
-  "prev": 1593.4,
-  "pct": 5.75
+  "impact": "High",
+  "headline": "Wins ₹10,000–15,000 cr navy corvette order",
+  "detail": "L&T said it secured orders worth ₹10,000–15,000 crore from Garden Reach Shipbuilders & Engineers to build two next-generation corvettes for the Indian Navy.",
+  "watch": "Exact value and timeline in the exchange filing.",
+  "source": "Trendlyne",
+  "source_url": "https://trendlyne.com/posts/5970059/market-trades-lower-l-t-secures-orders-worth-rs-10000-15000-crore",
+  "last": null,
+  "prev": null,
+  "pct": null
  },
  {
-  "symbol": "DRREDDY",
-  "name": "Dr Reddy's Laboratories",
+  "symbol": "MANAPPURAM",
+  "name": "Manappuram Finance",
   "tags": [
-   "Product",
-   "Quality"
+   "In F&O ban"
   ],
   "impact": "Medium",
-  "headline": "Resumes semaglutide supplies after fixing batch quality issue",
-  "detail": "Dr Reddy's said it resolved a quality issue affecting certain semaglutide batches after validation and has restarted commercial supplies, with product reaching markets in due course.",
-  "watch": "The exchange filing for markets and volumes affected.",
-  "source": "Business Today",
-  "source_url": "https://www.businesstoday.in/markets/trending-stocks/story/gift-nifty-down-71-pts-igi-tata-firms-dr-reddys-power-grid-rbl-bank-among-top-stocks-in-focus-570380-2026-12-01",
-  "last": 1366.9,
-  "prev": 1381.7,
-  "pct": -1.07
- },
- {
-  "symbol": "BPCL",
-  "name": "Bharat Petroleum",
-  "tags": [
-   "Capex"
-  ],
-  "impact": "Medium",
-  "headline": "Details ₹1.27 lakh cr Andhra Pradesh project",
-  "detail": "BPCL said its Andhra Pradesh project will cost about ₹1.27 lakh crore, funded 65% by debt and 35% by equity, with expected annual sales of ₹9,000–11,000 crore and an IRR of about 12.5%. It said it will keep a 30% dividend payout. The stock was down more than 2% around 10:30 IST on Tuesday, per Business Standard.",
-  "watch": "Funding plan and timelines in the filing.",
-  "source": "Business Today; Business Standard live blog",
-  "source_url": "https://www.businesstoday.in/markets/trending-stocks/story/gift-nifty-down-71-pts-igi-tata-firms-dr-reddys-power-grid-rbl-bank-among-top-stocks-in-focus-570380-2026-12-01",
-  "last": 311.5,
-  "prev": 308.55,
-  "pct": 0.96
- },
- {
-  "symbol": "RBLBANK",
-  "name": "RBL Bank",
-  "tags": [
-   "Regulatory",
-   "Deal"
-  ],
-  "impact": "Medium",
-  "headline": "RBI moves Emirates NBD merger date to 1 Apr 2027",
-  "detail": "The RBI approved moving the appointed and effective date for amalgamating Emirates NBD's India branches into RBL Bank to 1 April 2027.",
-  "watch": "Any change to the deal's other terms.",
-  "source": "Business Today",
-  "source_url": "https://www.businesstoday.in/markets/trending-stocks/story/gift-nifty-down-71-pts-igi-tata-firms-dr-reddys-power-grid-rbl-bank-among-top-stocks-in-focus-570380-2026-12-01",
-  "last": 394.1,
-  "prev": 390.0,
-  "pct": 1.05
+  "headline": "Still in the F&O ban on 1 Dec",
+  "detail": "Manappuram Finance was in the F&O ban on 1 Dec (Angel One). Tapetide's 30 Nov data showed it at 83.1% of its limit; it leaves the ban only once below 80%.",
+  "watch": "NSE's ban list for Wednesday.",
+  "source": "Angel One; Tapetide",
+  "source_url": "https://www.angelone.in/news/market-updates/nifty-weekly-expiry-today-apl-apollo-tubes-and-manappuram-finance-under-f-o-ban-on-december-1-2026",
+  "last": 265.0,
+  "prev": 278.4,
+  "pct": -4.81
  },
  {
   "symbol": "AMBUJACEM",
@@ -124,11 +120,11 @@
    "Near F&O ban"
   ],
   "impact": "Medium",
-  "headline": "Near the F&O ban at 94.09% of its limit",
-  "detail": "Kotak Neo's 1 Dec list shows Ambuja Cements as a possible ban entrant at 94.09% of its market-wide position limit, up from 90.08%. A stock enters the ban above 95%.",
-  "watch": "Whether open interest crosses 95% today.",
-  "source": "Kotak Neo F&O ban list",
-  "source_url": "https://www.kotakneo.com/futures-and-options/nse-fno-ban-list/",
+  "headline": "Near the F&O ban at about 94% of its limit",
+  "detail": "Tapetide's 30 Nov data showed Ambuja Cements at 94.3% of its market-wide position limit. A stock enters the ban above 95%.",
+  "watch": "Whether it appears on NSE's ban list for Wednesday.",
+  "source": "Tapetide F&O ban list",
+  "source_url": "https://tapetide.com/insight/fno-ban-list",
   "last": 393.0,
   "prev": 385.3,
   "pct": 2.0
@@ -140,158 +136,81 @@
    "Near F&O ban"
   ],
   "impact": "Medium",
-  "headline": "Near the F&O ban at 90.81% of its limit",
-  "detail": "Kotak Neo's 1 Dec list shows Kaynes Technology as a possible ban entrant at 90.81% of its market-wide position limit. A stock enters the ban above 95%.",
-  "watch": "Open interest through the day.",
-  "source": "Kotak Neo F&O ban list",
-  "source_url": "https://www.kotakneo.com/futures-and-options/nse-fno-ban-list/",
+  "headline": "Near the F&O ban at about 92.5% of its limit",
+  "detail": "Tapetide's 30 Nov data showed Kaynes Technology at 92.5% of its market-wide position limit, up from 90.8%. A stock enters the ban above 95%.",
+  "watch": "NSE's ban list for Wednesday.",
+  "source": "Tapetide F&O ban list",
+  "source_url": "https://tapetide.com/insight/fno-ban-list",
   "last": 2736.5,
   "prev": 2725.0,
   "pct": 0.42
  },
  {
-  "symbol": "MANAPPURAM",
-  "name": "Manappuram Finance",
+  "symbol": "BANDHANBNK",
+  "name": "Bandhan Bank",
   "tags": [
-   "F&O ban exit to check"
+   "Near F&O ban"
   ],
   "impact": "Medium",
-  "headline": "Shown as a possible exit from the F&O ban",
-  "detail": "Kotak Neo's 1 Dec list shows Manappuram as a possible exit at 83.98% of its limit, down from 97.25% on Monday's list; the stock fell 4.8% on Monday. Under NSE rules a stock leaves the ban only below 80%, so its status should be confirmed on NSE.",
-  "watch": "NSE's ban list for 1 Dec.",
-  "source": "Kotak Neo F&O ban list",
-  "source_url": "https://www.kotakneo.com/futures-and-options/nse-fno-ban-list/",
-  "last": 265.0,
-  "prev": 278.4,
-  "pct": -4.81
+  "headline": "Near the F&O ban at about 86.5% of its limit",
+  "detail": "Tapetide's 30 Nov data showed Bandhan Bank at 86.5% of its market-wide position limit. A stock enters the ban above 95%.",
+  "watch": "Open interest through the session.",
+  "source": "Tapetide F&O ban list",
+  "source_url": "https://tapetide.com/insight/fno-ban-list",
+  "last": null,
+  "prev": null,
+  "pct": null
  },
  {
-  "symbol": "AXISBANK",
-  "name": "Axis Bank",
+  "symbol": "ZYDUSLIFE",
+  "name": "Zydus Lifesciences",
   "tags": [
-   "Guidance"
+   "Deal",
+   "US FDA"
   ],
   "impact": "Medium",
-  "headline": "Guides to flat margins in coming quarters",
-  "detail": "Axis Bank said it expects its net interest margin to stay flat in the coming quarters, dropping an earlier path of improvement, per Marketcalls. The comment comes days before an RBI decision where a rate hike is expected. On Tuesday the stock was up about 2% around 12:20 IST after its analyst meet, per Business Standard.",
-  "watch": "Analyst reactions and any detail on deposit costs.",
-  "source": "Marketcalls; Business Standard live blog",
+  "headline": "Agrees to buy Swiss injectables maker Sintetica; FDA outcome still pending",
+  "detail": "Zydus agreed to acquire all of Sintetica SA, a Swiss maker of sterile injectables; Marketcalls did not report the price. Separately, the US FDA's target date for saroglitazar in primary biliary cholangitis was 27 Nov, and we found no company announcement of the outcome by Monday evening.",
+  "watch": "Deal value and funding in the exchange filing; any FDA announcement.",
+  "source": "Marketcalls post-market report",
   "source_url": "https://www.marketcalls.in/futures-and-options/post-market-report-30-november-2026.html",
-  "last": 1391.0,
-  "prev": 1380.1,
-  "pct": 0.79
+  "last": 1177.4,
+  "prev": 1156.9,
+  "pct": 1.77
  },
  {
-  "symbol": "TATACONSUM",
-  "name": "Tata Consumer Products",
+  "symbol": "POWERGRID",
+  "name": "Power Grid Corporation",
   "tags": [
+   "Fund raising",
    "Price move"
   ],
   "impact": "Medium",
-  "headline": "Weakest Nifty stock, down 3.71%",
-  "detail": "Tata Consumer fell 3.71% to ₹1,112.20 on Monday, the biggest fall in the NIFTY 50 on a broadly higher day. The reports read gave no reason. The Tata Sons board also met on Monday on the holding company's listing.",
-  "watch": "Any company or Tata Sons statement before the open.",
-  "source": "Marketcalls post-market report",
-  "source_url": "https://www.marketcalls.in/futures-and-options/post-market-report-30-november-2026.html",
-  "last": 1112.2,
-  "prev": 1155.0,
-  "pct": -3.71
+  "headline": "Down 2.93% on Tuesday after board clears FY27 borrowing",
+  "detail": "Power Grid was the second-worst Nifty stock on Tuesday, down 2.93%, per Upstox. Its board earlier approved borrowing of up to ₹45,000 crore for FY27.",
+  "watch": "Any follow-through on Wednesday.",
+  "source": "Upstox market wrap",
+  "source_url": "https://upstox.com/news/market-news/stocks/market-wrap-dec-1-sensex-falls-538-pts-nifty-50-ends-below-25-900-as-auto-stocks-drag-bajaj-auto-top-loser/article-204264/",
+  "last": 279.75,
+  "prev": 268.2,
+  "pct": 4.31
  },
  {
-  "symbol": "IEX",
-  "name": "Indian Energy Exchange",
+  "symbol": "DRREDDY",
+  "name": "Dr Reddy's Laboratories",
   "tags": [
-   "Corporate action"
+   "Product",
+   "Quality"
   ],
-  "impact": "Medium",
-  "headline": "Board approves exploring a mineral exchange",
-  "detail": "IEX's board approved exploring a subsidiary to run a mineral exchange under the Mineral Exchange Rules, 2026. No investment figure was given.",
-  "watch": "Details on capital, timing and regulatory approvals.",
-  "source": "Marketcalls post-market report",
-  "source_url": "https://www.marketcalls.in/futures-and-options/post-market-report-30-november-2026.html",
-  "last": 109.32,
-  "prev": 110.9,
-  "pct": -1.42
- },
- {
-  "symbol": "INDIGO",
-  "name": "InterGlobe Aviation (IndiGo)",
-  "tags": [
-   "Competition"
-  ],
-  "impact": "Medium",
-  "headline": "Fell over 2% on reports of an Adani airline",
-  "detail": "IndiGo shares fell more than 2% on Monday on reports about the Adani group entering the airline business, per a Kotak Neo headline. IndiGo has earlier called an Adani-owned airline a conflict of interest because Adani runs several airports. Lower crude is a support for airlines.",
-  "watch": "Any Adani group confirmation; Brent.",
-  "source": "Kotak Neo closing bell (related headline); Business Today (July 2026)",
-  "source_url": "https://www.kotakneo.com/news/market-news/sensex-nifty-close-in-green-as-bulls-return-to-dalal-street/",
-  "last": 5644.1,
-  "prev": 5659.6,
-  "pct": -0.27
- },
- {
-  "symbol": "LICI",
-  "name": "Life Insurance Corporation",
-  "tags": [
-   "MSCI inclusion"
-  ],
-  "impact": "Medium",
-  "headline": "Joined MSCI India at Monday's close",
-  "detail": "LIC entered the MSCI India Standard Index after Monday's close. Brokerage estimates of passive buying range from about $468 mn to $498 mn. LIC traded nearly 2% higher intraday, per BusinessLine. Kotak Neo showed its F&O open interest at about 85% of its position limit.",
-  "watch": "Volumes after the index trade; ban-list status.",
-  "source": "Stockpil (citing BusinessLine and Mint)",
-  "source_url": "https://stockpil.com/msci-november-2026-rejig-coforge-lic-meesho-adani-green",
-  "last": 410.0,
-  "prev": 405.4,
-  "pct": 1.13
- },
- {
-  "symbol": "COFORGE",
-  "name": "Coforge",
-  "tags": [
-   "MSCI inclusion"
-  ],
-  "impact": "Medium",
-  "headline": "Joined MSCI India; largest estimated inflow",
-  "detail": "Coforge entered the MSCI India Standard Index after Monday's close, with estimated passive inflows of about $630–653 mn, the largest of the four additions. It swung between gains and losses during the day.",
-  "watch": "Whether volumes normalise after the index trade.",
-  "source": "Stockpil (citing BusinessLine and Mint)",
-  "source_url": "https://stockpil.com/msci-november-2026-rejig-coforge-lic-meesho-adani-green",
-  "last": 2099.9,
-  "prev": 2071.0,
-  "pct": 1.4
- },
- {
-  "symbol": "ADANIGREEN",
-  "name": "Adani Green Energy",
-  "tags": [
-   "MSCI inclusion"
-  ],
-  "impact": "Medium",
-  "headline": "Joined MSCI India at Monday's close",
-  "detail": "Adani Green entered the MSCI India Standard Index after Monday's close, with estimated passive inflows of about $300–348 mn.",
-  "watch": "Volumes after the index trade.",
-  "source": "Stockpil (citing BusinessLine and Mint)",
-  "source_url": "https://stockpil.com/msci-november-2026-rejig-coforge-lic-meesho-adani-green",
-  "last": 1274.8,
-  "prev": 1327.6,
-  "pct": -3.98
- },
- {
-  "symbol": "PIIND",
-  "name": "PI Industries",
-  "tags": [
-   "MSCI exclusion"
-  ],
-  "impact": "Medium",
-  "headline": "Left MSCI India at Monday's close",
-  "detail": "PI Industries was removed from the MSCI India Standard Index after Monday's close, with estimated passive outflows of about $119 mn.",
-  "watch": "Volumes after the index trade.",
-  "source": "Stockpil (citing Mint)",
-  "source_url": "https://stockpil.com/msci-november-2026-rejig-coforge-lic-meesho-adani-green",
-  "last": 1629.0,
-  "prev": 1606.0,
-  "pct": 1.43
+  "impact": "Background",
+  "headline": "Resumes semaglutide supplies after fixing batch quality issue",
+  "detail": "Dr Reddy's said it resolved a quality issue affecting certain semaglutide batches after validation and has restarted commercial supplies, with product reaching markets in due course.",
+  "watch": "The exchange filing for markets and volumes affected.",
+  "source": "Business Today",
+  "source_url": "https://www.businesstoday.in/markets/trending-stocks/story/gift-nifty-down-71-pts-igi-tata-firms-dr-reddys-power-grid-rbl-bank-among-top-stocks-in-focus-570380-2026-12-01",
+  "last": 1366.9,
+  "prev": 1381.7,
+  "pct": -1.07
  },
  {
   "symbol": "MARUTI",
@@ -299,7 +218,7 @@
   "tags": [
    "Auto sales"
   ],
-  "impact": "Medium",
+  "impact": "Background",
   "headline": "November sales up 2.8%; exports down 23%",
   "detail": "Maruti sold 2,35,478 units in November against 2,29,021 a year earlier. Domestic passenger vehicles rose 10.6% to 1,89,123, while exports fell 23.3% to 35,319. Total volumes were about 15% below October's 2,76,120.",
   "watch": "How the domestic and export split compares with peers' releases.",
@@ -308,22 +227,6 @@
   "last": 13880.0,
   "prev": 13765.0,
   "pct": 0.84
- },
- {
-  "symbol": "POWERGRID",
-  "name": "Power Grid Corporation",
-  "tags": [
-   "Fund raising"
-  ],
-  "impact": "Background",
-  "headline": "Board approves up to ₹45,000 cr of FY27 borrowing",
-  "detail": "Power Grid's board approved raising up to ₹45,000 crore in FY27 through private placement of bonds, plus unsecured foreign-currency term loans of up to $600 million from EDC and $200 million from ADB.",
-  "watch": "Bond issue timing.",
-  "source": "Business Today",
-  "source_url": "https://www.businesstoday.in/markets/trending-stocks/story/gift-nifty-down-71-pts-igi-tata-firms-dr-reddys-power-grid-rbl-bank-among-top-stocks-in-focus-570380-2026-12-01",
-  "last": 279.75,
-  "prev": 268.2,
-  "pct": 4.31
  },
  {
   "symbol": "HYUNDAI",
