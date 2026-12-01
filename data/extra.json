@@ -365,111 +365,16 @@
  ],
  "flows": [
   {
-   "date": "2026-11-02",
-   "fii": 3114.68,
-   "dii": -392.2
-  },
-  {
-   "date": "2026-11-03",
-   "fii": 6836.81,
-   "dii": -3678.85
-  },
-  {
-   "date": "2026-11-04",
-   "fii": 7284.03,
-   "dii": -3712.23
-  },
-  {
-   "date": "2026-11-05",
-   "fii": 14974.68,
-   "dii": -10444.54
-  },
-  {
-   "date": "2026-11-06",
-   "fii": 13749.82,
-   "dii": -5968.7
-  },
-  {
-   "date": "2026-11-08",
-   "fii": -0.25,
-   "dii": -700.31
-  },
-  {
-   "date": "2026-11-09",
-   "fii": 7212.22,
-   "dii": -7172.53
-  },
-  {
-   "date": "2026-11-11",
-   "fii": 12563.33,
-   "dii": -8434.53
-  },
-  {
-   "date": "2026-11-12",
-   "fii": 7830.6,
-   "dii": -6331.17
-  },
-  {
-   "date": "2026-11-13",
-   "fii": 5736.55,
-   "dii": -2253.58
-  },
-  {
-   "date": "2026-11-16",
-   "fii": 4864.68,
-   "dii": -3519.05
-  },
-  {
-   "date": "2026-11-17",
-   "fii": 4195.38,
-   "dii": 196.93
-  },
-  {
-   "date": "2026-11-18",
-   "fii": 5866.78,
-   "dii": -3159.9
-  },
-  {
-   "date": "2026-11-19",
-   "fii": 7411.41,
-   "dii": -1356.57
-  },
-  {
-   "date": "2026-11-20",
-   "fii": 10308.42,
-   "dii": -4859.8
-  },
-  {
-   "date": "2026-11-23",
-   "fii": 5672.99,
-   "dii": -2760.12
-  },
-  {
-   "date": "2026-11-25",
-   "fii": 4479.08,
-   "dii": 4018.72
-  },
-  {
-   "date": "2026-11-26",
-   "fii": 5843.33,
-   "dii": 5630.72
-  },
-  {
-   "date": "2026-11-27",
-   "fii": 1634.33,
-   "dii": -556.42
-  },
-  {
-   "date": "2026-11-30",
-   "fii": 6305.37,
-   "dii": -2305.55
+   "date": "2026-12-01",
+   "fii": 604,
+   "dii": -119
   }
  ],
  "flows_src": {
-  "name": "Kotak Neo FII/DII data (NSE provisional)",
-  "url": "https://www.kotakneo.com/share-market-today/fii-dii-data/",
-  "mtd_fii": 135884.24,
-  "mtd_dii": -57759.68
+  "name": "Chartix (NSE provisional cash-market data)",
+  "url": "https://chartix.in/tools/fii-dii",
+  "mtd_fii": 604,
+  "mtd_dii": -119
  },
  "movers": [
   {
@@ -778,14 +683,14 @@
    "id": "us10y",
    "group": "Global macro",
    "name": "US 10-year yield (%)",
-   "level": 4.97,
-   "change": null,
+   "level": 5.03,
+   "change": 0.1,
    "change_pct": null,
    "good_when": "none",
-   "as_of": "1 Dec, Asian session",
-   "note": "Up as much as 3 bp on Tuesday; 2-year near 4.77%. A 25 bp Fed hike on 9 Dec is seen as fully priced (Saxo).",
-   "source": "PiQ Markets (Reuters-based summary)",
-   "source_url": "https://piqmarkets.com/story/asian-stocks-mixed-as-treasury-yields-rise-and-dollar-holds-near-20-month-high"
+   "as_of": "1 Dec, ~10:10 ET",
+   "note": "Back above 5%, up from 4.93% on Monday (StockAnalysis). A 25 bp Fed hike on 9 Dec is seen as near-certain.",
+   "source": "StockAnalysis",
+   "source_url": "https://stockanalysis.com/news/ism-manufacturing-november-2026/"
   },
   {
    "id": "dxy",
@@ -804,27 +709,27 @@
    "id": "gold",
    "group": "Global macro",
    "name": "Gold ($/oz)",
-   "level": 3605,
+   "level": 3657.4,
    "change": null,
-   "change_pct": -0.6,
+   "change_pct": -0.23,
    "good_when": "none",
-   "as_of": "1 Dec, Asian session",
-   "note": "Lower on a firm dollar and Fed rate-hike expectations.",
-   "source": "PiQ Markets (Reuters-based summary)",
-   "source_url": "https://piqmarkets.com/story/asian-stocks-mixed-as-treasury-yields-rise-and-dollar-holds-near-20-month-high"
+   "as_of": "1 Dec, ~10:14 ET (futures)",
+   "note": "Slightly lower on a firm dollar and Fed rate-hike expectations.",
+   "source": "Yahoo Finance",
+   "source_url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-1-dow-sp-500-nasdaq-nvidia-jensen-huang-151344304.html"
   },
   {
    "id": "usvix",
    "group": "Global macro",
    "name": "US VIX",
-   "level": 24.57,
+   "level": 20.09,
    "change": null,
-   "change_pct": -11.16,
+   "change_pct": -8.52,
    "good_when": "down",
-   "as_of": "27 Nov close",
-   "note": "Fear gauge eased as stocks rallied. No Monday close found in the sources read this morning.",
-   "source": "The Weekend Spread; Rio Times",
-   "source_url": "https://www.riotimesonline.com/gold-silver-precious-metals-friday-november-27-2026/"
+   "as_of": "1 Dec, ~10:14 ET (intraday)",
+   "note": "Fell further as US stocks opened higher; it closed Monday at 21.51 (HDFC Sky).",
+   "source": "Yahoo Finance",
+   "source_url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-1-dow-sp-500-nasdaq-nvidia-jensen-huang-151344304.html"
   }
  ]
 }
