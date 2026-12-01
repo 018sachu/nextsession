@@ -2,12 +2,12 @@
  {
   "session": "Wed 2 Dec 2026",
   "session_date": "2026-12-02",
-  "run": "Evening brief",
-  "prepared_at": "Tue 1 Dec 2026, 22:15 IST",
-  "next_refresh": "Pre-open refresh, Wed 2 Dec, ~01:00 IST",
-  "calendar_note": "Tue 1 Dec was a normal NSE session and Wed 2 Dec is the next one; NSE's next listed 2026 holiday is Fri 25 Dec (Christmas). Tuesday's FII/DII provisional figures are now in (first session of December, so the monthly flow chart restarts). The F&O ban list for Wednesday was not yet published by the sources checked at 22:15 IST, so the ban rows still show the latest figures found. Index cards, charts, option data and stock prices are filled from NSE's end-of-day files.",
+  "run": "Pre-open refresh",
+  "prepared_at": "Wed 2 Dec 2026, 01:20 IST",
+  "next_refresh": "Pre-open refresh, Wed 2 Dec, ~04:00 IST",
+  "calendar_note": "Wed 2 Dec is a normal NSE session; NSE's next listed 2026 holiday is Fri 25 Dec (Christmas). This 01:20 IST refresh adds the rupee's Tuesday close and US afternoon moves; Wall Street had not closed and Asian markets had not opened yet, and no newer GIFT Nifty quote was found, so those rows still show earlier figures. NSE's F&O ban list for Wednesday was not confirmed in the sources checked (one tracker's 1 Dec update still shows two stocks in ban). Index cards, charts, option data and stock prices come from NSE's end-of-day files.",
   "calendar_source": "NSE trading holidays 2026 (circular FAOP71777)",
   "calendar_url": "https://nsearchives.nseindia.com/content/circulars/FAOP71777.pdf",
-  "headline": "Nifty slips 1% as autos drag; RBI meeting starts Wednesday"
+  "headline": "Nifty slips 1% as autos drag; Brent nears $95 before RBI meet"
  }
 ]
