@@ -13,9 +13,9 @@
   "watch": "NSE's ban list for Wednesday; any SEBI action on the deal.",
   "source": "Angel One; Tapetide",
   "source_url": "https://www.angelone.in/news/market-updates/nifty-weekly-expiry-today-apl-apollo-tubes-and-manappuram-finance-under-f-o-ban-on-december-1-2026",
-  "last": 1603.8,
-  "prev": 1509.5,
-  "pct": 6.25
+  "last": 1587.4,
+  "prev": 1603.8,
+  "pct": -1.02
  },
  {
   "symbol": "BAJAJ-AUTO",
@@ -29,9 +29,9 @@
   "watch": "Domestic two-wheeler trend against TVS and Hero.",
   "source": "Upstox auto sales live blog; Upstox market wrap",
   "source_url": "https://upstox.com/news/market-news/stocks/november-auto-sales-2026-live-updates-maruti-suzuki-hyundai-m-and-m-tata-motors-pv-eicher-motors-force-tvs-hero-moto-corp-share-price/liveblog-204209/",
-  "last": 10550.0,
-  "prev": 10485.0,
-  "pct": 0.62
+  "last": 10234.0,
+  "prev": 10550.0,
+  "pct": -3.0
  },
  {
   "symbol": "TVSMOTOR",
@@ -45,9 +45,9 @@
   "watch": "Domestic vs export split in the full release.",
   "source": "Upstox auto sales live blog",
   "source_url": "https://upstox.com/news/market-news/stocks/november-auto-sales-2026-live-updates-maruti-suzuki-hyundai-m-and-m-tata-motors-pv-eicher-motors-force-tvs-hero-moto-corp-share-price/liveblog-204209/",
-  "last": 4613.9,
-  "prev": 4526.5,
-  "pct": 1.93
+  "last": 4371.0,
+  "prev": 4613.9,
+  "pct": -5.26
  },
  {
   "symbol": "TMPV",
@@ -61,9 +61,9 @@
   "watch": "EV volumes and margins commentary.",
   "source": "Upstox auto sales live blog; Upstox market wrap",
   "source_url": "https://upstox.com/news/market-news/stocks/november-auto-sales-2026-live-updates-maruti-suzuki-hyundai-m-and-m-tata-motors-pv-eicher-motors-force-tvs-hero-moto-corp-share-price/liveblog-204209/",
-  "last": 260.85,
-  "prev": 258.0,
-  "pct": 1.1
+  "last": 269.85,
+  "prev": 260.85,
+  "pct": 3.45
  },
  {
   "symbol": "M&M",
@@ -77,9 +77,9 @@
   "watch": "Rural demand commentary.",
   "source": "Upstox auto sales live blog",
   "source_url": "https://upstox.com/news/market-news/stocks/november-auto-sales-2026-live-updates-maruti-suzuki-hyundai-m-and-m-tata-motors-pv-eicher-motors-force-tvs-hero-moto-corp-share-price/liveblog-204209/",
-  "last": 3500.0,
-  "prev": 3450.0,
-  "pct": 1.45
+  "last": 3422.0,
+  "prev": 3500.0,
+  "pct": -2.23
  },
  {
   "symbol": "LT",
@@ -93,9 +93,9 @@
   "watch": "Exact value and timeline in the exchange filing.",
   "source": "Trendlyne",
   "source_url": "https://trendlyne.com/posts/5970059/market-trades-lower-l-t-secures-orders-worth-rs-10000-15000-crore",
-  "last": 4200.0,
-  "prev": 4108.5,
-  "pct": 2.23
+  "last": 4132.4,
+  "prev": 4200.0,
+  "pct": -1.61
  },
  {
   "symbol": "MANAPPURAM",
@@ -109,9 +109,9 @@
   "watch": "NSE's ban list for Wednesday.",
   "source": "Angel One; Tapetide",
   "source_url": "https://www.angelone.in/news/market-updates/nifty-weekly-expiry-today-apl-apollo-tubes-and-manappuram-finance-under-f-o-ban-on-december-1-2026",
-  "last": 265.0,
-  "prev": 278.4,
-  "pct": -4.81
+  "last": 265.1,
+  "prev": 265.0,
+  "pct": 0.04
  },
  {
   "symbol": "AMBUJACEM",
@@ -125,9 +125,9 @@
   "watch": "Whether it appears on NSE's ban list for Wednesday.",
   "source": "Tapetide F&O ban list",
   "source_url": "https://tapetide.com/insight/fno-ban-list",
-  "last": 393.0,
-  "prev": 385.3,
-  "pct": 2.0
+  "last": 386.6,
+  "prev": 393.0,
+  "pct": -1.63
  },
  {
   "symbol": "KAYNES",
@@ -141,9 +141,9 @@
   "watch": "NSE's ban list for Wednesday.",
   "source": "Tapetide F&O ban list",
   "source_url": "https://tapetide.com/insight/fno-ban-list",
-  "last": 2736.5,
-  "prev": 2725.0,
-  "pct": 0.42
+  "last": 2721.0,
+  "prev": 2736.5,
+  "pct": -0.57
  },
  {
   "symbol": "BANDHANBNK",
@@ -157,9 +157,9 @@
   "watch": "Open interest through the session.",
   "source": "Tapetide F&O ban list",
   "source_url": "https://tapetide.com/insight/fno-ban-list",
-  "last": 169.36,
-  "prev": 166.66,
-  "pct": 1.62
+  "last": 165.67,
+  "prev": 169.36,
+  "pct": -2.18
  },
  {
   "symbol": "ZYDUSLIFE",
@@ -174,9 +174,9 @@
   "watch": "Deal value and funding in the exchange filing; any FDA announcement.",
   "source": "Marketcalls post-market report",
   "source_url": "https://www.marketcalls.in/futures-and-options/post-market-report-30-november-2026.html",
-  "last": 1177.4,
-  "prev": 1156.9,
-  "pct": 1.77
+  "last": 1195.4,
+  "prev": 1177.4,
+  "pct": 1.53
  },
  {
   "symbol": "POWERGRID",
@@ -191,9 +191,9 @@
   "watch": "Any follow-through on Wednesday.",
   "source": "Upstox market wrap",
   "source_url": "https://upstox.com/news/market-news/stocks/market-wrap-dec-1-sensex-falls-538-pts-nifty-50-ends-below-25-900-as-auto-stocks-drag-bajaj-auto-top-loser/article-204264/",
-  "last": 279.75,
-  "prev": 268.2,
-  "pct": 4.31
+  "last": 271.55,
+  "prev": 279.75,
+  "pct": -2.93
  },
  {
   "symbol": "DRREDDY",
@@ -208,9 +208,9 @@
   "watch": "The exchange filing for markets and volumes affected.",
   "source": "Business Today",
   "source_url": "https://www.businesstoday.in/markets/trending-stocks/story/gift-nifty-down-71-pts-igi-tata-firms-dr-reddys-power-grid-rbl-bank-among-top-stocks-in-focus-570380-2026-12-01",
-  "last": 1366.9,
-  "prev": 1381.7,
-  "pct": -1.07
+  "last": 1378.3,
+  "prev": 1366.9,
+  "pct": 0.83
  },
  {
   "symbol": "MARUTI",
@@ -224,9 +224,9 @@
   "watch": "How the domestic and export split compares with peers' releases.",
   "source": "RushLane",
   "source_url": "https://www.rushlane.com/maruti-suzuki-sales-nov-2026-domestic-grows-exports-decline-12562469.html",
-  "last": 13880.0,
-  "prev": 13765.0,
-  "pct": 0.84
+  "last": 13600.0,
+  "prev": 13880.0,
+  "pct": -2.02
  },
  {
   "symbol": "HYUNDAI",
@@ -240,8 +240,8 @@
   "watch": "Domestic vs export mix against Maruti and Tata.",
   "source": "Business Standard live blog",
   "source_url": "https://www.business-standard.com/markets/news/stock-market-live-december-1-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-ipo-today-126120100091_1.html",
-  "last": 1986.0,
-  "prev": 2006.0,
-  "pct": -1.0
+  "last": 1980.0,
+  "prev": 1986.0,
+  "pct": -0.3
  }
 ]
