@@ -99,7 +99,7 @@ def load(name):
 
 
 def save(name, obj):
-    (DATA / name).write_text(json.dumps(obj, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
+    (DATA / name).write_text(json.dumps(obj, indent=1, ensure_ascii=False) + "\n", encoding="utf-8", newline="\n")
 
 
 # ------------------------------------------------------------------ indices and candles
@@ -258,7 +258,7 @@ def main() -> int:
         update_stocks(cm)
     if fo:
         syms = sorted({r["TckrSymb"] for r in fo if r["FinInstrmTp"] in ("STF", "STO", "IDF", "IDO")})
-        (ROOT / "fo_symbols.txt").write_text("\n".join(syms) + "\n", encoding="utf-8")
+        (ROOT / "fo_symbols.txt").write_text("\n".join(syms) + "\n", encoding="utf-8", newline="\n")
     print(f"market data: index close {day}, F&O bhavcopy {fo_day}, equity bhavcopy {'ok' if cm else 'missing'}")
     return 0
 
