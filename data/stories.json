@@ -8,12 +8,12 @@
   "what": "Nifty 50 closed at 25,670.00, down 223.25 points, and the Sensex at 83,630.69, down 852.39 points (1.01%), a second losing session. Nifty IT fell 2.24% and FMCG 1.45%; TCS (−3.92%) and HCL Tech (−2.69%) were the heaviest IT losers. Bank Nifty slipped 0.60% and the Midcap 100 1.04%, while auto and pharma ended marginally higher. About 60% of traded stocks fell (1,359 up, 2,244 down). Nifty had touched about 25,546 in the morning before trimming losses.",
   "who": "NIFTY, BANK NIFTY; IT, FMCG, realty and financials.",
   "why": "Reports cite crude near $95, US 10-year yields above 5%, profit-taking after November's rally and caution before Friday's RBI decision. NSE's provisional data show both FIIs (₹1,288 cr) and DIIs (₹2,268 cr) were net buyers in Wednesday's cash market despite the fall.",
-  "watch": "Whether foreign buying continues (a 16-session streak per NiftyTrader); the day's low near 25,546.",
+  "watch": "Whether foreign buying continues (a 16-session streak per NiftyTrader); the day's low near 25,546. GIFT Nifty was reported about 94 pts above Wednesday's spot close on Wednesday evening.",
   "symbols": "",
   "source": "DSIJ closing bell",
   "source_url": "https://insights.dsij.in/dsijarticledetail/closing-bell-sensex-nifty-extend-losses-for-2nd-day-it-fmcg-and-realty-stocks-fall-60745",
   "event_time": "2 Dec, 15:30 IST close",
-  "updated": "2 Dec, 22:15 IST"
+  "updated": "3 Dec, 01:30 IST"
  },
  {
   "id": "t2",
@@ -52,16 +52,16 @@
   "section": "top",
   "rank": 4,
   "priority": "Medium",
-  "headline": "Wall Street opens mixed: Nasdaq lower after Marvell, Dow up; US 10-year near 5.05%",
-  "what": "At 09:35 ET (20:05 IST) the Nasdaq Composite was down 0.56% at 24,661.15, the S&P 500 down 0.11% at 7,396.39 and the Dow up 0.41% at 51,146.35, with chip stocks weaker after Marvell's guidance disappointed. ADP said US private employers added 76,000 jobs in November, close to forecasts, and the 10-year yield held near 5.05%. In Asia the Hang Seng closed 0.6% lower and Shanghai edged up 0.4%; Kospi and Nikkei kept smaller gains.",
+  "headline": "Wall Street mixed into the close: Dow up, Nasdaq lower as Nvidia and chips slip",
+  "what": "At 13:31 ET (00:01 IST Thursday) the Dow was up 0.76% at 51,323.87 and the S&P 500 up 0.13% at 7,413.88, while the Nasdaq Composite was down 0.36% at 24,710.74. Chip stocks lagged after Marvell's guidance, with Nvidia down about 3% by late morning, while utilities and healthcare led; MongoDB fell about 16% after results and Eli Lilly rose about 3% on raised guidance. The US 10-year yield edged up to about 5.06% and ADP showed 76,000 private jobs added in November. In Asia on Wednesday the Hang Seng closed 0.6% lower and Shanghai edged up 0.4%.",
   "who": "NIFTY IT, FPI flows, the rupee.",
   "why": "Indian IT fell on Wednesday partly on rotation back into global chip stocks; higher US yields and a firm dollar tend to weigh on emerging-market flows. A Fed hike at the 8–9 Dec meeting is being priced.",
-  "watch": "The Wall Street close at 02:30 IST; Salesforce and Snowflake results after the US close; Friday's US payrolls (19:00 IST).",
+  "watch": "The Wall Street close at 02:30 IST; Salesforce and Snowflake results after the US close; Asian open from about 05:30 IST; Friday's US payrolls (19:00 IST).",
   "symbols": "",
-  "source": "Business Upturn; FXEmpire; JournalArta",
-  "source_url": "https://businessupturn.com/usa/money/us-markets/us-stocks-open-mixed-on-wednesday-as-nasdaq-falls/",
-  "event_time": "2 Dec, US open",
-  "updated": "2 Dec, 22:15 IST"
+  "source": "STL.News; Motley Fool",
+  "source_url": "https://www.stl.news/stock-market-update-december-2-2026-130-pm-et/",
+  "event_time": "2 Dec, US session",
+  "updated": "3 Dec, 01:30 IST"
  },
  {
   "id": "it-2dec",
@@ -132,15 +132,15 @@
   "section": "background",
   "rank": 4,
   "priority": "Medium",
-  "headline": "Rupee weakens toward 93 per dollar on crude and a firm dollar",
-  "what": "DSIJ reported the rupee down about 0.49% at 92.98 per dollar during Wednesday's session, from about 92.5 on Tuesday, as oil and the dollar rose. A confirmed closing level was not available at 16:45 IST.",
-  "who": "Oil marketing companies, importers, exporters, FPIs.",
-  "why": "Higher oil and a strong dollar both lift dollar demand ahead of the RBI decision.",
-  "watch": "Any RBI comment on the currency on Friday.",
+  "headline": "Rupee ends at 92.98, its weakest close since 20 Nov, as RBI eases refiner dollar support",
+  "what": "The rupee closed 0.5% lower at 92.98 per dollar on Wednesday (Reuters), after touching 93.19, a day after an eight-month high of 91.56. Reuters reported on Tuesday that the RBI had asked state-run refiners to buy about half of their dollar needs in the market again, partly unwinding a window opened in October that supplied them from reserves; traders estimate that window kept $10–12 billion a month of demand off the market.",
+  "who": "Oil marketing companies, importers, IT and pharma exporters, FPIs.",
+  "why": "More refiner dollar buying in the market adds to pressure from higher crude and index-rebalancing outflows, two days before the RBI decision.",
+  "watch": "The rupee's open; any RBI comment on the currency on Friday.",
   "symbols": "",
-  "source": "DSIJ closing bell",
-  "source_url": "https://insights.dsij.in/dsijarticledetail/closing-bell-sensex-nifty-extend-losses-for-2nd-day-it-fmcg-and-realty-stocks-fall-60745",
-  "event_time": "2 Dec, session",
-  "updated": "2 Dec, 16:45 IST"
+  "source": "Reuters via Business Recorder; Startup Fortune",
+  "source_url": "https://www.brecorder.com/news/40451743/indian-rupee-hits-near-two-week-low-on-index-rebalancing-outflows-oil-firms-return",
+  "event_time": "1–2 Dec",
+  "updated": "3 Dec, 01:30 IST"
  }
 ]

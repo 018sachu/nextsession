@@ -1,5 +1,17 @@
 [
  {
+  "id": "r12",
+  "date": "2026-12-01",
+  "type": "Circular",
+  "title": "Technology governance framework extended to MII subsidiaries",
+  "summary": "SEBI extended its IT governance and cyber-security framework for exchanges, clearing corporations and depositories to their subsidiaries that do MII work, handle MII data or share MII systems. It applies from 1 April 2027.",
+  "affects": "Listed market infrastructure: BSE, MCX, CDSL and their subsidiaries",
+  "effective": "1 Apr 2027",
+  "impact": "Background",
+  "source": "Corplaw Updates",
+  "source_url": "https://www.corplawupdates.in/updates/sebi-technology-governance-framework-mii-subsidiaries-2026"
+ },
+ {
   "id": "r11",
   "date": "2026-11-25",
   "type": "Consultation paper",

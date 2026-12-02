@@ -3,14 +3,14 @@
   "id": "gift",
   "group": "India pre-open",
   "name": "GIFT Nifty (Dec futures)",
-  "level": 25887.5,
-  "change": -203.4,
-  "change_pct": -0.78,
+  "level": 25764.5,
+  "change": 30.0,
+  "change_pct": 0.12,
   "good_when": "up",
-  "as_of": "2 Dec, 06:32 IST (morning; evening quote not found)",
-  "note": "Morning reading; no reliable evening GIFT Nifty quote was found at 16:45 IST. Change is against the NSE Nifty Dec futures close of 26,090.9, as reported. Spot Nifty has since closed at 25,670.00 on Wednesday; the contract usually trades about 85–105 pts above spot.",
-  "source": "Mint (via Matrix News)",
-  "source_url": "https://web.matrixnews.in/news/nfwquw2zbbv4e/sensex-and-nifty-seen-opening-lower-after-tuesdays-losses"
+  "as_of": "2 Dec, evening (reported 18:28 IST)",
+  "note": "Near-month contract on NSE IX, reported 94.5 pts above Wednesday's Nifty 50 close of 25,670; its range on the day was 25,630–25,915. The contract usually trades about 85–105 pts above spot. No Thursday-morning quote was available at the time of this refresh.",
+  "source": "WellsTrack (HDFC Sky)",
+  "source_url": "https://wellstrack.com/news/article/165186/gift-nifty-signals-gap-up-markets-eye-rbi-policy-on-friday-hdfc-sky"
  },
  {
   "id": "spx",
@@ -20,9 +20,9 @@
   "change": 59.47,
   "change_pct": 0.81,
   "good_when": "up",
-  "as_of": "1 Dec close (2 Dec open in note)",
-  "note": "Third straight gain on Tuesday, led by Nvidia and AI chip stocks (Reuters). At the US open Wednesday (09:35 ET, 20:05 IST) the S&P 500 was at 7,396.39 (−0.11%), the Nasdaq Composite 24,661.15 (−0.56%) and the Dow 51,146.35 (+0.41%) (Business Upturn); the Wall Street close comes at 02:30 IST.",
-  "source": "Reuters via Yahoo Finance; Business Upturn",
+  "as_of": "1 Dec close (2 Dec intraday in note)",
+  "note": "Third straight gain on Tuesday, led by Nvidia and AI chip stocks (Reuters). Later in Wednesday's session (13:31 ET, 00:01 IST Thu) the S&P 500 was at 7,413.88 (+0.13%), the Nasdaq Composite 24,710.74 (−0.36%) and the Dow 51,323.87 (+0.76%), with chip stocks lagging and small caps firmer (STL.News). The Wall Street close comes at 02:30 IST, after this refresh.",
+  "source": "Reuters via Yahoo Finance; STL.News",
   "source_url": "https://finance.yahoo.com/markets/stocks/articles/wall-st-futures-gain-ai-102253814.html"
  },
  {
@@ -33,9 +33,9 @@
   "change": 320.84,
   "change_pct": 1.31,
   "good_when": "up",
-  "as_of": "1 Dec close (2 Dec open in note)",
-  "note": "Chip stocks led Tuesday; Nvidia rose 2.7%. At the US open Wednesday (09:35 ET, 20:05 IST) the S&P 500 was at 7,396.39 (−0.11%), the Nasdaq Composite 24,661.15 (−0.56%) and the Dow 51,146.35 (+0.41%) (Business Upturn); the Wall Street close comes at 02:30 IST.",
-  "source": "Reuters via Yahoo Finance; Business Upturn",
+  "as_of": "1 Dec close (2 Dec intraday in note)",
+  "note": "Chip stocks led Tuesday; on Wednesday Nvidia was down about 3% by late morning (Motley Fool). Later in Wednesday's session (13:31 ET, 00:01 IST Thu) the S&P 500 was at 7,413.88 (+0.13%), the Nasdaq Composite 24,710.74 (−0.36%) and the Dow 51,323.87 (+0.76%), with chip stocks lagging and small caps firmer (STL.News). The Wall Street close comes at 02:30 IST, after this refresh.",
+  "source": "Reuters via Yahoo Finance; STL.News",
   "source_url": "https://finance.yahoo.com/markets/stocks/articles/wall-st-futures-gain-ai-102253814.html"
  },
  {
@@ -46,9 +46,9 @@
   "change": 111.6,
   "change_pct": 0.22,
   "good_when": "up",
-  "as_of": "1 Dec close (2 Dec open in note)",
-  "note": "Lagged Tuesday as bond yields rose. At the US open Wednesday (09:35 ET, 20:05 IST) the S&P 500 was at 7,396.39 (−0.11%), the Nasdaq Composite 24,661.15 (−0.56%) and the Dow 51,146.35 (+0.41%) (Business Upturn); the Wall Street close comes at 02:30 IST.",
-  "source": "Reuters via Yahoo Finance; Business Upturn",
+  "as_of": "1 Dec close (2 Dec intraday in note)",
+  "note": "Lagged Tuesday as bond yields rose; led Wednesday as money rotated toward defensives. Later in Wednesday's session (13:31 ET, 00:01 IST Thu) the S&P 500 was at 7,413.88 (+0.13%), the Nasdaq Composite 24,710.74 (−0.36%) and the Dow 51,323.87 (+0.76%), with chip stocks lagging and small caps firmer (STL.News). The Wall Street close comes at 02:30 IST, after this refresh.",
+  "source": "Reuters via Yahoo Finance; STL.News",
   "source_url": "https://finance.yahoo.com/markets/stocks/articles/wall-st-futures-gain-ai-102253814.html"
  },
  {
@@ -121,13 +121,13 @@
   "group": "Commodities & FX",
   "name": "USD/INR",
   "level": 92.98,
-  "change": null,
-  "change_pct": 0.49,
+  "change": 0.48,
+  "change_pct": 0.52,
   "good_when": "down",
-  "as_of": "2 Dec, during the session (DSIJ); final close not confirmed",
-  "note": "About 0.49% weaker on the day as crude and the dollar rose; earlier PTI had it at 92.80 in early trade. Record low close: 96.88 on 8 Oct.",
-  "source": "DSIJ closing bell",
-  "source_url": "https://insights.dsij.in/dsijarticledetail/closing-bell-sensex-nifty-extend-losses-for-2nd-day-it-fmcg-and-realty-stocks-fall-60745"
+  "as_of": "2 Dec close (Reuters)",
+  "note": "Weakest close since 20 Nov, after touching 93.19; previous close 92.50, and an eight-month high of 91.56 on Tue 1 Dec. Reuters cited higher crude, index-rebalancing dollar demand, and the RBI asking state refiners to buy about half their dollars in the market again. The Hindu's provisional close was 92.97. Record low close: 96.88 on 8 Oct.",
+  "source": "Reuters via Business Recorder",
+  "source_url": "https://www.brecorder.com/news/40451743/indian-rupee-hits-near-two-week-low-on-index-rebalancing-outflows-oil-firms-return"
  },
  {
   "id": "fii",

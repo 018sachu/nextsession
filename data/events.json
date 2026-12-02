@@ -1,27 +1,5 @@
 [
  {
-  "id": "e24",
-  "date": "2026-12-02",
-  "day": "Wed 2 Dec",
-  "time_ist": "~21:00",
-  "event": "US EIA weekly crude inventories (after API showed a 1.19 mb draw)",
-  "affects": "Brent, OMCs, rupee",
-  "priority": "Background",
-  "source": "FinScans",
-  "source_url": "https://finscans.com/news/2026/12/02/brent-hits-9503-as-iranian-mine-attacks-disrupt-gulf-oil"
- },
- {
-  "id": "e20",
-  "date": "2026-12-03",
-  "day": "Thu 3 Dec",
-  "time_ist": "Evening",
-  "event": "Nvidia CEO Jensen Huang testifies before the US Senate Banking Committee",
-  "affects": "Global tech, NIFTY IT",
-  "priority": "Background",
-  "source": "Reuters via AsiaOne",
-  "source_url": "https://www.asiaone.com/money/asia-stocks-pause-dollar-supported-ai-fed-risks-focus"
- },
- {
   "id": "e16",
   "date": "2026-12-03",
   "day": "Thu 3 Dec",
@@ -44,6 +22,17 @@
   "source_url": "https://nordfx.com/market-news/market-pulse-november-30-2026"
  },
  {
+  "id": "e20",
+  "date": "2026-12-03",
+  "day": "Thu 3 Dec",
+  "time_ist": "Evening",
+  "event": "Nvidia CEO Jensen Huang testifies before the US Senate Banking Committee",
+  "affects": "Global tech, NIFTY IT",
+  "priority": "Background",
+  "source": "Reuters via AsiaOne",
+  "source_url": "https://www.asiaone.com/money/asia-stocks-pause-dollar-supported-ai-fed-risks-focus"
+ },
+ {
   "id": "e26",
   "date": "2026-12-03",
   "day": "Thu 3 Dec",
@@ -55,15 +44,15 @@
   "source_url": "https://angelone.in/news/market-updates/stocks-to-watch-today-tata-steel-apl-apollo-paytm-and-others-december-2-2026"
  },
  {
-  "id": "e9",
-  "date": "2026-12-04",
-  "day": "Fri 4 Dec",
-  "time_ist": "10:00",
-  "event": "RBI policy decision; most economists expect a 25 bp hike to 5.75%, SBI Research and ICRA among those calling for 50 bp",
-  "affects": "BANK NIFTY, NBFCs, rate-sensitive stocks",
-  "priority": "High",
-  "source": "Business Standard poll",
-  "source_url": "https://www.business-standard.com/economy/news/25-bps-rate-hike-seen-on-higher-prices-growth-business-standard-poll-126113001252_1.html"
+  "id": "e28",
+  "date": "2026-12-03",
+  "day": "Thu 3 Dec",
+  "time_ist": "02:30",
+  "event": "Wall Street close for Wed 2 Dec; Salesforce and Snowflake results after the bell",
+  "affects": "NIFTY IT, global risk",
+  "priority": "Background",
+  "source": "STL.News",
+  "source_url": "https://www.stl.news/stock-market-update-december-2-2026-130-pm-et/"
  },
  {
   "id": "e10",
@@ -86,6 +75,28 @@
   "priority": "Background",
   "source": "Upstox pre-market",
   "source_url": "https://upstox.com/news/market-news/stocks/weak-start-for-indian-markets-today-gift-nifty-futures-hint-subdued-open-on-dec-1-key-things-investors-need-to-track/article-204205/"
+ },
+ {
+  "id": "e27",
+  "date": "2026-12-04",
+  "day": "Fri 4 Dec",
+  "time_ist": "—",
+  "event": "IDFC First Bank board meets; an equity raise of about ₹7,500–8,000 crore reported under consideration",
+  "affects": "IDFCFIRSTB",
+  "priority": "Background",
+  "source": "AIR News",
+  "source_url": "https://www.airnews.in/articles/5b8679afc9-idfc-first-bank-weighs-8-000-crore-fundraise-as-stock-slips-1-43?feed=stocks"
+ },
+ {
+  "id": "e9",
+  "date": "2026-12-04",
+  "day": "Fri 4 Dec",
+  "time_ist": "10:00",
+  "event": "RBI policy decision; most economists expect a 25 bp hike to 5.75%, SBI Research and ICRA among those calling for 50 bp",
+  "affects": "BANK NIFTY, NBFCs, rate-sensitive stocks",
+  "priority": "High",
+  "source": "Business Standard poll",
+  "source_url": "https://www.business-standard.com/economy/news/25-bps-rate-hike-seen-on-higher-prices-growth-business-standard-poll-126113001252_1.html"
  },
  {
   "id": "e18",
