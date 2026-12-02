@@ -3,11 +3,11 @@
   "session": "Wed 2 Dec 2026",
   "session_date": "2026-12-02",
   "run": "Pre-open refresh",
-  "prepared_at": "Wed 2 Dec 2026, 10:20 IST",
-  "next_refresh": "Pre-open refresh, Wed 2 Dec, ~13:00 IST (during market hours)",
-  "calendar_note": "Wed 2 Dec is a normal NSE session; NSE's next listed 2026 holiday is Fri 25 Dec (Christmas). This 10:20 IST refresh, after the open, adds the opening moves of Sensex and Nifty, the rupee's opening level, Asian markets and Brent in mid-morning Asian trade, the size of today's Paytm/Meesho/Lenskart block deals, and Tata Steel's cancellation of its ₹28,000 crore asset sale to APL Apollo. No new SEBI circulars were found since the last refresh. Index cards, charts, option data and stock prices still show Tuesday's NSE close (from NSE's end-of-day files), not live prices; Kite was not used.",
+  "prepared_at": "Wed 2 Dec 2026, 13:20 IST",
+  "next_refresh": "Evening brief, Wed 2 Dec, ~16:00 IST (after the close)",
+  "calendar_note": "Wed 2 Dec is a normal NSE session; NSE's next listed 2026 holiday is Fri 25 Dec (Christmas). This 13:20 IST refresh, during market hours, adds the late-morning fall in Sensex and Nifty, the Asian closes for Seoul and Tokyo, Brent above $95, the rupee at 92.80, more brokers calling for a 50 bp RBI hike, and the Tata Sons board's listing decision. No new SEBI circulars were found since the last refresh. Index cards, charts, option data and stock prices still show Tuesday's NSE close (from NSE's end-of-day files), not live prices; Kite was not used.",
   "calendar_source": "NSE trading holidays 2026 (circular FAOP71777)",
   "calendar_url": "https://nsearchives.nseindia.com/content/circulars/FAOP71777.pdf",
-  "headline": "Nifty opens below 25,750 as Brent holds near $95"
+  "headline": "Sensex sheds 1,200 points as Brent tops $95 before the RBI"
  }
 ]
