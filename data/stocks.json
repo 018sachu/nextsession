@@ -158,9 +158,9 @@
   "watch": "Any company commentary; US tech futures and Nasdaq after Marvell's outlook.",
   "source": "DSIJ; Equitymaster",
   "source_url": "https://insights.dsij.in/dsijarticledetail/closing-bell-sensex-nifty-extend-losses-for-2nd-day-it-fmcg-and-realty-stocks-fall-60745",
-  "last": null,
-  "prev": null,
-  "pct": null
+  "last": 2625.1,
+  "prev": 2600.2,
+  "pct": 0.96
  },
  {
   "symbol": "HCLTECH",
@@ -174,9 +174,9 @@
   "watch": "Sector moves and US tech cues overnight.",
   "source": "DSIJ",
   "source_url": "https://insights.dsij.in/dsijarticledetail/closing-bell-sensex-nifty-extend-losses-for-2nd-day-it-fmcg-and-realty-stocks-fall-60745",
-  "last": null,
-  "prev": null,
-  "pct": null
+  "last": 1433.6,
+  "prev": 1434.8,
+  "pct": -0.08
  },
  {
   "symbol": "BPCL",
@@ -190,9 +190,9 @@
   "watch": "Brent and the EIA inventory report; any fuel-price or excise comment.",
   "source": "Trendlyne",
   "source_url": "https://trendlyne.com/posts/5971538/market-trades-lower-piramal-pharma-to-invest-50-million-in-api-expansion",
-  "last": null,
-  "prev": null,
-  "pct": null
+  "last": 302.6,
+  "prev": 311.5,
+  "pct": -2.86
  },
  {
   "symbol": "HEROMOTOCO",
@@ -206,9 +206,9 @@
   "watch": "Dealer inventory commentary and peer volumes.",
   "source": "Angel One; Marketcalls",
   "source_url": "https://angelone.in/news/market-updates/stocks-to-watch-today-tata-steel-apl-apollo-paytm-and-others-december-2-2026",
-  "last": null,
-  "prev": null,
-  "pct": null
+  "last": 5450.0,
+  "prev": 5732.0,
+  "pct": -4.92
  },
  {
   "symbol": "NMDC",
@@ -222,9 +222,9 @@
   "watch": "Iron-ore price changes; position-limit status.",
   "source": "Marketcalls",
   "source_url": "https://www.marketcalls.in/futures-and-options/pre-market-report-2-december-2026.html",
-  "last": null,
-  "prev": null,
-  "pct": null
+  "last": 68.35,
+  "prev": 69.58,
+  "pct": -1.77
  },
  {
   "symbol": "IDEA",
@@ -239,9 +239,9 @@
   "watch": "Position-limit usage against the 95% ban trigger.",
   "source": "Angel One; Tapetide",
   "source_url": "https://angelone.in/news/market-updates/stocks-to-watch-today-tata-steel-apl-apollo-paytm-and-others-december-2-2026",
-  "last": null,
-  "prev": null,
-  "pct": null
+  "last": 11.83,
+  "prev": 11.64,
+  "pct": 1.63
  },
  {
   "symbol": "INDIANB",
@@ -255,8 +255,8 @@
   "watch": "Other banks' lending-rate moves around Friday's policy.",
   "source": "Angel One",
   "source_url": "https://angelone.in/news/market-updates/stocks-to-watch-today-tata-steel-apl-apollo-paytm-and-others-december-2-2026",
-  "last": null,
-  "prev": null,
-  "pct": null
+  "last": 927.25,
+  "prev": 961.15,
+  "pct": -3.53
  }
 ]
