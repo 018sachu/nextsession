@@ -368,13 +368,18 @@
    "date": "2026-12-01",
    "fii": 604,
    "dii": -119
+  },
+  {
+   "date": "2026-12-02",
+   "fii": 1288.4,
+   "dii": 2268.03
   }
  ],
  "flows_src": {
-  "name": "Quantsapp (NSE provisional cash-market data)",
-  "url": "https://www.quantsapp.com/fii-dii",
-  "mtd_fii": 604,
-  "mtd_dii": -119
+  "name": "NiftyTrader; Trendlyne (NSE provisional cash-market data)",
+  "url": "https://www.niftytrader.in/fii-dii-data",
+  "mtd_fii": 1892.4,
+  "mtd_dii": 2149.03
  },
  "movers": [
   {

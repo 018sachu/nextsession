@@ -20,9 +20,9 @@
   "change": 59.47,
   "change_pct": 0.81,
   "good_when": "up",
-  "as_of": "1 Dec close",
-  "note": "Third straight gain on Tuesday, led by Nvidia and AI chip stocks (Reuters). At about 18:30 IST Wednesday, S&P 500 futures were up 0.08%, Nasdaq 100 futures down 0.51% and Dow futures up 0.51% (JournalArta). ADP private payrolls rose 76,000 in November, close to forecasts.",
-  "source": "Reuters via Yahoo Finance; JournalArta",
+  "as_of": "1 Dec close (2 Dec open in note)",
+  "note": "Third straight gain on Tuesday, led by Nvidia and AI chip stocks (Reuters). At the US open Wednesday (09:35 ET, 20:05 IST) the S&P 500 was at 7,396.39 (−0.11%), the Nasdaq Composite 24,661.15 (−0.56%) and the Dow 51,146.35 (+0.41%) (Business Upturn); the Wall Street close comes at 02:30 IST.",
+  "source": "Reuters via Yahoo Finance; Business Upturn",
   "source_url": "https://finance.yahoo.com/markets/stocks/articles/wall-st-futures-gain-ai-102253814.html"
  },
  {
@@ -33,9 +33,9 @@
   "change": 320.84,
   "change_pct": 1.31,
   "good_when": "up",
-  "as_of": "1 Dec close",
-  "note": "Chip stocks led Tuesday; Nvidia rose 2.7%. At about 18:30 IST Wednesday, S&P 500 futures were up 0.08%, Nasdaq 100 futures down 0.51% and Dow futures up 0.51% (JournalArta). Marvell's softer outlook weighed on tech; Salesforce reports after Wednesday's close.",
-  "source": "Reuters via Yahoo Finance; JournalArta",
+  "as_of": "1 Dec close (2 Dec open in note)",
+  "note": "Chip stocks led Tuesday; Nvidia rose 2.7%. At the US open Wednesday (09:35 ET, 20:05 IST) the S&P 500 was at 7,396.39 (−0.11%), the Nasdaq Composite 24,661.15 (−0.56%) and the Dow 51,146.35 (+0.41%) (Business Upturn); the Wall Street close comes at 02:30 IST.",
+  "source": "Reuters via Yahoo Finance; Business Upturn",
   "source_url": "https://finance.yahoo.com/markets/stocks/articles/wall-st-futures-gain-ai-102253814.html"
  },
  {
@@ -46,9 +46,9 @@
   "change": 111.6,
   "change_pct": 0.22,
   "good_when": "up",
-  "as_of": "1 Dec close",
-  "note": "Lagged Tuesday as bond yields rose. At about 18:30 IST Wednesday, S&P 500 futures were up 0.08%, Nasdaq 100 futures down 0.51% and Dow futures up 0.51% (JournalArta). November payrolls due Friday 19:00 IST.",
-  "source": "Reuters via Yahoo Finance; JournalArta",
+  "as_of": "1 Dec close (2 Dec open in note)",
+  "note": "Lagged Tuesday as bond yields rose. At the US open Wednesday (09:35 ET, 20:05 IST) the S&P 500 was at 7,396.39 (−0.11%), the Nasdaq Composite 24,661.15 (−0.56%) and the Dow 51,146.35 (+0.41%) (Business Upturn); the Wall Street close comes at 02:30 IST.",
+  "source": "Reuters via Yahoo Finance; Business Upturn",
   "source_url": "https://finance.yahoo.com/markets/stocks/articles/wall-st-futures-gain-ai-102253814.html"
  },
  {
@@ -107,14 +107,14 @@
   "id": "brent",
   "group": "Commodities & FX",
   "name": "Brent crude ($/bbl)",
-  "level": 96.31,
-  "change": null,
-  "change_pct": null,
+  "level": 96.19,
+  "change": 1.43,
+  "change_pct": 1.51,
   "good_when": "down",
-  "as_of": "2 Dec, ~15:36 IST (Feb 2027 futures)",
-  "note": "Higher after more tanker attacks in the Gulf (Kotak Neo); TipRanks had Brent at $95.46 early Wednesday and WTI near $87–88. Tuesday's jump was about 4.8% after mine strikes near the Strait of Hormuz. US EIA inventory data around 21:00 IST.",
-  "source": "Kotak Neo closing bell (via Wellstrack)",
-  "source_url": "https://wellstrack.com/news/article/165141/closing-bell-2-december-2026-sensex-and-nifty-fall-for-second-straight-day-broad"
+  "as_of": "2 Dec, 10:21 New York (20:51 IST), after EIA data",
+  "note": "Rose despite the US EIA reporting a 3.3 million-barrel crude build for the week to 27 Nov (analysts expected a small draw; API had shown a draw). WTI was $87.93 (+1.76%). Tuesday's jump was about 4.8% after mine strikes near the Strait of Hormuz.",
+  "source": "FinScans; piQ Markets",
+  "source_url": "https://finscans.com/news/2026/12/02/wti-and-brent-rally-as-oil-markets-absorb-33-million-barrel"
  },
  {
   "id": "usdinr",
@@ -133,27 +133,27 @@
   "id": "fii",
   "group": "Flows & positioning",
   "name": "FII/FPI net cash (₹ cr)",
-  "level": 604,
+  "level": 1288.4,
   "change": null,
   "change_pct": null,
   "good_when": "up",
-  "as_of": "1 Dec, provisional (NSE cash market); 2 Dec figures not found by 19:30 IST",
-  "note": "Gross buys ₹18,270 cr vs sales ₹17,666 cr; Quantsapp counts 21 straight net-buying sessions. November ended with about ₹1.36 lakh cr of net buying. Wednesday's figures are usually published in the evening.",
-  "source": "Quantsapp (NSE provisional)",
-  "source_url": "https://www.quantsapp.com/fii-dii"
+  "as_of": "2 Dec, provisional (NSE cash market)",
+  "note": "Net buyers for a second December session, larger than Tuesday's ₹604 cr; NiftyTrader counts a 16-session buying streak. December to date: about ₹1,892 cr net buying.",
+  "source": "Trendlyne; NiftyTrader (NSE provisional)",
+  "source_url": "https://www.niftytrader.in/fii-dii-data"
  },
  {
   "id": "dii",
   "group": "Flows & positioning",
   "name": "DII net cash (₹ cr)",
-  "level": -119,
+  "level": 2268.03,
   "change": null,
   "change_pct": null,
   "good_when": "up",
-  "as_of": "1 Dec, provisional (NSE cash market); 2 Dec figures not found by 19:30 IST",
-  "note": "Small net sale (buys ₹16,117 cr, sales ₹16,236 cr); third selling session in a row.",
-  "source": "Quantsapp (NSE provisional)",
-  "source_url": "https://www.quantsapp.com/fii-dii"
+  "as_of": "2 Dec, provisional (NSE cash market)",
+  "note": "Back to net buying after three selling sessions. December to date: about ₹2,149 cr net buying.",
+  "source": "Trendlyne; NiftyTrader (NSE provisional)",
+  "source_url": "https://www.niftytrader.in/fii-dii-data"
  },
  {
   "id": "maxpain",
