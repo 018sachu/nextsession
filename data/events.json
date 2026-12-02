@@ -11,15 +11,15 @@
   "source_url": "https://univest.in/blogs/us-markets-week-ahead-30-november-4-december-2026-ism-adp-jobs-report-fed-8-9-december-hike-odds-ist-timings-india-impact"
  },
  {
-  "id": "e8",
+  "id": "e24",
   "date": "2026-12-02",
   "day": "Wed 2 Dec",
-  "time_ist": "—",
-  "event": "RBI MPC meeting begins (2–4 Dec)",
-  "affects": "BANK NIFTY, NBFCs",
-  "priority": "High",
-  "source": "Potoos Research (RBI schedule)",
-  "source_url": "https://www.potoosresearch.in/news/rbi-mpc-meeting-2-to-4-december-2026/"
+  "time_ist": "~21:00",
+  "event": "US EIA weekly crude inventories (after API showed a 1.19 mb draw)",
+  "affects": "Brent, OMCs, rupee",
+  "priority": "Background",
+  "source": "FinScans",
+  "source_url": "https://finscans.com/news/2026/12/02/brent-hits-9503-as-iranian-mine-attacks-disrupt-gulf-oil"
  },
  {
   "id": "e20",
@@ -55,11 +55,22 @@
   "source_url": "https://nordfx.com/market-news/market-pulse-november-30-2026"
  },
  {
+  "id": "e26",
+  "date": "2026-12-03",
+  "day": "Thu 3 Dec",
+  "time_ist": "From open",
+  "event": "Indian Bank one-month MCLR up 5 bp to 8.35%",
+  "affects": "INDIANB",
+  "priority": "Background",
+  "source": "Angel One stocks to watch",
+  "source_url": "https://angelone.in/news/market-updates/stocks-to-watch-today-tata-steel-apl-apollo-paytm-and-others-december-2-2026"
+ },
+ {
   "id": "e9",
   "date": "2026-12-04",
   "day": "Fri 4 Dec",
   "time_ist": "10:00",
-  "event": "RBI policy decision; most economists expect a 25 bp hike to 5.75%, some 50 bp",
+  "event": "RBI policy decision; most economists expect a 25 bp hike to 5.75%, SBI Research and ICRA among those calling for 50 bp",
   "affects": "BANK NIFTY, NBFCs, rate-sensitive stocks",
   "priority": "High",
   "source": "Business Standard poll",
@@ -108,6 +119,17 @@
   "priority": "Medium",
   "source": "ImpressiveTimes stocks to watch",
   "source_url": "https://impressivetimes.com/latest/suzlon-tata-group-and-zee-entertainment-among-stocks-to-watch-on-november-30/"
+ },
+ {
+  "id": "e25",
+  "date": "2026-12-09",
+  "day": "Wed 9 Dec",
+  "time_ist": "~00:30 Thu",
+  "event": "US Fed decision after 8–9 Dec meeting; markets price a possible hike",
+  "affects": "Global risk, rupee, FPI flows",
+  "priority": "Medium",
+  "source": "Univest US week ahead",
+  "source_url": "https://univest.in/blogs/us-markets-week-ahead-30-november-4-december-2026-ism-adp-jobs-report-fed-8-9-december-hike-odds-ist-timings-india-impact"
  },
  {
   "id": "e12",

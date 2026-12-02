@@ -1,13 +1,13 @@
 [
  {
-  "session": "Wed 2 Dec 2026",
-  "session_date": "2026-12-02",
-  "run": "Pre-open refresh",
-  "prepared_at": "Wed 2 Dec 2026, 13:20 IST",
-  "next_refresh": "Evening brief, Wed 2 Dec, ~16:00 IST (after the close)",
-  "calendar_note": "Wed 2 Dec is a normal NSE session; NSE's next listed 2026 holiday is Fri 25 Dec (Christmas). This 13:20 IST refresh, during market hours, adds the late-morning fall in Sensex and Nifty, the Asian closes for Seoul and Tokyo, Brent above $95, the rupee at 92.80, more brokers calling for a 50 bp RBI hike, and the Tata Sons board's listing decision. No new SEBI circulars were found since the last refresh. Index cards, charts, option data and stock prices still show Tuesday's NSE close (from NSE's end-of-day files), not live prices; Kite was not used.",
+  "session": "Thu 3 Dec 2026",
+  "session_date": "2026-12-03",
+  "run": "Evening brief",
+  "prepared_at": "Wed 2 Dec 2026, 16:45 IST",
+  "next_refresh": "Evening brief, Wed 2 Dec, ~19:00 IST",
+  "calendar_note": "Wed 2 Dec was a normal NSE session and Thu 3 Dec is the next one; NSE's next listed 2026 holiday is Fri 25 Dec (Christmas). This evening brief covers Wednesday's close, the RBI decision due Friday, crude near $95 and weaker US tech futures. NSE's provisional FII/DII figures for 2 Dec and the F&O ban list for 3 Dec were not yet published at 16:45 IST; the cash-flow cards still show 1 Dec. Index cards, charts, option data and stock prices update automatically from NSE's end-of-day files shortly after this push; Kite was not used.",
   "calendar_source": "NSE trading holidays 2026 (circular FAOP71777)",
   "calendar_url": "https://nsearchives.nseindia.com/content/circulars/FAOP71777.pdf",
-  "headline": "Sensex sheds 1,200 points as Brent tops $95 before the RBI"
+  "headline": "Nifty slips to 25,670 as IT sells off and Brent holds near $95"
  }
 ]

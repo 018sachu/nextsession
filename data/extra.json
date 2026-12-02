@@ -371,8 +371,8 @@
   }
  ],
  "flows_src": {
-  "name": "Chartix (NSE provisional cash-market data)",
-  "url": "https://chartix.in/tools/fii-dii",
+  "name": "Quantsapp (NSE provisional cash-market data)",
+  "url": "https://www.quantsapp.com/fii-dii",
   "mtd_fii": 604,
   "mtd_dii": -119
  },
@@ -683,14 +683,14 @@
    "id": "us10y",
    "group": "Global macro",
    "name": "US 10-year yield (%)",
-   "level": 5.06,
+   "level": 5.066,
    "change": null,
    "change_pct": null,
    "good_when": "none",
-   "as_of": "2 Dec, Asian trade",
-   "note": "Touched about 5.06% after strong US job-openings and factory data (CNBC-TV18; Business Today); 4.93% on Monday. Reuters cites about a 12% chance of a 50 bp Fed hike at the 8–9 Dec meeting.",
-   "source": "Business Today",
-   "source_url": "https://www.businesstoday.in/markets/stocks/story/bt-opening-bell-sensex-falls-751-pts-nifty-gives-up-25700-mark-570640-2026-12-02"
+   "as_of": "2 Dec, European morning",
+   "note": "Rose about 11.5 bp on Tuesday after strong ISM manufacturing and job-openings data, and held above 5% on Wednesday (PreMarketDaily). Fed meets 8–9 Dec.",
+   "source": "PreMarketDaily",
+   "source_url": "https://premarketdaily.com/2026/12/02/marvells-soft-outlook-and-95-oil-put-nasdaq-futures-on-the-defensive/"
   },
   {
    "id": "dxy",
@@ -709,14 +709,14 @@
    "id": "gold",
    "group": "Global macro",
    "name": "Gold ($/oz)",
-   "level": 3580.06,
+   "level": 3633,
    "change": null,
-   "change_pct": -0.7,
+   "change_pct": null,
    "good_when": "none",
-   "as_of": "2 Dec, Asian trade (spot)",
-   "note": "Spot gold lower as the dollar and yields firmed (Reuters).",
-   "source": "Business Standard (Reuters)",
-   "source_url": "https://www.business-standard.com/markets/news/asian-stocks-rally-as-kospi-jumps-3-dollar-us-yields-climb-on-fed-bets-126120200117_1.html"
+   "as_of": "2 Dec, European morning",
+   "note": "Roughly steady per PreMarketDaily; Reuters earlier had spot gold down about 0.7% in Asian trade as the dollar firmed.",
+   "source": "PreMarketDaily",
+   "source_url": "https://premarketdaily.com/2026/12/02/marvells-soft-outlook-and-95-oil-put-nasdaq-futures-on-the-defensive/"
   },
   {
    "id": "usvix",

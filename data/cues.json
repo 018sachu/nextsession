@@ -7,8 +7,8 @@
   "change": -203.4,
   "change_pct": -0.78,
   "good_when": "up",
-  "as_of": "2 Dec, 06:32 IST (Mint, via Matrix News)",
-  "note": "Change is against the NSE Nifty Dec futures close of 26,090.9, as reported. The quote is also about 44 pts below Tuesday evening's GIFT reading (25,931.5) and roughly level with Tuesday's spot close of 25,893.25, well short of the contract's usual 85–105 pt premium over spot. Kotak Neo put GIFT Nifty about 0.65% lower in early trade (no level given). The cash market has since opened; see the top story.",
+  "as_of": "2 Dec, 06:32 IST (morning; evening quote not found)",
+  "note": "Morning reading; no reliable evening GIFT Nifty quote was found at 16:45 IST. Change is against the NSE Nifty Dec futures close of 26,090.9, as reported. Spot Nifty has since closed at 25,670.00 on Wednesday; the contract usually trades about 85–105 pts above spot.",
   "source": "Mint (via Matrix News)",
   "source_url": "https://web.matrixnews.in/news/nfwquw2zbbv4e/sensex-and-nifty-seen-opening-lower-after-tuesdays-losses"
  },
@@ -21,7 +21,7 @@
   "change_pct": 0.81,
   "good_when": "up",
   "as_of": "1 Dec close",
-  "note": "Third straight gain, led by Nvidia and other AI chip stocks recovering from November's sell-off (Reuters). Monday close was 7,344.73.",
+  "note": "Third straight gain, led by Nvidia and other AI chip stocks recovering from November's sell-off (Reuters). Monday close was 7,344.73. US futures were lower on Wednesday morning (S&P 500 E-mini about −0.3% around 15:15 IST).",
   "source": "Reuters via Yahoo Finance",
   "source_url": "https://finance.yahoo.com/markets/stocks/articles/wall-st-futures-gain-ai-102253814.html"
  },
@@ -34,7 +34,7 @@
   "change_pct": 1.31,
   "good_when": "up",
   "as_of": "1 Dec close",
-  "note": "Chip stocks led; Nvidia rose nearly 3%. Monday close was 24,479.21.",
+  "note": "Chip stocks led; Nvidia rose nearly 3%. Nasdaq 100 futures were down about 1% on Wednesday morning (about 15:15 IST) after Marvell's softer outlook (Business Upturn).",
   "source": "Reuters via Yahoo Finance",
   "source_url": "https://finance.yahoo.com/markets/stocks/articles/wall-st-futures-gain-ai-102253814.html"
  },
@@ -47,7 +47,7 @@
   "change_pct": 0.22,
   "good_when": "up",
   "as_of": "1 Dec close",
-  "note": "Lagged the other indices as bond yields rose. ISM manufacturing (55.4) and October job openings both came in stronger than expected; ADP payrolls Wednesday and payrolls Friday.",
+  "note": "Lagged as bond yields rose. Dow futures were roughly flat on Wednesday morning. ADP payrolls at 18:45 IST Wednesday; November payrolls Friday.",
   "source": "Reuters via Yahoo Finance",
   "source_url": "https://finance.yahoo.com/markets/stocks/articles/wall-st-futures-gain-ai-102253814.html"
  },
@@ -81,53 +81,53 @@
   "id": "hsi",
   "group": "Asia (Wed morning)",
   "name": "Hang Seng",
-  "level": 22635.4,
-  "change": null,
-  "change_pct": -0.7,
+  "level": 22663.35,
+  "change": -137.54,
+  "change_pct": -0.6,
   "good_when": "up",
-  "as_of": "2 Dec, intraday (AP)",
-  "note": "Lower for a second day after Tuesday's fall to 22,724.23 that followed a new US warning to American firms in China.",
-  "source": "AP (via KSAT)",
-  "source_url": "https://www.ksat.com/business/2026/12/02/asian-stocks-are-mixed-after-a-tech-led-rebound-on-wall-street/"
+  "as_of": "2 Dec close",
+  "note": "Second straight fall; Hang Seng Tech −1.3%, with carmakers BYD and Geely among the biggest drags.",
+  "source": "Longbridge (Zhitong)",
+  "source_url": "https://longbridge.com/en/news/307459663"
  },
  {
   "id": "shcomp",
   "group": "Asia (Wed morning)",
   "name": "Shanghai Composite",
-  "level": 3671.75,
+  "level": 3668,
   "change": null,
-  "change_pct": 0.5,
+  "change_pct": 0.4,
   "good_when": "up",
-  "as_of": "2 Dec, intraday (AP)",
-  "note": "Edged higher after Tuesday's slip to 3,663.66.",
-  "source": "AP (via KSAT)",
-  "source_url": "https://www.ksat.com/business/2026/12/02/asian-stocks-are-mixed-after-a-tech-led-rebound-on-wall-street/"
+  "as_of": "2 Dec close (rounded level)",
+  "note": "Edged up from Tuesday's 3,653.22, with state-linked buying cited as support.",
+  "source": "The Library (closing report)",
+  "source_url": "https://thelibraryestate.com/shanghai-markets-closing-report-composite-holds-steady-as-state-support-offsets-stimulus-wait-dec-2-2026/"
  },
  {
   "id": "brent",
   "group": "Commodities & FX",
   "name": "Brent crude ($/bbl)",
-  "level": 95.09,
+  "level": 95.03,
   "change": null,
-  "change_pct": 0.32,
+  "change_pct": null,
   "good_when": "down",
-  "as_of": "2 Dec, late morning IST (Business Standard)",
-  "note": "Touched about $95.10 early Wednesday after Tuesday's jump of about 4.8% to $94.79 on tanker and mine attacks in the Strait of Hormuz; US crude about $86.7.",
-  "source": "Business Standard",
-  "source_url": "https://www.business-standard.com/markets/news/sensex-plunges-1-000-points-intraday-nifty-below-25-650-5-reasons-126120200221_1.html"
+  "as_of": "2 Dec, ~12:00 IST (FinScans)",
+  "note": "Holding near $95 after Tuesday's jump of about 4.8% on tanker mine strikes near the Strait of Hormuz; WTI about $86.7. An API report showed a 1.19 mb US crude draw; the official EIA data is due Wednesday evening.",
+  "source": "FinScans",
+  "source_url": "https://finscans.com/news/2026/12/02/brent-hits-9503-as-iranian-mine-attacks-disrupt-gulf-oil"
  },
  {
   "id": "usdinr",
   "group": "Commodities & FX",
   "name": "USD/INR",
-  "level": 92.8,
-  "change": 0.38,
-  "change_pct": 0.41,
+  "level": 92.98,
+  "change": null,
+  "change_pct": 0.49,
   "good_when": "down",
-  "as_of": "2 Dec, early trade (PTI)",
-  "note": "38 paise weaker than Tuesday's close of 92.42 as crude rose and the dollar firmed. Record low close: 96.88 on 8 Oct.",
-  "source": "Daily Pioneer (PTI)",
-  "source_url": "https://dailypioneer.com/business/rupee-declines-38-paise-to-9280-against-us-dollar-in-early-trade"
+  "as_of": "2 Dec, during the session (DSIJ); final close not confirmed",
+  "note": "About 0.49% weaker on the day as crude and the dollar rose; earlier PTI had it at 92.80 in early trade. Record low close: 96.88 on 8 Oct.",
+  "source": "DSIJ closing bell",
+  "source_url": "https://insights.dsij.in/dsijarticledetail/closing-bell-sensex-nifty-extend-losses-for-2nd-day-it-fmcg-and-realty-stocks-fall-60745"
  },
  {
   "id": "fii",
@@ -137,10 +137,10 @@
   "change": null,
   "change_pct": null,
   "good_when": "up",
-  "as_of": "1 Dec, provisional (NSE cash market)",
-  "note": "Net buyers again, but far smaller than Monday: gross buys about ₹18,270 cr vs sales ₹17,666 cr. November ended with about ₹1.36 lakh cr of net buying on daily exchange figures (Equentis). Figure from a single aggregator; NSE's file may differ slightly.",
-  "source": "Chartix (NSE provisional)",
-  "source_url": "https://chartix.in/tools/fii-dii"
+  "as_of": "1 Dec, provisional (NSE cash market); 2 Dec figures not out at 16:45 IST",
+  "note": "Gross buys ₹18,270 cr vs sales ₹17,666 cr; Quantsapp counts 21 straight net-buying sessions. November ended with about ₹1.36 lakh cr of net buying. Wednesday's figures are usually published in the evening.",
+  "source": "Quantsapp (NSE provisional)",
+  "source_url": "https://www.quantsapp.com/fii-dii"
  },
  {
   "id": "dii",
@@ -150,10 +150,10 @@
   "change": null,
   "change_pct": null,
   "good_when": "up",
-  "as_of": "1 Dec, provisional (NSE cash market)",
-  "note": "Small net sale; third selling session in a row.",
-  "source": "Chartix (NSE provisional)",
-  "source_url": "https://chartix.in/tools/fii-dii"
+  "as_of": "1 Dec, provisional (NSE cash market); 2 Dec figures not out at 16:45 IST",
+  "note": "Small net sale (buys ₹16,117 cr, sales ₹16,236 cr); third selling session in a row.",
+  "source": "Quantsapp (NSE provisional)",
+  "source_url": "https://www.quantsapp.com/fii-dii"
  },
  {
   "id": "maxpain",
@@ -164,7 +164,7 @@
   "change_pct": null,
   "good_when": "none",
   "as_of": "See the F&O page (filled from NSE after the close)",
-  "note": "Tuesday's weekly expiry is done; the next NIFTY weekly expiry is Tue 8 Dec. Option open interest, PCR and max pain on the F&O page update from NSE's bhavcopy after the close.",
+  "note": "Next NIFTY weekly expiry is Tue 8 Dec. Option open interest, PCR and max pain on the F&O page update from NSE's bhavcopy after the close.",
   "source": "NSE F&O bhavcopy",
   "source_url": "https://www.nseindia.com/all-reports"
  }
