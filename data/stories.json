@@ -8,12 +8,12 @@
   "what": "Nifty 50 closed at 25,670.00, down 223.25 points, and the Sensex at 83,630.69, down 852.39 points (1.01%), a second losing session. Nifty IT fell 2.24% and FMCG 1.45%; TCS (−3.92%) and HCL Tech (−2.69%) were the heaviest IT losers. Bank Nifty slipped 0.60% and the Midcap 100 1.04%, while auto and pharma ended marginally higher. About 60% of traded stocks fell (1,359 up, 2,244 down). Nifty had touched about 25,546 in the morning before trimming losses.",
   "who": "NIFTY, BANK NIFTY; IT, FMCG, realty and financials.",
   "why": "Reports cite crude near $95, US 10-year yields above 5%, profit-taking after November's rally and caution before Friday's RBI decision. NSE's provisional data show both FIIs (₹1,288 cr) and DIIs (₹2,268 cr) were net buyers in Wednesday's cash market despite the fall.",
-  "watch": "Whether foreign buying continues (a 16-session streak per NiftyTrader); the day's low near 25,546. GIFT Nifty was reported about 94 pts above Wednesday's spot close on Wednesday evening.",
+  "watch": "Whether foreign buying continues (a 16-session streak per NiftyTrader); the day's low near 25,546. GIFT Nifty's Thursday quote comes after 06:30 IST.",
   "symbols": "",
   "source": "DSIJ closing bell",
   "source_url": "https://insights.dsij.in/dsijarticledetail/closing-bell-sensex-nifty-extend-losses-for-2nd-day-it-fmcg-and-realty-stocks-fall-60745",
   "event_time": "2 Dec, 15:30 IST close",
-  "updated": "3 Dec, 01:30 IST"
+  "updated": "3 Dec, 04:30 IST"
  },
  {
   "id": "t2",
@@ -37,31 +37,31 @@
   "rank": 3,
   "priority": "High",
   "headline": "Brent rises to about $96 despite a surprise US crude build, as Hormuz attacks squeeze Gulf flows",
-  "what": "The US EIA reported a 3.3 million-barrel rise in commercial crude stocks for the week to 27 Nov, against expectations of a small draw, yet Brent was at $96.19 (+1.5%) and WTI at $87.93 (+1.8%) about 20:51 IST. That follows Tuesday's jump of nearly 5% when mines hit three tankers in the Strait of Hormuz, and further tanker attacks reported on Wednesday. FinScans, citing shipping data, said Middle East oil flows fell to just over 9 million barrels a day last week from about 23 mb/d in mid-October.",
+  "what": "The US EIA reported a 3.3 million-barrel rise in commercial crude stocks for the week to 27 Nov, against expectations of a small draw, yet Brent was at $96.19 (+1.5%) and WTI at $87.93 (+1.8%) about 20:51 IST, and Brent ended the New York session near $95.8 (Trading Economics). That follows Tuesday's jump of nearly 5% when mines hit three tankers in the Strait of Hormuz, and further tanker attacks reported on Wednesday. FinScans, citing shipping data, said Middle East oil flows fell to just over 9 million barrels a day last week from about 23 mb/d in mid-October.",
   "who": "Oil marketing companies (BPCL was among Wednesday's biggest Nifty losers), paints, aviation, chemicals and the rupee.",
   "why": "India imports most of its crude, so sustained higher prices widen the import bill and add to inflation two days before the RBI decision.",
-  "watch": "Brent's settlement tonight; further Gulf shipping incidents; OPEC+ commentary.",
+  "watch": "Further Gulf shipping incidents; OPEC+ commentary; the rupee's open.",
   "symbols": "BPCL",
   "source": "FinScans; piQ Markets",
   "source_url": "https://finscans.com/news/2026/12/02/wti-and-brent-rally-as-oil-markets-absorb-33-million-barrel",
   "event_time": "1–2 Dec",
-  "updated": "2 Dec, 22:15 IST"
+  "updated": "3 Dec, 04:30 IST"
  },
  {
-  "id": "us-futures-2dec",
+  "id": "us-close-2dec",
   "section": "top",
   "rank": 4,
   "priority": "Medium",
-  "headline": "Wall Street mixed into the close: Dow up, Nasdaq lower as Nvidia and chips slip",
-  "what": "At 13:31 ET (00:01 IST Thursday) the Dow was up 0.76% at 51,323.87 and the S&P 500 up 0.13% at 7,413.88, while the Nasdaq Composite was down 0.36% at 24,710.74. Chip stocks lagged after Marvell's guidance, with Nvidia down about 3% by late morning, while utilities and healthcare led; MongoDB fell about 16% after results and Eli Lilly rose about 3% on raised guidance. The US 10-year yield edged up to about 5.06% and ADP showed 76,000 private jobs added in November. In Asia on Wednesday the Hang Seng closed 0.6% lower and Shanghai edged up 0.4%.",
-  "who": "NIFTY IT, FPI flows, the rupee.",
-  "why": "Indian IT fell on Wednesday partly on rotation back into global chip stocks; higher US yields and a firm dollar tend to weigh on emerging-market flows. A Fed hike at the 8–9 Dec meeting is being priced.",
-  "watch": "The Wall Street close at 02:30 IST; Salesforce and Snowflake results after the US close; Asian open from about 05:30 IST; Friday's US payrolls (19:00 IST).",
+  "headline": "Wall Street closes mixed: Dow up 0.63%, Nasdaq down 0.45%; Salesforce falls about 9% after hours",
+  "what": "The Dow ended at 51,257.32 (+0.63%) as money rotated into healthcare, staples and small caps, while the Nasdaq Composite fell 0.45% to 24,689.01 and the S&P 500 slipped 0.04% to 7,401.26, with Nvidia and chip stocks lower. After the close, Salesforce beat quarterly estimates but guided fourth-quarter revenue to $12.14–12.29 billion, below consensus, and its shares fell about 9%; Snowflake rose about 8% on stronger product revenue. The US 10-year yield ended near 5.08% and the VIX fell to about 18.4.",
+  "who": "NIFTY IT (TCS, Infosys, HCL Tech, Wipro), FPI flows, the rupee.",
+  "why": "Salesforce is a large buyer of IT services and its slower growth outlook is read as a signal for enterprise software spending; US yields above 5% and a firm dollar weigh on emerging-market flows ahead of a possible Fed hike on 9 Dec.",
+  "watch": "Asian markets from about 05:30 IST; Nvidia CEO's Senate hearing Thursday; US payrolls Fri 4 Dec, 19:00 IST.",
   "symbols": "",
-  "source": "STL.News; Motley Fool",
-  "source_url": "https://www.stl.news/stock-market-update-december-2-2026-130-pm-et/",
-  "event_time": "2 Dec, US session",
-  "updated": "3 Dec, 01:30 IST"
+  "source": "Vista Global; TipRanks; JournalArta",
+  "source_url": "https://vistapglobal.com/dow-hits-51257-as-healthcare-and-defensives-lead-tech-slips-on-nvidia-scrutiny-and-salesforce-sinks-after-the-bell-wednesday-december-2-2026-ant-crm-eprx-evr-googl-ibb-ko-lly-modd/",
+  "event_time": "2 Dec, US close",
+  "updated": "3 Dec, 04:30 IST"
  },
  {
   "id": "it-2dec",
@@ -72,12 +72,12 @@
   "what": "Nifty IT fell 2.24%, the worst sectoral move. TCS lost 3.92% to ₹2,522.30, the biggest Nifty 50 decline, and HCL Tech 2.69%; LTIMindtree, Tech Mahindra and Infosys were also lower in the morning. A check of TCS's exchange disclosures for 1–2 Dec found no fresh announcement.",
   "who": "TCS, HCLTECH, INFY, TECHM, LTIM; the IT weight in NIFTY.",
   "why": "Equitymaster tied the selling to investors moving money back to global AI and semiconductor stocks after they recovered, reversing a shift that had favoured Indian IT services.",
-  "watch": "Overnight Nasdaq and chip stocks; any management commentary.",
+  "watch": "How IT stocks react to Salesforce's weaker outlook and the Nasdaq's 0.45% fall; any management commentary.",
   "symbols": "TCS, HCLTECH",
   "source": "Equitymaster; EquityPandit; DSIJ",
   "source_url": "https://www.equitymaster.com/detail.asp?date=12%2F02%2F2026&story=7&title=Why-TCS-Share-Price-is-Falling",
   "event_time": "2 Dec, session",
-  "updated": "2 Dec, 16:45 IST"
+  "updated": "3 Dec, 04:30 IST"
  },
  {
   "id": "tatasteel-apl-2dec",

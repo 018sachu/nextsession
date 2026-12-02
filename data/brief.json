@@ -3,11 +3,11 @@
   "session": "Thu 3 Dec 2026",
   "session_date": "2026-12-03",
   "run": "Pre-open refresh",
-  "prepared_at": "Thu 3 Dec 2026, 01:30 IST",
-  "next_refresh": "Pre-open refresh, Thu 3 Dec, ~04:00 IST",
-  "calendar_note": "Thu 3 Dec is an NSE trading day; NSE's next listed 2026 holiday is Fri 25 Dec (Christmas). This 01:30 IST pre-open refresh adds the rupee's confirmed close (92.98), an evening GIFT Nifty reading, later Wall Street intraday levels, the US 10-year and gold, a new SEBI circular and IDFC First Bank's reported fundraise. The US close (02:30 IST) and Asian markets come after this run, so the US and Asia cards still show the previous closes. No published F&O ban list for 3 Dec could be confirmed, so ban tags reflect the latest list checked. Index cards, charts, option data and stock prices update automatically from NSE's end-of-day files; Kite was not used.",
+  "prepared_at": "Thu 3 Dec 2026, 04:30 IST",
+  "next_refresh": "Evening brief, Thu 3 Dec, ~17:00 IST",
+  "calendar_note": "Thu 3 Dec is an NSE trading day; NSE's next listed 2026 holiday is Fri 25 Dec (Christmas). This 04:30 IST pre-open refresh adds Wednesday's Wall Street close, Salesforce and Snowflake after-hours moves, late Brent, US 10-year, dollar, gold and VIX levels, and a SEBI clarification on MII governance. It ran before GIFT Nifty's 06:30 IST start and the Asian open, so those cards still show Wednesday's readings. No published F&O ban list for 3 Dec could be found, so ban tags reflect the latest list checked (for 2 Dec). The Kite login has expired, so Kite data was not used: market numbers, option data and stock prices are from the previous snapshot (NSE end-of-day files, 2 Dec close).",
   "calendar_source": "NSE trading holidays 2026 (circular FAOP71777)",
   "calendar_url": "https://nsearchives.nseindia.com/content/circulars/FAOP71777.pdf",
-  "headline": "Rupee weakens to 92.98 as markets await Friday's RBI decision"
+  "headline": "Wall Street ends mixed and Salesforce slides after hours as markets await Friday's RBI decision"
  }
 ]

@@ -1,5 +1,17 @@
 [
  {
+  "id": "r-pr77",
+  "date": "2026-11-27",
+  "type": "Press release",
+  "title": "SEBI clarifies its MII governance proposals",
+  "summary": "SEBI said its governance consultation does not propose banning exchanges or clearing corporations that offer a single product, that IFSC-based infrastructure institutions may offer several products, and that public-interest directors need not be common across group entities. Comments remain due by 11 Dec 2026.",
+  "affects": "Listed market infrastructure: BSE, MCX, CDSL",
+  "effective": "Clarification on a proposal (comments by 11 Dec)",
+  "impact": "Background",
+  "source": "Corplaw Updates",
+  "source_url": "https://www.corplawupdates.in/updates/sebi-pr-77-2026-mii-governance-clarification-ifsc-pids"
+ },
+ {
   "id": "r12",
   "date": "2026-12-01",
   "type": "Circular",
