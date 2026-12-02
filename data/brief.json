@@ -3,11 +3,11 @@
   "session": "Wed 2 Dec 2026",
   "session_date": "2026-12-02",
   "run": "Pre-open refresh",
-  "prepared_at": "Wed 2 Dec 2026, 07:25 IST",
-  "next_refresh": "Pre-open refresh, Wed 2 Dec, ~10:00 IST (during market hours)",
-  "calendar_note": "Wed 2 Dec is a normal NSE session; NSE's next listed 2026 holiday is Fri 25 Dec (Christmas). This 07:25 IST refresh adds GIFT Nifty at 06:32 IST, Kospi and Nikkei early trade, Wednesday's F&O ban list (APL Apollo Tubes and Manappuram Finance, per 5paisa's list posted Tuesday evening) and expected block deals in Paytm, Meesho and Lenskart. Brent, the rupee, US yields, the dollar and Hong Kong/Shanghai still show Tuesday's closes; no newer figures were found. No new SEBI circulars were found since the last refresh. Index cards, charts, option data and stock prices come from NSE's end-of-day files.",
+  "prepared_at": "Wed 2 Dec 2026, 10:20 IST",
+  "next_refresh": "Pre-open refresh, Wed 2 Dec, ~13:00 IST (during market hours)",
+  "calendar_note": "Wed 2 Dec is a normal NSE session; NSE's next listed 2026 holiday is Fri 25 Dec (Christmas). This 10:20 IST refresh, after the open, adds the opening moves of Sensex and Nifty, the rupee's opening level, Asian markets and Brent in mid-morning Asian trade, the size of today's Paytm/Meesho/Lenskart block deals, and Tata Steel's cancellation of its ₹28,000 crore asset sale to APL Apollo. No new SEBI circulars were found since the last refresh. Index cards, charts, option data and stock prices still show Tuesday's NSE close (from NSE's end-of-day files), not live prices; Kite was not used.",
   "calendar_source": "NSE trading holidays 2026 (circular FAOP71777)",
   "calendar_url": "https://nsearchives.nseindia.com/content/circulars/FAOP71777.pdf",
-  "headline": "GIFT Nifty soft after 1% fall as Asian chip stocks rally"
+  "headline": "Nifty opens below 25,750 as Brent holds near $95"
  }
 ]

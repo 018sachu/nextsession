@@ -8,7 +8,7 @@
   "change_pct": -0.78,
   "good_when": "up",
   "as_of": "2 Dec, 06:32 IST (Mint, via Matrix News)",
-  "note": "Change is against the NSE Nifty Dec futures close of 26,090.9, as reported. The quote is also about 44 pts below Tuesday evening's GIFT reading (25,931.5) and roughly level with Tuesday's spot close of 25,893.25, well short of the contract's usual 85–105 pt premium over spot.",
+  "note": "Change is against the NSE Nifty Dec futures close of 26,090.9, as reported. The quote is also about 44 pts below Tuesday evening's GIFT reading (25,931.5) and roughly level with Tuesday's spot close of 25,893.25, well short of the contract's usual 85–105 pt premium over spot. Kotak Neo put GIFT Nifty about 0.65% lower in early trade (no level given). The cash market has since opened; see the top story.",
   "source": "Mint (via Matrix News)",
   "source_url": "https://web.matrixnews.in/news/nfwquw2zbbv4e/sensex-and-nifty-seen-opening-lower-after-tuesdays-losses"
  },
@@ -60,7 +60,7 @@
   "change_pct": 2.55,
   "good_when": "up",
   "as_of": "2 Dec, 09:15 KST (05:45 IST), early trade",
-  "note": "Opened 1.87% higher after the US chip rally; Samsung Electronics +3.1% and SK hynix +5.1%, with foreign buying above 500 bn won (Yonhap). Tuesday close was 5,284.58.",
+  "note": "Opened 1.87% higher after the US chip rally; Samsung Electronics +3.1% and SK hynix +5.1%, with foreign buying above 500 bn won (Yonhap). Tuesday close was 5,284.58. By about 09:30 IST Reuters had Kospi up more than 3% (no level given).",
   "source": "Korea Times (Yonhap)",
   "source_url": "https://www.koreatimes.co.kr/economy/20261202/seoul-stocks-open-higher-after-us-chip-shares-rally"
  },
@@ -73,7 +73,7 @@
   "change_pct": 0.54,
   "good_when": "up",
   "as_of": "2 Dec, Tokyo open (about 05:30 IST)",
-  "note": "Opening level. The gain widened to about 713 pts by 09:05 Tokyo time and briefly topped 900 pts, back above 61,000, as chip stocks drew buying; yen about 160.7 per dollar. Tuesday close was a record 60,355.85.",
+  "note": "Opening level. The gain widened to about 713 pts by 09:05 Tokyo time and briefly topped 900 pts, back above 61,000, as chip stocks drew buying; yen about 160.7 per dollar. Tuesday close was a record 60,355.85. Reuters and Kotak Neo had the Nikkei up about 2.25% by mid-morning (no level given).",
   "source": "BigGo Finance",
   "source_url": "https://finance.biggo.com/news/dec58053-32bd-4cce-85c9-56ad14b23060"
  },
@@ -81,14 +81,14 @@
   "id": "hsi",
   "group": "Asia (Wed morning)",
   "name": "Hang Seng",
-  "level": 22724.23,
+  "level": null,
   "change": null,
-  "change_pct": -0.8,
+  "change_pct": -1.1,
   "good_when": "up",
-  "as_of": "1 Dec close (Hong Kong and Shanghai open at 07:00 IST; not yet trading at this check)",
-  "note": "Fell on a new US warning to American companies about operating in China (AP-based report). 24/7 Wall St put the fall at 0.65%.",
-  "source": "ByteWire (AP-based)",
-  "source_url": "https://bytewire.news/asian-markets-split-as-sk-exports-hit-record-trump-warning-hits-hong-kong-shanghai/"
+  "as_of": "2 Dec, ~09:30 IST, morning trade (Reuters)",
+  "note": "Down about 1.1% in Wednesday morning trade, extending Tuesday's fall to 22,724.23 that followed a new US warning to American firms in China. No level given.",
+  "source": "Business Standard (Reuters)",
+  "source_url": "https://www.business-standard.com/markets/news/asian-stocks-rally-as-kospi-jumps-3-dollar-us-yields-climb-on-fed-bets-126120200117_1.html"
  },
  {
   "id": "shcomp",
@@ -99,7 +99,7 @@
   "change_pct": -0.3,
   "good_when": "up",
   "as_of": "1 Dec close (Hong Kong and Shanghai open at 07:00 IST; not yet trading at this check)",
-  "note": "Slipped after Monday's 1.89% rise to 3,674.49.",
+  "note": "Slipped after Monday's 1.89% rise to 3,674.49. On Wednesday morning China's CSI300 was about 0.15% lower (Reuters); no Shanghai Composite figure found.",
   "source": "ByteWire (AP-based)",
   "source_url": "https://bytewire.news/asian-markets-split-as-sk-exports-hit-record-trump-warning-hits-hong-kong-shanghai/"
  },
@@ -107,27 +107,27 @@
   "id": "brent",
   "group": "Commodities & FX",
   "name": "Brent crude ($/bbl)",
-  "level": 94.79,
+  "level": 94.93,
   "change": null,
-  "change_pct": 4.8,
+  "change_pct": 0.15,
   "good_when": "down",
-  "as_of": "1 Dec, US close (AP); no fresh Asian-session quote found at 07:25 IST",
-  "note": "Up about 4.8% on the day as tanker and mine attacks in the Strait of Hormuz continued; US crude about $86.3. Oil fell roughly 20% in November. AP did not say whether this is the settlement price.",
-  "source": "AP (via WPTF)",
-  "source_url": "https://www.wptf.com/2026/12/01/19628/"
+  "as_of": "2 Dec, Asian trade, ~09:30 IST (Reuters)",
+  "note": "Steady after Tuesday's jump of about 4.8% to $94.79 on tanker and mine attacks in the Strait of Hormuz; US crude about $86.5.",
+  "source": "Business Standard (Reuters)",
+  "source_url": "https://www.business-standard.com/markets/news/asian-stocks-rally-as-kospi-jumps-3-dollar-us-yields-climb-on-fed-bets-126120200117_1.html"
  },
  {
   "id": "usdinr",
   "group": "Commodities & FX",
   "name": "USD/INR",
-  "level": 92.42,
-  "change": 0.02,
-  "change_pct": 0.02,
+  "level": 92.68,
+  "change": 0.18,
+  "change_pct": 0.19,
   "good_when": "down",
-  "as_of": "1 Dec close",
-  "note": "Rupee closed 2 paise weaker at 92.42 per dollar after opening at 92.08 and touching about 91.55 early, an eight-month high (PTI). It slipped after reports that the RBI asked state refiners to buy half their dollar needs in the open market. Record low close: 96.88 on 8 Oct. Wednesday's opening level not yet available at this check.",
-  "source": "ThePrint (PTI)",
-  "source_url": "https://theprint.in/economy/rupee-slips-2-paise-against-us-dollar-3/3114658/"
+  "as_of": "2 Dec, opening",
+  "note": "Opened 18 paise weaker against Tuesday's close of 92.50 as given by The Open Press; PTI had Tuesday's close at 92.42, so the change depends on the source. Record low close: 96.88 on 8 Oct.",
+  "source": "The Open Press",
+  "source_url": "https://theopenpress.in/article/stock-market-today-december-2-sensex-nifty-fall"
  },
  {
   "id": "fii",

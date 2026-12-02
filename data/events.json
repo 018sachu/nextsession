@@ -1,16 +1,5 @@
 [
  {
-  "id": "e-blk-2dec",
-  "date": "2026-12-02",
-  "day": "Wed 2 Dec",
-  "time_ist": "08:45–09:00",
-  "event": "Expected block deals: Paytm (up to 2%), Meesho (1.2%), Lenskart (1.5%)",
-  "affects": "PAYTM, new-age tech stocks",
-  "priority": "Medium",
-  "source": "Upstox (citing CNBC-TV18)",
-  "source_url": "https://upstox.com/news/market-news/stocks/block-deals-buzz-meesho-paytm-lenskart-may-see-large-trades-on-december-2-what-investors-need-to-know/article-204272/"
- },
- {
   "id": "e23",
   "date": "2026-12-02",
   "day": "Wed 2 Dec",

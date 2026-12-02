@@ -4,18 +4,33 @@
   "name": "APL Apollo Tubes",
   "tags": [
    "In F&O ban",
-   "Deal",
-   "Regulatory"
+   "Deal"
   ],
   "impact": "High",
-  "headline": "Stays in the F&O ban on Wednesday; open offer deadline 8 Dec",
-  "detail": "5paisa's ban list posted Tuesday evening keeps APL Apollo in the F&O ban for Wednesday's session, after it was also in ban on 1 Dec. Tata Steel is selling its tubes and colour-coated businesses to APL Apollo for up to ₹28,000 crore and will take a 26.6% promoter stake, followed by an open offer whose deadline SEBI extended to 8 Dec; SEBI is also examining minority shareholders' concerns.",
-  "watch": "Only position-reducing F&O trades allowed while in ban; any SEBI action on the deal.",
-  "source": "5paisa NSE ban list; Angel One",
-  "source_url": "https://www.5paisa.com/nse-ban-list",
+  "headline": "Tata Steel scraps ₹28,000 cr asset sale; stock stays in F&O ban",
+  "detail": "On 1 Dec Tata Steel ended its agreements to sell Tata Steel Colors (₹16,300 crore) and its tubes business (up to ₹11,700 crore) to APL Apollo after shareholder concerns. Tata Steel will now buy 16.47% from the promoter group at ₹2,100 (it bought 9.91% on 23 Nov) instead of 26.38%, and keeps the open offer for 26% at ₹2,301.40, whose deadline SEBI extended to 8 Dec. APL Apollo remains in the F&O ban on Wednesday per 5paisa's list; a Business Standard headline reported the stock up over 5% in early trade.",
+  "watch": "Only position-reducing F&O trades while in ban; the open-offer schedule and revised-deal filings.",
+  "source": "Kotak Neo; 5paisa NSE ban list",
+  "source_url": "https://www.kotakneo.com/news/stocks/tata-steel-scraps-rs-28000-crore-apollo-asset-sale/",
   "last": 1587.4,
   "prev": 1603.8,
   "pct": -1.02
+ },
+ {
+  "symbol": "TATASTEEL",
+  "name": "Tata Steel",
+  "tags": [
+   "Deal"
+  ],
+  "impact": "Medium",
+  "headline": "Drops planned asset sale to APL Apollo, trims stake purchase",
+  "detail": "Tata Steel's board on 1 Dec cancelled the sale of Tata Steel Colors and the tubes business to APL Apollo (about ₹28,000 crore combined) after investor concerns, and cut its planned promoter-stake purchase in APL Apollo to 16.47% at ₹2,100. The open offer for 26% at ₹2,301.40 stays, capping its maximum holding at 42.47%. The stock closed at ₹163.02 on Tuesday, down 1.65%.",
+  "watch": "Exchange filings on the revised terms and any change to the open offer.",
+  "source": "Kotak Neo",
+  "source_url": "https://www.kotakneo.com/news/stocks/tata-steel-scraps-rs-28000-crore-apollo-asset-sale/",
+  "last": null,
+  "prev": null,
+  "pct": null
  },
  {
   "symbol": "PAYTM",
@@ -24,11 +39,11 @@
    "Block deal"
   ],
   "impact": "High",
-  "headline": "Founder-owned entity may sell up to 2% in a block deal",
-  "detail": "According to CNBC-TV18 reports cited by Upstox (1 Dec, 18:59 IST), Resilient Asset Management BV, which the article says is wholly owned by founder Vijay Shekhar Sharma, may sell up to 2% of Paytm on 2 Dec, worth about ₹2,216 crore, at a floor price of ₹1,752.5 per share, with a 60-day lock-in on further sales. The deal is reported as likely, not confirmed.",
-  "watch": "Block window 08:45–09:00 IST and the exchange block-deal disclosure.",
-  "source": "Upstox (citing CNBC-TV18)",
-  "source_url": "https://upstox.com/news/market-news/stocks/block-deals-buzz-meesho-paytm-lenskart-may-see-large-trades-on-december-2-what-investors-need-to-know/article-204272/",
+  "headline": "Block deals in Paytm, Meesho, Lenskart total about ₹5,965 cr",
+  "detail": "Business Today reported about ₹5,965 crore of block trades across Paytm, Meesho and Lenskart on Wednesday morning. Earlier reports (Upstox, citing CNBC-TV18) said founder-owned Resilient Asset Management BV planned to sell up to 2% of Paytm at a floor of ₹1,752.5 a share, with a 60-day lock-in on further sales.",
+  "watch": "Exchange block-deal disclosure naming buyers and the final price.",
+  "source": "Business Today; Upstox",
+  "source_url": "https://www.businesstoday.in/markets/stocks/story/bt-opening-bell-sensex-falls-751-pts-nifty-gives-up-25700-mark-570640-2026-12-02",
   "last": 1816.0,
   "prev": 1838.7,
   "pct": -1.23
