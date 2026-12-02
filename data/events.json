@@ -1,16 +1,5 @@
 [
  {
-  "id": "e23",
-  "date": "2026-12-02",
-  "day": "Wed 2 Dec",
-  "time_ist": "18:45",
-  "event": "US ADP private payrolls (November; consensus about 80,000)",
-  "affects": "Global risk, NIFTY IT",
-  "priority": "Background",
-  "source": "Univest US week ahead",
-  "source_url": "https://univest.in/blogs/us-markets-week-ahead-30-november-4-december-2026-ism-adp-jobs-report-fed-8-9-december-hike-odds-ist-timings-india-impact"
- },
- {
   "id": "e24",
   "date": "2026-12-02",
   "day": "Wed 2 Dec",

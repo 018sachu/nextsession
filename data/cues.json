@@ -21,8 +21,8 @@
   "change_pct": 0.81,
   "good_when": "up",
   "as_of": "1 Dec close",
-  "note": "Third straight gain, led by Nvidia and other AI chip stocks recovering from November's sell-off (Reuters). Monday close was 7,344.73. US futures were lower on Wednesday morning (S&P 500 E-mini about −0.3% around 15:15 IST).",
-  "source": "Reuters via Yahoo Finance",
+  "note": "Third straight gain on Tuesday, led by Nvidia and AI chip stocks (Reuters). At about 18:30 IST Wednesday, S&P 500 futures were up 0.08%, Nasdaq 100 futures down 0.51% and Dow futures up 0.51% (JournalArta). ADP private payrolls rose 76,000 in November, close to forecasts.",
+  "source": "Reuters via Yahoo Finance; JournalArta",
   "source_url": "https://finance.yahoo.com/markets/stocks/articles/wall-st-futures-gain-ai-102253814.html"
  },
  {
@@ -34,8 +34,8 @@
   "change_pct": 1.31,
   "good_when": "up",
   "as_of": "1 Dec close",
-  "note": "Chip stocks led; Nvidia rose nearly 3%. Nasdaq 100 futures were down about 1% on Wednesday morning (about 15:15 IST) after Marvell's softer outlook (Business Upturn).",
-  "source": "Reuters via Yahoo Finance",
+  "note": "Chip stocks led Tuesday; Nvidia rose 2.7%. At about 18:30 IST Wednesday, S&P 500 futures were up 0.08%, Nasdaq 100 futures down 0.51% and Dow futures up 0.51% (JournalArta). Marvell's softer outlook weighed on tech; Salesforce reports after Wednesday's close.",
+  "source": "Reuters via Yahoo Finance; JournalArta",
   "source_url": "https://finance.yahoo.com/markets/stocks/articles/wall-st-futures-gain-ai-102253814.html"
  },
  {
@@ -47,8 +47,8 @@
   "change_pct": 0.22,
   "good_when": "up",
   "as_of": "1 Dec close",
-  "note": "Lagged as bond yields rose. Dow futures were roughly flat on Wednesday morning. ADP payrolls at 18:45 IST Wednesday; November payrolls Friday.",
-  "source": "Reuters via Yahoo Finance",
+  "note": "Lagged Tuesday as bond yields rose. At about 18:30 IST Wednesday, S&P 500 futures were up 0.08%, Nasdaq 100 futures down 0.51% and Dow futures up 0.51% (JournalArta). November payrolls due Friday 19:00 IST.",
+  "source": "Reuters via Yahoo Finance; JournalArta",
   "source_url": "https://finance.yahoo.com/markets/stocks/articles/wall-st-futures-gain-ai-102253814.html"
  },
  {
@@ -107,14 +107,14 @@
   "id": "brent",
   "group": "Commodities & FX",
   "name": "Brent crude ($/bbl)",
-  "level": 95.03,
+  "level": 96.31,
   "change": null,
   "change_pct": null,
   "good_when": "down",
-  "as_of": "2 Dec, ~12:00 IST (FinScans)",
-  "note": "Holding near $95 after Tuesday's jump of about 4.8% on tanker mine strikes near the Strait of Hormuz; WTI about $86.7. An API report showed a 1.19 mb US crude draw; the official EIA data is due Wednesday evening.",
-  "source": "FinScans",
-  "source_url": "https://finscans.com/news/2026/12/02/brent-hits-9503-as-iranian-mine-attacks-disrupt-gulf-oil"
+  "as_of": "2 Dec, ~15:36 IST (Feb 2027 futures)",
+  "note": "Higher after more tanker attacks in the Gulf (Kotak Neo); TipRanks had Brent at $95.46 early Wednesday and WTI near $87–88. Tuesday's jump was about 4.8% after mine strikes near the Strait of Hormuz. US EIA inventory data around 21:00 IST.",
+  "source": "Kotak Neo closing bell (via Wellstrack)",
+  "source_url": "https://wellstrack.com/news/article/165141/closing-bell-2-december-2026-sensex-and-nifty-fall-for-second-straight-day-broad"
  },
  {
   "id": "usdinr",
@@ -137,7 +137,7 @@
   "change": null,
   "change_pct": null,
   "good_when": "up",
-  "as_of": "1 Dec, provisional (NSE cash market); 2 Dec figures not out at 16:45 IST",
+  "as_of": "1 Dec, provisional (NSE cash market); 2 Dec figures not found by 19:30 IST",
   "note": "Gross buys ₹18,270 cr vs sales ₹17,666 cr; Quantsapp counts 21 straight net-buying sessions. November ended with about ₹1.36 lakh cr of net buying. Wednesday's figures are usually published in the evening.",
   "source": "Quantsapp (NSE provisional)",
   "source_url": "https://www.quantsapp.com/fii-dii"
@@ -150,7 +150,7 @@
   "change": null,
   "change_pct": null,
   "good_when": "up",
-  "as_of": "1 Dec, provisional (NSE cash market); 2 Dec figures not out at 16:45 IST",
+  "as_of": "1 Dec, provisional (NSE cash market); 2 Dec figures not found by 19:30 IST",
   "note": "Small net sale (buys ₹16,117 cr, sales ₹16,236 cr); third selling session in a row.",
   "source": "Quantsapp (NSE provisional)",
   "source_url": "https://www.quantsapp.com/fii-dii"

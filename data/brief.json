@@ -3,9 +3,9 @@
   "session": "Thu 3 Dec 2026",
   "session_date": "2026-12-03",
   "run": "Evening brief",
-  "prepared_at": "Wed 2 Dec 2026, 16:45 IST",
-  "next_refresh": "Evening brief, Wed 2 Dec, ~19:00 IST",
-  "calendar_note": "Wed 2 Dec was a normal NSE session and Thu 3 Dec is the next one; NSE's next listed 2026 holiday is Fri 25 Dec (Christmas). This evening brief covers Wednesday's close, the RBI decision due Friday, crude near $95 and weaker US tech futures. NSE's provisional FII/DII figures for 2 Dec and the F&O ban list for 3 Dec were not yet published at 16:45 IST; the cash-flow cards still show 1 Dec. Index cards, charts, option data and stock prices update automatically from NSE's end-of-day files shortly after this push; Kite was not used.",
+  "prepared_at": "Wed 2 Dec 2026, 19:30 IST",
+  "next_refresh": "Evening brief, Wed 2 Dec, ~22:00 IST",
+  "calendar_note": "Wed 2 Dec was a normal NSE session and Thu 3 Dec is the next one; NSE's next listed 2026 holiday is Fri 25 Dec (Christmas). This 19:30 refresh adds the US ADP jobs figure, Wednesday's US pre-market moves and a later Brent quote. NSE's provisional FII/DII figures for 2 Dec and the F&O ban list for 3 Dec could not be found in any reachable source by 19:30 IST, so the cash-flow cards still show 1 Dec and the ban tags reflect the latest published list. Index cards, charts, option data and stock prices update automatically from NSE's end-of-day files; Kite was not used.",
   "calendar_source": "NSE trading holidays 2026 (circular FAOP71777)",
   "calendar_url": "https://nsearchives.nseindia.com/content/circulars/FAOP71777.pdf",
   "headline": "Nifty slips to 25,670 as IT sells off and Brent holds near $95"

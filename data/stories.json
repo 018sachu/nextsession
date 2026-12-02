@@ -37,7 +37,7 @@
   "rank": 3,
   "priority": "High",
   "headline": "Brent holds near $95 as Hormuz mine strikes squeeze Gulf flows",
-  "what": "Brent was about $95.03 and WTI about $86.68 around midday IST on Wednesday, after Tuesday's jump of nearly 5% when mines hit three tankers in the Strait of Hormuz. FinScans, citing shipping data, said Middle East oil flows fell to just over 9 million barrels a day last week from about 23 mb/d in mid-October. An industry (API) report showed a 1.19 mb US crude draw. Some analysts it cites still see a supply surplus next year.",
+  "what": "Brent was about $95 around midday IST on Wednesday and February Brent futures about $96.31 by 15:36 IST, with Kotak Neo citing further tanker attacks in the Gulf, after Tuesday's jump of nearly 5% when mines hit three tankers in the Strait of Hormuz. FinScans, citing shipping data, said Middle East oil flows fell to just over 9 million barrels a day last week from about 23 mb/d in mid-October. An industry (API) report showed a 1.19 mb US crude draw. Some analysts it cites still see a supply surplus next year.",
   "who": "Oil marketing companies (BPCL was among Wednesday's biggest Nifty losers), paints, aviation, chemicals and the rupee.",
   "why": "India imports most of its crude, so sustained higher prices widen the import bill and add to inflation two days before the RBI decision.",
   "watch": "US EIA inventory data around 21:00 IST; further Gulf shipping incidents.",
@@ -45,23 +45,23 @@
   "source": "FinScans",
   "source_url": "https://finscans.com/news/2026/12/02/brent-hits-9503-as-iranian-mine-attacks-disrupt-gulf-oil",
   "event_time": "1–2 Dec",
-  "updated": "2 Dec, 16:45 IST"
+  "updated": "2 Dec, 19:30 IST"
  },
  {
   "id": "us-futures-2dec",
   "section": "top",
   "rank": 4,
   "priority": "Medium",
-  "headline": "Nasdaq futures drop about 1% after Marvell's soft outlook; US 10-year above 5%",
-  "what": "Nasdaq 100 futures were down about 1% and S&P 500 futures about 0.3% around 15:15 IST, with Dow futures roughly flat, after chipmaker Marvell's forward sales guidance disappointed despite beating estimates. The US 10-year yield was about 5.07% after rising 11.5 bp on Tuesday on strong factory and job-openings data. In Asia the Hang Seng closed 0.6% lower and Shanghai edged up 0.4%; Kospi and Nikkei kept smaller gains.",
+  "headline": "US tech futures stay weaker after Marvell; ADP payrolls in line, US 10-year near 5.05%",
+  "what": "Around 18:30 IST Nasdaq 100 futures were down about 0.5% while S&P 500 futures were flat and Dow futures up about 0.5%, after chipmaker Marvell's forward guidance disappointed. ADP said US private employers added 76,000 jobs in November, close to the 75,000 forecast, and revised October down to 67,000; yields and the dollar barely moved, with the 10-year near 5.05%. In Asia the Hang Seng closed 0.6% lower and Shanghai edged up 0.4%; Kospi and Nikkei kept smaller gains.",
   "who": "NIFTY IT, FPI flows, the rupee.",
   "why": "Indian IT fell on Wednesday partly on rotation back into global chip stocks; higher US yields and a firm dollar tend to weigh on emerging-market flows. A Fed hike at the 8–9 Dec meeting is being priced.",
-  "watch": "US ADP payrolls at 18:45 IST; the Wall Street close; Friday's US payrolls.",
+  "watch": "The Wall Street close tonight; Salesforce results after the US close; Friday's US payrolls (19:00 IST).",
   "symbols": "",
-  "source": "Business Upturn; PreMarketDaily",
-  "source_url": "https://businessupturn.com/usa/money/us-markets/nasdaq-futures-slide-nearly-1-while-dow-futures-rise-as-wall-street-faces-renewed-technology-pressure/",
+  "source": "JournalArta; FXEmpire",
+  "source_url": "https://journalarta.com/en/2026/12/02/stock-market-today-dow-futures-rise-as-nasdaq-contracts-fall/",
   "event_time": "2 Dec, US pre-market",
-  "updated": "2 Dec, 16:45 IST"
+  "updated": "2 Dec, 19:30 IST"
  },
  {
   "id": "it-2dec",
