@@ -12,9 +12,9 @@
   "watch": "Only position-reducing F&O trades while in ban; the open-offer schedule and revised-deal filings.",
   "source": "Kotak Neo; Trendlyne; Tapetide",
   "source_url": "https://www.kotakneo.com/news/stocks/tata-steel-scraps-rs-28000-crore-apollo-asset-sale/",
-  "last": 1587.4,
-  "prev": 1603.8,
-  "pct": -1.02
+  "last": 1620.0,
+  "prev": 1587.4,
+  "pct": 2.05
  },
  {
   "symbol": "TATASTEEL",
@@ -28,9 +28,9 @@
   "watch": "Exchange filings on the revised terms and any change to the open offer.",
   "source": "Kotak Neo",
   "source_url": "https://www.kotakneo.com/news/stocks/tata-steel-scraps-rs-28000-crore-apollo-asset-sale/",
-  "last": 163.02,
-  "prev": 165.75,
-  "pct": -1.65
+  "last": 161.4,
+  "prev": 163.02,
+  "pct": -0.99
  },
  {
   "symbol": "PAYTM",
@@ -44,9 +44,9 @@
   "watch": "Exchange block-deal disclosure naming buyers and the final price.",
   "source": "Angel One; Trendlyne",
   "source_url": "https://angelone.in/news/market-updates/stocks-to-watch-today-tata-steel-apl-apollo-paytm-and-others-december-2-2026",
-  "last": 1816.0,
-  "prev": 1838.7,
-  "pct": -1.23
+  "last": 1747.0,
+  "prev": 1816.0,
+  "pct": -3.8
  },
  {
   "symbol": "LT",
@@ -60,9 +60,9 @@
   "watch": "Order-inflow commentary; how the stock trades against a weak market.",
   "source": "L&T press release; Business Today",
   "source_url": "https://www.larsentoubro.com/pressreleases/2026/2026-12-02-lt-wins-major-order-for-bengaluru-airport-expansion",
-  "last": 4132.4,
-  "prev": 4200.0,
-  "pct": -1.61
+  "last": 4110.0,
+  "prev": 4132.4,
+  "pct": -0.54
  },
  {
   "symbol": "MANAPPURAM",
@@ -76,9 +76,9 @@
   "watch": "NSE's ban list for Thursday.",
   "source": "Tapetide F&O ban list",
   "source_url": "https://tapetide.com/insight/fno-ban-list",
-  "last": 265.1,
-  "prev": 265.0,
-  "pct": 0.04
+  "last": 260.25,
+  "prev": 265.1,
+  "pct": -1.83
  },
  {
   "symbol": "AMBUJACEM",
@@ -92,9 +92,9 @@
   "watch": "Not in Wednesday's ban list (5paisa); still listed as a possible entrant.",
   "source": "Tapetide F&O ban list",
   "source_url": "https://tapetide.com/insight/fno-ban-list",
-  "last": 386.6,
-  "prev": 393.0,
-  "pct": -1.63
+  "last": 378.9,
+  "prev": 386.6,
+  "pct": -1.99
  },
  {
   "symbol": "KAYNES",
@@ -108,9 +108,9 @@
   "watch": "Whether NSE lists it in the ban for Thursday; if so only position-reducing F&O trades are allowed.",
   "source": "ScanX",
   "source_url": "https://scanx.trade/stock-market-news/equity-markets/f-o-ban-list-02-december-2026-stocks-ban-mwpl-watchlist-kaynes/57722439",
-  "last": 2721.0,
-  "prev": 2736.5,
-  "pct": -0.57
+  "last": 2706.0,
+  "prev": 2721.0,
+  "pct": -0.55
  },
  {
   "symbol": "BANDHANBNK",
@@ -124,9 +124,9 @@
   "watch": "Not in Wednesday's ban list (5paisa); still listed as a possible entrant.",
   "source": "Tapetide F&O ban list",
   "source_url": "https://tapetide.com/insight/fno-ban-list",
-  "last": 165.67,
-  "prev": 169.36,
-  "pct": -2.18
+  "last": 165.45,
+  "prev": 165.67,
+  "pct": -0.13
  },
  {
   "symbol": "ZYDUSLIFE",
@@ -141,9 +141,9 @@
   "watch": "Deal value and funding in the exchange filing; any FDA announcement.",
   "source": "Marketcalls post-market report",
   "source_url": "https://www.marketcalls.in/futures-and-options/post-market-report-30-november-2026.html",
-  "last": 1195.4,
-  "prev": 1177.4,
-  "pct": 1.53
+  "last": 1199.0,
+  "prev": 1195.4,
+  "pct": 0.3
  },
  {
   "symbol": "TCS",
@@ -158,9 +158,9 @@
   "watch": "Any company commentary; US tech futures and Nasdaq after Marvell's outlook.",
   "source": "DSIJ; Equitymaster",
   "source_url": "https://insights.dsij.in/dsijarticledetail/closing-bell-sensex-nifty-extend-losses-for-2nd-day-it-fmcg-and-realty-stocks-fall-60745",
-  "last": 2625.1,
-  "prev": 2600.2,
-  "pct": 0.96
+  "last": 2522.3,
+  "prev": 2625.1,
+  "pct": -3.92
  },
  {
   "symbol": "HCLTECH",
@@ -174,9 +174,9 @@
   "watch": "Sector moves and US tech cues overnight.",
   "source": "DSIJ",
   "source_url": "https://insights.dsij.in/dsijarticledetail/closing-bell-sensex-nifty-extend-losses-for-2nd-day-it-fmcg-and-realty-stocks-fall-60745",
-  "last": 1433.6,
-  "prev": 1434.8,
-  "pct": -0.08
+  "last": 1395.0,
+  "prev": 1433.6,
+  "pct": -2.69
  },
  {
   "symbol": "BPCL",
@@ -190,9 +190,9 @@
   "watch": "Brent and the EIA inventory report; any fuel-price or excise comment.",
   "source": "Trendlyne",
   "source_url": "https://trendlyne.com/posts/5971538/market-trades-lower-piramal-pharma-to-invest-50-million-in-api-expansion",
-  "last": 302.6,
-  "prev": 311.5,
-  "pct": -2.86
+  "last": 290.95,
+  "prev": 302.6,
+  "pct": -3.85
  },
  {
   "symbol": "HEROMOTOCO",
@@ -206,9 +206,9 @@
   "watch": "Dealer inventory commentary and peer volumes.",
   "source": "Angel One; Marketcalls",
   "source_url": "https://angelone.in/news/market-updates/stocks-to-watch-today-tata-steel-apl-apollo-paytm-and-others-december-2-2026",
-  "last": 5450.0,
-  "prev": 5732.0,
-  "pct": -4.92
+  "last": 5352.0,
+  "prev": 5450.0,
+  "pct": -1.8
  },
  {
   "symbol": "NMDC",
@@ -222,9 +222,9 @@
   "watch": "Iron-ore price changes; position-limit status.",
   "source": "Marketcalls",
   "source_url": "https://www.marketcalls.in/futures-and-options/pre-market-report-2-december-2026.html",
-  "last": 68.35,
-  "prev": 69.58,
-  "pct": -1.77
+  "last": 68.25,
+  "prev": 68.35,
+  "pct": -0.15
  },
  {
   "symbol": "IDEA",
@@ -239,9 +239,9 @@
   "watch": "Position-limit usage against the 95% ban trigger.",
   "source": "Angel One; Tapetide",
   "source_url": "https://angelone.in/news/market-updates/stocks-to-watch-today-tata-steel-apl-apollo-paytm-and-others-december-2-2026",
-  "last": 11.83,
-  "prev": 11.64,
-  "pct": 1.63
+  "last": 11.64,
+  "prev": 11.83,
+  "pct": -1.61
  },
  {
   "symbol": "INDIANB",
@@ -255,8 +255,8 @@
   "watch": "Other banks' lending-rate moves around Friday's policy.",
   "source": "Angel One",
   "source_url": "https://angelone.in/news/market-updates/stocks-to-watch-today-tata-steel-apl-apollo-paytm-and-others-december-2-2026",
-  "last": 927.25,
-  "prev": 961.15,
-  "pct": -3.53
+  "last": 921.0,
+  "prev": 927.25,
+  "pct": -0.67
  }
 ]
