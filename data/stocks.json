@@ -28,9 +28,9 @@
   "watch": "Exchange filings on the revised terms and any change to the open offer.",
   "source": "Kotak Neo",
   "source_url": "https://www.kotakneo.com/news/stocks/tata-steel-scraps-rs-28000-crore-apollo-asset-sale/",
-  "last": null,
-  "prev": null,
-  "pct": null
+  "last": 163.02,
+  "prev": 165.75,
+  "pct": -1.65
  },
  {
   "symbol": "PAYTM",
