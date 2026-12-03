@@ -1,25 +1,14 @@
 [
  {
-  "id": "e16",
+  "id": "e28",
   "date": "2026-12-03",
   "day": "Thu 3 Dec",
-  "time_ist": "From open",
-  "event": "SEBI: digital KYC for NRI and foreign clients from FATF-compliant countries becomes usable",
-  "affects": "Brokers, NRI investors",
+  "time_ist": "19:30",
+  "event": "Japan's finance minister and US Treasury Secretary hold online talks on the yen's weakness",
+  "affects": "Yen, dollar index, Asian currencies including the rupee",
   "priority": "Background",
-  "source": "ETV Bharat (IANS)",
-  "source_url": "https://www.etvbharat.com/en/business/december-2026-financial-changes-sbi-credit-card-charges-sebi-margin-rules-aadhaar-updates-and-more-enn26112804395"
- },
- {
-  "id": "e17",
-  "date": "2026-12-03",
-  "day": "Thu 3 Dec",
-  "time_ist": "~20:30",
-  "event": "US ISM services index (November)",
-  "affects": "Global risk, NIFTY IT",
-  "priority": "Background",
-  "source": "NordFX week ahead",
-  "source_url": "https://nordfx.com/market-news/market-pulse-november-30-2026"
+  "source": "Newsquawk (via StockNow)",
+  "source_url": "https://stocknow.ai/en/breaking-news/rs4ed5jh03r4s0m4zgwa8qzq/newsquawk-daily-asia-pac-opening-news-3rd-december-2026"
  },
  {
   "id": "e20",
@@ -33,6 +22,17 @@
   "source_url": "https://www.asiaone.com/money/asia-stocks-pause-dollar-supported-ai-fed-risks-focus"
  },
  {
+  "id": "e16",
+  "date": "2026-12-03",
+  "day": "Thu 3 Dec",
+  "time_ist": "From open",
+  "event": "SEBI: digital KYC for NRI and foreign clients from FATF-compliant countries becomes usable",
+  "affects": "Brokers, NRI investors",
+  "priority": "Background",
+  "source": "ETV Bharat (IANS)",
+  "source_url": "https://www.etvbharat.com/en/business/december-2026-financial-changes-sbi-credit-card-charges-sebi-margin-rules-aadhaar-updates-and-more-enn26112804395"
+ },
+ {
   "id": "e26",
   "date": "2026-12-03",
   "day": "Thu 3 Dec",
@@ -42,6 +42,28 @@
   "priority": "Background",
   "source": "Angel One stocks to watch",
   "source_url": "https://angelone.in/news/market-updates/stocks-to-watch-today-tata-steel-apl-apollo-paytm-and-others-december-2-2026"
+ },
+ {
+  "id": "e17",
+  "date": "2026-12-03",
+  "day": "Thu 3 Dec",
+  "time_ist": "~20:30",
+  "event": "US ISM services index (November)",
+  "affects": "Global risk, NIFTY IT",
+  "priority": "Background",
+  "source": "NordFX week ahead",
+  "source_url": "https://nordfx.com/market-news/market-pulse-november-30-2026"
+ },
+ {
+  "id": "e9",
+  "date": "2026-12-04",
+  "day": "Fri 4 Dec",
+  "time_ist": "10:00",
+  "event": "RBI policy decision; most economists expect a 25 bp hike to 5.75%, SBI Research and ICRA among those calling for 50 bp",
+  "affects": "BANK NIFTY, NBFCs, rate-sensitive stocks",
+  "priority": "High",
+  "source": "Business Standard poll",
+  "source_url": "https://www.business-standard.com/economy/news/25-bps-rate-hike-seen-on-higher-prices-growth-business-standard-poll-126113001252_1.html"
  },
  {
   "id": "e10",
@@ -75,17 +97,6 @@
   "priority": "Background",
   "source": "AIR News",
   "source_url": "https://www.airnews.in/articles/5b8679afc9-idfc-first-bank-weighs-8-000-crore-fundraise-as-stock-slips-1-43?feed=stocks"
- },
- {
-  "id": "e9",
-  "date": "2026-12-04",
-  "day": "Fri 4 Dec",
-  "time_ist": "10:00",
-  "event": "RBI policy decision; most economists expect a 25 bp hike to 5.75%, SBI Research and ICRA among those calling for 50 bp",
-  "affects": "BANK NIFTY, NBFCs, rate-sensitive stocks",
-  "priority": "High",
-  "source": "Business Standard poll",
-  "source_url": "https://www.business-standard.com/economy/news/25-bps-rate-hike-seen-on-higher-prices-growth-business-standard-poll-126113001252_1.html"
  },
  {
   "id": "e18",

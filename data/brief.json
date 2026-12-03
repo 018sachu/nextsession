@@ -3,11 +3,11 @@
   "session": "Thu 3 Dec 2026",
   "session_date": "2026-12-03",
   "run": "Pre-open refresh",
-  "prepared_at": "Thu 3 Dec 2026, 04:30 IST",
-  "next_refresh": "Evening brief, Thu 3 Dec, ~17:00 IST",
-  "calendar_note": "Thu 3 Dec is an NSE trading day; NSE's next listed 2026 holiday is Fri 25 Dec (Christmas). This 04:30 IST pre-open refresh adds Wednesday's Wall Street close, Salesforce and Snowflake after-hours moves, late Brent, US 10-year, dollar, gold and VIX levels, and a SEBI clarification on MII governance. It ran before GIFT Nifty's 06:30 IST start and the Asian open, so those cards still show Wednesday's readings. No published F&O ban list for 3 Dec could be found, so ban tags reflect the latest list checked (for 2 Dec). The Kite login has expired, so Kite data was not used: market numbers, option data and stock prices are from the previous snapshot (NSE end-of-day files, 2 Dec close).",
+  "prepared_at": "Thu 3 Dec 2026, 07:30 IST",
+  "next_refresh": "Pre-open refresh, Thu 3 Dec, ~10:00 IST",
+  "calendar_note": "Thu 3 Dec is an NSE trading day; NSE's next listed 2026 holiday is Fri 25 Dec (Christmas). This 07:30 IST pre-open refresh adds GIFT Nifty's Thursday morning quote, early Asian moves (Kospi and Nikkei levels from 06:17 IST; Hang Seng and Shanghai as percentages only), Thursday-morning Brent, NSDL's FPI figure, and an unconfirmed Iranian claim about Saudi oil sites. No published F&O ban list for 3 Dec could be found, so ban tags still reflect the latest list checked (2 Dec). No new SEBI items since the last run. Kite was not used (per the runbook): market numbers, option data and stock prices are NSE end-of-day figures for the 2 Dec close; USD/INR is Wednesday's close.",
   "calendar_source": "NSE trading holidays 2026 (circular FAOP71777)",
   "calendar_url": "https://nsearchives.nseindia.com/content/circulars/FAOP71777.pdf",
-  "headline": "Wall Street ends mixed and Salesforce slides after hours as markets await Friday's RBI decision"
+  "headline": "GIFT Nifty trades above Wednesday's close as Brent holds near $96"
  }
 ]
