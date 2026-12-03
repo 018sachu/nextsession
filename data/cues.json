@@ -107,14 +107,14 @@
   "id": "brent",
   "group": "Commodities & FX",
   "name": "Brent crude ($/bbl)",
-  "level": 94.53,
-  "change": -0.98,
-  "change_pct": -1.03,
+  "level": 93.8,
+  "change": -1.53,
+  "change_pct": -1.6,
   "good_when": "down",
-  "as_of": "3 Dec, 14:30 IST (09:00 GMT)",
-  "note": "Front-month Brent was $0.98 lower at 09:00 GMT after US government data showed crude stocks rising 3.3 million barrels to 422.2 million in the week to 27 Nov; attacks on shipping in the Strait of Hormuz kept a floor under prices. Trading Economics showed about $93.7 later on Thursday (CFD quote, no time given). % change computed from the source's dollar move.",
-  "source": "Engine (Lloyd's List); Trading Economics",
-  "source_url": "https://www.engine.online/news/brent-eases-as-us-crude-stocks-climb-84f5"
+  "as_of": "3 Dec, afternoon (Trading Economics CFD, read ~17:20 IST; no time given)",
+  "note": "Down about 1.6% on the day to below $94, against a previous close of $95.33, after US government data showed crude stocks rising 3.3 million barrels to 422.2 million in the week to 27 Nov (Engine/Lloyd's List had Brent at $94.53 at 09:00 GMT). Attacks on shipping in the Strait of Hormuz keep supply risk in view. Trading Economics' widgets showed $93.5–93.8 at different moments.",
+  "source": "Trading Economics; Engine (Lloyd's List)",
+  "source_url": "https://tradingeconomics.com/commodity/brent-crude-oil"
  },
  {
   "id": "usdinr",
@@ -137,7 +137,7 @@
   "change": null,
   "change_pct": null,
   "good_when": "up",
-  "as_of": "2 Dec, provisional (latest; 3 Dec figures not published by 16:30 IST)",
+  "as_of": "2 Dec, provisional (latest; 3 Dec figures not published by 17:20 IST)",
   "note": "Net buyers for a second December session, larger than Tuesday's ₹604 cr; NiftyTrader counts a 16-session buying streak. December to date: about ₹1,892 cr net buying in NSE cash. NSDL data put FPI net equity investment at ₹10,242 cr for 1–2 Dec (Upstox).",
   "source": "Trendlyne; NiftyTrader (NSE provisional)",
   "source_url": "https://www.niftytrader.in/fii-dii-data"
@@ -150,7 +150,7 @@
   "change": null,
   "change_pct": null,
   "good_when": "up",
-  "as_of": "2 Dec, provisional (latest; 3 Dec figures not published by 16:30 IST)",
+  "as_of": "2 Dec, provisional (latest; 3 Dec figures not published by 17:20 IST)",
   "note": "Back to net buying after three selling sessions. December to date: about ₹2,149 cr net buying.",
   "source": "Trendlyne; NiftyTrader (NSE provisional)",
   "source_url": "https://www.niftytrader.in/fii-dii-data"

@@ -3,9 +3,9 @@
   "session": "Fri 4 Dec 2026",
   "session_date": "2026-12-04",
   "run": "Evening brief",
-  "prepared_at": "Thu 3 Dec 2026, 16:30 IST",
+  "prepared_at": "Thu 3 Dec 2026, 17:25 IST",
   "next_refresh": "Evening brief update, ~19:00 IST",
-  "calendar_note": "Thu 3 Dec was an NSE trading day and Fri 4 Dec is one too; NSE's next listed 2026 holiday is Fri 25 Dec (Christmas). Closing levels in the stories come from Upstox's market wrap (16:03 IST). Index charts, option data and stock prices still show NSE's 2 Dec close until the automatic NSE data job adds Thursday's files later this evening; Nifty max pain is from the same 2 Dec data. FII/DII figures for Thursday were not yet out at 16:30 IST. GIFT Nifty is a delayed 13:30 IST reading (no post-close quote found). Kite was not used (per the runbook).",
+  "calendar_note": "Thu 3 Dec was an NSE trading day and Fri 4 Dec is one too; NSE's next listed 2026 holiday is Fri 25 Dec (Christmas). Closing levels in the stories come from Upstox's market wrap (16:03 IST). Index charts, option data and stock prices still show NSE's 2 Dec close until the automatic NSE data job adds Thursday's files later this evening; Nifty max pain is from the same 2 Dec data. FII/DII figures for Thursday were not yet out at 17:20 IST, and NSE's F&O ban list for Friday had not been published. GIFT Nifty is a delayed 13:30 IST reading (no post-close quote found). Kite was not used (per the runbook).",
   "calendar_source": "NSE trading holidays 2026 (circular FAOP71777)",
   "calendar_url": "https://nsearchives.nseindia.com/content/circulars/FAOP71777.pdf",
   "headline": "RBI rate decision lands Friday after Nifty's third straight dip"
