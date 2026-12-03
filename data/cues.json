@@ -21,8 +21,8 @@
   "change_pct": -0.04,
   "good_when": "up",
   "as_of": "2 Dec close",
-  "note": "Wednesday's close (latest completed US session): the Dow rose 0.63% to 51,257.32, the Nasdaq fell 0.45% and the S&P 500 was flat. Shortly after Thursday's open (about 09:33 ET / 20:03 IST, Yahoo Finance) the S&P 500 was at 7,350.54 (−0.69%), the Dow at 50,811.86 (−0.87%) and the Nasdaq at 24,533.74 (−0.63%), as Nvidia's CEO prepared to testify to the Senate Banking Committee and bitcoin fell about 11% to near $53,000. The November ISM services index was still due (~20:30 IST).",
-  "source": "Vista Global; Yahoo Finance",
+  "note": "Wednesday's close (latest completed US session): the Dow rose 0.63% to 51,257.32, the Nasdaq fell 0.45% and the S&P 500 was flat. At 10:00 ET (20:30 IST) Thursday, Reuters had the Dow at 50,969.23 (−0.56%), the S&P 500 at 7,374.94 (−0.35%) and the Nasdaq at 24,637.33 (−0.21%), off their early lows, as Nvidia's CEO testified to the Senate Banking Committee, bitcoin slid to a two-year low and Salesforce fell about 10% on weak guidance. The US close is due about 02:30 IST Friday.",
+  "source": "Vista Global; Reuters via MarketScreener",
   "source_url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-3-dow-sp-500-nasdaq-091840533.html"
  },
  {
@@ -34,8 +34,8 @@
   "change_pct": -0.45,
   "good_when": "up",
   "as_of": "2 Dec close",
-  "note": "Wednesday's close (latest completed US session): the Dow rose 0.63% to 51,257.32, the Nasdaq fell 0.45% and the S&P 500 was flat. Shortly after Thursday's open (about 09:33 ET / 20:03 IST, Yahoo Finance) the S&P 500 was at 7,350.54 (−0.69%), the Dow at 50,811.86 (−0.87%) and the Nasdaq at 24,533.74 (−0.63%), as Nvidia's CEO prepared to testify to the Senate Banking Committee and bitcoin fell about 11% to near $53,000. The November ISM services index was still due (~20:30 IST).",
-  "source": "Vista Global; Yahoo Finance",
+  "note": "Wednesday's close (latest completed US session): the Dow rose 0.63% to 51,257.32, the Nasdaq fell 0.45% and the S&P 500 was flat. At 10:00 ET (20:30 IST) Thursday, Reuters had the Dow at 50,969.23 (−0.56%), the S&P 500 at 7,374.94 (−0.35%) and the Nasdaq at 24,637.33 (−0.21%), off their early lows, as Nvidia's CEO testified to the Senate Banking Committee, bitcoin slid to a two-year low and Salesforce fell about 10% on weak guidance. The US close is due about 02:30 IST Friday.",
+  "source": "Vista Global; Reuters via MarketScreener",
   "source_url": "https://vistapglobal.com/dow-hits-51257-as-healthcare-and-defensives-lead-tech-slips-on-nvidia-scrutiny-and-salesforce-sinks-after-the-bell-wednesday-december-2-2026-ant-crm-eprx-evr-googl-ibb-ko-lly-modd/"
  },
  {
@@ -47,8 +47,8 @@
   "change_pct": 0.63,
   "good_when": "up",
   "as_of": "2 Dec close",
-  "note": "Wednesday's close (latest completed US session): the Dow rose 0.63% to 51,257.32, the Nasdaq fell 0.45% and the S&P 500 was flat. Shortly after Thursday's open (about 09:33 ET / 20:03 IST, Yahoo Finance) the S&P 500 was at 7,350.54 (−0.69%), the Dow at 50,811.86 (−0.87%) and the Nasdaq at 24,533.74 (−0.63%), as Nvidia's CEO prepared to testify to the Senate Banking Committee and bitcoin fell about 11% to near $53,000. The November ISM services index was still due (~20:30 IST).",
-  "source": "Vista Global; Yahoo Finance",
+  "note": "Wednesday's close (latest completed US session): the Dow rose 0.63% to 51,257.32, the Nasdaq fell 0.45% and the S&P 500 was flat. At 10:00 ET (20:30 IST) Thursday, Reuters had the Dow at 50,969.23 (−0.56%), the S&P 500 at 7,374.94 (−0.35%) and the Nasdaq at 24,637.33 (−0.21%), off their early lows, as Nvidia's CEO testified to the Senate Banking Committee, bitcoin slid to a two-year low and Salesforce fell about 10% on weak guidance. The US close is due about 02:30 IST Friday.",
+  "source": "Vista Global; Reuters via MarketScreener",
   "source_url": "https://vistapglobal.com/dow-hits-51257-as-healthcare-and-defensives-lead-tech-slips-on-nvidia-scrutiny-and-salesforce-sinks-after-the-bell-wednesday-december-2-2026-ant-crm-eprx-evr-googl-ibb-ko-lly-modd/"
  },
  {
@@ -107,14 +107,14 @@
   "id": "brent",
   "group": "Commodities & FX",
   "name": "Brent crude ($/bbl)",
-  "level": 93.1,
-  "change": -2.22,
-  "change_pct": -2.33,
+  "level": 93.74,
+  "change": -1.59,
+  "change_pct": -1.67,
   "good_when": "down",
-  "as_of": "3 Dec, CFD (Trading Economics commodity table, read ~21:20 IST)",
-  "note": "Brent was down about $2.22 (2.3%) at $93.10 in the evening, after US government data showed crude stocks rising 3.3 million barrels to 422.2 million in the week to 27 Nov; it had gained about 5.4% over the previous two sessions. Renewed attacks on tankers in the Strait of Hormuz keep supply risk in view.",
+  "as_of": "3 Dec, CFD (Trading Economics, read ~22:15 IST)",
+  "note": "Brent was down about $1.59 (1.7%) at $93.74 late Thursday evening IST, after US government data showed crude stocks rising 3.3 million barrels to 422.2 million in the week to 27 Nov against an expected draw, and US output hit a record; it had gained about 5.4% over the previous two sessions. Iranian attacks on tankers in the Strait of Hormuz keep supply risk in view.",
   "source": "Trading Economics",
-  "source_url": "https://tradingeconomics.com/commodity/gold"
+  "source_url": "https://tradingeconomics.com/commodity/brent-crude-oil"
  },
  {
   "id": "usdinr",
