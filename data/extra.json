@@ -373,13 +373,18 @@
    "date": "2026-12-02",
    "fii": 1288.4,
    "dii": 2268.03
+  },
+  {
+   "date": "2026-12-03",
+   "fii": -1096,
+   "dii": 18
   }
  ],
  "flows_src": {
-  "name": "NiftyTrader; Trendlyne (NSE provisional cash-market data)",
+  "name": "NiftyTrader; Trendlyne; CNBC-TV18 via TheReader (NSE provisional cash-market data)",
   "url": "https://www.niftytrader.in/fii-dii-data",
-  "mtd_fii": 1892.4,
-  "mtd_dii": 2149.03
+  "mtd_fii": 796.4,
+  "mtd_dii": 2167.03
  },
  "movers": [
   {
@@ -688,53 +693,53 @@
    "id": "us10y",
    "group": "Global macro",
    "name": "US 10-year yield (%)",
-   "level": 5.07,
-   "change": null,
-   "change_pct": null,
+   "level": 5.05,
+   "change": -0.02,
+   "change_pct": -0.4,
    "good_when": "none",
-   "as_of": "3 Dec, US pre-market (TipRanks, updated 16:53 IST)",
-   "note": "TipRanks put the 10-year yield at 5.07% on Thursday morning in the US (Yahoo Finance had 5.08% at about 14:50 IST); no comparison basis was given, so no change is shown. CME FedWatch showed about a 91.5% chance of a quarter-point hike at the 8–9 Dec Fed meeting; US payrolls are due Friday.",
-   "source": "TipRanks",
-   "source_url": "https://www.tipranks.com/news/treasury-yields-above-5-test-u-s-stocks-ahead-of-ism-services-data-and-jobless-claims"
+   "as_of": "3 Dec, ~09:33 ET / 20:03 IST (Yahoo Finance, ^TNX)",
+   "note": "The 10-year yield eased slightly to about 5.05% near the US open, still above 5%. CME FedWatch showed about a 91% chance of a quarter-point Fed hike this month; US payrolls are due Friday.",
+   "source": "Yahoo Finance",
+   "source_url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-3-dow-sp-500-nasdaq-091840533.html"
   },
   {
    "id": "dxy",
    "group": "Global macro",
    "name": "US dollar index",
-   "level": 105.01,
-   "change": 0.18,
-   "change_pct": 0.17,
+   "level": 105.04,
+   "change": 0.2,
+   "change_pct": 0.19,
    "good_when": "down",
-   "as_of": "3 Dec, Indian morning (The Hindu, 10:14 IST)",
-   "note": "Above 105 for the first time in about 21 months, a sixth day of gains on Fed hike bets and Middle East tensions (FinScans). Business Today quoted 104.85 at a different time.",
-   "source": "The Hindu (via KhanList); FinScans",
-   "source_url": "https://khanlist.com/story/rupee-falls-14-paise-to-9309-against-us-dollar-d227b497"
+   "as_of": "3 Dec, Trading Economics currency table (read ~20:25 IST)",
+   "note": "Holding above 105, around a 21-month high, on Fed hike bets and Middle East tensions.",
+   "source": "Trading Economics",
+   "source_url": "https://tradingeconomics.com/commodity/gold"
   },
   {
    "id": "gold",
    "group": "Global macro",
    "name": "Gold ($/oz)",
-   "level": 3762.9,
-   "change": 83.5,
-   "change_pct": 2.27,
+   "level": 3767.0,
+   "change": 87.5,
+   "change_pct": 2.38,
    "good_when": "none",
-   "as_of": "3 Dec, 06:28 ET / 16:58 IST (futures, JournalArta)",
-   "note": "Gold futures were up about 2.3% in early US hours, extending Wednesday's gain of about 1.5%; change computed from the reported percentage. Bitcoin fell to a two-year low the same morning (Reuters).",
-   "source": "JournalArta; Reuters (via WHTC)",
-   "source_url": "https://journalarta.com/en/2026/12/03/sp-500-risks-break-below-7375-as-us-futures-fall-0-7-ahead-of-open/"
+   "as_of": "3 Dec, ~09:33 ET / 20:03 IST (futures, Yahoo Finance)",
+   "note": "Gold futures were up about 2.4% near the US open, extending Wednesday's gain; Trading Economics had spot near $3,764 (+2.8%). Bitcoin fell to its lowest since August 2024 the same morning.",
+   "source": "Yahoo Finance; Trading Economics",
+   "source_url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-3-dow-sp-500-nasdaq-091840533.html"
   },
   {
    "id": "usvix",
    "group": "Global macro",
    "name": "US VIX",
-   "level": 18.36,
-   "change": -0.9,
-   "change_pct": -4.67,
+   "level": 20.2,
+   "change": 1.82,
+   "change_pct": 9.88,
    "good_when": "down",
-   "as_of": "2 Dec close",
-   "note": "Fell for a second day; Vista Global reported 18.38.",
-   "source": "JournalArta",
-   "source_url": "https://journalarta.com/en/2026/12/03/stock-market-today-dow-rises-as-nasdaq-falls-at-the-close/"
+   "as_of": "3 Dec, ~09:33 ET / 20:03 IST (intraday)",
+   "note": "Jumped about 10% at the US open as stocks fell; it closed Wednesday at 18.38.",
+   "source": "Yahoo Finance",
+   "source_url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-3-dow-sp-500-nasdaq-091840533.html"
   }
  ]
 }

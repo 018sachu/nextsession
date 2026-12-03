@@ -21,9 +21,9 @@
   "change_pct": -0.04,
   "good_when": "up",
   "as_of": "2 Dec close",
-  "note": "Wednesday's close (latest completed US session): the Dow rose 0.63% to 51,257.32 on rotation into healthcare, staples and small caps, the Nasdaq fell 0.45% and the S&P 500 was flat. Before Thursday's US open, Dow futures were about 0.7% lower at 50,968, S&P 500 futures 0.7% lower at 7,363 and Nasdaq 100 futures 0.6% lower (JournalArta, ~16:55 IST), ahead of Nvidia CEO Jensen Huang's Senate testimony and the November ISM services index; ADP reported 76,000 private-sector jobs added in November.",
-  "source": "Vista Global; JournalArta",
-  "source_url": "https://journalarta.com/en/2026/12/03/sp-500-risks-break-below-7375-as-us-futures-fall-0-7-ahead-of-open/"
+  "note": "Wednesday's close (latest completed US session): the Dow rose 0.63% to 51,257.32, the Nasdaq fell 0.45% and the S&P 500 was flat. Shortly after Thursday's open (about 09:33 ET / 20:03 IST, Yahoo Finance) the S&P 500 was at 7,350.54 (−0.69%), the Dow at 50,811.86 (−0.87%) and the Nasdaq at 24,533.74 (−0.63%), as Nvidia's CEO prepared to testify to the Senate Banking Committee and bitcoin fell about 11% to near $53,000. The November ISM services index was still due (~20:30 IST).",
+  "source": "Vista Global; Yahoo Finance",
+  "source_url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-3-dow-sp-500-nasdaq-091840533.html"
  },
  {
   "id": "ixic",
@@ -34,8 +34,8 @@
   "change_pct": -0.45,
   "good_when": "up",
   "as_of": "2 Dec close",
-  "note": "Wednesday's close (latest completed US session): the Dow rose 0.63% to 51,257.32 on rotation into healthcare, staples and small caps, the Nasdaq fell 0.45% and the S&P 500 was flat. Before Thursday's US open, Dow futures were about 0.7% lower at 50,968, S&P 500 futures 0.7% lower at 7,363 and Nasdaq 100 futures 0.6% lower (JournalArta, ~16:55 IST), ahead of Nvidia CEO Jensen Huang's Senate testimony and the November ISM services index; ADP reported 76,000 private-sector jobs added in November.",
-  "source": "Vista Global; JournalArta",
+  "note": "Wednesday's close (latest completed US session): the Dow rose 0.63% to 51,257.32, the Nasdaq fell 0.45% and the S&P 500 was flat. Shortly after Thursday's open (about 09:33 ET / 20:03 IST, Yahoo Finance) the S&P 500 was at 7,350.54 (−0.69%), the Dow at 50,811.86 (−0.87%) and the Nasdaq at 24,533.74 (−0.63%), as Nvidia's CEO prepared to testify to the Senate Banking Committee and bitcoin fell about 11% to near $53,000. The November ISM services index was still due (~20:30 IST).",
+  "source": "Vista Global; Yahoo Finance",
   "source_url": "https://vistapglobal.com/dow-hits-51257-as-healthcare-and-defensives-lead-tech-slips-on-nvidia-scrutiny-and-salesforce-sinks-after-the-bell-wednesday-december-2-2026-ant-crm-eprx-evr-googl-ibb-ko-lly-modd/"
  },
  {
@@ -47,8 +47,8 @@
   "change_pct": 0.63,
   "good_when": "up",
   "as_of": "2 Dec close",
-  "note": "Wednesday's close (latest completed US session): the Dow rose 0.63% to 51,257.32 on rotation into healthcare, staples and small caps, the Nasdaq fell 0.45% and the S&P 500 was flat. Before Thursday's US open, Dow futures were about 0.7% lower at 50,968, S&P 500 futures 0.7% lower at 7,363 and Nasdaq 100 futures 0.6% lower (JournalArta, ~16:55 IST), ahead of Nvidia CEO Jensen Huang's Senate testimony and the November ISM services index; ADP reported 76,000 private-sector jobs added in November.",
-  "source": "Vista Global; JournalArta",
+  "note": "Wednesday's close (latest completed US session): the Dow rose 0.63% to 51,257.32, the Nasdaq fell 0.45% and the S&P 500 was flat. Shortly after Thursday's open (about 09:33 ET / 20:03 IST, Yahoo Finance) the S&P 500 was at 7,350.54 (−0.69%), the Dow at 50,811.86 (−0.87%) and the Nasdaq at 24,533.74 (−0.63%), as Nvidia's CEO prepared to testify to the Senate Banking Committee and bitcoin fell about 11% to near $53,000. The November ISM services index was still due (~20:30 IST).",
+  "source": "Vista Global; Yahoo Finance",
   "source_url": "https://vistapglobal.com/dow-hits-51257-as-healthcare-and-defensives-lead-tech-slips-on-nvidia-scrutiny-and-salesforce-sinks-after-the-bell-wednesday-december-2-2026-ant-crm-eprx-evr-googl-ibb-ko-lly-modd/"
  },
  {
@@ -107,13 +107,13 @@
   "id": "brent",
   "group": "Commodities & FX",
   "name": "Brent crude ($/bbl)",
-  "level": 93.12,
-  "change": -2.21,
-  "change_pct": -2.32,
+  "level": 93.39,
+  "change": -1.94,
+  "change_pct": -2.04,
   "good_when": "down",
-  "as_of": "3 Dec, futures (Trading Economics, read ~19:15 IST)",
-  "note": "Brent was down about $2.21 (2.3%) at $93.12 on Thursday after US government data showed crude stocks rising 3.3 million barrels to 422.2 million in the week to 27 Nov; it had gained about 5.4% over the previous two sessions. Arbiterz had it at $93.74 at about 18:00 IST. Attacks on tankers in the Strait of Hormuz keep supply risk in view.",
-  "source": "Trading Economics; Arbiterz",
+  "as_of": "3 Dec, CFD (Trading Economics, read ~20:25 IST)",
+  "note": "Brent was down about $1.94 (2.0%) at $93.39 on Thursday after US government data showed crude stocks rising 3.3 million barrels to 422.2 million in the week to 27 Nov; it had gained about 5.4% over the previous two sessions. Yahoo Finance put it near $92 around the US open. Renewed attacks on tankers in the Strait of Hormuz keep supply risk in view.",
+  "source": "Trading Economics; Yahoo Finance",
   "source_url": "https://tradingeconomics.com/commodity/brent-crude-oil"
  },
  {
@@ -133,27 +133,27 @@
   "id": "fii",
   "group": "Flows & positioning",
   "name": "FII/FPI net cash (₹ cr)",
-  "level": 1288.4,
+  "level": -1096,
   "change": null,
   "change_pct": null,
   "good_when": "up",
-  "as_of": "2 Dec, provisional (latest; 3 Dec figures not published by 19:15 IST)",
-  "note": "Net buyers for a second December session, larger than Tuesday's ₹604 cr; NiftyTrader counts a 16-session buying streak. December to date: about ₹1,892 cr net buying in NSE cash. NSDL data put FPI net equity investment at ₹10,242 cr for 1–2 Dec (Upstox).",
-  "source": "Trendlyne; NiftyTrader (NSE provisional)",
-  "source_url": "https://www.niftytrader.in/fii-dii-data"
+  "as_of": "3 Dec, provisional (CNBC-TV18 via TheReader, 19:03 IST; rounded)",
+  "note": "FIIs turned net sellers for the first time in over a month, after buying ₹1,288 cr on Wednesday; the report linked the caution to higher crude prices and US bond yields. December to date: about ₹796 cr net buying in NSE cash.",
+  "source": "CNBC-TV18 via TheReader (NSE provisional)",
+  "source_url": "https://thereader.ai/news/market/fiis-turn-net-sellers-after-over-a-month-offload-1096-crore-in-equities-diis-buy-18-crore-6b11701e0e40f6d95df4118f"
  },
  {
   "id": "dii",
   "group": "Flows & positioning",
   "name": "DII net cash (₹ cr)",
-  "level": 2268.03,
+  "level": 18,
   "change": null,
   "change_pct": null,
   "good_when": "up",
-  "as_of": "2 Dec, provisional (latest; 3 Dec figures not published by 19:15 IST)",
-  "note": "Back to net buying after three selling sessions. December to date: about ₹2,149 cr net buying.",
-  "source": "Trendlyne; NiftyTrader (NSE provisional)",
-  "source_url": "https://www.niftytrader.in/fii-dii-data"
+  "as_of": "3 Dec, provisional (CNBC-TV18 via TheReader, 19:03 IST; rounded)",
+  "note": "Marginal net buying after Wednesday's ₹2,268 cr. December to date: about ₹2,167 cr net buying.",
+  "source": "CNBC-TV18 via TheReader (NSE provisional)",
+  "source_url": "https://thereader.ai/news/market/fiis-turn-net-sellers-after-over-a-month-offload-1096-crore-in-equities-diis-buy-18-crore-6b11701e0e40f6d95df4118f"
  },
  {
   "id": "maxpain",
@@ -163,8 +163,8 @@
   "change": null,
   "change_pct": null,
   "good_when": "none",
-  "as_of": "2 Dec 2026 close (NSE F&O bhavcopy)",
-  "note": "Max pain for the Tue 8 Dec 2026 (weekly) NIFTY expiry from the latest option open interest in NSE's F&O bhavcopy; put-call ratio 0.76. Thursday's figures replace these when the NSE data job runs this evening.",
+  "as_of": "3 Dec 2026 close (NSE F&O bhavcopy)",
+  "note": "Max pain for the Tue 8 Dec 2026 (weekly) NIFTY expiry, from option open interest in NSE's F&O bhavcopy; put-call ratio 0.81.",
   "source": "NSE F&O bhavcopy",
   "source_url": "https://www.nseindia.com/all-reports"
  }
