@@ -1,5 +1,19 @@
 [
  {
+  "id": "bse-msci-3dec",
+  "date": "2026-12-03",
+  "type": "Press release",
+  "title": "SEBI approves BSE's derivatives on the MSCI BSE India Index",
+  "summary": "BSE disclosed SEBI approval to launch cash-settled monthly index futures and options on the MSCI BSE India Index, which covers 165 large and mid-cap companies; contracts expire on the last Thursday of the month, with the launch date still to be announced.",
+  "affects": "BSE, index derivatives traders, brokers",
+  "effective": "Launch date to be announced",
+  "impact": "Medium",
+  "source": "Business Today",
+  "source_url": "https://www.businesstoday.in/markets/stocks/story/bse-gets-sebi-nod-to-launch-derivatives-on-msci-bse-india-index-570889-2026-12-03",
+  "alt_source": "Angel One",
+  "alt_url": "https://www.angelone.in/news/stocks/bse-share-price-gains-nearly-2-receives-sebi-approval-to-launch-msci-bse-india-index-derivatives"
+ },
+ {
   "id": "r-pr77",
   "date": "2026-11-27",
   "type": "Press release",
@@ -102,18 +116,6 @@
   "alt_url": "https://www.moneylife.in/article/sebi-revises-us5mn-limit-for-unhedged-currency-derivative-positions/82143.html"
  },
  {
-  "id": "r6",
-  "date": "2026-10-30",
-  "type": "Circular",
-  "title": "Simpler periodic KYC for foreign portfolio investors",
-  "summary": "Reduces how often most FPIs must go through KYC reviews and drops the no-change declaration at renewal. Depositories and custodians must update systems before it applies.",
-  "affects": "FPIs, custodians, depositories",
-  "effective": "1 Dec 2026",
-  "impact": "Background",
-  "source": "Lexology",
-  "source_url": "https://www.lexology.com/library/detail.aspx?g=e44e43e2-a310-4dab-b403-3767aac1d1b1"
- },
- {
   "id": "r7",
   "date": "2026-11-25",
   "type": "Circular",
@@ -136,20 +138,6 @@
   "impact": "Background",
   "source": "Corplaw Updates",
   "source_url": "https://www.corplawupdates.in/updates/sebi-gmp-advisory-grey-market-premium-ipos-2026"
- },
- {
-  "id": "r9",
-  "date": "2026-11-25",
-  "type": "Circular",
-  "title": "Half-yearly review of 'significant indices' under the Index Providers Regulations",
-  "summary": "SEBI's half-yearly review left the list of 'significant indices' under its index-provider rules unchanged; BSE 200 and Nifty CPSE stay on it.",
-  "affects": "Index providers, index funds and ETFs",
-  "effective": "—",
-  "impact": "Background",
-  "source": "SEBI (all listings)",
-  "source_url": "https://www.sebi.gov.in/sebiweb/home/HomeAction.do?doListingAll=yes",
-  "alt_source": "Corplaw Updates",
-  "alt_url": "https://www.corplawupdates.in/updates/sebi-significant-indices-review-november-2026-list-unchanged"
  },
  {
   "id": "r10",

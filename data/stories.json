@@ -4,16 +4,16 @@
   "section": "top",
   "rank": 1,
   "priority": "High",
-  "headline": "Nifty opens higher after a two-day fall; GIFT Nifty had traded about 238 points above Wednesday's close",
-  "what": "Nifty 50 was at 25,788.70 (+0.46%) at 09:19 IST and 25,743.65 (+0.29%) at 09:25 IST, with IT and auto stocks higher and PSU banks lower; Max Healthcare, HDFC Bank and Power Grid were among early gainers. Before the open, GIFT Nifty was at 25,908 (06:52 IST) against Wednesday's Nifty close of 25,670. In Asia the Kospi and Nikkei rose, while the Hang Seng and Shanghai Composite opened little changed and drifted. NSE provisional data showed FIIs (₹1,288 cr) and DIIs (₹2,268 cr) net buyers on Wednesday; NSDL put FPI equity buying at ₹10,242 cr for 1–2 Dec.",
-  "who": "NIFTY, BANK NIFTY; IT and FMCG after Wednesday's fall.",
-  "why": "Opening gains were smaller than the GIFT Nifty gap suggested, and foreign investors have kept buying in cash through the two-day fall.",
-  "watch": "Wednesday's intraday low near 25,546; the rupee (opened 92.91); whether FII buying continues.",
+  "headline": "Nifty slips below Wednesday's close after a firmer open; Nifty 25,628 and Sensex 83,502 around 11:05 IST",
+  "what": "The Nifty 50 opened at 25,779.85 (+0.43%) and the Sensex at 84,133.80 (+0.60%), but both gave up their gains by mid-morning: Business Today had the Nifty at 25,597.60 (−0.28%) and the Sensex at 83,439.92 (−0.23%) at about 10:26 IST, and Upstox showed the Nifty at 25,628 (−0.16%) and the Sensex at 83,502 (−128 pts) in its update at 11:05 IST. FMCG, auto, banks and IT were sold, while defence stocks such as BEL rose; UltraTech, Trent, Tech Mahindra and HDFC Life were among the main Nifty laggards. India VIX fell 4.8% to 15.32 near the open (HDFC Sky). In Asia the Kospi rose about 3% and the Nikkei 1.6%, while the Hang Seng was down 0.8% at its midday break.",
+  "who": "NIFTY, BANK NIFTY; FMCG, auto, IT and cement heavyweights.",
+  "why": "The early gain, which was smaller than GIFT Nifty had suggested before the open, faded ahead of Friday's RBI decision, with the rupee weaker at 93.09 and US 10-year yields near 5.08%.",
+  "watch": "Wednesday's intraday low near 25,546; the rupee; FII/DII provisional figures after ~17:00 IST; Friday's RBI decision at 10:00 IST.",
   "symbols": "",
-  "source": "DSIJ; Upstox",
-  "source_url": "https://insights.dsij.in/dsijarticledetail/opening-bell-sensex-rises-434-points-nifty-gains-119-points-4-ipos-open-for-subscription-today-60750",
-  "event_time": "3 Dec, 06:52–09:25 IST",
-  "updated": "3 Dec, 10:15 IST"
+  "source": "Upstox live blog; Business Today; HDFC Sky",
+  "source_url": "https://upstox.com/news/market-news/stocks/share-market-live-news-updates-nse-nifty-bse-sensex-share-price-today-on-december-3-2026/liveblog-204370/",
+  "event_time": "3 Dec, 09:15–11:05 IST",
+  "updated": "3 Dec, 11:20 IST"
  },
  {
   "id": "t2",
@@ -36,8 +36,8 @@
   "section": "top",
   "rank": 3,
   "priority": "High",
-  "headline": "Brent near $96 for a third day of gains as Hormuz clashes intensify; Iran claims Saudi sites targeted",
-  "what": "Brent was at $95.82 (+1.1%) and WTI at $87.16 at about 06:25 IST Thursday, extending gains despite a 3.3 million-barrel US crude build for the week to 27 Nov. Reports describe US–Iran clashes around the Strait of Hormuz as the most intense since summer, after mines hit tankers on Tuesday and two tankers caught fire. Iran's state broadcaster claimed on Wednesday that Aramco's Abqaiq and Khurais facilities were targeted; Saudi Arabia and Aramco had not commented and no damage had been confirmed. Iran's armed forces chief also threatened regional energy infrastructure (Reuters).",
+  "headline": "Brent holds near $95 after three days of gains as Hormuz clashes intensify; Iran claims Saudi sites targeted",
+  "what": "Brent was little changed at $95.28 around 10:20 IST (HDFC Sky) after rising to $95.53–95.82 in early Asian trade, holding near $95 after three days of gains despite a 3.3 million-barrel US crude build for the week to 27 Nov. Reports describe US–Iran clashes around the Strait of Hormuz as the most intense since summer, after mines hit tankers on Tuesday and two tankers caught fire. Iran's state broadcaster claimed on Wednesday that Aramco's Abqaiq and Khurais facilities were targeted; Saudi Arabia and Aramco had not commented and no damage had been confirmed.",
   "who": "Oil marketing companies (BPCL was among Wednesday's biggest Nifty losers), paints, aviation, chemicals and the rupee.",
   "why": "India imports most of its crude, so higher prices widen the import bill and add to inflation a day before the RBI decision; Abqaiq handles a large share of Saudi crude processing, so any confirmed damage would matter for supply.",
   "watch": "Any Saudi or Aramco statement on Abqaiq and Khurais; further Gulf shipping incidents; the rupee's open (92.98 on Wednesday).",
@@ -45,7 +45,7 @@
   "source": "Investing.com; Reuters via Business Recorder; House of Saud",
   "source_url": "https://ph.investing.com/news/commodities-news/oil-extends-threeday-rally-as-hormuz-clashes-intensify-supply-concerns-mount-2732153",
   "event_time": "1–3 Dec",
-  "updated": "3 Dec, 10:15 IST"
+  "updated": "3 Dec, 11:20 IST"
  },
  {
   "id": "us-close-2dec",

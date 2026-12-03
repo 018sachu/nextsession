@@ -7,7 +7,7 @@
    "Deal"
   ],
   "impact": "High",
-  "headline": "Tata Steel scraps ₹28,000 cr asset sale; stock stays in F&O ban",
+  "headline": "Tata Steel scraps ₹28,000 cr asset sale; in Thursday's F&O ban",
   "detail": "On 1 Dec Tata Steel ended its agreements to sell Tata Steel Colors (₹16,300 crore) and its tubes business (up to ₹11,700 crore) to APL Apollo after shareholder concerns. It will now buy 16.47% from the promoter group at ₹2,100 instead of 26.38%, and keeps the open offer for 26% at ₹2,301.40 (deadline 8 Dec). Trendlyne showed the stock up about 2.4% on Wednesday afternoon. Tapetide put it at 92.5% of its market-wide limit on 1 Dec; a stock leaves the ban only below 80%.",
   "watch": "Only position-reducing F&O trades while in ban; the open-offer schedule and revised-deal filings.",
   "source": "Kotak Neo; Trendlyne; Tapetide",
@@ -65,17 +65,34 @@
   "pct": -0.54
  },
  {
+  "symbol": "BSE",
+  "name": "BSE Ltd",
+  "tags": [
+   "Regulatory",
+   "New product"
+  ],
+  "impact": "Medium",
+  "headline": "SEBI nod for derivatives on the MSCI BSE India Index",
+  "detail": "BSE said SEBI approved cash-settled monthly futures and options on the MSCI BSE India Index (165 large and mid-cap companies, about 85% of the Indian equity universe), expiring on the last Thursday of each month; launch date and lot sizes are still to be announced. HDFC Sky had the stock up 1.29% at ₹4,021.10 around 10:20 IST.",
+  "watch": "The launch date and contract specifications from BSE.",
+  "source": "Business Today; HDFC Sky",
+  "source_url": "https://www.businesstoday.in/markets/stocks/story/bse-gets-sebi-nod-to-launch-derivatives-on-msci-bse-india-index-570889-2026-12-03",
+  "last": null,
+  "prev": null,
+  "pct": null
+ },
+ {
   "symbol": "MANAPPURAM",
   "name": "Manappuram Finance",
   "tags": [
    "In F&O ban"
   ],
   "impact": "Medium",
-  "headline": "Still in the F&O ban, at about 83% of its limit",
-  "detail": "In the F&O ban since 23 Nov; Tapetide put it at 83.0% of its market-wide limit on 1 Dec. It leaves the ban only once below 80%.",
-  "watch": "NSE's ban list for Thursday.",
-  "source": "Tapetide F&O ban list",
-  "source_url": "https://tapetide.com/insight/fno-ban-list",
+  "headline": "Still in the F&O ban on Thursday",
+  "detail": "Angel One lists it in Thursday's NSE F&O ban; in the ban since 23 Nov. Tapetide put it at 83.0% of its market-wide limit on 1 Dec; it leaves the ban only once below 80%.",
+  "watch": "Whether its open interest falls below 80% of the limit.",
+  "source": "Angel One; Tapetide",
+  "source_url": "https://www.angelone.in/news/market-updates/sensex-weekly-expiry-ambuja-cements-apl-apollo-tubes-and-manappuram-finance-under-f-o-ban-on-december-3-2026",
   "last": 260.25,
   "prev": 265.1,
   "pct": -1.83
@@ -84,14 +101,14 @@
   "symbol": "AMBUJACEM",
   "name": "Ambuja Cements",
   "tags": [
-   "Near F&O ban"
+   "In F&O ban"
   ],
   "impact": "Medium",
-  "headline": "Near the F&O ban at about 94.8% of its limit",
-  "detail": "Tapetide put Ambuja Cements at 94.8% of its market-wide position limit on 1 Dec, just below the 95% ban trigger.",
-  "watch": "Not in Wednesday's ban list (5paisa); still listed as a possible entrant.",
-  "source": "Tapetide F&O ban list",
-  "source_url": "https://tapetide.com/insight/fno-ban-list",
+  "headline": "Enters the F&O ban for Thursday",
+  "detail": "Angel One lists Ambuja Cements in Thursday's NSE F&O ban with APL Apollo Tubes and Manappuram Finance, after it crossed 95% of its market-wide position limit (Tapetide had 94.8% on 1 Dec). It fell 1.99% on Wednesday.",
+  "watch": "Only position-reducing F&O trades while in the ban; it leaves only once below 80% of the limit.",
+  "source": "Angel One",
+  "source_url": "https://www.angelone.in/news/market-updates/sensex-weekly-expiry-ambuja-cements-apl-apollo-tubes-and-manappuram-finance-under-f-o-ban-on-december-3-2026",
   "last": 378.9,
   "prev": 386.6,
   "pct": -1.99
@@ -103,11 +120,11 @@
    "Near F&O ban"
   ],
   "impact": "Medium",
-  "headline": "ScanX puts it at 100.69% of its F&O limit",
-  "detail": "ScanX's 2 Dec F&O ban-list report put Kaynes Technology at 100.69% of its market-wide position limit, above the 95% level at which a stock enters the ban; Tapetide had 92.5% on 1 Dec. The sources differ, so NSE's own list is the reference.",
+  "headline": "ScanX puts it at 102.51% of its F&O limit",
+  "detail": "ScanX's 3 Dec ban-list report headlines Kaynes Technology at 102.51% of its market-wide position limit (100.69% a day earlier), but Angel One's list of stocks in Thursday's ban names only Ambuja Cements, APL Apollo Tubes and Manappuram Finance. NSE's own list is the reference.",
   "watch": "Whether NSE lists it in the ban for Thursday; if so only position-reducing F&O trades are allowed.",
-  "source": "ScanX",
-  "source_url": "https://scanx.trade/stock-market-news/equity-markets/f-o-ban-list-02-december-2026-stocks-ban-mwpl-watchlist-kaynes/57722439",
+  "source": "ScanX; Angel One",
+  "source_url": "https://scanx.trade/stock-market-news/equity-markets/f-o-ban-list-03-december-2026-stocks-ban-mwpl-watchlist-kaynes/57808841",
   "last": 2706.0,
   "prev": 2721.0,
   "pct": -0.55
