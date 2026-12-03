@@ -29,9 +29,9 @@
   "watch": "Follow-through in hospital stocks and any brokerage notes on the capex plan.",
   "source": "Equitypandit; Upstox",
   "source_url": "https://www.equitypandit.com/max-healthcare-shares-gain-4-as-company-plans-rs-12682-crore-expansion/",
-  "last": null,
-  "prev": null,
-  "pct": null
+  "last": 1048.0,
+  "prev": 1034.8,
+  "pct": 1.28
  },
  {
   "symbol": "FORTIS",
@@ -45,9 +45,9 @@
   "watch": "The board-meeting date, size and route of the fund raise.",
   "source": "Upstox",
   "source_url": "https://upstox.com/news/market-news/stocks/share-market-live-news-updates-nse-nifty-bse-sensex-share-price-today-on-december-3-2026/liveblog-204370/",
-  "last": null,
-  "prev": null,
-  "pct": null
+  "last": 806.0,
+  "prev": 825.2,
+  "pct": -2.33
  },
  {
   "symbol": "CROMPTON",
@@ -61,9 +61,9 @@
   "watch": "Successor announcement and any management comment.",
   "source": "Upstox",
   "source_url": "https://upstox.com/news/market-news/stocks/share-market-live-news-updates-nse-nifty-bse-sensex-share-price-today-on-december-3-2026/liveblog-204370/",
-  "last": null,
-  "prev": null,
-  "pct": null
+  "last": 211.8,
+  "prev": 214.21,
+  "pct": -1.13
  },
  {
   "symbol": "TATASTEEL",
@@ -223,9 +223,9 @@
   "watch": "Confirmation of price increases by AC makers.",
   "source": "Upstox",
   "source_url": "https://upstox.com/news/market-news/stocks/share-market-live-news-updates-nse-nifty-bse-sensex-share-price-today-on-december-3-2026/liveblog-204370/",
-  "last": null,
-  "prev": null,
-  "pct": null
+  "last": 1187.4,
+  "prev": 1184.1,
+  "pct": 0.28
  },
  {
   "symbol": "TATAPOWER",
@@ -239,8 +239,8 @@
   "watch": "Tariff and contract terms in the company's filing.",
   "source": "Upstox",
   "source_url": "https://upstox.com/news/market-news/stocks/share-market-live-news-updates-nse-nifty-bse-sensex-share-price-today-on-december-3-2026/liveblog-204370/",
-  "last": null,
-  "prev": null,
-  "pct": null
+  "last": 326.6,
+  "prev": 330.1,
+  "pct": -1.06
  }
 ]
