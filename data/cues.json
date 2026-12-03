@@ -3,14 +3,14 @@
   "id": "gift",
   "group": "India pre-open",
   "name": "GIFT Nifty (Dec futures)",
-  "level": 25730,
-  "change": -225,
-  "change_pct": -0.87,
+  "level": 25774,
+  "change": null,
+  "change_pct": null,
   "good_when": "up",
-  "as_of": "3 Dec, 13:30 IST (Angel One, delayed)",
-  "note": "Near-month (December) contract on NSE IX, 225 pts below its previous settlement of 25,955 at 13:30 IST; it opened at 25,908 and traded between 25,605 and 25,941.5. No post-close quote was found this run. The contract usually trades about 85–105 pts above Nifty spot (Thursday's spot close: 25,648.50).",
-  "source": "Angel One",
-  "source_url": "https://www.angelone.in/indices/gift-nifty"
+  "as_of": "3 Dec, latest Thursday reading (HDFC Sky, 16:33 IST)",
+  "note": "HDFC Sky's post-close update put the near-month (December) contract on NSE IX at 25,774, about 125 pts above Thursday's Nifty spot close of 25,648.50. It described this as up 19 pts, while Angel One had the previous settlement at 25,955, so the bases differ and no change is shown. At 13:30 IST the contract was at 25,730 (Angel One). It usually trades about 85–105 pts above Nifty spot.",
+  "source": "HDFC Sky; Angel One",
+  "source_url": "https://hdfcsky.com/news/gift-nifty-signals-higher-open-for-sensex-nifty-on-friday-2"
  },
  {
   "id": "spx",
@@ -107,14 +107,14 @@
   "id": "brent",
   "group": "Commodities & FX",
   "name": "Brent crude ($/bbl)",
-  "level": 93.8,
-  "change": -1.53,
-  "change_pct": -1.6,
+  "level": 93.74,
+  "change": -1.59,
+  "change_pct": -1.67,
   "good_when": "down",
-  "as_of": "3 Dec, afternoon (Trading Economics CFD, read ~17:20 IST; no time given)",
-  "note": "Down about 1.6% on the day to below $94, against a previous close of $95.33, after US government data showed crude stocks rising 3.3 million barrels to 422.2 million in the week to 27 Nov (Engine/Lloyd's List had Brent at $94.53 at 09:00 GMT). Attacks on shipping in the Strait of Hormuz keep supply risk in view. Trading Economics' widgets showed $93.5–93.8 at different moments.",
-  "source": "Trading Economics; Engine (Lloyd's List)",
-  "source_url": "https://tradingeconomics.com/commodity/brent-crude-oil"
+  "as_of": "3 Dec, futures (Arbiterz, published 18:08 IST)",
+  "note": "Brent futures fell $1.59 (1.67%) to $93.74, from a previous close of about $95.33, after US government data showed crude stocks rising 3.3 million barrels to 422.2 million in the week to 27 Nov; WTI was at $85.48. Attacks on shipping in the Strait of Hormuz keep supply risk in view (Engine/Lloyd's List).",
+  "source": "Arbiterz; Engine (Lloyd's List)",
+  "source_url": "https://arbiterz.com/oil-prices-today-brent-drops-to-93-74-wti-slips-to-85-48"
  },
  {
   "id": "usdinr",
@@ -137,7 +137,7 @@
   "change": null,
   "change_pct": null,
   "good_when": "up",
-  "as_of": "2 Dec, provisional (latest; 3 Dec figures not published by 17:20 IST)",
+  "as_of": "2 Dec, provisional (latest; 3 Dec figures not published by 18:40 IST)",
   "note": "Net buyers for a second December session, larger than Tuesday's ₹604 cr; NiftyTrader counts a 16-session buying streak. December to date: about ₹1,892 cr net buying in NSE cash. NSDL data put FPI net equity investment at ₹10,242 cr for 1–2 Dec (Upstox).",
   "source": "Trendlyne; NiftyTrader (NSE provisional)",
   "source_url": "https://www.niftytrader.in/fii-dii-data"
@@ -150,7 +150,7 @@
   "change": null,
   "change_pct": null,
   "good_when": "up",
-  "as_of": "2 Dec, provisional (latest; 3 Dec figures not published by 17:20 IST)",
+  "as_of": "2 Dec, provisional (latest; 3 Dec figures not published by 18:40 IST)",
   "note": "Back to net buying after three selling sessions. December to date: about ₹2,149 cr net buying.",
   "source": "Trendlyne; NiftyTrader (NSE provisional)",
   "source_url": "https://www.niftytrader.in/fii-dii-data"
