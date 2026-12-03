@@ -107,14 +107,14 @@
   "id": "brent",
   "group": "Commodities & FX",
   "name": "Brent crude ($/bbl)",
-  "level": 95.28,
-  "change": -0.05,
-  "change_pct": -0.05,
+  "level": 94.8,
+  "change": null,
+  "change_pct": null,
   "good_when": "down",
-  "as_of": "3 Dec, ~10:20 IST",
-  "note": "Little changed after the Indian open, holding near $95 after three days of gains on US–Iran clashes around the Strait of Hormuz (PiQ had February Brent at $95.53, +0.21%, at 07:35 IST). Iran's state broadcaster claimed on Wednesday that Aramco's Abqaiq and Khurais sites were targeted; Saudi Arabia and Aramco had not commented and no damage was confirmed.",
-  "source": "HDFC Sky; PiQ Markets",
-  "source_url": "https://hdfcsky.com/news/bse-nse-sensex-december-3-2026-open-report-sensex-surges-300-pts-rbi-policy-caution-caps-gains"
+  "as_of": "3 Dec, afternoon (Upstox, 13:48 IST)",
+  "note": "Eased to about $94.80 in the afternoon after holding above $95 in the morning (HDFC Sky had $95.28 at ~10:20 IST; The Library about $95.5 at ~13:30 IST). The source gives no comparison basis, so no change is shown. Supply worries around the Strait of Hormuz and a reported Houthi missile incident near Riyadh have kept prices near three-day highs.",
+  "source": "Upstox; HDFC Sky",
+  "source_url": "https://upstox.com/news/market-news/stocks/sensex-crashes-1-176-pts-from-day-s-high-nifty-50-below-25-500-5-factors-behind-market-decline-on-dec-3/article-204409/"
  },
  {
   "id": "usdinr",

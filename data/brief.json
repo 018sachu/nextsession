@@ -3,11 +3,11 @@
   "session": "Thu 3 Dec 2026",
   "session_date": "2026-12-03",
   "run": "Pre-open refresh",
-  "prepared_at": "Thu 3 Dec 2026, 14:25 IST",
-  "next_refresh": "Refresh, Thu 3 Dec, ~15:00 IST",
-  "calendar_note": "Thu 3 Dec is an NSE trading day; NSE's next listed 2026 holiday is Fri 25 Dec (Christmas). This 14:25 IST refresh adds Nifty and Sensex levels at 13:06 IST (Upstox) and the Hang Seng and Shanghai closes (etnet and Zhitong via Longbridge). No later timestamped quotes were found for the rupee, Brent, US 10-year and dollar index (mid-morning readings) or gold (07:00 IST reading). FII/DII figures are still Wednesday's (Thursday's come after ~17:00 IST). Kite was not used (per the runbook): index charts, option data and stock prices are NSE end-of-day figures for the 2 Dec close.",
+  "prepared_at": "Thu 3 Dec 2026, 15:20 IST",
+  "next_refresh": "Evening brief for Fri 4 Dec, ~16:00 IST",
+  "calendar_note": "Thu 3 Dec is an NSE trading day; NSE's next listed 2026 holiday is Fri 25 Dec (Christmas). This 15:20 IST refresh, the last of the day, adds Nifty and Sensex levels at 13:32 IST (The Library, citing BusinessLine) and an afternoon Brent reading (Upstox, 13:48 IST). No later timestamped Nifty/Sensex levels were found before the close. The rupee, US 10-year and dollar index are mid-morning readings and gold a 07:00 IST reading. FII/DII figures are still Wednesday's (Thursday's come after ~17:00 IST). Kite was not used (per the runbook): index charts, option data and stock prices are NSE end-of-day figures for the 2 Dec close.",
   "calendar_source": "NSE trading holidays 2026 (circular FAOP71777)",
   "calendar_url": "https://nsearchives.nseindia.com/content/circulars/FAOP71777.pdf",
-  "headline": "Nifty 25,529, Sensex 83,199 at 13:06 IST, both down about 0.5%"
+  "headline": "Nifty 25,581, Sensex 83,306 at 13:32 IST, both down about 0.4%"
  }
 ]
