@@ -3,11 +3,11 @@
   "session": "Thu 3 Dec 2026",
   "session_date": "2026-12-03",
   "run": "Pre-open refresh",
-  "prepared_at": "Thu 3 Dec 2026, 11:20 IST",
-  "next_refresh": "Refresh, Thu 3 Dec, ~12:00 IST",
-  "calendar_note": "Thu 3 Dec is an NSE trading day; NSE's next listed 2026 holiday is Fri 25 Dec (Christmas). This 11:20 IST refresh adds mid-morning Nifty and Sensex levels, Kospi and Nikkei early-afternoon levels, Hang Seng and Shanghai midday levels, the rupee, Brent, US 10-year and dollar index, Thursday's F&O ban list (Ambuja Cements, APL Apollo Tubes, Manappuram Finance) and SEBI's approval of BSE's MSCI index derivatives. Gold is unchanged from the 07:00 IST reading; FII/DII figures are still Wednesday's (Thursday's come after ~17:00 IST). Kite was not used (per the runbook): index charts, option data and stock prices are NSE end-of-day figures for the 2 Dec close.",
+  "prepared_at": "Thu 3 Dec 2026, 12:30 IST",
+  "next_refresh": "Refresh, Thu 3 Dec, ~13:00 IST",
+  "calendar_note": "Thu 3 Dec is an NSE trading day; NSE's next listed 2026 holiday is Fri 25 Dec (Christmas). This 12:30 IST refresh adds noon Nifty and Sensex levels (12:00 IST, DSIJ) and early-afternoon Hang Seng and Shanghai levels (AP). Kospi and Nikkei are AP's early-afternoon readings (their closes were not yet published); the rupee, Brent, US 10-year and dollar index are mid-morning readings and gold is the 07:00 IST reading, as no later timestamped quotes were found. FII/DII figures are still Wednesday's (Thursday's come after ~17:00 IST). Kite was not used (per the runbook): index charts, option data and stock prices are NSE end-of-day figures for the 2 Dec close.",
   "calendar_source": "NSE trading holidays 2026 (circular FAOP71777)",
   "calendar_url": "https://nsearchives.nseindia.com/content/circulars/FAOP71777.pdf",
-  "headline": "Nifty 25,628, Sensex 83,502 at 11:05 IST as opening gains fade"
+  "headline": "Nifty 25,545, Sensex 83,219 at noon, both down about 0.5%"
  }
 ]
