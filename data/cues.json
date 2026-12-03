@@ -53,7 +53,7 @@
  },
  {
   "id": "kospi",
-  "group": "Asia (Thu morning)",
+  "group": "Asia (Thu)",
   "name": "Kospi",
   "level": 5518,
   "change": 169.14,
@@ -66,7 +66,7 @@
  },
  {
   "id": "nikkei",
-  "group": "Asia (Thu morning)",
+  "group": "Asia (Thu)",
   "name": "Nikkei 225",
   "level": 61609,
   "change": 976.27,
@@ -79,29 +79,29 @@
  },
  {
   "id": "hsi",
-  "group": "Asia (Thu morning)",
+  "group": "Asia (Thu)",
   "name": "Hang Seng",
-  "level": 22474.15,
-  "change": -189.2,
-  "change_pct": -0.83,
+  "level": 22536,
+  "change": -126,
+  "change_pct": -0.56,
   "good_when": "up",
-  "as_of": "3 Dec, mid-afternoon Hong Kong (~15:10 HKT / 12:40 IST), intraday",
-  "note": "Down about 0.8% in the afternoon after opening 29 pts higher at 22,692; the Hang Seng Tech index was down 1.05%. Expectations of higher US rates and the widening US inquiry into Nvidia weighed. Wednesday close 22,663.35.",
-  "source": "The Library (Hong Kong)",
-  "source_url": "https://thelibraryestate.com/hong-kong-markets-mid-afternoon-update-hang-seng-loss-deepens-as-regional-rally-loses-momentum-dec-3-2026/"
+  "as_of": "3 Dec close, 16:00 HKT / 13:30 IST (etnet via Longbridge, rounded)",
+  "note": "Closed down about 0.6% at 22,536 (−126 pts) after opening 29 pts higher at 22,692; the Hang Seng Tech index fell 0.6% to 3,517 and the China Enterprises index 1%. Main Board turnover was about HK$174.2 bn. Expectations of higher US rates and the widening US inquiry into Nvidia weighed. Wednesday close 22,663.35.",
+  "source": "etnet via Longbridge",
+  "source_url": "https://longbridge.com/en/news/307585642"
  },
  {
   "id": "shcomp",
-  "group": "Asia (Thu morning)",
+  "group": "Asia (Thu)",
   "name": "Shanghai Composite",
-  "level": 3659.91,
-  "change": -7.85,
-  "change_pct": -0.21,
+  "level": 3664.02,
+  "change": -3.74,
+  "change_pct": -0.1,
   "good_when": "up",
-  "as_of": "3 Dec, early afternoon Shanghai (AP, published 13:25 CST / 10:55 IST), intraday",
-  "note": "Slipped about 0.2% in the afternoon after ending the morning session flat at 3,667.94. Wednesday close 3,667.76.",
-  "source": "AP via WSLS; The Standard (Hong Kong)",
-  "source_url": "https://www.wsls.com/business/2026/12/03/asian-stocks-are-mixed-as-the-nvidia-inquiry-widens-in-the-us/"
+  "as_of": "3 Dec close, 15:00 Shanghai / 12:30 IST",
+  "note": "Closed down 0.1% at 3,664.02 after opening 0.27% lower; chemicals rallied while chip and tech names lagged (STAR 50 −1.04%, ChiNext −0.8%). Wednesday close 3,667.76; change computed against it.",
+  "source": "Zhitong via Longbridge; The Library",
+  "source_url": "https://longbridge.com/en/news/307585126"
  },
  {
   "id": "brent",
