@@ -36,16 +36,16 @@
   "section": "top",
   "rank": 3,
   "priority": "Medium",
-  "headline": "Wall Street slips as Huang testifies; US services data beats forecasts",
-  "what": "US stocks opened lower on Thursday and pared some losses: at 10:00 ET (20:30 IST) Reuters had the Dow down 0.56% at 50,969.23, the S&P 500 down 0.35% at 7,374.94 and the Nasdaq down 0.21% at 24,637.33. Nvidia slipped about 2% as CEO Jensen Huang told the Senate Banking Committee he did not believe the company's chips were diverted to China and pledged tighter export-control oversight; Salesforce fell about 10% on weak guidance, and bitcoin hit a two-year low after an NSA warning on encryption. At 10:00 ET the ISM services index came in at 55.8 for November, up from 54.5 and above forecasts, with new orders at 61.9 while employment slipped into contraction at 48.9; weekly jobless claims fell to 181,000, against about 195,000 expected.",
+  "headline": "Wall Street recovers from early losses as Huang testifies; US data firm",
+  "what": "US stocks opened lower on Thursday and then clawed back: by 11:31 ET (22:01 IST) the Motley Fool had the Dow down about 0.35% near 51,079, the S&P 500 roughly flat near 7,403 and the Nasdaq up about 0.47% near 24,804. Cybersecurity stocks jumped after the NSA urged agencies and companies to move to stronger encryption, while Salesforce fell about 8–9% on weak guidance and bitcoin slid to its lowest since August 2024. Nvidia CEO Jensen Huang told the Senate Banking Committee he did not believe the company's chips were diverted to China. Earlier, the ISM services index came in at 55.8 for November, above forecasts, and weekly jobless claims fell to 181,000, against about 195,000 expected.",
   "who": "IT stocks, FII flows, the rupee, global risk appetite",
   "why": "Firm US data supports the case for a Fed hike next week, which keeps US yields and the dollar high; that matters for foreign flows into Indian stocks, which turned negative on Thursday.",
   "watch": "The US close (about 02:30 IST Friday), the 10-year yield around 5%, and US payrolls on Friday evening IST.",
   "symbols": "",
-  "source": "Reuters via MarketScreener; ISM via PR Newswire",
-  "source_url": "https://www.prnewswire.com/news-releases/services-pmi-at-55-8-november-2026-ism-services-pmi-report-302955892.html",
+  "source": "Motley Fool; ISM via PR Newswire",
+  "source_url": "https://www.fool.com/coverage/stock-market-today/2026/12/03/stock-market-today-dec-3-wall-street-s-ai-trade-takes-a-turn-as-cybersecurity-stocks-surge-and-nvidia-ceo-faces-congress/",
   "event_time": "Thu 3 – Fri 4 Dec",
-  "updated": "3 Dec, 22:15 IST"
+  "updated": "3 Dec, 23:15 IST"
  },
  {
   "id": "t4",
@@ -53,7 +53,7 @@
   "rank": 4,
   "priority": "Medium",
   "headline": "Brent falls nearly 2% to below $94 on a US stock build, Hormuz risks unresolved",
-  "what": "Brent was at about $93.74 late Thursday evening IST, down about $1.59 (1.7%) on the day, after US data showed crude inventories up 3.3 million barrels to 422.2 million against an expected draw, and record US output; it had risen about 5.4% over the previous two sessions. Iranian attacks on tankers in the Strait of Hormuz kept supply risk in view.",
+  "what": "Brent was at about $93.55 late Thursday evening IST, down about $1.78 (1.9%) on the day, after US data showed crude inventories up 3.3 million barrels to 422.2 million against an expected draw, and record US output; it had risen about 5.4% over the previous two sessions. Iranian attacks on tankers in the Strait of Hormuz kept supply risk in view.",
   "who": "Oil marketers (BPCL, HPCL, IOC), paints, aviation, the rupee, inflation outlook",
   "why": "Oil in the low-to-mid $90s feeds into India's import bill and inflation, both central to the RBI's decision.",
   "watch": "Brent at Friday's Indian open; any shipping incidents in the Gulf.",
@@ -61,7 +61,7 @@
   "source": "Trading Economics",
   "source_url": "https://tradingeconomics.com/commodity/brent-crude-oil",
   "event_time": "Thu 3 Dec",
-  "updated": "3 Dec, 22:15 IST"
+  "updated": "3 Dec, 23:15 IST"
  },
  {
   "id": "t5",

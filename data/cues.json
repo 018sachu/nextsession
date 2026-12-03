@@ -21,9 +21,9 @@
   "change_pct": -0.04,
   "good_when": "up",
   "as_of": "2 Dec close",
-  "note": "Wednesday's close (latest completed US session): the Dow rose 0.63% to 51,257.32, the Nasdaq fell 0.45% and the S&P 500 was flat. At 10:00 ET (20:30 IST) Thursday, Reuters had the Dow at 50,969.23 (−0.56%), the S&P 500 at 7,374.94 (−0.35%) and the Nasdaq at 24,637.33 (−0.21%), off their early lows, as Nvidia's CEO testified to the Senate Banking Committee, bitcoin slid to a two-year low and Salesforce fell about 10% on weak guidance. The US close is due about 02:30 IST Friday.",
-  "source": "Vista Global; Reuters via MarketScreener",
-  "source_url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-3-dow-sp-500-nasdaq-091840533.html"
+  "note": "Wednesday's close (latest completed US session): the Dow rose 0.63% to 51,257.32, the Nasdaq fell 0.45% and the S&P 500 was flat. Stocks recovered from a weak open on Thursday: at 11:31 ET (22:01 IST) the Motley Fool had the Dow at about 51,079 (−0.35%), the S&P 500 at about 7,403 (+0.03%) and the Nasdaq at about 24,804 (+0.47%), with cybersecurity stocks such as Palo Alto Networks rallying after an NSA call to upgrade encryption, while Salesforce fell about 8–9% on weak guidance and bitcoin hit its lowest since August 2024 as Nvidia's CEO testified to the Senate Banking Committee. The US close is due about 02:30 IST Friday.",
+  "source": "Vista Global; Motley Fool",
+  "source_url": "https://www.fool.com/coverage/stock-market-today/2026/12/03/stock-market-today-dec-3-wall-street-s-ai-trade-takes-a-turn-as-cybersecurity-stocks-surge-and-nvidia-ceo-faces-congress/"
  },
  {
   "id": "ixic",
@@ -34,8 +34,8 @@
   "change_pct": -0.45,
   "good_when": "up",
   "as_of": "2 Dec close",
-  "note": "Wednesday's close (latest completed US session): the Dow rose 0.63% to 51,257.32, the Nasdaq fell 0.45% and the S&P 500 was flat. At 10:00 ET (20:30 IST) Thursday, Reuters had the Dow at 50,969.23 (−0.56%), the S&P 500 at 7,374.94 (−0.35%) and the Nasdaq at 24,637.33 (−0.21%), off their early lows, as Nvidia's CEO testified to the Senate Banking Committee, bitcoin slid to a two-year low and Salesforce fell about 10% on weak guidance. The US close is due about 02:30 IST Friday.",
-  "source": "Vista Global; Reuters via MarketScreener",
+  "note": "Wednesday's close (latest completed US session): the Dow rose 0.63% to 51,257.32, the Nasdaq fell 0.45% and the S&P 500 was flat. Stocks recovered from a weak open on Thursday: at 11:31 ET (22:01 IST) the Motley Fool had the Dow at about 51,079 (−0.35%), the S&P 500 at about 7,403 (+0.03%) and the Nasdaq at about 24,804 (+0.47%), with cybersecurity stocks such as Palo Alto Networks rallying after an NSA call to upgrade encryption, while Salesforce fell about 8–9% on weak guidance and bitcoin hit its lowest since August 2024 as Nvidia's CEO testified to the Senate Banking Committee. The US close is due about 02:30 IST Friday.",
+  "source": "Vista Global; Motley Fool",
   "source_url": "https://vistapglobal.com/dow-hits-51257-as-healthcare-and-defensives-lead-tech-slips-on-nvidia-scrutiny-and-salesforce-sinks-after-the-bell-wednesday-december-2-2026-ant-crm-eprx-evr-googl-ibb-ko-lly-modd/"
  },
  {
@@ -47,8 +47,8 @@
   "change_pct": 0.63,
   "good_when": "up",
   "as_of": "2 Dec close",
-  "note": "Wednesday's close (latest completed US session): the Dow rose 0.63% to 51,257.32, the Nasdaq fell 0.45% and the S&P 500 was flat. At 10:00 ET (20:30 IST) Thursday, Reuters had the Dow at 50,969.23 (−0.56%), the S&P 500 at 7,374.94 (−0.35%) and the Nasdaq at 24,637.33 (−0.21%), off their early lows, as Nvidia's CEO testified to the Senate Banking Committee, bitcoin slid to a two-year low and Salesforce fell about 10% on weak guidance. The US close is due about 02:30 IST Friday.",
-  "source": "Vista Global; Reuters via MarketScreener",
+  "note": "Wednesday's close (latest completed US session): the Dow rose 0.63% to 51,257.32, the Nasdaq fell 0.45% and the S&P 500 was flat. Stocks recovered from a weak open on Thursday: at 11:31 ET (22:01 IST) the Motley Fool had the Dow at about 51,079 (−0.35%), the S&P 500 at about 7,403 (+0.03%) and the Nasdaq at about 24,804 (+0.47%), with cybersecurity stocks such as Palo Alto Networks rallying after an NSA call to upgrade encryption, while Salesforce fell about 8–9% on weak guidance and bitcoin hit its lowest since August 2024 as Nvidia's CEO testified to the Senate Banking Committee. The US close is due about 02:30 IST Friday.",
+  "source": "Vista Global; Motley Fool",
   "source_url": "https://vistapglobal.com/dow-hits-51257-as-healthcare-and-defensives-lead-tech-slips-on-nvidia-scrutiny-and-salesforce-sinks-after-the-bell-wednesday-december-2-2026-ant-crm-eprx-evr-googl-ibb-ko-lly-modd/"
  },
  {
@@ -107,12 +107,12 @@
   "id": "brent",
   "group": "Commodities & FX",
   "name": "Brent crude ($/bbl)",
-  "level": 93.74,
-  "change": -1.59,
-  "change_pct": -1.67,
+  "level": 93.55,
+  "change": -1.78,
+  "change_pct": -1.87,
   "good_when": "down",
-  "as_of": "3 Dec, CFD (Trading Economics, read ~22:15 IST)",
-  "note": "Brent was down about $1.59 (1.7%) at $93.74 late Thursday evening IST, after US government data showed crude stocks rising 3.3 million barrels to 422.2 million in the week to 27 Nov against an expected draw, and US output hit a record; it had gained about 5.4% over the previous two sessions. Iranian attacks on tankers in the Strait of Hormuz keep supply risk in view.",
+  "as_of": "3 Dec, CFD (Trading Economics, read ~23:15 IST)",
+  "note": "Brent was down about $1.78 (1.9%) at $93.55 late Thursday evening IST, after US government data showed crude stocks rising 3.3 million barrels to 422.2 million in the week to 27 Nov against an expected draw, and US output hit a record; it had gained about 5.4% over the previous two sessions. Iranian attacks on tankers in the Strait of Hormuz keep supply risk in view.",
   "source": "Trading Economics",
   "source_url": "https://tradingeconomics.com/commodity/brent-crude-oil"
  },
