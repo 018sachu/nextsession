@@ -77,9 +77,9 @@
   "watch": "The launch date and contract specifications from BSE.",
   "source": "Business Today; HDFC Sky",
   "source_url": "https://www.businesstoday.in/markets/stocks/story/bse-gets-sebi-nod-to-launch-derivatives-on-msci-bse-india-index-570889-2026-12-03",
-  "last": null,
-  "prev": null,
-  "pct": null
+  "last": 3970.0,
+  "prev": 4080.0,
+  "pct": -2.7
  },
  {
   "symbol": "MANAPPURAM",
