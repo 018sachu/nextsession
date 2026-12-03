@@ -3,9 +3,9 @@
   "session": "Fri 4 Dec 2026",
   "session_date": "2026-12-04",
   "run": "Pre-open refresh",
-  "prepared_at": "Fri 4 Dec 2026, 00:35 IST",
-  "next_refresh": "Pre-open refresh, ~01:00 IST Fri 4 Dec",
-  "calendar_note": "Fri 4 Dec is an NSE trading day; NSE's next listed 2026 holiday is Fri 25 Dec (Christmas). Index charts, India VIX, stock prices, the option chain, PCR and Nifty max pain show NSE's 3 Dec close. FII/DII figures are Thursday's provisional numbers as reported by CNBC-TV18 (rounded). NSE's F&O ban list for Friday had not been found by 00:30 IST. Asian markets had not yet opened, so Asia rows show Thursday's closes. GIFT Nifty is HDFC Sky's post-close reading (16:33 IST); US moves are Yahoo Finance's ~13:36 ET (00:06 IST) readings; Brent, gold, the dollar index and the US 10-year are Trading Economics readings from about 23:15 IST Thursday. Kite was not used (per the runbook).",
+  "prepared_at": "Fri 4 Dec 2026, 02:40 IST",
+  "next_refresh": "Pre-open refresh, ~03:00 IST Fri 4 Dec",
+  "calendar_note": "Fri 4 Dec is an NSE trading day; NSE's next listed 2026 holiday is Fri 25 Dec (Christmas). Index charts, India VIX, stock prices, the option chain, PCR and Nifty max pain show NSE's 3 Dec close. FII/DII figures are Thursday's provisional numbers as reported by CNBC-TV18 (rounded). NSE's F&O ban list for Friday had not been found by 02:40 IST. Asian markets had not yet opened, so Asia rows show Thursday's closes. GIFT Nifty is HDFC Sky's post-close reading (16:33 IST); US moves are Yahoo Finance's ~15:37 ET (02:07 IST) readings, as confirmed closing figures were not yet published; Brent, gold, the dollar index and the US 10-year are Trading Economics readings taken about 02:40 IST Friday. Kite was not used (per the runbook), so market numbers are NSE's 3 Dec close.",
   "calendar_source": "NSE trading holidays 2026 (circular FAOP71777)",
   "calendar_url": "https://nsearchives.nseindia.com/content/circulars/FAOP71777.pdf",
   "headline": "RBI rate decision lands Friday after Nifty's third straight dip"

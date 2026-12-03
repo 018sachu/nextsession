@@ -36,24 +36,24 @@
   "section": "top",
   "rank": 3,
   "priority": "Medium",
-  "headline": "Wall Street mixed in late trade as bitcoin slides to a two-year low",
-  "what": "By 13:36 ET Thursday (00:06 IST Friday) the Dow was down about 0.3% at 51,100, while Yahoo Finance's live coverage had the S&P 500 up about 0.1% and the Nasdaq up about 0.4%. Cybersecurity stocks gained after an NSA warning on encryption, crypto-linked shares fell as bitcoin dropped below $51,000, and Salesforce slid on weak guidance while Nvidia's CEO testified to the Senate Banking Committee.",
+  "headline": "Wall Street mixed into the close as bitcoin slides to a two-year low",
+  "what": "At 15:37 ET Thursday (02:07 IST Friday), Yahoo Finance's quotes had the Dow down 0.24% at 51,134, the S&P 500 flat at 7,402 and the Nasdaq up 0.31% at 24,766. Cybersecurity stocks gained after an NSA warning on encryption, crypto-linked shares fell as bitcoin dropped below $51,000, Salesforce slid on weak guidance and Nvidia eased 1.4% as its CEO testified to the Senate Banking Committee.",
   "who": "IT stocks, FII flows, the rupee, global risk appetite",
   "why": "Firm US data supports the case for a Fed hike next week, which keeps US yields and the dollar high; that matters for foreign flows into Indian stocks, which turned negative on Thursday.",
-  "watch": "The US close is due about 02:30 IST; November payrolls follow at 19:00 IST Friday.",
+  "watch": "Confirmed closing figures; November US payrolls at 19:00 IST Friday.",
   "symbols": "",
   "source": "Yahoo Finance",
   "source_url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-3-dow-sp-500-nasdaq-crypto-encryption-nvidia-ceo-jensen-huang-173424234.html",
   "event_time": "Thu 3 – Fri 4 Dec",
-  "updated": "4 Dec, 00:35 IST"
+  "updated": "4 Dec, 02:40 IST"
  },
  {
   "id": "t4",
   "section": "top",
   "rank": 4,
   "priority": "Medium",
-  "headline": "Brent falls nearly 2% to below $94 on a US stock build, Hormuz risks unresolved",
-  "what": "Brent was at about $93.55 late Thursday evening IST, down about $1.78 (1.9%) on the day, after US data showed crude inventories up 3.3 million barrels to 422.2 million against an expected draw, and record US output; it had risen about 5.4% over the previous two sessions. Iranian attacks on tankers in the Strait of Hormuz kept supply risk in view.",
+  "headline": "Brent drops about 2.7% to near $93 on a US stock build, Hormuz risks unresolved",
+  "what": "Brent was at about $92.79 in Trading Economics' latest Thursday reading, down about $2.55 (2.7%), and WTI near $84.29, after US data showed crude inventories up 3.3 million barrels to 422.2 million against an expected draw, and record US output; Brent had risen about 5.4% over the previous two sessions. Iranian attacks on tankers in the Strait of Hormuz kept supply risk in view.",
   "who": "Oil marketers (BPCL, HPCL, IOC), paints, aviation, the rupee, inflation outlook",
   "why": "Oil in the low-to-mid $90s feeds into India's import bill and inflation, both central to the RBI's decision.",
   "watch": "Brent at Friday's Indian open; any shipping incidents in the Gulf.",
@@ -61,7 +61,7 @@
   "source": "Trading Economics",
   "source_url": "https://tradingeconomics.com/commodity/brent-crude-oil",
   "event_time": "Thu 3 Dec",
-  "updated": "3 Dec, 23:15 IST"
+  "updated": "4 Dec, 02:40 IST"
  },
  {
   "id": "t5",
