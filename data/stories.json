@@ -36,16 +36,16 @@
   "section": "top",
   "rank": 3,
   "priority": "Medium",
-  "headline": "Wall Street recovers from early losses as Huang testifies; US data firm",
-  "what": "US stocks opened lower on Thursday and then clawed back: by 11:31 ET (22:01 IST) the Motley Fool had the Dow down about 0.35% near 51,079, the S&P 500 roughly flat near 7,403 and the Nasdaq up about 0.47% near 24,804. Cybersecurity stocks jumped after the NSA urged agencies and companies to move to stronger encryption, while Salesforce fell about 8–9% on weak guidance and bitcoin slid to its lowest since August 2024. Nvidia CEO Jensen Huang told the Senate Banking Committee he did not believe the company's chips were diverted to China. Earlier, the ISM services index came in at 55.8 for November, above forecasts, and weekly jobless claims fell to 181,000, against about 195,000 expected.",
+  "headline": "Wall Street mixed in late trade as bitcoin slides to a two-year low",
+  "what": "By 13:36 ET Thursday (00:06 IST Friday) the Dow was down about 0.3% at 51,100, while Yahoo Finance's live coverage had the S&P 500 up about 0.1% and the Nasdaq up about 0.4%. Cybersecurity stocks gained after an NSA warning on encryption, crypto-linked shares fell as bitcoin dropped below $51,000, and Salesforce slid on weak guidance while Nvidia's CEO testified to the Senate Banking Committee.",
   "who": "IT stocks, FII flows, the rupee, global risk appetite",
   "why": "Firm US data supports the case for a Fed hike next week, which keeps US yields and the dollar high; that matters for foreign flows into Indian stocks, which turned negative on Thursday.",
-  "watch": "The US close (about 02:30 IST Friday), the 10-year yield around 5%, and US payrolls on Friday evening IST.",
+  "watch": "The US close is due about 02:30 IST; November payrolls follow at 19:00 IST Friday.",
   "symbols": "",
-  "source": "Motley Fool; ISM via PR Newswire",
-  "source_url": "https://www.fool.com/coverage/stock-market-today/2026/12/03/stock-market-today-dec-3-wall-street-s-ai-trade-takes-a-turn-as-cybersecurity-stocks-surge-and-nvidia-ceo-faces-congress/",
+  "source": "Yahoo Finance",
+  "source_url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-3-dow-sp-500-nasdaq-crypto-encryption-nvidia-ceo-jensen-huang-173424234.html",
   "event_time": "Thu 3 – Fri 4 Dec",
-  "updated": "3 Dec, 23:15 IST"
+  "updated": "4 Dec, 00:35 IST"
  },
  {
   "id": "t4",

@@ -732,14 +732,14 @@
    "id": "usvix",
    "group": "Global macro",
    "name": "US VIX",
-   "level": 20.2,
-   "change": 1.82,
-   "change_pct": 9.88,
+   "level": 18.73,
+   "change": 0.35,
+   "change_pct": 1.9,
    "good_when": "down",
-   "as_of": "3 Dec, ~09:33 ET / 20:03 IST (intraday)",
-   "note": "Jumped about 10% at the US open as stocks fell; it closed Wednesday at 18.38.",
+   "as_of": "3 Dec, ~13:40 ET / 00:10 IST Fri (Yahoo Finance quote, intraday)",
+   "note": "Eased back after jumping about 10% at the US open; it closed Wednesday at 18.38.",
    "source": "Yahoo Finance",
-   "source_url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-3-dow-sp-500-nasdaq-091840533.html"
+   "source_url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-3-dow-sp-500-nasdaq-crypto-encryption-nvidia-ceo-jensen-huang-173424234.html"
   }
  ]
 }
