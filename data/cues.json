@@ -21,9 +21,9 @@
   "change_pct": -0.04,
   "good_when": "up",
   "as_of": "2 Dec close",
-  "note": "Wednesday's close (latest completed US session): the Dow rose 0.63% to 51,257.32 on rotation into healthcare, staples and small caps, the Nasdaq fell 0.45% and the S&P 500 was flat. Before Thursday's US open, Dow futures were about 0.5% lower and S&P 500 futures about 0.3% lower ahead of Nvidia CEO Jensen Huang's Senate testimony (Yahoo Finance, ~14:50 IST).",
+  "note": "Wednesday's close (latest completed US session): the Dow rose 0.63% to 51,257.32 on rotation into healthcare, staples and small caps, the Nasdaq fell 0.45% and the S&P 500 was flat. Before Thursday's US open, Dow futures were about 0.7% lower at 50,968, S&P 500 futures 0.7% lower at 7,363 and Nasdaq 100 futures 0.6% lower (JournalArta, ~16:55 IST), ahead of Nvidia CEO Jensen Huang's Senate testimony and the November ISM services index; ADP reported 76,000 private-sector jobs added in November.",
   "source": "Vista Global; JournalArta",
-  "source_url": "https://vistapglobal.com/dow-hits-51257-as-healthcare-and-defensives-lead-tech-slips-on-nvidia-scrutiny-and-salesforce-sinks-after-the-bell-wednesday-december-2-2026-ant-crm-eprx-evr-googl-ibb-ko-lly-modd/"
+  "source_url": "https://journalarta.com/en/2026/12/03/sp-500-risks-break-below-7375-as-us-futures-fall-0-7-ahead-of-open/"
  },
  {
   "id": "ixic",
@@ -34,7 +34,7 @@
   "change_pct": -0.45,
   "good_when": "up",
   "as_of": "2 Dec close",
-  "note": "Wednesday's close (latest completed US session): the Dow rose 0.63% to 51,257.32 on rotation into healthcare, staples and small caps, the Nasdaq fell 0.45% and the S&P 500 was flat. Before Thursday's US open, Dow futures were about 0.5% lower and S&P 500 futures about 0.3% lower ahead of Nvidia CEO Jensen Huang's Senate testimony (Yahoo Finance, ~14:50 IST).",
+  "note": "Wednesday's close (latest completed US session): the Dow rose 0.63% to 51,257.32 on rotation into healthcare, staples and small caps, the Nasdaq fell 0.45% and the S&P 500 was flat. Before Thursday's US open, Dow futures were about 0.7% lower at 50,968, S&P 500 futures 0.7% lower at 7,363 and Nasdaq 100 futures 0.6% lower (JournalArta, ~16:55 IST), ahead of Nvidia CEO Jensen Huang's Senate testimony and the November ISM services index; ADP reported 76,000 private-sector jobs added in November.",
   "source": "Vista Global; JournalArta",
   "source_url": "https://vistapglobal.com/dow-hits-51257-as-healthcare-and-defensives-lead-tech-slips-on-nvidia-scrutiny-and-salesforce-sinks-after-the-bell-wednesday-december-2-2026-ant-crm-eprx-evr-googl-ibb-ko-lly-modd/"
  },
@@ -47,7 +47,7 @@
   "change_pct": 0.63,
   "good_when": "up",
   "as_of": "2 Dec close",
-  "note": "Wednesday's close (latest completed US session): the Dow rose 0.63% to 51,257.32 on rotation into healthcare, staples and small caps, the Nasdaq fell 0.45% and the S&P 500 was flat. Before Thursday's US open, Dow futures were about 0.5% lower and S&P 500 futures about 0.3% lower ahead of Nvidia CEO Jensen Huang's Senate testimony (Yahoo Finance, ~14:50 IST).",
+  "note": "Wednesday's close (latest completed US session): the Dow rose 0.63% to 51,257.32 on rotation into healthcare, staples and small caps, the Nasdaq fell 0.45% and the S&P 500 was flat. Before Thursday's US open, Dow futures were about 0.7% lower at 50,968, S&P 500 futures 0.7% lower at 7,363 and Nasdaq 100 futures 0.6% lower (JournalArta, ~16:55 IST), ahead of Nvidia CEO Jensen Huang's Senate testimony and the November ISM services index; ADP reported 76,000 private-sector jobs added in November.",
   "source": "Vista Global; JournalArta",
   "source_url": "https://vistapglobal.com/dow-hits-51257-as-healthcare-and-defensives-lead-tech-slips-on-nvidia-scrutiny-and-salesforce-sinks-after-the-bell-wednesday-december-2-2026-ant-crm-eprx-evr-googl-ibb-ko-lly-modd/"
  },
@@ -107,14 +107,14 @@
   "id": "brent",
   "group": "Commodities & FX",
   "name": "Brent crude ($/bbl)",
-  "level": 93.74,
-  "change": -1.59,
-  "change_pct": -1.67,
+  "level": 93.12,
+  "change": -2.21,
+  "change_pct": -2.32,
   "good_when": "down",
-  "as_of": "3 Dec, futures (Arbiterz, published 18:08 IST)",
-  "note": "Brent futures fell $1.59 (1.67%) to $93.74, from a previous close of about $95.33, after US government data showed crude stocks rising 3.3 million barrels to 422.2 million in the week to 27 Nov; WTI was at $85.48. Attacks on shipping in the Strait of Hormuz keep supply risk in view (Engine/Lloyd's List).",
-  "source": "Arbiterz; Engine (Lloyd's List)",
-  "source_url": "https://arbiterz.com/oil-prices-today-brent-drops-to-93-74-wti-slips-to-85-48"
+  "as_of": "3 Dec, futures (Trading Economics, read ~19:15 IST)",
+  "note": "Brent was down about $2.21 (2.3%) at $93.12 on Thursday after US government data showed crude stocks rising 3.3 million barrels to 422.2 million in the week to 27 Nov; it had gained about 5.4% over the previous two sessions. Arbiterz had it at $93.74 at about 18:00 IST. Attacks on tankers in the Strait of Hormuz keep supply risk in view.",
+  "source": "Trading Economics; Arbiterz",
+  "source_url": "https://tradingeconomics.com/commodity/brent-crude-oil"
  },
  {
   "id": "usdinr",
@@ -137,7 +137,7 @@
   "change": null,
   "change_pct": null,
   "good_when": "up",
-  "as_of": "2 Dec, provisional (latest; 3 Dec figures not published by 18:40 IST)",
+  "as_of": "2 Dec, provisional (latest; 3 Dec figures not published by 19:15 IST)",
   "note": "Net buyers for a second December session, larger than Tuesday's ₹604 cr; NiftyTrader counts a 16-session buying streak. December to date: about ₹1,892 cr net buying in NSE cash. NSDL data put FPI net equity investment at ₹10,242 cr for 1–2 Dec (Upstox).",
   "source": "Trendlyne; NiftyTrader (NSE provisional)",
   "source_url": "https://www.niftytrader.in/fii-dii-data"
@@ -150,7 +150,7 @@
   "change": null,
   "change_pct": null,
   "good_when": "up",
-  "as_of": "2 Dec, provisional (latest; 3 Dec figures not published by 18:40 IST)",
+  "as_of": "2 Dec, provisional (latest; 3 Dec figures not published by 19:15 IST)",
   "note": "Back to net buying after three selling sessions. December to date: about ₹2,149 cr net buying.",
   "source": "Trendlyne; NiftyTrader (NSE provisional)",
   "source_url": "https://www.niftytrader.in/fii-dii-data"

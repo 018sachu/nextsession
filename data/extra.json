@@ -688,14 +688,14 @@
    "id": "us10y",
    "group": "Global macro",
    "name": "US 10-year yield (%)",
-   "level": 5.08,
-   "change": 0.02,
+   "level": 5.07,
+   "change": null,
    "change_pct": null,
    "good_when": "none",
-   "as_of": "3 Dec, ~14:50 IST",
-   "note": "Up 2 bp in European hours per Yahoo Finance's ticker; markets price a possible Fed hike after the 8–9 Dec meeting, and US payrolls are due Friday.",
-   "source": "Yahoo Finance",
-   "source_url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-3-dow-sp-500-nasdaq-091840533.html"
+   "as_of": "3 Dec, US pre-market (TipRanks, updated 16:53 IST)",
+   "note": "TipRanks put the 10-year yield at 5.07% on Thursday morning in the US (Yahoo Finance had 5.08% at about 14:50 IST); no comparison basis was given, so no change is shown. CME FedWatch showed about a 91.5% chance of a quarter-point hike at the 8–9 Dec Fed meeting; US payrolls are due Friday.",
+   "source": "TipRanks",
+   "source_url": "https://www.tipranks.com/news/treasury-yields-above-5-test-u-s-stocks-ahead-of-ism-services-data-and-jobless-claims"
   },
   {
    "id": "dxy",
@@ -714,14 +714,14 @@
    "id": "gold",
    "group": "Global macro",
    "name": "Gold ($/oz)",
-   "level": 3684.9,
-   "change": 5.4,
-   "change_pct": 0.15,
+   "level": 3762.9,
+   "change": 83.5,
+   "change_pct": 2.27,
    "good_when": "none",
-   "as_of": "3 Dec, ~14:50 IST (futures)",
-   "note": "Slightly higher in European hours after Wednesday's rise of about 1.5% (Yahoo Finance ticker, gold futures).",
-   "source": "Yahoo Finance",
-   "source_url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-3-dow-sp-500-nasdaq-091840533.html"
+   "as_of": "3 Dec, 06:28 ET / 16:58 IST (futures, JournalArta)",
+   "note": "Gold futures were up about 2.3% in early US hours, extending Wednesday's gain of about 1.5%; change computed from the reported percentage. Bitcoin fell to a two-year low the same morning (Reuters).",
+   "source": "JournalArta; Reuters (via WHTC)",
+   "source_url": "https://journalarta.com/en/2026/12/03/sp-500-risks-break-below-7375-as-us-futures-fall-0-7-ahead-of-open/"
   },
   {
    "id": "usvix",
