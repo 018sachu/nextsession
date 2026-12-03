@@ -107,14 +107,14 @@
   "id": "brent",
   "group": "Commodities & FX",
   "name": "Brent crude ($/bbl)",
-  "level": 93.39,
-  "change": -1.94,
-  "change_pct": -2.04,
+  "level": 93.1,
+  "change": -2.22,
+  "change_pct": -2.33,
   "good_when": "down",
-  "as_of": "3 Dec, CFD (Trading Economics, read ~20:25 IST)",
-  "note": "Brent was down about $1.94 (2.0%) at $93.39 on Thursday after US government data showed crude stocks rising 3.3 million barrels to 422.2 million in the week to 27 Nov; it had gained about 5.4% over the previous two sessions. Yahoo Finance put it near $92 around the US open. Renewed attacks on tankers in the Strait of Hormuz keep supply risk in view.",
-  "source": "Trading Economics; Yahoo Finance",
-  "source_url": "https://tradingeconomics.com/commodity/brent-crude-oil"
+  "as_of": "3 Dec, CFD (Trading Economics commodity table, read ~21:20 IST)",
+  "note": "Brent was down about $2.22 (2.3%) at $93.10 in the evening, after US government data showed crude stocks rising 3.3 million barrels to 422.2 million in the week to 27 Nov; it had gained about 5.4% over the previous two sessions. Renewed attacks on tankers in the Strait of Hormuz keep supply risk in view.",
+  "source": "Trading Economics",
+  "source_url": "https://tradingeconomics.com/commodity/gold"
  },
  {
   "id": "usdinr",

@@ -36,16 +36,16 @@
   "section": "top",
   "rank": 3,
   "priority": "Medium",
-  "headline": "Wall Street opens lower as Huang testifies and bitcoin slides",
-  "what": "US stocks fell at Thursday's open: about 09:33 ET (20:03 IST) the S&P 500 was down 0.69% at 7,350.54, the Dow 0.87% at 50,811.86 and the Nasdaq 0.63% at 24,533.74, while the VIX rose about 10% to 20.2. Nvidia slipped about 3% ahead of CEO Jensen Huang's Senate Banking Committee hearing on chip exports, and bitcoin dropped about 11% to near $53,000, its lowest since August 2024. The November ISM services index comes Thursday evening, payrolls Friday at 19:00 IST, and the Fed decides on 9 Dec (early 10 Dec IST).",
+  "headline": "Wall Street slips as Huang testifies; US services data beats forecasts",
+  "what": "US stocks opened lower on Thursday: about 09:33 ET (20:03 IST) Yahoo Finance had the S&P 500 down 0.69% at 7,350.54, the Dow down 0.87% and the Nasdaq down 0.63%, with Nvidia off about 3% as its CEO prepared to testify to the Senate Banking Committee on chip diversion to China. Bitcoin dropped about 11% to near $53,000 after an NSA warning on encryption and AI. At 10:00 ET (20:30 IST) the ISM services index came in at 55.8 for November, up from 54.5 and above forecasts, with new orders jumping to 61.9 while employment slipped into contraction at 48.9; weekly jobless claims fell to 181,000, against about 195,000 expected.",
   "who": "IT stocks, FII flows, the rupee, global risk appetite",
-  "why": "With the US 10-year near 5.05% and a Fed hike largely priced, US risk appetite and the dollar shape foreign flows into Indian equities.",
-  "watch": "Thursday's US close and ISM services (~20:30 IST); payrolls Fri 19:00 IST.",
+  "why": "Firm US data supports the case for a Fed hike next week, which keeps US yields and the dollar high; that matters for foreign flows into Indian stocks, which turned negative on Thursday.",
+  "watch": "The US close (about 02:30 IST Friday), the 10-year yield around 5%, and US payrolls on Friday evening IST.",
   "symbols": "",
-  "source": "Yahoo Finance; Reuters (via KFGO)",
-  "source_url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-3-dow-sp-500-nasdaq-091840533.html",
+  "source": "Yahoo Finance; ISM via PR Newswire; GlobalEye24",
+  "source_url": "https://www.prnewswire.com/news-releases/services-pmi-at-55-8-november-2026-ism-services-pmi-report-302955892.html",
   "event_time": "Thu 3 – Fri 4 Dec",
-  "updated": "3 Dec, 20:30 IST"
+  "updated": "3 Dec, 21:20 IST"
  },
  {
   "id": "t4",
@@ -53,15 +53,15 @@
   "rank": 4,
   "priority": "Medium",
   "headline": "Brent falls about 2% to near $93 on a US stock build, Hormuz risks unresolved",
-  "what": "Brent was at about $93.39 on Thursday evening, down about $1.94 (2.0%) on the day, after US data showed crude inventories up 3.3 million barrels to 422.2 million; it had risen about 5.4% over the previous two sessions. Renewed attacks on tankers in the Strait of Hormuz kept supply risk in view.",
+  "what": "Brent was at about $93.10 at 21:20 IST on Thursday, down about $2.22 (2.3%) on the day, after US data showed crude inventories up 3.3 million barrels to 422.2 million; it had risen about 5.4% over the previous two sessions. Renewed attacks on tankers in the Strait of Hormuz kept supply risk in view.",
   "who": "Oil marketers (BPCL, HPCL, IOC), paints, aviation, the rupee, inflation outlook",
   "why": "Oil in the low-to-mid $90s feeds into India's import bill and inflation, both central to the RBI's decision.",
   "watch": "Brent at Friday's Indian open; any shipping incidents in the Gulf.",
   "symbols": "",
-  "source": "Trading Economics; Arbiterz",
-  "source_url": "https://tradingeconomics.com/commodity/brent-crude-oil",
+  "source": "Trading Economics",
+  "source_url": "https://tradingeconomics.com/commodity/gold",
   "event_time": "Thu 3 Dec",
-  "updated": "3 Dec, 20:30 IST"
+  "updated": "3 Dec, 21:20 IST"
  },
  {
   "id": "t5",

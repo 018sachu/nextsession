@@ -1,27 +1,5 @@
 [
  {
-  "id": "e20",
-  "date": "2026-12-03",
-  "day": "Thu 3 Dec",
-  "time_ist": "Evening",
-  "event": "Nvidia CEO Jensen Huang testifies before the US Senate Banking Committee",
-  "affects": "Global tech, NIFTY IT",
-  "priority": "Background",
-  "source": "Reuters via AsiaOne",
-  "source_url": "https://www.asiaone.com/money/asia-stocks-pause-dollar-supported-ai-fed-risks-focus"
- },
- {
-  "id": "e17",
-  "date": "2026-12-03",
-  "day": "Thu 3 Dec",
-  "time_ist": "~20:30",
-  "event": "US ISM services index (November)",
-  "affects": "Global risk, NIFTY IT",
-  "priority": "Background",
-  "source": "NordFX week ahead",
-  "source_url": "https://nordfx.com/market-news/market-pulse-november-30-2026"
- },
- {
   "id": "e9",
   "date": "2026-12-04",
   "day": "Fri 4 Dec",
