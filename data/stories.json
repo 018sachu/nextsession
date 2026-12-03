@@ -4,16 +4,16 @@
   "section": "top",
   "rank": 1,
   "priority": "High",
-  "headline": "GIFT Nifty trades about 238 points above Wednesday's Nifty close; Asia mostly higher",
-  "what": "GIFT Nifty's December contract was at 25,908 at 06:52 IST, against Wednesday's Nifty 50 close of 25,670 (down 0.86%, a second losing day led by IT and FMCG). In early Asian trade the Kospi was up about 0.8–1.1%, the Nikkei about 0.5–0.6%, the Shanghai Composite 0.4% and the Hang Seng 0.13%. NSE provisional data showed FIIs (₹1,288 cr) and DIIs (₹2,268 cr) both net buyers on Wednesday; NSDL put FPI equity buying at ₹10,242 cr for 1–2 Dec.",
+  "headline": "Nifty opens higher after a two-day fall; GIFT Nifty had traded about 238 points above Wednesday's close",
+  "what": "Nifty 50 was at 25,788.70 (+0.46%) at 09:19 IST and 25,743.65 (+0.29%) at 09:25 IST, with IT and auto stocks higher and PSU banks lower; Max Healthcare, HDFC Bank and Power Grid were among early gainers. Before the open, GIFT Nifty was at 25,908 (06:52 IST) against Wednesday's Nifty close of 25,670. In Asia the Kospi and Nikkei rose, while the Hang Seng and Shanghai Composite opened little changed and drifted. NSE provisional data showed FIIs (₹1,288 cr) and DIIs (₹2,268 cr) net buyers on Wednesday; NSDL put FPI equity buying at ₹10,242 cr for 1–2 Dec.",
   "who": "NIFTY, BANK NIFTY; IT and FMCG after Wednesday's fall.",
-  "why": "The gap between GIFT Nifty and the spot close is wider than the contract's usual premium of about 85–105 points, while foreign investors have kept buying in cash through the two-day fall.",
-  "watch": "The pre-open auction at 09:00–09:08 IST; Wednesday's intraday low near 25,546; whether FII buying continues.",
+  "why": "Opening gains were smaller than the GIFT Nifty gap suggested, and foreign investors have kept buying in cash through the two-day fall.",
+  "watch": "Wednesday's intraday low near 25,546; the rupee (opened 92.91); whether FII buying continues.",
   "symbols": "",
-  "source": "Upstox; JBizNews",
-  "source_url": "https://upstox.com/news/market-news/stocks/can-indian-markets-recover-after-2-day-selloff-gift-nifty-futures-hint-gap-up-open-on-dec-3-key-things-to-track/article-204362/",
-  "event_time": "3 Dec, 06:52 IST",
-  "updated": "3 Dec, 07:30 IST"
+  "source": "DSIJ; Upstox",
+  "source_url": "https://insights.dsij.in/dsijarticledetail/opening-bell-sensex-rises-434-points-nifty-gains-119-points-4-ipos-open-for-subscription-today-60750",
+  "event_time": "3 Dec, 06:52–09:25 IST",
+  "updated": "3 Dec, 10:15 IST"
  },
  {
   "id": "t2",
@@ -45,7 +45,7 @@
   "source": "Investing.com; Reuters via Business Recorder; House of Saud",
   "source_url": "https://ph.investing.com/news/commodities-news/oil-extends-threeday-rally-as-hormuz-clashes-intensify-supply-concerns-mount-2732153",
   "event_time": "1–3 Dec",
-  "updated": "3 Dec, 07:30 IST"
+  "updated": "3 Dec, 10:15 IST"
  },
  {
   "id": "us-close-2dec",

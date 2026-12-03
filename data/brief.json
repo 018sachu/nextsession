@@ -3,11 +3,11 @@
   "session": "Thu 3 Dec 2026",
   "session_date": "2026-12-03",
   "run": "Pre-open refresh",
-  "prepared_at": "Thu 3 Dec 2026, 07:30 IST",
-  "next_refresh": "Pre-open refresh, Thu 3 Dec, ~10:00 IST",
-  "calendar_note": "Thu 3 Dec is an NSE trading day; NSE's next listed 2026 holiday is Fri 25 Dec (Christmas). This 07:30 IST pre-open refresh adds GIFT Nifty's Thursday morning quote, early Asian moves (Kospi and Nikkei levels from 06:17 IST; Hang Seng and Shanghai as percentages only), Thursday-morning Brent, NSDL's FPI figure, and an unconfirmed Iranian claim about Saudi oil sites. No published F&O ban list for 3 Dec could be found, so ban tags still reflect the latest list checked (2 Dec). No new SEBI items since the last run. Kite was not used (per the runbook): market numbers, option data and stock prices are NSE end-of-day figures for the 2 Dec close; USD/INR is Wednesday's close.",
+  "prepared_at": "Thu 3 Dec 2026, 10:15 IST",
+  "next_refresh": "Refresh, Thu 3 Dec, ~13:00 IST",
+  "calendar_note": "Thu 3 Dec is an NSE trading day; NSE's next listed 2026 holiday is Fri 25 Dec (Christmas). This 10:15 IST refresh adds the Indian open, Thursday's Hang Seng and Shanghai opening levels, the rupee's open, Thursday-morning Brent, US 10-year, dollar index and gold, and Nifty max pain from Wednesday's NSE data. FII/DII figures are still Wednesday's; Thursday's provisional data come after the close. No F&O ban list for 3 Dec could be found, so ban tags reflect the latest list checked (2 Dec). Kite was not used (per the runbook): index charts, option data and stock prices are NSE end-of-day figures for the 2 Dec close.",
   "calendar_source": "NSE trading holidays 2026 (circular FAOP71777)",
   "calendar_url": "https://nsearchives.nseindia.com/content/circulars/FAOP71777.pdf",
-  "headline": "GIFT Nifty trades above Wednesday's close as Brent holds near $96"
+  "headline": "Nifty opens higher after two down days as Brent holds near $96"
  }
 ]
