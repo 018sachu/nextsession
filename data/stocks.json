@@ -3,18 +3,67 @@
   "symbol": "APLAPOLLO",
   "name": "APL Apollo Tubes",
   "tags": [
-   "In F&O ban",
+   "In F&O ban (Thu)",
    "Deal"
   ],
   "impact": "High",
-  "headline": "Tata Steel scraps ₹28,000 cr asset sale; in Thursday's F&O ban",
+  "headline": "Tata Steel scraps ₹28,000 cr asset sale; was in Thursday's F&O ban",
   "detail": "On 1 Dec Tata Steel ended its agreements to sell Tata Steel Colors (₹16,300 crore) and its tubes business (up to ₹11,700 crore) to APL Apollo after shareholder concerns. It will now buy 16.47% from the promoter group at ₹2,100 instead of 26.38%, and keeps the open offer for 26% at ₹2,301.40 (deadline 8 Dec). Trendlyne showed the stock up about 2.4% on Wednesday afternoon. Tapetide put it at 92.5% of its market-wide limit on 1 Dec; a stock leaves the ban only below 80%.",
-  "watch": "Only position-reducing F&O trades while in ban; the open-offer schedule and revised-deal filings.",
+  "watch": "NSE's ban list for Friday, published after Thursday's close; while in ban only position-reducing F&O trades are allowed.",
   "source": "Kotak Neo; Trendlyne; Tapetide",
   "source_url": "https://www.kotakneo.com/news/stocks/tata-steel-scraps-rs-28000-crore-apollo-asset-sale/",
   "last": 1620.0,
   "prev": 1587.4,
   "pct": 2.05
+ },
+ {
+  "symbol": "MAXHEALTH",
+  "name": "Max Healthcare Institute",
+  "tags": [
+   "Expansion",
+   "Price move"
+  ],
+  "impact": "Medium",
+  "headline": "Top Nifty gainer, up 5.9%, after laying out a plan to more than double beds",
+  "detail": "An investor presentation filed on 2 Dec sets a target of 14,094 beds by FY32 from 6,024 in September 2026, an addition of about 8,070 beds at an estimated ₹12,682 crore excluding land. The board approved a Kanpur site (~₹402 crore) and a 275-bed Bengaluru hospital (~₹360 crore) on 1 Dec. The stock closed 5.92% higher on Thursday, leading Nifty gainers.",
+  "watch": "Follow-through in hospital stocks and any brokerage notes on the capex plan.",
+  "source": "Equitypandit; Upstox",
+  "source_url": "https://www.equitypandit.com/max-healthcare-shares-gain-4-as-company-plans-rs-12682-crore-expansion/",
+  "last": null,
+  "prev": null,
+  "pct": null
+ },
+ {
+  "symbol": "FORTIS",
+  "name": "Fortis Healthcare",
+  "tags": [
+   "Fund raising"
+  ],
+  "impact": "Medium",
+  "headline": "Up as much as 5.9% as board plans to consider a fund raise next week",
+  "detail": "Fortis said its board will meet next week to consider raising funds; the stock hit ₹853.5 intraday on Thursday as hospital stocks rallied.",
+  "watch": "The board-meeting date, size and route of the fund raise.",
+  "source": "Upstox",
+  "source_url": "https://upstox.com/news/market-news/stocks/share-market-live-news-updates-nse-nifty-bse-sensex-share-price-today-on-december-3-2026/liveblog-204370/",
+  "last": null,
+  "prev": null,
+  "pct": null
+ },
+ {
+  "symbol": "CROMPTON",
+  "name": "Crompton Greaves Consumer Electricals",
+  "tags": [
+   "Management exit"
+  ],
+  "impact": "Medium",
+  "headline": "Fell up to 9% after its group CFO resigned",
+  "detail": "Group CFO Kaleeswaran Arunachalam resigned, and the shares dropped as much as 8.97% intraday on Thursday.",
+  "watch": "Successor announcement and any management comment.",
+  "source": "Upstox",
+  "source_url": "https://upstox.com/news/market-news/stocks/share-market-live-news-updates-nse-nifty-bse-sensex-share-price-today-on-december-3-2026/liveblog-204370/",
+  "last": null,
+  "prev": null,
+  "pct": null
  },
  {
   "symbol": "TATASTEEL",
@@ -33,36 +82,68 @@
   "pct": -0.99
  },
  {
-  "symbol": "PAYTM",
-  "name": "One97 Communications (Paytm)",
+  "symbol": "MANAPPURAM",
+  "name": "Manappuram Finance",
   "tags": [
-   "Block deal"
+   "In F&O ban (Thu)"
   ],
-  "impact": "High",
-  "headline": "Down about 4% after founder entity's ~2% block sale",
-  "detail": "Founder-owned Resilient Asset Management planned to sell up to 2% (about ₹2,216 crore) at a floor of ₹1,752.50 on Wednesday morning, alongside SoftBank-fund sales in Meesho and Lenskart; reports put the three blocks at about ₹5,965 crore. Trendlyne showed Paytm down 4.3% at ₹1,737.30 during the session. Buyers had not been named in the reports read.",
-  "watch": "Exchange block-deal disclosure naming buyers and the final price.",
-  "source": "Angel One; Trendlyne",
-  "source_url": "https://angelone.in/news/market-updates/stocks-to-watch-today-tata-steel-apl-apollo-paytm-and-others-december-2-2026",
-  "last": 1747.0,
-  "prev": 1816.0,
-  "pct": -3.8
+  "impact": "Medium",
+  "headline": "In Thursday's F&O ban; Friday's list still due",
+  "detail": "Angel One lists it in Thursday's NSE F&O ban; in the ban since 23 Nov. Tapetide put it at 83.0% of its market-wide limit on 1 Dec; it leaves the ban only once below 80%.",
+  "watch": "NSE's ban list for Friday, published after Thursday's close; while in ban only position-reducing F&O trades are allowed.",
+  "source": "Angel One; Tapetide",
+  "source_url": "https://www.angelone.in/news/market-updates/sensex-weekly-expiry-ambuja-cements-apl-apollo-tubes-and-manappuram-finance-under-f-o-ban-on-december-3-2026",
+  "last": 260.25,
+  "prev": 265.1,
+  "pct": -1.83
  },
  {
-  "symbol": "LT",
-  "name": "Larsen & Toubro",
+  "symbol": "AMBUJACEM",
+  "name": "Ambuja Cements",
   "tags": [
-   "Order win"
+   "In F&O ban (Thu)"
   ],
-  "impact": "High",
-  "headline": "Wins 'major' Bengaluru airport T2 order a day after navy corvette deal",
-  "detail": "On 2 Dec L&T said Bangalore International Airport Ltd awarded it the Phase-II expansion of Terminal 2 at Kempegowda airport, lifting capacity to 45 million passengers a year. L&T calls it a 'major' order, which Business Today puts at ₹5,000–10,000 crore. On 1 Dec it reported ₹10,000–15,000 crore of corvette orders from GRSE. Business Today had the stock about 0.9% lower intraday.",
-  "watch": "Order-inflow commentary; how the stock trades against a weak market.",
-  "source": "L&T press release; Business Today",
-  "source_url": "https://www.larsentoubro.com/pressreleases/2026/2026-12-02-lt-wins-major-order-for-bengaluru-airport-expansion",
-  "last": 4110.0,
-  "prev": 4132.4,
-  "pct": -0.54
+  "impact": "Medium",
+  "headline": "Entered the F&O ban on Thursday; Friday's list still due",
+  "detail": "Angel One lists Ambuja Cements in Thursday's NSE F&O ban with APL Apollo Tubes and Manappuram Finance, after it crossed 95% of its market-wide position limit (Tapetide had 94.8% on 1 Dec). It fell 1.99% on Wednesday.",
+  "watch": "NSE's ban list for Friday, published after Thursday's close; while in ban only position-reducing F&O trades are allowed.",
+  "source": "Angel One",
+  "source_url": "https://www.angelone.in/news/market-updates/sensex-weekly-expiry-ambuja-cements-apl-apollo-tubes-and-manappuram-finance-under-f-o-ban-on-december-3-2026",
+  "last": 378.9,
+  "prev": 386.6,
+  "pct": -1.99
+ },
+ {
+  "symbol": "KAYNES",
+  "name": "Kaynes Technology",
+  "tags": [
+   "Near F&O ban"
+  ],
+  "impact": "Medium",
+  "headline": "ScanX puts it at 102.51% of its F&O limit",
+  "detail": "ScanX's 3 Dec ban-list report headlines Kaynes Technology at 102.51% of its market-wide position limit (100.69% a day earlier), but Angel One's list of stocks in Thursday's ban names only Ambuja Cements, APL Apollo Tubes and Manappuram Finance. NSE's own list is the reference.",
+  "watch": "Whether NSE's ban list for Friday, due after Thursday's close, includes it; if so only position-reducing F&O trades are allowed.",
+  "source": "ScanX; Angel One",
+  "source_url": "https://scanx.trade/stock-market-news/equity-markets/f-o-ban-list-03-december-2026-stocks-ban-mwpl-watchlist-kaynes/57808841",
+  "last": 2706.0,
+  "prev": 2721.0,
+  "pct": -0.55
+ },
+ {
+  "symbol": "BANDHANBNK",
+  "name": "Bandhan Bank",
+  "tags": [
+   "Near F&O ban"
+  ],
+  "impact": "Medium",
+  "headline": "Near the F&O ban at about 87% of its limit",
+  "detail": "Tapetide put Bandhan Bank at 87.0% of its market-wide position limit on 1 Dec (86.5% the day before).",
+  "watch": "Whether NSE's ban list for Friday, due after Thursday's close, includes it; if so only position-reducing F&O trades are allowed.",
+  "source": "Tapetide F&O ban list",
+  "source_url": "https://tapetide.com/insight/fno-ban-list",
+  "last": 165.45,
+  "prev": 165.67,
+  "pct": -0.13
  },
  {
   "symbol": "BSE",
@@ -82,68 +163,20 @@
   "pct": -2.7
  },
  {
-  "symbol": "MANAPPURAM",
-  "name": "Manappuram Finance",
+  "symbol": "LT",
+  "name": "Larsen & Toubro",
   "tags": [
-   "In F&O ban"
+   "Order win"
   ],
-  "impact": "Medium",
-  "headline": "Still in the F&O ban on Thursday",
-  "detail": "Angel One lists it in Thursday's NSE F&O ban; in the ban since 23 Nov. Tapetide put it at 83.0% of its market-wide limit on 1 Dec; it leaves the ban only once below 80%.",
-  "watch": "Whether its open interest falls below 80% of the limit.",
-  "source": "Angel One; Tapetide",
-  "source_url": "https://www.angelone.in/news/market-updates/sensex-weekly-expiry-ambuja-cements-apl-apollo-tubes-and-manappuram-finance-under-f-o-ban-on-december-3-2026",
-  "last": 260.25,
-  "prev": 265.1,
-  "pct": -1.83
- },
- {
-  "symbol": "AMBUJACEM",
-  "name": "Ambuja Cements",
-  "tags": [
-   "In F&O ban"
-  ],
-  "impact": "Medium",
-  "headline": "Enters the F&O ban for Thursday",
-  "detail": "Angel One lists Ambuja Cements in Thursday's NSE F&O ban with APL Apollo Tubes and Manappuram Finance, after it crossed 95% of its market-wide position limit (Tapetide had 94.8% on 1 Dec). It fell 1.99% on Wednesday.",
-  "watch": "Only position-reducing F&O trades while in the ban; it leaves only once below 80% of the limit.",
-  "source": "Angel One",
-  "source_url": "https://www.angelone.in/news/market-updates/sensex-weekly-expiry-ambuja-cements-apl-apollo-tubes-and-manappuram-finance-under-f-o-ban-on-december-3-2026",
-  "last": 378.9,
-  "prev": 386.6,
-  "pct": -1.99
- },
- {
-  "symbol": "KAYNES",
-  "name": "Kaynes Technology",
-  "tags": [
-   "Near F&O ban"
-  ],
-  "impact": "Medium",
-  "headline": "ScanX puts it at 102.51% of its F&O limit",
-  "detail": "ScanX's 3 Dec ban-list report headlines Kaynes Technology at 102.51% of its market-wide position limit (100.69% a day earlier), but Angel One's list of stocks in Thursday's ban names only Ambuja Cements, APL Apollo Tubes and Manappuram Finance. NSE's own list is the reference.",
-  "watch": "Whether NSE lists it in the ban for Thursday; if so only position-reducing F&O trades are allowed.",
-  "source": "ScanX; Angel One",
-  "source_url": "https://scanx.trade/stock-market-news/equity-markets/f-o-ban-list-03-december-2026-stocks-ban-mwpl-watchlist-kaynes/57808841",
-  "last": 2706.0,
-  "prev": 2721.0,
-  "pct": -0.55
- },
- {
-  "symbol": "BANDHANBNK",
-  "name": "Bandhan Bank",
-  "tags": [
-   "Near F&O ban"
-  ],
-  "impact": "Medium",
-  "headline": "Near the F&O ban at about 87% of its limit",
-  "detail": "Tapetide put Bandhan Bank at 87.0% of its market-wide position limit on 1 Dec (86.5% the day before).",
-  "watch": "Not in Wednesday's ban list (5paisa); still listed as a possible entrant.",
-  "source": "Tapetide F&O ban list",
-  "source_url": "https://tapetide.com/insight/fno-ban-list",
-  "last": 165.45,
-  "prev": 165.67,
-  "pct": -0.13
+  "impact": "High",
+  "headline": "Wins 'major' Bengaluru airport T2 order a day after navy corvette deal",
+  "detail": "On 2 Dec L&T said Bangalore International Airport Ltd awarded it the Phase-II expansion of Terminal 2 at Kempegowda airport, lifting capacity to 45 million passengers a year. L&T calls it a 'major' order, which Business Today puts at ₹5,000–10,000 crore. On 1 Dec it reported ₹10,000–15,000 crore of corvette orders from GRSE. Business Today had the stock about 0.9% lower intraday.",
+  "watch": "Order-inflow commentary; how the stock trades against a weak market.",
+  "source": "L&T press release; Business Today",
+  "source_url": "https://www.larsentoubro.com/pressreleases/2026/2026-12-02-lt-wins-major-order-for-bengaluru-airport-expansion",
+  "last": 4110.0,
+  "prev": 4132.4,
+  "pct": -0.54
  },
  {
   "symbol": "ZYDUSLIFE",
@@ -163,120 +196,6 @@
   "pct": 0.3
  },
  {
-  "symbol": "TCS",
-  "name": "Tata Consultancy Services",
-  "tags": [
-   "Price move",
-   "Sector rotation"
-  ],
-  "impact": "High",
-  "headline": "Worst Nifty stock, down 3.92%, as IT sold off",
-  "detail": "TCS closed 3.92% lower at ₹2,522.30 on 2 Dec and Nifty IT fell 2.24%, the weakest sector. EquityPandit found no fresh company filing behind the move; Equitymaster linked it to money rotating back into global AI and chip stocks, which had been weighing on Indian IT's relative appeal. The stock is down about 20% this year.",
-  "watch": "Any company commentary; US tech futures and Nasdaq after Marvell's outlook.",
-  "source": "DSIJ; Equitymaster",
-  "source_url": "https://insights.dsij.in/dsijarticledetail/closing-bell-sensex-nifty-extend-losses-for-2nd-day-it-fmcg-and-realty-stocks-fall-60745",
-  "last": 2522.3,
-  "prev": 2625.1,
-  "pct": -3.92
- },
- {
-  "symbol": "HCLTECH",
-  "name": "HCL Technologies",
-  "tags": [
-   "Price move"
-  ],
-  "impact": "Medium",
-  "headline": "Falls 2.69% with the IT pack",
-  "detail": "HCL Tech closed 2.69% lower at ₹1,395 on 2 Dec as Nifty IT fell 2.24%; LTIMindtree, Tech Mahindra and Infosys were also lower during the day.",
-  "watch": "Sector moves and US tech cues overnight.",
-  "source": "DSIJ",
-  "source_url": "https://insights.dsij.in/dsijarticledetail/closing-bell-sensex-nifty-extend-losses-for-2nd-day-it-fmcg-and-realty-stocks-fall-60745",
-  "last": 1395.0,
-  "prev": 1433.6,
-  "pct": -2.69
- },
- {
-  "symbol": "BPCL",
-  "name": "Bharat Petroleum",
-  "tags": [
-   "Crude oil"
-  ],
-  "impact": "Medium",
-  "headline": "Down about 3.6% intraday as Brent holds near $95",
-  "detail": "Trendlyne listed BPCL among the day's biggest Nifty decliners, down about 3.6% during the session, as Brent stayed near $95 after the Hormuz mine strikes; HPCL and Indian Oil were also lower in the morning.",
-  "watch": "Brent and the EIA inventory report; any fuel-price or excise comment.",
-  "source": "Trendlyne",
-  "source_url": "https://trendlyne.com/posts/5971538/market-trades-lower-piramal-pharma-to-invest-50-million-in-api-expansion",
-  "last": 290.95,
-  "prev": 302.6,
-  "pct": -3.85
- },
- {
-  "symbol": "HEROMOTOCO",
-  "name": "Hero MotoCorp",
-  "tags": [
-   "Auto sales"
-  ],
-  "impact": "Medium",
-  "headline": "November sales down 7.8% to about 5.57 lakh units",
-  "detail": "Hero MotoCorp reported November sales of 5,57,335 units, down 7.8% year on year and below estimates of about 6.4 lakh cited by Marketcalls; it said retail sales rose 33% and VIDA electric retail more than doubled.",
-  "watch": "Dealer inventory commentary and peer volumes.",
-  "source": "Angel One; Marketcalls",
-  "source_url": "https://angelone.in/news/market-updates/stocks-to-watch-today-tata-steel-apl-apollo-paytm-and-others-december-2-2026",
-  "last": 5352.0,
-  "prev": 5450.0,
-  "pct": -1.8
- },
- {
-  "symbol": "NMDC",
-  "name": "NMDC",
-  "tags": [
-   "Production"
-  ],
-  "impact": "Background",
-  "headline": "November iron ore output up 20% to 6.01 MT",
-  "detail": "NMDC said November production rose 20% to 6.01 million tonnes and sales rose 8% to 4.52 MT. Upstox's 30 Nov list also had it among possible F&O ban entrants.",
-  "watch": "Iron-ore price changes; position-limit status.",
-  "source": "Marketcalls",
-  "source_url": "https://www.marketcalls.in/futures-and-options/pre-market-report-2-december-2026.html",
-  "last": 68.25,
-  "prev": 68.35,
-  "pct": -0.15
- },
- {
-  "symbol": "IDEA",
-  "name": "Vodafone Idea",
-  "tags": [
-   "Broker view",
-   "Near F&O ban"
-  ],
-  "impact": "Medium",
-  "headline": "Nomura upgrade; at about 82% of its F&O limit",
-  "detail": "Angel One reported a Nomura upgrade of Vodafone Idea with a ₹16.7 target. Tapetide put the stock at 82.4% of its market-wide position limit on 1 Dec, up from 80.8%.",
-  "watch": "Position-limit usage against the 95% ban trigger.",
-  "source": "Angel One; Tapetide",
-  "source_url": "https://angelone.in/news/market-updates/stocks-to-watch-today-tata-steel-apl-apollo-paytm-and-others-december-2-2026",
-  "last": 11.64,
-  "prev": 11.83,
-  "pct": -1.61
- },
- {
-  "symbol": "INDIANB",
-  "name": "Indian Bank",
-  "tags": [
-   "Rates"
-  ],
-  "impact": "Background",
-  "headline": "Raises one-month MCLR by 5 bp to 8.35% from 3 Dec",
-  "detail": "Indian Bank raised its one-month marginal cost of funds lending rate by 5 bp to 8.35%, effective 3 Dec, two days before the RBI decision.",
-  "watch": "Other banks' lending-rate moves around Friday's policy.",
-  "source": "Angel One",
-  "source_url": "https://angelone.in/news/market-updates/stocks-to-watch-today-tata-steel-apl-apollo-paytm-and-others-december-2-2026",
-  "last": 921.0,
-  "prev": 927.25,
-  "pct": -0.67
- },
- {
   "symbol": "IDFCFIRSTB",
   "name": "IDFC First Bank",
   "tags": [
@@ -291,5 +210,37 @@
   "last": 87.59,
   "prev": 87.91,
   "pct": -0.36
+ },
+ {
+  "symbol": "VOLTAS",
+  "name": "Voltas",
+  "tags": [
+   "Pricing"
+  ],
+  "impact": "Background",
+  "headline": "Up about 3% on reports of AC price increases from January",
+  "detail": "Reports said air-conditioner makers plan 6–8% price increases from 1 Jan (channel checks suggest about 5%); Voltas rose 2.93% in the morning.",
+  "watch": "Confirmation of price increases by AC makers.",
+  "source": "Upstox",
+  "source_url": "https://upstox.com/news/market-news/stocks/share-market-live-news-updates-nse-nifty-bse-sensex-share-price-today-on-december-3-2026/liveblog-204370/",
+  "last": null,
+  "prev": null,
+  "pct": null
+ },
+ {
+  "symbol": "TATAPOWER",
+  "name": "Tata Power",
+  "tags": [
+   "Order win"
+  ],
+  "impact": "Background",
+  "headline": "Letter of award from SJVN for 330 MW pumped storage",
+  "detail": "Tata Power received a letter of award from SJVN for 330 MW / 2,640 MWh of pumped-storage capacity from its Bhivpuri project; the stock was little changed in the afternoon.",
+  "watch": "Tariff and contract terms in the company's filing.",
+  "source": "Upstox",
+  "source_url": "https://upstox.com/news/market-news/stocks/share-market-live-news-updates-nse-nifty-bse-sensex-share-price-today-on-december-3-2026/liveblog-204370/",
+  "last": null,
+  "prev": null,
+  "pct": null
  }
 ]

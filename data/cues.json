@@ -3,14 +3,14 @@
   "id": "gift",
   "group": "India pre-open",
   "name": "GIFT Nifty (Dec futures)",
-  "level": 25908,
-  "change": null,
-  "change_pct": -0.18,
+  "level": 25730,
+  "change": -225,
+  "change_pct": -0.87,
   "good_when": "up",
-  "as_of": "3 Dec, 06:52 IST",
-  "note": "Near-month (December) contract on NSE IX, about 238 pts above Wednesday's Nifty 50 close of 25,670; Upstox reported it 0.18% below its own previous settlement at 06:52 IST. The contract usually trades about 85–105 pts above spot, so the gap to spot this morning is wider than that usual premium.",
-  "source": "Upstox",
-  "source_url": "https://upstox.com/news/market-news/stocks/can-indian-markets-recover-after-2-day-selloff-gift-nifty-futures-hint-gap-up-open-on-dec-3-key-things-to-track/article-204362/"
+  "as_of": "3 Dec, 13:30 IST (Angel One, delayed)",
+  "note": "Near-month (December) contract on NSE IX, 225 pts below its previous settlement of 25,955 at 13:30 IST; it opened at 25,908 and traded between 25,605 and 25,941.5. No post-close quote was found this run. The contract usually trades about 85–105 pts above Nifty spot (Thursday's spot close: 25,648.50).",
+  "source": "Angel One",
+  "source_url": "https://www.angelone.in/indices/gift-nifty"
  },
  {
   "id": "spx",
@@ -21,7 +21,7 @@
   "change_pct": -0.04,
   "good_when": "up",
   "as_of": "2 Dec close",
-  "note": "Wednesday's close: the Dow rose 0.63% to 51,257.32 as money rotated into healthcare, staples and small caps, while the Nasdaq fell 0.45% and the S&P 500 was flat (−0.04%) with chip stocks and Nvidia lower. After the bell Salesforce fell about 9–10% on a softer quarterly outlook and Snowflake rose about 8% (TipRanks).",
+  "note": "Wednesday's close (latest completed US session): the Dow rose 0.63% to 51,257.32 on rotation into healthcare, staples and small caps, the Nasdaq fell 0.45% and the S&P 500 was flat. Before Thursday's US open, Dow futures were about 0.5% lower and S&P 500 futures about 0.3% lower ahead of Nvidia CEO Jensen Huang's Senate testimony (Yahoo Finance, ~14:50 IST).",
   "source": "Vista Global; JournalArta",
   "source_url": "https://vistapglobal.com/dow-hits-51257-as-healthcare-and-defensives-lead-tech-slips-on-nvidia-scrutiny-and-salesforce-sinks-after-the-bell-wednesday-december-2-2026-ant-crm-eprx-evr-googl-ibb-ko-lly-modd/"
  },
@@ -34,7 +34,7 @@
   "change_pct": -0.45,
   "good_when": "up",
   "as_of": "2 Dec close",
-  "note": "Wednesday's close: the Dow rose 0.63% to 51,257.32 as money rotated into healthcare, staples and small caps, while the Nasdaq fell 0.45% and the S&P 500 was flat (−0.04%) with chip stocks and Nvidia lower. After the bell Salesforce fell about 9–10% on a softer quarterly outlook and Snowflake rose about 8% (TipRanks).",
+  "note": "Wednesday's close (latest completed US session): the Dow rose 0.63% to 51,257.32 on rotation into healthcare, staples and small caps, the Nasdaq fell 0.45% and the S&P 500 was flat. Before Thursday's US open, Dow futures were about 0.5% lower and S&P 500 futures about 0.3% lower ahead of Nvidia CEO Jensen Huang's Senate testimony (Yahoo Finance, ~14:50 IST).",
   "source": "Vista Global; JournalArta",
   "source_url": "https://vistapglobal.com/dow-hits-51257-as-healthcare-and-defensives-lead-tech-slips-on-nvidia-scrutiny-and-salesforce-sinks-after-the-bell-wednesday-december-2-2026-ant-crm-eprx-evr-googl-ibb-ko-lly-modd/"
  },
@@ -47,13 +47,13 @@
   "change_pct": 0.63,
   "good_when": "up",
   "as_of": "2 Dec close",
-  "note": "Wednesday's close: the Dow rose 0.63% to 51,257.32 as money rotated into healthcare, staples and small caps, while the Nasdaq fell 0.45% and the S&P 500 was flat (−0.04%) with chip stocks and Nvidia lower. After the bell Salesforce fell about 9–10% on a softer quarterly outlook and Snowflake rose about 8% (TipRanks).",
+  "note": "Wednesday's close (latest completed US session): the Dow rose 0.63% to 51,257.32 on rotation into healthcare, staples and small caps, the Nasdaq fell 0.45% and the S&P 500 was flat. Before Thursday's US open, Dow futures were about 0.5% lower and S&P 500 futures about 0.3% lower ahead of Nvidia CEO Jensen Huang's Senate testimony (Yahoo Finance, ~14:50 IST).",
   "source": "Vista Global; JournalArta",
   "source_url": "https://vistapglobal.com/dow-hits-51257-as-healthcare-and-defensives-lead-tech-slips-on-nvidia-scrutiny-and-salesforce-sinks-after-the-bell-wednesday-december-2-2026-ant-crm-eprx-evr-googl-ibb-ko-lly-modd/"
  },
  {
   "id": "kospi",
-  "group": "Asia (Thu)",
+  "group": "Asia (Thu close)",
   "name": "Kospi",
   "level": 5518,
   "change": 169.14,
@@ -66,7 +66,7 @@
  },
  {
   "id": "nikkei",
-  "group": "Asia (Thu)",
+  "group": "Asia (Thu close)",
   "name": "Nikkei 225",
   "level": 61609,
   "change": 976.27,
@@ -79,7 +79,7 @@
  },
  {
   "id": "hsi",
-  "group": "Asia (Thu)",
+  "group": "Asia (Thu close)",
   "name": "Hang Seng",
   "level": 22536,
   "change": -126,
@@ -92,7 +92,7 @@
  },
  {
   "id": "shcomp",
-  "group": "Asia (Thu)",
+  "group": "Asia (Thu close)",
   "name": "Shanghai Composite",
   "level": 3664.02,
   "change": -3.74,
@@ -107,27 +107,27 @@
   "id": "brent",
   "group": "Commodities & FX",
   "name": "Brent crude ($/bbl)",
-  "level": 94.8,
-  "change": null,
-  "change_pct": null,
+  "level": 94.53,
+  "change": -0.98,
+  "change_pct": -1.03,
   "good_when": "down",
-  "as_of": "3 Dec, afternoon (Upstox, 13:48 IST)",
-  "note": "Eased to about $94.80 in the afternoon after holding above $95 in the morning (HDFC Sky had $95.28 at ~10:20 IST; The Library about $95.5 at ~13:30 IST). The source gives no comparison basis, so no change is shown. Supply worries around the Strait of Hormuz and a reported Houthi missile incident near Riyadh have kept prices near three-day highs.",
-  "source": "Upstox; HDFC Sky",
-  "source_url": "https://upstox.com/news/market-news/stocks/sensex-crashes-1-176-pts-from-day-s-high-nifty-50-below-25-500-5-factors-behind-market-decline-on-dec-3/article-204409/"
+  "as_of": "3 Dec, 14:30 IST (09:00 GMT)",
+  "note": "Front-month Brent was $0.98 lower at 09:00 GMT after US government data showed crude stocks rising 3.3 million barrels to 422.2 million in the week to 27 Nov; attacks on shipping in the Strait of Hormuz kept a floor under prices. Trading Economics showed about $93.7 later on Thursday (CFD quote, no time given). % change computed from the source's dollar move.",
+  "source": "Engine (Lloyd's List); Trading Economics",
+  "source_url": "https://www.engine.online/news/brent-eases-as-us-crude-stocks-climb-84f5"
  },
  {
   "id": "usdinr",
   "group": "Commodities & FX",
   "name": "USD/INR",
-  "level": 93.09,
-  "change": 0.14,
-  "change_pct": 0.15,
+  "level": 92.96,
+  "change": null,
+  "change_pct": null,
   "good_when": "down",
-  "as_of": "3 Dec, early trade (The Hindu, 10:14 IST)",
-  "note": "Weakened 14 paise from Wednesday's 92.95 close (The Hindu's figure; Reuters had 92.98) after opening at 92.97, as state oil companies bought dollars in the market for half of their needs again, crude stayed high and the dollar firmed. Upstox had it at 93.09 at 10:34 IST. RBI policy is due Friday.",
-  "source": "The Hindu (via KhanList); Upstox",
-  "source_url": "https://khanlist.com/story/rupee-falls-14-paise-to-9309-against-us-dollar-d227b497"
+  "as_of": "3 Dec close",
+  "note": "Ended nearly flat in a choppy session, trading between 92.72 and 93.15, as corporate flows met a firmer dollar and weak local stocks; Wednesday's close was 92.95–92.98 depending on the source, so no change is shown. The RBI decision is due Friday morning.",
+  "source": "IUX24",
+  "source_url": "https://www.iux24.com/news/indian-rupee-finishes-choppy-session-flat-ahead-of-rbi-policy-decision-20261203/"
  },
  {
   "id": "fii",
@@ -137,7 +137,7 @@
   "change": null,
   "change_pct": null,
   "good_when": "up",
-  "as_of": "2 Dec, provisional (latest; 3 Dec figures come after ~17:00 IST)",
+  "as_of": "2 Dec, provisional (latest; 3 Dec figures not published by 16:30 IST)",
   "note": "Net buyers for a second December session, larger than Tuesday's ₹604 cr; NiftyTrader counts a 16-session buying streak. December to date: about ₹1,892 cr net buying in NSE cash. NSDL data put FPI net equity investment at ₹10,242 cr for 1–2 Dec (Upstox).",
   "source": "Trendlyne; NiftyTrader (NSE provisional)",
   "source_url": "https://www.niftytrader.in/fii-dii-data"
@@ -150,7 +150,7 @@
   "change": null,
   "change_pct": null,
   "good_when": "up",
-  "as_of": "2 Dec, provisional (latest; 3 Dec figures come after ~17:00 IST)",
+  "as_of": "2 Dec, provisional (latest; 3 Dec figures not published by 16:30 IST)",
   "note": "Back to net buying after three selling sessions. December to date: about ₹2,149 cr net buying.",
   "source": "Trendlyne; NiftyTrader (NSE provisional)",
   "source_url": "https://www.niftytrader.in/fii-dii-data"
@@ -164,7 +164,7 @@
   "change_pct": null,
   "good_when": "none",
   "as_of": "2 Dec 2026 close (NSE F&O bhavcopy)",
-  "note": "Max pain for the Tue 8 Dec 2026 (weekly) NIFTY expiry from Wednesday's option open interest; put-call ratio 0.76. Upstox noted call writing at 25,700 and 26,000 and the highest put OI at 25,500 on Thursday morning. Updates after Thursday's close.",
+  "note": "Max pain for the Tue 8 Dec 2026 (weekly) NIFTY expiry from the latest option open interest in NSE's F&O bhavcopy; put-call ratio 0.76. Thursday's figures replace these when the NSE data job runs this evening.",
   "source": "NSE F&O bhavcopy",
   "source_url": "https://www.nseindia.com/all-reports"
  }

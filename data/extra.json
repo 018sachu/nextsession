@@ -689,13 +689,13 @@
    "group": "Global macro",
    "name": "US 10-year yield (%)",
    "level": 5.08,
-   "change": null,
+   "change": 0.02,
    "change_pct": null,
    "good_when": "none",
-   "as_of": "3 Dec, ~10:26 IST",
-   "note": "Geojit's V K Vijayakumar cited the 10-year at 5.08%; markets price a 25 bp Fed hike next week and US payrolls are due Friday.",
-   "source": "Business Today",
-   "source_url": "https://www.businesstoday.in/markets/stocks/story/sensex-nifty-give-up-early-gains-whats-weighing-on-d-street-570908-2026-12-03"
+   "as_of": "3 Dec, ~14:50 IST",
+   "note": "Up 2 bp in European hours per Yahoo Finance's ticker; markets price a possible Fed hike after the 8–9 Dec meeting, and US payrolls are due Friday.",
+   "source": "Yahoo Finance",
+   "source_url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-3-dow-sp-500-nasdaq-091840533.html"
   },
   {
    "id": "dxy",
@@ -714,14 +714,14 @@
    "id": "gold",
    "group": "Global macro",
    "name": "Gold ($/oz)",
-   "level": 3643.67,
-   "change": null,
-   "change_pct": null,
+   "level": 3684.9,
+   "change": 5.4,
+   "change_pct": 0.15,
    "good_when": "none",
-   "as_of": "3 Dec, ~07:00 IST",
-   "note": "Slightly lower in Asian trade after rising about 1.5% on Wednesday as stocks rotated away from tech (sources differ on Wednesday's close: $3,659–3,686).",
-   "source": "DSIJ",
-   "source_url": "https://insights.dsij.in/dsijarticledetail/opening-bell-sensex-rises-434-points-nifty-gains-119-points-4-ipos-open-for-subscription-today-60750"
+   "as_of": "3 Dec, ~14:50 IST (futures)",
+   "note": "Slightly higher in European hours after Wednesday's rise of about 1.5% (Yahoo Finance ticker, gold futures).",
+   "source": "Yahoo Finance",
+   "source_url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-3-dow-sp-500-nasdaq-091840533.html"
   },
   {
    "id": "usvix",
