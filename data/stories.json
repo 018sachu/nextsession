@@ -52,16 +52,16 @@
   "section": "top",
   "rank": 4,
   "priority": "High",
-  "headline": "US week ahead: payrolls tonight, Fed decision Wednesday and CPI Thursday",
-  "what": "US November nonfarm payrolls are due at 19:00 IST Friday. The Federal Reserve meets on 8–9 Dec, with its decision at about 00:30 IST Thursday; futures have priced a high chance of a quarter-point hike. US November CPI follows at 19:00 IST Thursday 10 Dec. The US 10-year yield was about 5.06% on Friday and the dollar was near a 21-month high.",
+  "headline": "US payrolls fall by 6,000 in November; Fed decision Wednesday, CPI Thursday",
+  "what": "US employers cut 6,000 jobs in November against a forecast gain of about 80,000, and the jobless rate eased to 4.0% from 4.1%, according to the Labor Department data released at 19:00 IST Friday. Pre-market US index funds edged up after the release but stayed below Thursday's close, with Nasdaq-100 tracking funds still down about 1.3%. Prediction markets still put a quarter-point Fed hike at the 8–9 Dec meeting at about 93%. The Fed decision is due around 00:30 IST Thursday and US November CPI at 19:00 IST Thursday 10 Dec.",
   "who": "FPI flows, the rupee, Nifty IT, global risk",
-  "why": "A Fed hike and firm inflation would keep pressure on the dollar and yields, which affect foreign flows into Indian equities.",
-  "watch": "Payrolls tonight, Fed statement early Thursday IST, and CPI on Thursday evening.",
+  "why": "A weaker jobs print alongside a likely Fed hike affects the dollar and US yields, which in turn feed into foreign flows into Indian equities and the rupee.",
+  "watch": "The US close tonight, the Fed statement early Thursday IST, and CPI on Thursday evening.",
   "symbols": "",
-  "source": "Univest; Continuum Economics",
-  "source_url": "https://univest.in/blogs/us-markets-week-ahead-30-november-4-december-2026-ism-adp-jobs-report-fed-8-9-december-hike-odds-ist-timings-india-impact",
+  "source": "Unusual Whales (BLS data)",
+  "source_url": "https://unusualwhales.com/news/november-jobs-report-payrolls-fall-below-forecast-2026-12-04",
   "event_time": "4–10 Dec",
-  "updated": "4 Dec, 16:40 IST"
+  "updated": "4 Dec, 19:20 IST"
  },
  {
   "id": "t4",

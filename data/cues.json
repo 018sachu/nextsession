@@ -3,14 +3,14 @@
   "id": "gift",
   "group": "India pre-open",
   "name": "GIFT Nifty (Dec futures)",
-  "level": 25795,
-  "change": 6,
-  "change_pct": 0.02,
+  "level": 25897,
+  "change": 61.5,
+  "change_pct": 0.24,
   "good_when": "up",
-  "as_of": "4 Dec, 08:46 IST (Business Standard live blog)",
-  "note": "Latest timestamped reading found this run: 25,795 at 08:46 IST Friday, up 6 pts (Business Standard live blog). No evening quote was found by 17:35 IST, so this is stale for Monday. It usually trades about 85–105 pts above Nifty spot; Friday's spot close was 25,698.90.",
-  "source": "Business Standard",
-  "source_url": "https://www.business-standard.com/markets/news/stock-market-live-december-4-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-rbi-mpc-meet-repo-rate-hike-126120400060_1.html"
+  "as_of": "4 Dec, 18:21 IST (Quantsapp)",
+  "note": "Latest timestamped reading found this run: 25,897 at 18:21 IST Friday in NSE IX's evening session, up 61.5 pts (0.24%) on its previous close of 25,835.50, with a day range of 25,570–25,914. It usually trades about 85–105 pts above Nifty spot; Friday's spot close was 25,698.90. The quote predates the 19:00 IST US payrolls release.",
+  "source": "Quantsapp",
+  "source_url": "https://www.quantsapp.com/gift-nifty"
  },
  {
   "id": "spx",
@@ -138,7 +138,7 @@
   "change_pct": null,
   "good_when": "up",
   "as_of": "3 Dec, provisional (CNBC-TV18 via TheReader, 19:03 IST; rounded)",
-  "note": "FIIs turned net sellers for the first time in over a month, after buying ₹1,288 cr on Wednesday; the report linked the caution to higher crude prices and US bond yields. December to date: about ₹796 cr net buying in NSE cash. Friday's provisional figures were not yet published at 18:30 IST.",
+  "note": "FIIs turned net sellers for the first time in over a month, after buying ₹1,288 cr on Wednesday; the report linked the caution to higher crude prices and US bond yields. December to date: about ₹796 cr net buying in NSE cash. Friday's provisional figures were not yet published when checked at about 19:20 IST.",
   "source": "CNBC-TV18 via TheReader (NSE provisional)",
   "source_url": "https://thereader.ai/news/market/fiis-turn-net-sellers-after-over-a-month-offload-1096-crore-in-equities-diis-buy-18-crore-6b11701e0e40f6d95df4118f"
  },
@@ -151,7 +151,7 @@
   "change_pct": null,
   "good_when": "up",
   "as_of": "3 Dec, provisional (CNBC-TV18 via TheReader, 19:03 IST; rounded)",
-  "note": "Marginal net buying after Wednesday's ₹2,268 cr. December to date: about ₹2,167 cr net buying. Friday's provisional figures were not yet published at 18:30 IST.",
+  "note": "Marginal net buying after Wednesday's ₹2,268 cr. December to date: about ₹2,167 cr net buying. Friday's provisional figures were not yet published when checked at about 19:20 IST.",
   "source": "CNBC-TV18 via TheReader (NSE provisional)",
   "source_url": "https://thereader.ai/news/market/fiis-turn-net-sellers-after-over-a-month-offload-1096-crore-in-equities-diis-buy-18-crore-6b11701e0e40f6d95df4118f"
  },
@@ -163,8 +163,8 @@
   "change": null,
   "change_pct": null,
   "good_when": "none",
-  "as_of": "3 Dec 2026 close (NSE F&O bhavcopy)",
-  "note": "Max pain for the Tue 8 Dec 2026 (weekly) NIFTY expiry, from option open interest in NSE's F&O bhavcopy; put-call ratio 0.81.",
+  "as_of": "4 Dec 2026 close (NSE F&O bhavcopy)",
+  "note": "Max pain for the Tue 8 Dec 2026 (weekly) NIFTY expiry, from option open interest in NSE's F&O bhavcopy; put-call ratio 0.9.",
   "source": "NSE F&O bhavcopy",
   "source_url": "https://www.nseindia.com/all-reports"
  }
