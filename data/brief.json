@@ -3,11 +3,11 @@
   "session": "Fri 4 Dec 2026",
   "session_date": "2026-12-04",
   "run": "Pre-open refresh",
-  "prepared_at": "Fri 4 Dec 2026, 09:25 IST",
-  "next_refresh": "Pre-open refresh (live update), ~10:15 IST Fri 4 Dec",
-  "calendar_note": "Fri 4 Dec is an NSE trading day; NSE's next listed 2026 holiday is Fri 25 Dec (Christmas). Index charts, India VIX, stock prices, the option chain, PCR and Nifty max pain show NSE's 3 Dec close. FII/DII figures are Thursday's provisional numbers as reported by CNBC-TV18 (rounded). Friday's F&O ban list is from Kotak Neo's page for 4 Dec (Ambuja Cements and APL Apollo Tubes); sources disagree on Manappuram Finance, so check NSE's own list. Nifty and Sensex figures in the top story are the 09:13 IST pre-open levels (Business Standard); 09:15 opening levels were not yet published when this run checked. Asia rows show Friday-morning intraday levels (Kospi at 11:20 Seoul, Nikkei at 09:47 Tokyo, Shanghai at 09:32 local) except Hang Seng, which shows its 09:30 HKT opening level. GIFT Nifty (08:46 IST) and Brent (08:34 IST) are from Business Standard's live blog; the US 10-year and dollar index are from DSIJ's 07:40 IST note; gold and US VIX are Thursday readings. USD/INR shows Friday's 09:01 IST opening rate. Kite was not used (per the runbook), so market numbers are NSE's 3 Dec close.",
+  "prepared_at": "Fri 4 Dec 2026, 10:20 IST",
+  "next_refresh": "Pre-open refresh (live update), ~11:15 IST Fri 4 Dec",
+  "calendar_note": "Fri 4 Dec is an NSE trading day; NSE's next listed 2026 holiday is Fri 25 Dec (Christmas). Index charts, India VIX, stock prices, the option chain, PCR and Nifty max pain show NSE's 3 Dec close. FII/DII figures are Thursday's provisional numbers as reported by CNBC-TV18 (rounded). Friday's F&O ban list is from Kotak Neo's page for 4 Dec (Ambuja Cements and APL Apollo Tubes); sources disagree on Manappuram Finance, so check NSE's own list. Nifty and Sensex figures in the headline and top story are 10:07 IST intraday levels (Business Standard live blog); opening levels are from Upstox. Asia rows: Hang Seng and Shanghai show Friday's midday-break levels; Kospi (11:20 Seoul) and Nikkei (09:47 Tokyo) show the latest clearly timed readings found, and other sources give different, untimed figures. GIFT Nifty (08:46 IST) is from Business Standard's live blog; Brent is the 09:40 IST quote cited by Upstox; the US 10-year and dollar index are from DSIJ's 07:40 IST note; gold and US VIX are Thursday readings. USD/INR shows the pre-decision morning rate (92.84); no post-decision quote was found by 10:15 IST. Kite was not used (per the runbook), so market numbers are NSE's 3 Dec close.",
   "calendar_source": "NSE trading holidays 2026 (circular FAOP71777)",
   "calendar_url": "https://nsearchives.nseindia.com/content/circulars/FAOP71777.pdf",
-  "headline": "Nifty 25,677, Sensex 83,683 in pre-open (09:13 IST); RBI decision at 10:00"
+  "headline": "RBI hikes 50 bp to 6%; Nifty 25,570, Sensex 83,145 at 10:07 IST"
  }
 ]
