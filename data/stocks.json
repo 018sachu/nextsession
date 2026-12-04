@@ -9,7 +9,7 @@
   "impact": "High",
   "headline": "Tata Steel scraps ₹28,000 cr asset sale; stays in the F&O ban on Friday",
   "detail": "On 1 Dec Tata Steel ended its agreements to sell Tata Steel Colors (₹16,300 crore) and its tubes business (up to ₹11,700 crore) to APL Apollo after shareholder concerns. It will now buy 16.47% from the promoter group at ₹2,100 instead of 26.38%, and keeps the open offer for 26% at ₹2,301.40 (deadline 8 Dec). Trendlyne showed the stock up about 2.4% on Wednesday afternoon. Kotak Neo's ban list for 4 Dec keeps it in the ban at 87.84% of its market-wide limit; a stock leaves the ban only below 80%.",
-  "watch": "While in ban only position-reducing F&O trades are allowed; the open offer closes 8 Dec.",
+  "watch": "While in ban only position-reducing F&O trades are allowed; the open offer closes 8 Dec. NSE's list for Mon 7 Dec comes after Friday's close.",
   "source": "Kotak Neo; Trendlyne; Tapetide",
   "source_url": "https://www.kotakneo.com/news/stocks/tata-steel-scraps-rs-28000-crore-apollo-asset-sale/",
   "last": 1575.0,
@@ -90,7 +90,7 @@
   "impact": "Medium",
   "headline": "Friday's ban status unclear: lists differ",
   "detail": "Manappuram Finance was in Thursday's F&O ban (since 23 Nov). Kotak Neo's list for 4 Dec leaves it out but shows it at 81.27% of its market-wide limit, still above the 80% exit level, while Rupeezy and Tapetide (on Wednesday's data) still list it in ban. NSE's own list is the reference.",
-  "watch": "NSE's ban list confirms whether it is still in the ban; while in ban only position-reducing F&O trades are allowed.",
+  "watch": "NSE's ban list confirms whether it is still in the ban; while in ban only position-reducing F&O trades are allowed. NSE's list for Mon 7 Dec comes after Friday's close.",
   "source": "Kotak Neo; Rupeezy",
   "source_url": "https://www.kotakneo.com/futures-and-options/nse-fno-ban-list/",
   "last": 265.0,
@@ -106,7 +106,7 @@
   "impact": "Medium",
   "headline": "Stays in the F&O ban on Friday at about 95.6% of its limit",
   "detail": "Kotak Neo's list for 4 Dec shows Ambuja Cements in the NSE F&O ban at 95.58% of its market-wide position limit (Rupeezy gives the same figure); it entered the ban on Thursday. It fell 1.07% on Thursday.",
-  "watch": "While in ban only position-reducing F&O trades are allowed; it leaves the ban once below 80%.",
+  "watch": "While in ban only position-reducing F&O trades are allowed; it leaves the ban once below 80%. NSE's list for Mon 7 Dec comes after Friday's close.",
   "source": "Kotak Neo; Rupeezy",
   "source_url": "https://www.kotakneo.com/futures-and-options/nse-fno-ban-list/",
   "last": 374.85,
@@ -122,7 +122,7 @@
   "impact": "Medium",
   "headline": "Not in Friday's ban, but near it at about 94% of its F&O limit",
   "detail": "Kotak Neo lists Kaynes Technology as a possible entrant at 93.88% of its market-wide position limit for 4 Dec, after it rose 8.65% on Thursday; ScanX's 3 Dec report had put it above 100% on a different basis. A stock enters the ban above 95%.",
-  "watch": "Whether NSE's next ban list includes it; if so only position-reducing F&O trades are allowed.",
+  "watch": "Whether NSE's next ban list includes it; if so only position-reducing F&O trades are allowed. NSE's list for Mon 7 Dec comes after Friday's close.",
   "source": "Kotak Neo; ScanX",
   "source_url": "https://www.kotakneo.com/futures-and-options/nse-fno-ban-list/",
   "last": 2940.0,
@@ -138,7 +138,7 @@
   "impact": "Medium",
   "headline": "Near the F&O ban at about 87% of its limit",
   "detail": "Tapetide put Bandhan Bank at 87.0% of its market-wide position limit on 1 Dec (86.5% the day before).",
-  "watch": "Whether NSE's ban list for Friday, due after Thursday's close, includes it; if so only position-reducing F&O trades are allowed.",
+  "watch": "Whether NSE's ban list for Friday, due after Thursday's close, includes it; if so only position-reducing F&O trades are allowed. NSE's list for Mon 7 Dec comes after Friday's close.",
   "source": "Tapetide F&O ban list",
   "source_url": "https://tapetide.com/insight/fno-ban-list",
   "last": 161.5,
@@ -201,12 +201,12 @@
   "tags": [
    "Fund raising"
   ],
-  "impact": "Medium",
-  "headline": "Weighs an equity raise of about ₹7,500–8,000 cr; board meets 4 Dec",
-  "detail": "AIR News reported on 2 Dec that the bank is considering raising roughly ₹7,500–8,000 crore of equity as growth capital, with the board due to meet on Fri 4 Dec; the report described the plan as still under consideration. The stock fell 1.43% to ₹86.65 during Wednesday's session after rising about 18% over the past month.",
-  "watch": "The board's decision on 4 Dec, including the route and pricing of any issue.",
-  "source": "AIR News",
-  "source_url": "https://www.airnews.in/articles/5b8679afc9-idfc-first-bank-weighs-8-000-crore-fundraise-as-stock-slips-1-43?feed=stocks",
+  "impact": "High",
+  "headline": "Board approves ₹7,500 cr preferential issue at ₹84.09 to ADIA, CPP, Warburg, LIC",
+  "detail": "On 4 Dec the board approved issuing equity shares and warrants worth up to ₹7,500 crore at ₹84.09 each: ADIA's unit ₹3,160 cr, a CPP Investments affiliate ₹1,810 cr, a Warburg Pincus affiliate ₹1,030 cr, LIC ₹1,000 cr and SBI Pension Funds ₹500 cr. About 61% is paid on allotment and the rest when warrants are exercised. The bank put pro forma capital adequacy at 16.68% (30 Sep basis, after conversion). Stock exchange and shareholder approvals are still needed. The issue price is below Thursday's close of ₹85.43.",
+  "watch": "Monday's reaction to the price and dilution, and the dates for the shareholder vote.",
+  "source": "PTI release via The Tribune; Sahi",
+  "source_url": "https://www.tribuneindia.com/news/business/idfc-first-bank-to-raise-inr-7500-crore-from-leading-global-and-domestic-institutional-investor",
   "last": 85.43,
   "prev": 87.59,
   "pct": -2.47
@@ -242,21 +242,5 @@
   "last": 327.0,
   "prev": 326.6,
   "pct": 0.12
- },
- {
-  "symbol": "TVSMOTOR",
-  "name": "TVS Motor",
-  "tags": [
-   "Deal"
-  ],
-  "impact": "Background",
-  "headline": "Singapore unit sells its full Killwatt stake for €17 million",
-  "detail": "TVS Motor's Singapore subsidiary signed agreements on 2 Dec to sell all 24,500 shares it holds in Germany's Killwatt GmbH to SE Invest GmbH for €17 million (about ₹178 crore), to be completed by 31 Dec. Separately it launched a premium electric scooter in Sierra Leone.",
-  "watch": "Any gain or write-down disclosed on the sale in the next results.",
-  "source": "Upstox; Business Standard",
-  "source_url": "https://upstox.com/news/market-news/stocks/stocks-to-watch-dec-4-banking-and-financials-auto-realty-paras-defence-idfc-first-bank-lemon-tree-vip-industries/article-204450/",
-  "last": 4390.0,
-  "prev": 4430.8,
-  "pct": -0.92
  }
 ]

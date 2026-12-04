@@ -1,49 +1,5 @@
 [
  {
-  "id": "e9",
-  "date": "2026-12-04",
-  "day": "Fri 4 Dec",
-  "time_ist": "10:00",
-  "event": "RBI raised the repo rate 50 bp to 6% (above the 25 bp most expected); SDF 5.75%, MSF 6.25%; stance 'calibrated tightening'",
-  "affects": "BANK NIFTY, NBFCs, rate-sensitive stocks",
-  "priority": "High",
-  "source": "Upstox",
-  "source_url": "https://upstox.com/news/market-news/economy/reserve-bank-of-india-hikes-repo-rate-to-6-here-are-key-takeaways-from-rbi-mpc-december-meeting/article-204475/"
- },
- {
-  "id": "e10",
-  "date": "2026-12-04",
-  "day": "Fri 4 Dec",
-  "time_ist": "19:00",
-  "event": "US November nonfarm payrolls (forecasts about 85,000–90,000)",
-  "affects": "Global risk, NIFTY IT, rupee",
-  "priority": "Medium",
-  "source": "TipRanks; Newsquawk",
-  "source_url": "https://www.tipranks.com/news/stock-market-today-nov-30-markets-brace-for-huangs-testimony-and-jobs-report"
- },
- {
-  "id": "e21",
-  "date": "2026-12-04",
-  "day": "Fri 4 Dec",
-  "time_ist": "—",
-  "event": "Indigo Paints board considers a share buyback",
-  "affects": "INDIGOPNTS",
-  "priority": "Background",
-  "source": "Upstox pre-market",
-  "source_url": "https://upstox.com/news/market-news/stocks/weak-start-for-indian-markets-today-gift-nifty-futures-hint-subdued-open-on-dec-1-key-things-investors-need-to-track/article-204205/"
- },
- {
-  "id": "e27",
-  "date": "2026-12-04",
-  "day": "Fri 4 Dec",
-  "time_ist": "—",
-  "event": "IDFC First Bank board meets; an equity raise of about ₹7,500–8,000 crore reported under consideration",
-  "affects": "IDFCFIRSTB",
-  "priority": "Background",
-  "source": "AIR News",
-  "source_url": "https://www.airnews.in/articles/5b8679afc9-idfc-first-bank-weighs-8-000-crore-fundraise-as-stock-slips-1-43?feed=stocks"
- },
- {
   "id": "e18",
   "date": "2026-12-07",
   "day": "Mon 7 Dec",
@@ -66,13 +22,46 @@
   "source_url": "https://impressivetimes.com/latest/suzlon-tata-group-and-zee-entertainment-among-stocks-to-watch-on-november-30/"
  },
  {
-  "id": "e25",
+  "id": "e30",
+  "date": "2026-12-08",
+  "day": "Tue 8 Dec",
+  "time_ist": "Market hours",
+  "event": "Matangi Rubber lists (tentative); Integris Medtech IPO closes",
+  "affects": "IPO market sentiment",
+  "priority": "Background",
+  "source": "Dhan IPO calendar",
+  "source_url": "https://dhan.co/blog/ipo/upcoming-ipos-in-dec-26-mainboards-and-smes/"
+ },
+ {
+  "id": "e31",
   "date": "2026-12-09",
   "day": "Wed 9 Dec",
-  "time_ist": "~00:30 Thu",
-  "event": "US Fed decision after 8–9 Dec meeting; markets price a possible hike",
-  "affects": "Global risk, rupee, FPI flows",
+  "time_ist": "Market hours",
+  "event": "Swara Baby Products (₹800 cr) and Monomark Engineering list (tentative)",
+  "affects": "IPO market sentiment",
+  "priority": "Background",
+  "source": "Dhan IPO calendar",
+  "source_url": "https://dhan.co/blog/ipo/upcoming-ipos-in-dec-26-mainboards-and-smes/"
+ },
+ {
+  "id": "e32",
+  "date": "2026-12-10",
+  "day": "Thu 10 Dec",
+  "time_ist": "19:00",
+  "event": "US November CPI inflation",
+  "affects": "Global risk, NIFTY IT, rupee",
   "priority": "Medium",
+  "source": "Continuum Economics preview",
+  "source_url": "https://continuumeconomics.com/a/709c624a/preview-due-december-10-us-november-cpi-gasoline-to-slip-but-core-rate-to-remain-firm"
+ },
+ {
+  "id": "e25",
+  "date": "2026-12-10",
+  "day": "Thu 10 Dec",
+  "time_ist": "~00:30",
+  "event": "US Fed decision after its 8–9 Dec meeting; markets price a possible quarter-point hike",
+  "affects": "Global risk, rupee, FPI flows",
+  "priority": "High",
   "source": "Univest US week ahead",
   "source_url": "https://univest.in/blogs/us-markets-week-ahead-30-november-4-december-2026-ism-adp-jobs-report-fed-8-9-december-hike-odds-ist-timings-india-impact"
  },
@@ -97,5 +86,16 @@
   "priority": "Medium",
   "source": "ANI",
   "source_url": "https://www.aninews.in/news/business/tata-sons-board-clears-ipo-roadmap-despite-noel-tatas-dissent-ahead-of-december-11-rbi-deadline20261130190003/"
+ },
+ {
+  "id": "e33",
+  "date": "2026-12-11",
+  "day": "Fri 11 Dec",
+  "time_ist": "Market hours",
+  "event": "Integris Medtech lists (tentative)",
+  "affects": "IPO market sentiment",
+  "priority": "Background",
+  "source": "Dhan IPO calendar",
+  "source_url": "https://dhan.co/blog/ipo/upcoming-ipos-in-dec-26-mainboards-and-smes/"
  }
 ]

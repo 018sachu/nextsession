@@ -8,7 +8,7 @@
   "change_pct": 0.02,
   "good_when": "up",
   "as_of": "4 Dec, 08:46 IST (Business Standard live blog)",
-  "note": "Business Standard's live blog put GIFT Nifty at 25,795 at 08:46 IST, up 6 pts; its 07:45 IST reading was 25,747.50. That was roughly 145 pts above Thursday's Nifty spot close of 25,648.50; it usually trades about 85–105 pts above spot. Nifty itself was at 25,677 in the 09:13 IST pre-open.",
+  "note": "Latest timestamped reading found this run: 25,795 at 08:46 IST Friday, up 6 pts (Business Standard live blog). No evening quote was found by 16:40 IST, so this is stale for Monday. It usually trades about 85–105 pts above Nifty spot; Friday's spot close was 25,698.90.",
   "source": "Business Standard",
   "source_url": "https://www.business-standard.com/markets/news/stock-market-live-december-4-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-rbi-mpc-meet-repo-rate-hike-126120400060_1.html"
  },
@@ -53,7 +53,7 @@
  },
  {
   "id": "kospi",
-  "group": "Asia (Fri morning)",
+  "group": "Asia (Fri close)",
   "name": "Kospi",
   "level": 5241.55,
   "change": -276.72,
@@ -66,7 +66,7 @@
  },
  {
   "id": "nikkei",
-  "group": "Asia (Fri morning)",
+  "group": "Asia (Fri close)",
   "name": "Nikkei 225",
   "level": 59944.73,
   "change": -1665.17,
@@ -79,7 +79,7 @@
  },
  {
   "id": "hsi",
-  "group": "Asia (Fri morning)",
+  "group": "Asia (Fri close)",
   "name": "Hang Seng",
   "level": 22272,
   "change": -264.62,
@@ -92,7 +92,7 @@
  },
  {
   "id": "shcomp",
-  "group": "Asia (Fri morning)",
+  "group": "Asia (Fri close)",
   "name": "Shanghai Composite",
   "level": 3618.69,
   "change": -45.33,
@@ -107,27 +107,27 @@
   "id": "brent",
   "group": "Commodities & FX",
   "name": "Brent crude ($/bbl)",
-  "level": 92.18,
-  "change": null,
-  "change_pct": -0.8,
+  "level": 90.58,
+  "change": -2.37,
+  "change_pct": -2.55,
   "good_when": "down",
-  "as_of": "4 Dec, NewsBytes report published 15:05 IST",
-  "note": "Brent about $92.18, down 0.8%, per NewsBytes' afternoon report; no exact comparison basis was given, so no point change is shown. Earlier Bloomberg had it near $92.30 (−0.7%). It follows Thursday's fall of about 2.5–2.7% on a surprise rise in US crude stocks.",
-  "source": "NewsBytes; Bloomberg via Swissinfo",
-  "source_url": "https://www.newsbytesapp.com/news/business/sensex-snaps-3-day-losing-streak-after-rbi-s-repo-rate-hike/story"
+  "as_of": "4 Dec, Trading Economics (read ~16:30 IST)",
+  "note": "Trading Economics showed Brent at about $90.58, down $2.37 (2.55%) from Thursday's settlement near $92.94, extending Thursday's 2.5% drop after a fourth straight weekly rise in US crude stocks (up 3.3 million barrels to 422.2 million). Reuters had it at $92.10 (−0.9%) in the Asian morning. Gulf tanker attacks remain a supply risk.",
+  "source": "Trading Economics; Reuters via LB.ua",
+  "source_url": "https://tradingeconomics.com/commodity/brent-crude-oil"
  },
  {
   "id": "usdinr",
   "group": "Commodities & FX",
   "name": "USD/INR",
-  "level": 92.86,
-  "change": null,
-  "change_pct": null,
+  "level": 92.97,
+  "change": 0.01,
+  "change_pct": 0.01,
   "good_when": "down",
-  "as_of": "4 Dec, NewsBytes report published 15:05 IST",
-  "note": "NewsBytes reported the rupee firmer at 92.86 per dollar in the afternoon after the RBI's larger-than-expected hike; FinScans had it at 92.85 at 10:14 IST, and it opened at 92.95. Thursday's close is reported as 92.96–92.97 depending on the source, so no change is shown.",
-  "source": "NewsBytes; FinScans",
-  "source_url": "https://www.newsbytesapp.com/news/business/sensex-snaps-3-day-losing-streak-after-rbi-s-repo-rate-hike/story"
+  "as_of": "4 Dec close (Reuters via Business Recorder, 15:50 IST)",
+  "note": "The rupee closed at 92.97 per dollar against Thursday's 92.96, nearly flat on the day and the week. The RBI's larger-than-expected hike helped it hold ground while the dollar touched a 21-month high against major currencies.",
+  "source": "Reuters via Business Recorder",
+  "source_url": "https://www.brecorder.com/news/40452094/outsized-rbi-rate-hike-helps-indian-indian-rupee-hold-ground-in-face-of-firmer-dollar"
  },
  {
   "id": "fii",
@@ -138,7 +138,7 @@
   "change_pct": null,
   "good_when": "up",
   "as_of": "3 Dec, provisional (CNBC-TV18 via TheReader, 19:03 IST; rounded)",
-  "note": "FIIs turned net sellers for the first time in over a month, after buying ₹1,288 cr on Wednesday; the report linked the caution to higher crude prices and US bond yields. December to date: about ₹796 cr net buying in NSE cash.",
+  "note": "FIIs turned net sellers for the first time in over a month, after buying ₹1,288 cr on Wednesday; the report linked the caution to higher crude prices and US bond yields. December to date: about ₹796 cr net buying in NSE cash. Friday's provisional figures were not yet published at 16:40 IST.",
   "source": "CNBC-TV18 via TheReader (NSE provisional)",
   "source_url": "https://thereader.ai/news/market/fiis-turn-net-sellers-after-over-a-month-offload-1096-crore-in-equities-diis-buy-18-crore-6b11701e0e40f6d95df4118f"
  },
@@ -151,7 +151,7 @@
   "change_pct": null,
   "good_when": "up",
   "as_of": "3 Dec, provisional (CNBC-TV18 via TheReader, 19:03 IST; rounded)",
-  "note": "Marginal net buying after Wednesday's ₹2,268 cr. December to date: about ₹2,167 cr net buying.",
+  "note": "Marginal net buying after Wednesday's ₹2,268 cr. December to date: about ₹2,167 cr net buying. Friday's provisional figures were not yet published at 16:40 IST.",
   "source": "CNBC-TV18 via TheReader (NSE provisional)",
   "source_url": "https://thereader.ai/news/market/fiis-turn-net-sellers-after-over-a-month-offload-1096-crore-in-equities-diis-buy-18-crore-6b11701e0e40f6d95df4118f"
  },

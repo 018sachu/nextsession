@@ -1,13 +1,13 @@
 [
  {
-  "session": "Fri 4 Dec 2026",
-  "session_date": "2026-12-04",
-  "run": "Pre-open refresh",
-  "prepared_at": "Fri 4 Dec 2026, 15:20 IST",
-  "next_refresh": "Evening brief for Mon 7 Dec, ~16:00 IST Fri 4 Dec",
-  "calendar_note": "Fri 4 Dec is an NSE trading day; NSE's next listed 2026 holiday is Fri 25 Dec (Christmas). Index charts, India VIX, stock prices, the option chain, PCR and Nifty max pain show NSE's 3 Dec close. FII/DII figures are Thursday's provisional numbers as reported by CNBC-TV18 (rounded); Friday's figures come after ~17:00 IST. Friday's F&O ban list is from Kotak Neo's page for 4 Dec (Ambuja Cements and APL Apollo Tubes); sources disagree on Manappuram Finance, so check NSE's own list. The latest exact Sensex and Nifty levels are from Goodreturns' report published at 13:13 IST; NewsBytes' 15:05 IST report (Nifty approaching 25,800) gave no exact levels. Asia rows are all Friday's closes (Kospi, Nikkei, Shanghai and the Hang Seng). Brent and USD/INR are from NewsBytes' report published at 15:05 IST; the US 10-year and gold are Bloomberg's 11:23 IST figures; the dollar index is DSIJ's 07:40 IST level; US VIX is Thursday's reading. Kite was not used (per the runbook), so market numbers are NSE's 3 Dec close.",
+  "session": "Mon 7 Dec 2026",
+  "session_date": "2026-12-07",
+  "run": "Evening brief",
+  "prepared_at": "Fri 4 Dec 2026, 16:40 IST",
+  "next_refresh": "Evening update ~19:00 IST Fri 4 Dec (Friday FII/DII figures, NSE close data and US payrolls)",
+  "calendar_note": "Fri 4 Dec was an NSE trading day; the next session is Mon 7 Dec, and NSE's next listed 2026 holiday is Fri 25 Dec (Christmas). Friday's closing levels in the stories are from DSIJ's 16:00 IST closing report; index charts, India VIX, stock prices, the option chain, PCR and Nifty max pain show NSE's 3 Dec close until the market-data job loads Friday's bhavcopy (scheduled ~18:47 IST). FII/DII figures are Thursday's provisional numbers; Friday's were not yet published at the time of this run. GIFT Nifty is still Friday morning's reading; no later timestamped quote was found. The F&O ban rows show Friday's list; NSE publishes Monday's list after the close. Asia rows are Friday's closes. Brent, gold and the dollar index are Trading Economics' Friday readings; USD/INR is Friday's close (Reuters via Business Recorder); the US 10-year is Bloomberg's 11:23 IST figure; US index rows and US VIX are Thursday's. Kite was not used (per the runbook).",
   "calendar_source": "NSE trading holidays 2026 (circular FAOP71777)",
   "calendar_url": "https://nsearchives.nseindia.com/content/circulars/FAOP71777.pdf",
-  "headline": "Nifty nears 25,800 after RBI's 50 bp hike; Kospi sinks 5%"
+  "headline": "Banks lift Nifty after RBI's 50 bp hike as Asia sinks on AI fears"
  }
 ]
