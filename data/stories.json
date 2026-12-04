@@ -4,16 +4,16 @@
   "section": "top",
   "rank": 1,
   "priority": "High",
-  "headline": "RBI announces its policy decision at 10:00 IST Friday; a hike of 25 bp or 50 bp is expected",
-  "what": "The Monetary Policy Committee ends its three-day meeting on Friday, its last of 2026. The repo rate is 5.50% after October's 25 bp hike. Most economists polled expect 25 bp to 5.75%; SBI Research, ICRA and several foreign brokers argue for 50 bp, and Reuters reports swap markets lean toward the larger move.",
+  "headline": "Nifty 25,677 and Sensex 83,683 in pre-open as RBI's policy decision nears at 10:00 IST",
+  "what": "In the 09:13 IST pre-open, Nifty 50 stood at 25,677 (up 29 pts, 0.11%) and Sensex at 83,683 (up 315 pts, 0.38%), per Business Standard. The Monetary Policy Committee announces its decision at 10:00 IST, its last of 2026. The repo rate is 5.50% after October's 25 bp hike; most economists polled expect 25 bp to 5.75%, while SBI Research, ICRA and several foreign brokers argue for 50 bp.",
   "who": "BANK NIFTY, PSU and private banks, NBFCs, rate-sensitive sectors, bond yields, the rupee",
   "why": "October CPI was 6.09%, above the RBI's tolerance band, while growth stayed strong at 7.9%; banks fell for a second day on Thursday ahead of the decision.",
   "watch": "Size of the move, the stance, and the inflation and growth forecasts at 10:00 IST; the governor's press conference afterwards.",
   "symbols": "",
-  "source": "Nation Press (IANS); IUX24",
-  "source_url": "https://www.nationpress.com/business/rbi-weighs-25-or-50-bps-repo-hike",
+  "source": "Business Standard live blog; Nation Press (IANS)",
+  "source_url": "https://www.business-standard.com/markets/news/stock-market-live-december-4-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-rbi-mpc-meet-repo-rate-hike-126120400060_1.html",
   "event_time": "Fri 4 Dec, 10:00 IST",
-  "updated": "3 Dec, 16:30 IST"
+  "updated": "4 Dec, 09:25 IST"
  },
  {
   "id": "t2",
@@ -45,7 +45,7 @@
   "source": "Kiplinger; JBizNews; Business Standard",
   "source_url": "https://jbiznews.com/kospi-jumps-more-than-2-5-nikkei-crosses-62000-in-early-friday-trading-after-the-dows-seven-session-winning-streak-ends/",
   "event_time": "3 Dec US close; 4 Dec Asia morning",
-  "updated": "4 Dec, 08:15 IST"
+  "updated": "4 Dec, 09:25 IST"
  },
  {
   "id": "t4",
