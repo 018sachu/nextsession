@@ -1,5 +1,16 @@
 [
  {
+  "id": "e-cas",
+  "date": "2026-12-07",
+  "day": "Mon 7 Dec",
+  "time_ist": "15:30–16:00",
+  "event": "NSE closing auction session begins for F&O stocks; stock and non-expiring index derivatives trade until 15:45",
+  "affects": "All F&O stocks, NIFTY, BANKNIFTY, brokers",
+  "priority": "High",
+  "source": "INDIA IPO (citing CNBC-TV18)",
+  "source_url": "https://www.indiaipo.in/news/detail/nse-to-revise-closing-auction-session-fo-trading-hours-from-december-7"
+ },
+ {
   "id": "e18",
   "date": "2026-12-07",
   "day": "Mon 7 Dec",

@@ -1,5 +1,19 @@
 [
  {
+  "id": "nse-cas-6nov",
+  "date": "2026-11-06",
+  "type": "Circular",
+  "title": "NSE closing auction session and longer F&O hours from 7 Dec",
+  "summary": "NSE will set closing prices of shares with listed derivatives through a 3:30–3:40 pm closing auction, extend stock derivatives and non-expiring index derivatives trading to 3:45 pm, and base expiry settlement on the 3:00–3:30 pm VWAP of the underlying.",
+  "affects": "Cash and F&O traders, brokers, index funds and ETFs",
+  "effective": "7 Dec 2026 (treatment of some unexecuted orders from 8 Feb 2027)",
+  "impact": "High",
+  "source": "Kotak Neo",
+  "source_url": "https://www.kotakneo.com/news/regulations/nse-new-closing-auction-and-f-and-o-trading-rules-from-7-december/",
+  "alt_source": "INDIA IPO (citing CNBC-TV18)",
+  "alt_url": "https://www.indiaipo.in/news/detail/nse-to-revise-closing-auction-session-fo-trading-hours-from-december-7"
+ },
+ {
   "id": "bse-msci-3dec",
   "date": "2026-12-03",
   "type": "Press release",
@@ -138,19 +152,5 @@
   "impact": "Background",
   "source": "Corplaw Updates",
   "source_url": "https://www.corplawupdates.in/updates/sebi-gmp-advisory-grey-market-premium-ipos-2026"
- },
- {
-  "id": "r10",
-  "date": "2026-11-05",
-  "type": "Circular",
-  "title": "Net settlement of funds for mutual fund trades in the cash market",
-  "summary": "Lets each mutual fund scheme net the money side of its buy and sell trades in the cash market within a settlement cycle, while shares still settle trade by trade. This reduces temporary funding needs.",
-  "affects": "Mutual funds, clearing corporations",
-  "effective": "1 Apr 2027",
-  "impact": "Background",
-  "source": "SEBI circulars list",
-  "source_url": "https://www.sebi.gov.in/sebiweb/home/HomeAction.do?doListing=yes&sid=1&ssid=7&smid=0",
-  "alt_source": "Corplaw Updates",
-  "alt_url": "https://www.corplawupdates.in/updates/sebi-mutual-fund-net-settlement-cash-market-2026"
  }
 ]

@@ -32,9 +32,25 @@
   "updated": "4 Dec, 16:40 IST"
  },
  {
-  "id": "t3",
+  "id": "t-cas",
   "section": "top",
   "rank": 3,
+  "priority": "High",
+  "headline": "New NSE closing auction and 3:45 pm F&O close start Monday",
+  "what": "From Mon 7 Dec, NSE sets the closing price of shares that have derivatives through a closing auction from 3:30 to 3:40 pm (matching until 3:45 pm, post-close 3:50–4:00 pm), with a 3% band around a 3:15–3:30 pm VWAP reference price. Stock futures and options and non-expiring index contracts will trade until 3:45 pm; index contracts expiring that day still stop at 3:30 pm. Expiry settlement uses the 3:00–3:30 pm VWAP, and the daily derivatives closing price moves to the 3:15–3:45 pm VWAP. NSE announced the changes in two circulars dated 6 Nov.",
+  "who": "All F&O traders and brokers; closing prices of F&O stocks and Nifty constituents; index funds and ETFs that trade at the close",
+  "why": "Monday is the first session under the new closing mechanism, so the last 15 minutes of trading and the way closing and settlement prices are set will change from the first day, including for Tuesday's Nifty weekly expiry.",
+  "watch": "Order handling from 3:30 pm Monday, auction closing prices versus the 3:30 pm price, and the first expiry under the new rules on Tue 8 Dec.",
+  "symbols": "",
+  "source": "Kotak Neo; INDIA IPO (citing CNBC-TV18)",
+  "source_url": "https://www.kotakneo.com/news/regulations/nse-new-closing-auction-and-f-and-o-trading-rules-from-7-december/",
+  "event_time": "Mon 7 Dec, 3:30–4:00 pm IST",
+  "updated": "4 Dec, 17:35 IST"
+ },
+ {
+  "id": "t3",
+  "section": "top",
+  "rank": 4,
   "priority": "High",
   "headline": "US week ahead: payrolls tonight, Fed decision Wednesday and CPI Thursday",
   "what": "US November nonfarm payrolls are due at 19:00 IST Friday. The Federal Reserve meets on 8–9 Dec, with its decision at about 00:30 IST Thursday; futures have priced a high chance of a quarter-point hike. US November CPI follows at 19:00 IST Thursday 10 Dec. The US 10-year yield was about 5.06% on Friday and the dollar was near a 21-month high.",
@@ -50,7 +66,7 @@
  {
   "id": "t4",
   "section": "top",
-  "rank": 4,
+  "rank": 5,
   "priority": "Medium",
   "headline": "Brent falls to about $90.6 as US crude stocks keep building",
   "what": "Brent was about $90.58 on Friday per Trading Economics, down 2.55%, after a 2.5% drop on Thursday. US data showed crude inventories rising for a fourth week, by 3.3 million barrels to 422.2 million, and Reuters cited analysts saying traders cut positions before the weekend. Gulf shipments have recovered to more than 80% of pre-war levels, though attacks on tankers near Hormuz remain a risk.",
@@ -65,8 +81,8 @@
  },
  {
   "id": "t5",
-  "section": "top",
-  "rank": 5,
+  "section": "background",
+  "rank": 1,
   "priority": "Medium",
   "headline": "Bond yields rise after the hike; rupee closes flat at 92.97",
   "what": "India's 10-year government bond yield rose to about 7.35% after the policy announcement (DSIJ). The rupee closed at 92.97 per dollar against Thursday's 92.96, nearly flat for the week; Reuters said the outsized hike helped it hold up while the dollar touched a 21-month high.",
@@ -82,7 +98,7 @@
  {
   "id": "b1",
   "section": "background",
-  "rank": 1,
+  "rank": 2,
   "priority": "Background",
   "headline": "IDFC First Bank to raise ₹7,500 cr from ADIA, CPP, Warburg, LIC and SBI Pension",
   "what": "The board approved a preferential issue of shares and warrants at ₹84.09 each, led by a ₹3,160 crore commitment from an ADIA unit. Shareholder and exchange approvals are pending.",
@@ -98,7 +114,7 @@
  {
   "id": "b2",
   "section": "background",
-  "rank": 2,
+  "rank": 3,
   "priority": "Background",
   "headline": "Three IPO listings and one issue closing next week",
   "what": "Matangi Rubber is due to list on 8 Dec, and Swara Baby Products (₹800 cr) and Monomark Engineering on 9 Dec, all tentative; Integris Medtech's IPO closes 8 Dec with a listing set for 11 Dec.",
