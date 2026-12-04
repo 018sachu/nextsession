@@ -107,27 +107,27 @@
   "id": "brent",
   "group": "Commodities & FX",
   "name": "Brent crude ($/bbl)",
-  "level": 92.27,
+  "level": 92.18,
   "change": null,
-  "change_pct": -0.7,
+  "change_pct": -0.8,
   "good_when": "down",
-  "as_of": "4 Dec, ~07:57 GMT+2 / 11:27 IST (NordFX); Bloomberg ~$92.30 at 14:53 Tokyo",
-  "note": "February Brent about $92.27, down 0.7%; Bloomberg's wrap had it near $92.30 (−0.7%) and WTI at $83.82. No exact comparison basis was given, so no point change is shown. It follows Thursday's fall of about 2.5–2.7% on a surprise rise in US crude stocks.",
-  "source": "NordFX; Bloomberg via Swissinfo",
-  "source_url": "https://www.swissinfo.ch/eng/stocks-slump-on-ai-revenue-concerns,-bonds-rise:-markets-wrap/92485213"
+  "as_of": "4 Dec, NewsBytes report published 15:05 IST",
+  "note": "Brent about $92.18, down 0.8%, per NewsBytes' afternoon report; no exact comparison basis was given, so no point change is shown. Earlier Bloomberg had it near $92.30 (−0.7%). It follows Thursday's fall of about 2.5–2.7% on a surprise rise in US crude stocks.",
+  "source": "NewsBytes; Bloomberg via Swissinfo",
+  "source_url": "https://www.newsbytesapp.com/news/business/sensex-snaps-3-day-losing-streak-after-rbi-s-repo-rate-hike/story"
  },
  {
   "id": "usdinr",
   "group": "Commodities & FX",
   "name": "USD/INR",
-  "level": 92.85,
+  "level": 92.86,
   "change": null,
   "change_pct": null,
   "good_when": "down",
-  "as_of": "4 Dec, after the RBI decision (FinScans, published 10:14 IST)",
-  "note": "The rupee edged to 92.85 per dollar after the RBI's larger-than-expected hike, little changed from its pre-decision 92.84; it had opened at 92.95. Thursday's close is reported as 92.96–92.97 depending on the source, and FinScans gave no comparison basis, so no change is shown. Upstox reported the rupee firmer after the decision but gave no level.",
-  "source": "FinScans; Business Recorder (Reuters)",
-  "source_url": "https://finscans.com/news/2026/12/04/usdinr-slips-to-9285-as-rbi-delivers-surprise-50-bps-repo"
+  "as_of": "4 Dec, NewsBytes report published 15:05 IST",
+  "note": "NewsBytes reported the rupee firmer at 92.86 per dollar in the afternoon after the RBI's larger-than-expected hike; FinScans had it at 92.85 at 10:14 IST, and it opened at 92.95. Thursday's close is reported as 92.96–92.97 depending on the source, so no change is shown.",
+  "source": "NewsBytes; FinScans",
+  "source_url": "https://www.newsbytesapp.com/news/business/sensex-snaps-3-day-losing-streak-after-rbi-s-repo-rate-hike/story"
  },
  {
   "id": "fii",
