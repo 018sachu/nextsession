@@ -693,14 +693,14 @@
    "id": "us10y",
    "group": "Global macro",
    "name": "US 10-year yield (%)",
-   "level": 5.107,
-   "change": null,
+   "level": 5.06,
+   "change": -0.03,
    "change_pct": null,
    "good_when": "none",
-   "as_of": "4 Dec, DSIJ pre-market note (~07:40 IST)",
-   "note": "DSIJ's pre-market note put the 10-year yield at 5.107%, near Thursday's late reading of about 5.09% (Trading Economics); sources and times differ, so no change is shown. Markets price a quarter-point Fed hike next week; US payrolls are due Friday.",
-   "source": "DSIJ; Trading Economics",
-   "source_url": "https://insights.dsij.in/dsijarticledetail/pre-market-update-gift-nifty-gains-over-100-points-rbi-policy-crude-oil-in-focus-today-60776"
+   "as_of": "4 Dec, 14:53 Tokyo / 11:23 IST (Bloomberg via Swissinfo)",
+   "note": "The 10-year Treasury yield fell 3 bps to 5.06% as investors moved into bonds during the AI-led equity sell-off; it was about 5.10% earlier in the morning (DSIJ). Markets price a quarter-point Fed hike on 9 Dec; US payrolls are due at 19:00 IST.",
+   "source": "Bloomberg via Swissinfo; DSIJ",
+   "source_url": "https://www.swissinfo.ch/eng/stocks-slump-on-ai-revenue-concerns,-bonds-rise:-markets-wrap/92485213"
   },
   {
    "id": "dxy",
@@ -711,7 +711,7 @@
    "change_pct": null,
    "good_when": "down",
    "as_of": "4 Dec, DSIJ pre-market note (~07:40 IST)",
-   "note": "DSIJ put the dollar index at 105.128, holding near a 21-month high on Fed hike bets after strong US services and jobless-claims data; no comparable change was given, so none is shown.",
+   "note": "DSIJ put the dollar index at 105.128 before the open, near a 21-month high on Fed hike bets; Bloomberg described it as little changed at mid-afternoon Tokyo time but gave no level, so the morning figure is shown and no change.",
    "source": "DSIJ",
    "source_url": "https://insights.dsij.in/dsijarticledetail/pre-market-update-gift-nifty-gains-over-100-points-rbi-policy-crude-oil-in-focus-today-60776"
   },
@@ -719,14 +719,14 @@
    "id": "gold",
    "group": "Global macro",
    "name": "Gold ($/oz)",
-   "level": 3741.33,
-   "change": 80.64,
-   "change_pct": 2.2,
+   "level": 3649.88,
+   "change": null,
+   "change_pct": -2.3,
    "good_when": "none",
-   "as_of": "3 Dec, spot (Trading Economics, read ~02:40 IST Fri)",
-   "note": "Spot gold was up about 2.2% on Thursday, extending Wednesday's gain, even as markets priced a quarter-point Fed hike this month. Yahoo Finance's quote strip showed gold futures nearer $3,774, so sources differ. Bitcoin fell to its lowest since August 2024 the same day.",
-   "source": "Trading Economics",
-   "source_url": "https://tradingeconomics.com/commodity/brent-crude-oil"
+   "as_of": "4 Dec, 14:53 Tokyo / 11:23 IST, spot (Bloomberg via Swissinfo)",
+   "note": "Spot gold fell about 2.3% to around $3,650 on Friday, giving back Thursday's gain of about 2.2%; silver dropped about 5%. The comparison basis differs from Thursday's Trading Economics reading, so no point change is shown.",
+   "source": "Bloomberg via Swissinfo",
+   "source_url": "https://www.swissinfo.ch/eng/stocks-slump-on-ai-revenue-concerns,-bonds-rise:-markets-wrap/92485213"
   },
   {
    "id": "usvix",
