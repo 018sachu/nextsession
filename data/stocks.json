@@ -255,8 +255,8 @@
   "watch": "Whether further promoter purchases are disclosed, and how the stock trades against the Nifty on Monday given its index weight.",
   "source": "Trendlyne",
   "source_url": "https://trendlyne.com/posts/5973762/market-closes-higher-as-banking-stocks-rally-after-rbis-50-bps-rate-hike",
-  "last": null,
-  "prev": null,
-  "pct": null
+  "last": 1341.6,
+  "prev": 1335.7,
+  "pct": 0.44
  }
 ]
