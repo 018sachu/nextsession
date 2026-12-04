@@ -12,9 +12,9 @@
   "watch": "While in ban only position-reducing F&O trades are allowed; the open offer closes 8 Dec. NSE's list for Mon 7 Dec comes after Friday's close.",
   "source": "Kotak Neo; Trendlyne; Tapetide",
   "source_url": "https://www.kotakneo.com/news/stocks/tata-steel-scraps-rs-28000-crore-apollo-asset-sale/",
-  "last": 1575.0,
-  "prev": 1620.0,
-  "pct": -2.78
+  "last": 1587.7,
+  "prev": 1575.0,
+  "pct": 0.81
  },
  {
   "symbol": "MAXHEALTH",
@@ -29,9 +29,9 @@
   "watch": "Follow-through in hospital stocks and any brokerage notes on the capex plan.",
   "source": "Equitypandit; Upstox",
   "source_url": "https://www.equitypandit.com/max-healthcare-shares-gain-4-as-company-plans-rs-12682-crore-expansion/",
-  "last": 1110.0,
-  "prev": 1048.0,
-  "pct": 5.92
+  "last": 1087.8,
+  "prev": 1110.0,
+  "pct": -2.0
  },
  {
   "symbol": "FORTIS",
@@ -45,9 +45,9 @@
   "watch": "The board-meeting date, size and route of the fund raise.",
   "source": "Upstox",
   "source_url": "https://upstox.com/news/market-news/stocks/share-market-live-news-updates-nse-nifty-bse-sensex-share-price-today-on-december-3-2026/liveblog-204370/",
-  "last": 872.75,
-  "prev": 806.0,
-  "pct": 8.28
+  "last": 860.5,
+  "prev": 872.75,
+  "pct": -1.4
  },
  {
   "symbol": "CROMPTON",
@@ -61,9 +61,9 @@
   "watch": "Successor announcement and any management comment.",
   "source": "Upstox",
   "source_url": "https://upstox.com/news/market-news/stocks/share-market-live-news-updates-nse-nifty-bse-sensex-share-price-today-on-december-3-2026/liveblog-204370/",
-  "last": 193.57,
-  "prev": 211.8,
-  "pct": -8.61
+  "last": 192.0,
+  "prev": 193.57,
+  "pct": -0.81
  },
  {
   "symbol": "TATASTEEL",
@@ -77,9 +77,9 @@
   "watch": "Exchange filings on the revised terms and any change to the open offer.",
   "source": "Kotak Neo",
   "source_url": "https://www.kotakneo.com/news/stocks/tata-steel-scraps-rs-28000-crore-apollo-asset-sale/",
-  "last": 161.0,
-  "prev": 161.4,
-  "pct": -0.25
+  "last": 161.9,
+  "prev": 161.0,
+  "pct": 0.56
  },
  {
   "symbol": "MANAPPURAM",
@@ -93,9 +93,9 @@
   "watch": "NSE's ban list confirms whether it is still in the ban; while in ban only position-reducing F&O trades are allowed. NSE's list for Mon 7 Dec comes after Friday's close.",
   "source": "Kotak Neo; Rupeezy",
   "source_url": "https://www.kotakneo.com/futures-and-options/nse-fno-ban-list/",
-  "last": 265.0,
-  "prev": 260.25,
-  "pct": 1.83
+  "last": 266.85,
+  "prev": 265.0,
+  "pct": 0.7
  },
  {
   "symbol": "AMBUJACEM",
@@ -109,9 +109,9 @@
   "watch": "While in ban only position-reducing F&O trades are allowed; it leaves the ban once below 80%. NSE's list for Mon 7 Dec comes after Friday's close.",
   "source": "Kotak Neo; Rupeezy",
   "source_url": "https://www.kotakneo.com/futures-and-options/nse-fno-ban-list/",
-  "last": 374.85,
-  "prev": 378.9,
-  "pct": -1.07
+  "last": 368.0,
+  "prev": 374.85,
+  "pct": -1.83
  },
  {
   "symbol": "KAYNES",
@@ -125,9 +125,9 @@
   "watch": "Whether NSE's next ban list includes it; if so only position-reducing F&O trades are allowed. NSE's list for Mon 7 Dec comes after Friday's close.",
   "source": "Kotak Neo; ScanX",
   "source_url": "https://www.kotakneo.com/futures-and-options/nse-fno-ban-list/",
-  "last": 2940.0,
-  "prev": 2706.0,
-  "pct": 8.65
+  "last": 2747.0,
+  "prev": 2940.0,
+  "pct": -6.56
  },
  {
   "symbol": "BANDHANBNK",
@@ -141,9 +141,9 @@
   "watch": "Whether NSE's ban list for Friday, due after Thursday's close, includes it; if so only position-reducing F&O trades are allowed. NSE's list for Mon 7 Dec comes after Friday's close.",
   "source": "Tapetide F&O ban list",
   "source_url": "https://tapetide.com/insight/fno-ban-list",
-  "last": 161.5,
-  "prev": 165.45,
-  "pct": -2.39
+  "last": 157.15,
+  "prev": 161.5,
+  "pct": -2.69
  },
  {
   "symbol": "BSE",
@@ -158,9 +158,9 @@
   "watch": "The launch date and contract specifications from BSE.",
   "source": "Business Today; HDFC Sky",
   "source_url": "https://www.businesstoday.in/markets/stocks/story/bse-gets-sebi-nod-to-launch-derivatives-on-msci-bse-india-index-570889-2026-12-03",
-  "last": 4078.6,
-  "prev": 3970.0,
-  "pct": 2.74
+  "last": 4121.4,
+  "prev": 4078.6,
+  "pct": 1.05
  },
  {
   "symbol": "LT",
@@ -174,9 +174,9 @@
   "watch": "Order-inflow commentary; how the stock trades against a weak market.",
   "source": "L&T press release; Business Today",
   "source_url": "https://www.larsentoubro.com/pressreleases/2026/2026-12-02-lt-wins-major-order-for-bengaluru-airport-expansion",
-  "last": 4130.0,
-  "prev": 4110.0,
-  "pct": 0.49
+  "last": 4110.7,
+  "prev": 4130.0,
+  "pct": -0.47
  },
  {
   "symbol": "ZYDUSLIFE",
@@ -191,9 +191,9 @@
   "watch": "Deal value and funding in the exchange filing; any FDA announcement.",
   "source": "Marketcalls post-market report",
   "source_url": "https://www.marketcalls.in/futures-and-options/post-market-report-30-november-2026.html",
-  "last": 1205.8,
-  "prev": 1199.0,
-  "pct": 0.57
+  "last": 1188.0,
+  "prev": 1205.8,
+  "pct": -1.48
  },
  {
   "symbol": "IDFCFIRSTB",
@@ -207,9 +207,9 @@
   "watch": "Monday's reaction to the price and dilution, and the dates for the shareholder vote.",
   "source": "PTI release via The Tribune; Sahi",
   "source_url": "https://www.tribuneindia.com/news/business/idfc-first-bank-to-raise-inr-7500-crore-from-leading-global-and-domestic-institutional-investor",
-  "last": 85.43,
-  "prev": 87.59,
-  "pct": -2.47
+  "last": 86.5,
+  "prev": 85.43,
+  "pct": 1.25
  },
  {
   "symbol": "VOLTAS",
@@ -223,9 +223,9 @@
   "watch": "Confirmation of price increases by AC makers.",
   "source": "Upstox",
   "source_url": "https://upstox.com/news/market-news/stocks/share-market-live-news-updates-nse-nifty-bse-sensex-share-price-today-on-december-3-2026/liveblog-204370/",
-  "last": 1214.3,
-  "prev": 1187.4,
-  "pct": 2.27
+  "last": 1194.5,
+  "prev": 1214.3,
+  "pct": -1.63
  },
  {
   "symbol": "TATAPOWER",
@@ -239,8 +239,8 @@
   "watch": "Tariff and contract terms in the company's filing.",
   "source": "Business Standard; Upstox",
   "source_url": "https://www.business-standard.com/markets/news/stocks-to-watch-december-4-rate-sensitive-stocks-paras-defence-tata-power-refex-126120400062_1.html",
-  "last": 327.0,
-  "prev": 326.6,
-  "pct": 0.12
+  "last": 323.0,
+  "prev": 327.0,
+  "pct": -1.22
  }
 ]

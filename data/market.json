@@ -1,93 +1,86 @@
 {
- "snapshot": "3 Dec 2026, NSE close",
+ "snapshot": "4 Dec 2026, NSE close",
  "indices": [
   {
    "symbol": "NIFTY 50",
-   "last": 25648.5,
-   "prev_close": 25670.0,
-   "pct": -0.08
+   "last": 25698.9,
+   "prev_close": 25648.5,
+   "pct": 0.2
   },
   {
    "symbol": "NIFTY BANK",
-   "last": 63275.7,
-   "prev_close": 63785.55,
-   "pct": -0.8
+   "last": 64118.75,
+   "prev_close": 63275.7,
+   "pct": 1.33
   },
   {
    "symbol": "INDIA VIX",
-   "last": 15.31,
-   "prev_close": 16.09,
-   "pct": -4.85
+   "last": 15.06,
+   "prev_close": 15.31,
+   "pct": -1.63
   },
   {
    "symbol": "NIFTY IT",
-   "last": 32296.95,
-   "prev_close": 32547.25,
-   "pct": -0.77
+   "last": 32923.9,
+   "prev_close": 32296.95,
+   "pct": 1.94
   },
   {
    "symbol": "NIFTY AUTO",
-   "last": 28128.9,
-   "prev_close": 28199.4,
-   "pct": -0.25
+   "last": 27954.1,
+   "prev_close": 28128.9,
+   "pct": -0.62
   },
   {
    "symbol": "NIFTY FMCG",
-   "last": 48801.15,
-   "prev_close": 48906.65,
-   "pct": -0.22
+   "last": 49210.1,
+   "prev_close": 48801.15,
+   "pct": 0.84
   },
   {
    "symbol": "NIFTY METAL",
-   "last": 11823.8,
-   "prev_close": 11896.55,
-   "pct": -0.61
+   "last": 11801.2,
+   "prev_close": 11823.8,
+   "pct": -0.19
   },
   {
    "symbol": "NIFTY PHARMA",
-   "last": 29890.8,
-   "prev_close": 29612.6,
-   "pct": 0.94
+   "last": 29840.55,
+   "prev_close": 29890.8,
+   "pct": -0.17
   },
   {
    "symbol": "NIFTY ENERGY",
-   "last": 37256.95,
-   "prev_close": 37134.65,
-   "pct": 0.33
+   "last": 37027.95,
+   "prev_close": 37256.95,
+   "pct": -0.61
   },
   {
    "symbol": "NIFTY REALTY",
-   "last": 953.85,
-   "prev_close": 958.7,
-   "pct": -0.51
+   "last": 954.85,
+   "prev_close": 953.85,
+   "pct": 0.1
   },
   {
    "symbol": "NIFTY PSU BANK",
-   "last": 9413.8,
-   "prev_close": 9582.3,
-   "pct": -1.76
+   "last": 9596.7,
+   "prev_close": 9413.8,
+   "pct": 1.94
   },
   {
    "symbol": "NIFTY FIN SERVICE",
-   "last": 28613.0,
-   "prev_close": 28635.3,
-   "pct": -0.08
+   "last": 28733.4,
+   "prev_close": 28613.0,
+   "pct": 0.42
   },
   {
    "symbol": "NIFTY MIDCAP 100",
-   "last": 62048.8,
-   "prev_close": 62074.65,
-   "pct": -0.04
+   "last": 62037.35,
+   "prev_close": 62048.8,
+   "pct": -0.02
   }
  ],
  "nifty": [
-  {
-   "date": "2026-10-21",
-   "open": 23016.0,
-   "high": 23120.9,
-   "low": 22649.9,
-   "close": 22811.35
-  },
   {
    "date": "2026-10-22",
    "open": 22687.75,
@@ -290,16 +283,16 @@
    "high": 25820.0,
    "low": 25480.75,
    "close": 25648.5
+  },
+  {
+   "date": "2026-12-04",
+   "open": 25677.65,
+   "high": 25802.65,
+   "low": 25457.15,
+   "close": 25698.9
   }
  ],
  "bank": [
-  {
-   "date": "2026-10-21",
-   "open": 55707.85,
-   "high": 55867.45,
-   "low": 54696.45,
-   "close": 54976.9
-  },
   {
    "date": "2026-10-22",
    "open": 54734.45,
@@ -502,6 +495,13 @@
    "high": 64086.95,
    "low": 62923.95,
    "close": 63275.7
+  },
+  {
+   "date": "2026-12-04",
+   "open": 63285.7,
+   "high": 64379.7,
+   "low": 62616.0,
+   "close": 64118.75
   }
  ]
 }
