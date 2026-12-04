@@ -378,18 +378,13 @@
    "date": "2026-12-03",
    "fii": -1096,
    "dii": 18
-  },
-  {
-   "date": "2026-12-04",
-   "fii": -456,
-   "dii": 743
   }
  ],
  "flows_src": {
-  "name": "NiftyTrader; Trendlyne; CNBC-TV18 via TheReader (NSE provisional cash-market data); Quantsapp (4 Dec provisional)",
+  "name": "NiftyTrader; Trendlyne; CNBC-TV18 via TheReader; Upstox (NSE provisional cash-market data, 1–3 Dec); Kotak Neo month total",
   "url": "https://www.niftytrader.in/fii-dii-data",
-  "mtd_fii": 340.4,
-  "mtd_dii": 2910.03
+  "mtd_fii": 796.4,
+  "mtd_dii": 2167.03
  },
  "movers": [
   {
@@ -737,14 +732,14 @@
    "id": "usvix",
    "group": "Global macro",
    "name": "US VIX",
-   "level": 18.73,
-   "change": 0.35,
-   "change_pct": 1.9,
+   "level": 20.07,
+   "change": 1.61,
+   "change_pct": 8.73,
    "good_when": "down",
-   "as_of": "3 Dec, ~15:37 ET / 02:07 IST Fri (Yahoo Finance quote, intraday)",
-   "note": "Eased back after jumping about 10% at the US open; it closed Wednesday at 18.38.",
+   "as_of": "4 Dec, ~8:09 a.m. ET / 18:39 IST (Yahoo Finance page quote)",
+   "note": "Up about 8.7% on Friday morning as the OpenAI revenue report and chip-stock selling lifted hedging demand; it was 18.73 late Thursday. The quote is from the page header around 8:09 a.m. ET, before the Nvidia filing report.",
    "source": "Yahoo Finance",
-   "source_url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-3-dow-sp-500-nasdaq-crypto-encryption-nvidia-ceo-jensen-huang-173424234.html"
+   "source_url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-jobs-090432413.html"
   }
  ]
 }
