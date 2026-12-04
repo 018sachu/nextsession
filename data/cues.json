@@ -81,14 +81,14 @@
   "id": "hsi",
   "group": "Asia (Fri morning)",
   "name": "Hang Seng",
-  "level": 22278,
-  "change": -258.62,
-  "change_pct": -1.15,
+  "level": 22272,
+  "change": -264.62,
+  "change_pct": -1.17,
   "good_when": "up",
-  "as_of": "4 Dec, ~13:57 HKT / 11:27 IST (NordFX market pulse)",
-  "note": "About 22,278, down roughly 1.2% from Thursday's 22,536.62 in early afternoon trade; Bloomberg had the Hang Seng down 1.1% at 13:53 HKT. It had been down 136.54 at 22,400.08 at the midday break (AP). Tech shares weighed after the OpenAI report and a row over alleged smuggling of Nvidia chips. Change is computed from the rounded level.",
-  "source": "NordFX; Bloomberg via Swissinfo; AP",
-  "source_url": "https://nordfx.com/market-news/market-pulse-december-04-2026"
+  "as_of": "4 Dec close, 16:00 HKT / 13:30 IST (etnet via Longbridge)",
+  "note": "Closed at 22,272, down 264 pts (1.2%) against Thursday's 22,536.62 (change computed from the rounded close), with Main Board turnover above HK$255 billion. The Hang Seng Tech index fell 1.4% to 3,469 and the China Enterprises index 1% to 7,459. Tech and optical-fibre names weighed after the OpenAI revenue report and export-control worries; at 13:26 HKT the index had been at 22,305 (The Library).",
+  "source": "etnet via Longbridge; The Library",
+  "source_url": "https://longbridge.com/en/news/307721207"
  },
  {
   "id": "shcomp",
