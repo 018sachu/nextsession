@@ -81,14 +81,14 @@
   "id": "hsi",
   "group": "Asia (Fri morning)",
   "name": "Hang Seng",
-  "level": 22536,
-  "change": -126,
-  "change_pct": -0.56,
+  "level": 22461,
+  "change": -75.62,
+  "change_pct": -0.34,
   "good_when": "up",
-  "as_of": "3 Dec close, 16:00 HKT / 13:30 IST (etnet via Longbridge, rounded); Friday's market not yet open at 06:15 IST",
-  "note": "Closed down about 0.6% at 22,536 (−126 pts) after opening 29 pts higher at 22,692; the Hang Seng Tech index fell 0.6% to 3,517 and the China Enterprises index 1%. Main Board turnover was about HK$174.2 bn. Expectations of higher US rates and the widening US inquiry into Nvidia weighed. Wednesday close 22,663.35.",
-  "source": "etnet via Longbridge",
-  "source_url": "https://longbridge.com/en/news/307585642"
+  "as_of": "4 Dec open, 09:30 HKT / 07:00 IST (etnet via Longbridge; DimSum Daily)",
+  "note": "Opened Friday 75 pts (0.3%) lower at 22,461 after a third straight loss on Thursday; the Hang Seng Tech index opened 0.1% lower at 3,513 and the China Enterprises index 0.3% lower at 7,508. Alibaba and Meituan slipped about 1% early, while AI names MiniMax (about +15%) and Zhipu (+7%) rose. Change computed against Thursday's close of 22,536.62 (The Library).",
+  "source": "etnet via Longbridge; DimSum Daily",
+  "source_url": "https://longbridge.com/en/news/307680518"
  },
  {
   "id": "shcomp",
@@ -98,7 +98,7 @@
   "change": -3.74,
   "change_pct": -0.1,
   "good_when": "up",
-  "as_of": "3 Dec close, 15:00 Shanghai / 12:30 IST; Friday's market not yet open at 06:15 IST",
+  "as_of": "3 Dec close, 15:00 Shanghai / 12:30 IST; Friday's opening level had not been published by 07:20 IST",
   "note": "Closed down 0.1% at 3,664.02 after opening 0.27% lower; chemicals rallied while chip and tech names lagged (STAR 50 −1.04%, ChiNext −0.8%). Wednesday close 3,667.76; change computed against it.",
   "source": "Zhitong via Longbridge; The Library",
   "source_url": "https://longbridge.com/en/news/307585126"
