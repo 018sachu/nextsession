@@ -3,9 +3,9 @@
   "session": "Mon 7 Dec 2026",
   "session_date": "2026-12-07",
   "run": "Evening brief",
-  "prepared_at": "Fri 4 Dec 2026, 19:25 IST",
-  "next_refresh": "Evening update ~22:00 IST Fri 4 Dec (Friday FII/DII figures, Monday's F&O ban list and the US close)",
-  "calendar_note": "Fri 4 Dec was an NSE trading day; the next session is Mon 7 Dec, and NSE's next listed 2026 holiday is Fri 25 Dec (Christmas). Index charts, India VIX, stock prices, the option chain, PCR and Nifty max pain now show NSE's 4 Dec close (bhavcopy). FII/DII figures are Thursday's provisional numbers; Friday's were not yet published when checked at about 19:20 IST. GIFT Nifty is Quantsapp's 18:21 IST evening-session reading. The F&O ban rows show Friday's list; Monday's list was not yet found at 19:20 IST. Asia rows are Friday's closes. Brent, gold and the dollar index are Trading Economics' Friday readings (~16:30 IST); USD/INR is Friday's close (Reuters via Business Recorder); the US 10-year is Bloomberg's 11:23 IST figure; US index rows and US VIX are Thursday's. US November payrolls (released 19:00 IST) are in the top stories. Kite was not used (per the runbook).",
+  "prepared_at": "Fri 4 Dec 2026, 20:35 IST",
+  "next_refresh": "Evening update ~22:00 IST Fri 4 Dec (Monday's F&O ban list, confirmation of Friday FII/DII and the US close)",
+  "calendar_note": "Fri 4 Dec was an NSE trading day; the next session is Mon 7 Dec, and NSE's next listed 2026 holiday is Fri 25 Dec (Christmas). Index charts, India VIX, stock prices, the option chain, PCR and Nifty max pain show NSE's 4 Dec close (bhavcopy). FII/DII figures are Friday's provisional numbers from Quantsapp, not yet confirmed by a second source at about 20:30 IST. GIFT Nifty is Quantsapp's 18:21 IST evening-session reading (no later timestamped quote was found). The F&O ban rows show Friday's list; Monday's list was not yet found at 20:30 IST. Asia rows are Friday's closes. Brent is Finexus's 18:00 IST reading; gold and the dollar index are 18:31 IST readings (JournalArta); USD/INR is Friday's close (Reuters via Business Recorder); the US 10-year is Bloomberg's 11:23 IST figure; US index rows and US VIX are Thursday's closes, with post-payrolls futures in the notes. Kite was not used (per the runbook).",
   "calendar_source": "NSE trading holidays 2026 (circular FAOP71777)",
   "calendar_url": "https://nsearchives.nseindia.com/content/circulars/FAOP71777.pdf",
   "headline": "Banks lift Nifty after RBI hike; US payrolls dip by 6,000"
