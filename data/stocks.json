@@ -242,5 +242,21 @@
   "last": 323.0,
   "prev": 327.0,
   "pct": -1.22
+ },
+ {
+  "symbol": "RELIANCE",
+  "name": "Reliance Industries",
+  "tags": [
+   "Promoter buying"
+  ],
+  "impact": "Medium",
+  "headline": "Promoter entities bought ₹1,360 cr of shares in late November",
+  "detail": "A disclosure on Friday showed two Reliance promoter-group entities bought about 99.2 lakh shares, worth about ₹1,360.4 cr, between 16 and 30 November (Trendlyne's 4 Dec market report).",
+  "watch": "Whether further promoter purchases are disclosed, and how the stock trades against the Nifty on Monday given its index weight.",
+  "source": "Trendlyne",
+  "source_url": "https://trendlyne.com/posts/5973762/market-closes-higher-as-banking-stocks-rally-after-rbis-50-bps-rate-hike",
+  "last": null,
+  "prev": null,
+  "pct": null
  }
 ]
