@@ -378,13 +378,18 @@
    "date": "2026-12-03",
    "fii": -1096,
    "dii": 18
+  },
+  {
+   "date": "2026-12-04",
+   "fii": -456.31,
+   "dii": 743.19
   }
  ],
  "flows_src": {
-  "name": "NiftyTrader; Trendlyne; CNBC-TV18 via TheReader; Upstox (NSE provisional cash-market data, 1–3 Dec); Kotak Neo month total",
+  "name": "NiftyTrader; Trendlyne; CNBC-TV18 via TheReader; Upstox (1–3 Dec); AIR News (4 Dec provisional); Kotak Neo month total",
   "url": "https://www.niftytrader.in/fii-dii-data",
-  "mtd_fii": 796.4,
-  "mtd_dii": 2167.03
+  "mtd_fii": 340.07,
+  "mtd_dii": 2909.89
  },
  "movers": [
   {
@@ -693,40 +698,40 @@
    "id": "us10y",
    "group": "Global macro",
    "name": "US 10-year yield (%)",
-   "level": 5.06,
-   "change": -0.03,
+   "level": 5.01,
+   "change": -0.06,
    "change_pct": null,
    "good_when": "none",
-   "as_of": "4 Dec, 14:53 Tokyo / 11:23 IST (Bloomberg via Swissinfo)",
-   "note": "The 10-year Treasury yield fell 3 bps to 5.06% as investors moved into bonds during the AI-led equity sell-off; it was about 5.10% earlier in the morning (DSIJ). Markets price a quarter-point Fed hike on 9 Dec; US payrolls are due at 19:00 IST.",
-   "source": "Bloomberg via Swissinfo; DSIJ",
-   "source_url": "https://www.swissinfo.ch/eng/stocks-slump-on-ai-revenue-concerns,-bonds-rise:-markets-wrap/92485213"
+   "as_of": "4 Dec, ~10:45 a.m. ET / 21:15 IST (Reuters via MarketScreener)",
+   "note": "The 10-year Treasury yield was about 5.01%, down roughly 6 bps on the day, after November payrolls showed a 6,000 job loss and unemployment at 4.0%. Markets still price a quarter-point Fed hike at the 8–9 Dec meeting.",
+   "source": "Reuters via MarketScreener",
+   "source_url": "https://www.marketscreener.com/news/stocks-slip-on-nvidia-filing-delay-ce7851d2dc89f727"
   },
   {
    "id": "dxy",
    "group": "Global macro",
    "name": "US dollar index",
-   "level": 105.2,
-   "change": 0.16,
-   "change_pct": 0.15,
+   "level": 104.86,
+   "change": -0.23,
+   "change_pct": -0.22,
    "good_when": "down",
-   "as_of": "4 Dec, 8:01 a.m. ET / 18:31 IST (JournalArta)",
-   "note": "The dollar index was about 105.20, up 0.16 (0.15%) vs Thursday's close, before the US payrolls release; Finexus said it was near its 52-week high of 105.28. Reuters said the dollar hit a 21-month high against major peers on Friday on Fed hike bets.",
-   "source": "JournalArta; Finexus",
-   "source_url": "https://journalarta.com/en/2026/12/04/stock-market-today-dow-futures-rise-as-nasdaq-futures-fall-before-jobs-report/"
+   "as_of": "4 Dec, ~10:45 a.m. ET / 21:15 IST (Reuters via MarketScreener)",
+   "note": "The dollar index was about 104.86, down 0.22% (point change computed), easing after the weak payrolls report; before the release it had been near its 52-week high around 105.2.",
+   "source": "Reuters via MarketScreener",
+   "source_url": "https://www.marketscreener.com/news/stocks-slip-on-nvidia-filing-delay-ce7851d2dc89f727"
   },
   {
    "id": "gold",
    "group": "Global macro",
-   "name": "Gold ($/oz)",
-   "level": 3674.7,
-   "change": -96.2,
-   "change_pct": -2.55,
+   "name": "Gold, spot ($/oz)",
+   "level": 3718.94,
+   "change": -16.06,
+   "change_pct": -0.43,
    "good_when": "none",
-   "as_of": "4 Dec, 8:01 a.m. ET / 18:31 IST (JournalArta)",
-   "note": "Gold futures were about $3,675, down $96 (2.55%) vs Thursday's close, before the US payrolls release, giving back Thursday's gain as the dollar firmed; Finexus had $3,672.80 at 18:00 IST.",
-   "source": "JournalArta; Finexus",
-   "source_url": "https://journalarta.com/en/2026/12/04/stock-market-today-dow-futures-rise-as-nasdaq-futures-fall-before-jobs-report/"
+   "as_of": "4 Dec, US morning (Kitco spot via Eurasia Business News, published 11:25 a.m. ET / 21:55 IST)",
+   "note": "Spot gold was near $3,719, down 0.43% (point change computed), after the payrolls report; Kitco's feed showed $3,720.60 at 10:06 a.m. ET. This is the spot price; earlier readings on this page were futures.",
+   "source": "Eurasia Business News (Kitco)",
+   "source_url": "https://eurasiabusinessnews.com/2026/12/04/stock-market-today-december-4-2026-openai-slowdown-hits-tech-as-jobs-report-lowers-yields/"
   },
   {
    "id": "usvix",
