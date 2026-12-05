@@ -724,14 +724,14 @@
    "id": "gold",
    "group": "Global macro",
    "name": "Gold, spot ($/oz)",
-   "level": 3718.94,
-   "change": -16.06,
-   "change_pct": -0.43,
+   "level": 3793.4,
+   "change": 60.7,
+   "change_pct": 1.63,
    "good_when": "none",
-   "as_of": "4 Dec, US morning (Kitco spot via Eurasia Business News, published 11:25 a.m. ET / 21:55 IST)",
-   "note": "Spot gold was near $3,719, down 0.43% (point change computed), after the payrolls report; Kitco's feed showed $3,720.60 at 10:06 a.m. ET. This is the spot price; earlier readings on this page were futures.",
-   "source": "Eurasia Business News (Kitco)",
-   "source_url": "https://eurasiabusinessnews.com/2026/12/04/stock-market-today-december-4-2026-openai-slowdown-hits-tech-as-jobs-report-lowers-yields/"
+   "as_of": "4 Dec, late US trading Fri (Kitco PM report, published 5:24 p.m. ET / 03:54 IST Sat)",
+   "note": "Spot gold was near $3,793 late on Friday, up $60.70 (1.63%), after falling below $3,650 earlier in the session; it rallied as weak November payrolls pulled Treasury yields lower. Sources differ slightly on the exact New York close (Wallstreetcn via Longbridge reports spot up 1.54% with a high of $3,794.36; COMEX futures ended the week at $3,815.70, up about 4%). Gold markets are shut at the weekend.",
+   "source": "Kitco; Longbridge (Wallstreetcn)",
+   "source_url": "https://www.kitco.com/news/article/2026-12-04/gold-climbs-toward-3800-silver-gains-weak-us-jobs-data-lifts-metals-kitco"
   },
   {
    "id": "usvix",
