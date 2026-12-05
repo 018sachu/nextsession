@@ -698,27 +698,27 @@
    "id": "us10y",
    "group": "Global macro",
    "name": "US 10-year yield (%)",
-   "level": 5.01,
-   "change": -0.06,
+   "level": 5.022,
+   "change": -0.054,
    "change_pct": null,
    "good_when": "none",
-   "as_of": "4 Dec, ~10:45 a.m. ET / 21:15 IST (Reuters via MarketScreener)",
-   "note": "The 10-year Treasury yield was about 5.01%, down roughly 6 bps on the day, after November payrolls showed a 6,000 job loss and unemployment at 4.0%. Markets still price a quarter-point Fed hike at the 8–9 Dec meeting.",
-   "source": "Reuters via MarketScreener",
-   "source_url": "https://www.marketscreener.com/news/stocks-slip-on-nvidia-filing-delay-ce7851d2dc89f727"
+   "as_of": "4 Dec close (Portfolio Terminal)",
+   "note": "The 10-year Treasury yield ended Friday at about 5.02%, down about 5 bps on the day after November payrolls showed a 6,000 job loss and unemployment at 4.0%. Markets still expect a quarter-point Fed hike at the 8–9 Dec meeting.",
+   "source": "Portfolio Terminal; AP via BNN Bloomberg",
+   "source_url": "https://portfolio-terminal.com/markets/stock-market-close/december-4-2026"
   },
   {
    "id": "dxy",
    "group": "Global macro",
    "name": "US dollar index",
-   "level": 104.86,
-   "change": -0.23,
-   "change_pct": -0.22,
+   "level": 104.94,
+   "change": null,
+   "change_pct": -0.1,
    "good_when": "down",
-   "as_of": "4 Dec, ~10:45 a.m. ET / 21:15 IST (Reuters via MarketScreener)",
-   "note": "The dollar index was about 104.86, down 0.22% (point change computed), easing after the weak payrolls report; before the release it had been near its 52-week high around 105.2.",
-   "source": "Reuters via MarketScreener",
-   "source_url": "https://www.marketscreener.com/news/stocks-slip-on-nvidia-filing-delay-ce7851d2dc89f727"
+   "as_of": "4 Dec close (Portfolio Terminal)",
+   "note": "The dollar index ended Friday near 104.94, down 0.10%, after easing on the weak payrolls report; it had been near its 52-week high around 105.2 before the release. Point change not given by the source.",
+   "source": "Portfolio Terminal",
+   "source_url": "https://portfolio-terminal.com/markets/stock-market-close/december-4-2026"
   },
   {
    "id": "gold",
@@ -737,14 +737,14 @@
    "id": "usvix",
    "group": "Global macro",
    "name": "US VIX",
-   "level": 20.07,
-   "change": 1.61,
-   "change_pct": 8.73,
+   "level": 21.8,
+   "change": 3.34,
+   "change_pct": 18.09,
    "good_when": "down",
-   "as_of": "4 Dec, ~8:09 a.m. ET / 18:39 IST (Yahoo Finance page quote)",
-   "note": "Up about 8.7% on Friday morning as the OpenAI revenue report and chip-stock selling lifted hedging demand; it was 18.73 late Thursday. The quote is from the page header around 8:09 a.m. ET, before the Nvidia filing report.",
-   "source": "Yahoo Finance",
-   "source_url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-jobs-090432413.html"
+   "as_of": "4 Dec close (Portfolio Terminal)",
+   "note": "The VIX closed at 21.80, up 3.34 points (percentage computed) as the Nvidia and AI-stock sell-off lifted demand for hedges.",
+   "source": "Portfolio Terminal",
+   "source_url": "https://portfolio-terminal.com/markets/stock-market-close/december-4-2026"
   }
  ]
 }

@@ -2,12 +2,12 @@
  {
   "session": "Mon 7 Dec 2026",
   "session_date": "2026-12-07",
-  "run": "Evening brief",
-  "prepared_at": "Fri 4 Dec 2026, 23:15 IST",
-  "next_refresh": "Pre-open refresh ~07:00 IST Mon 7 Dec (Friday's US close and Monday's F&O ban list)",
-  "calendar_note": "Fri 4 Dec was an NSE trading day; the next session is Mon 7 Dec, and NSE's next listed 2026 holiday is Fri 25 Dec (Christmas). Index charts, India VIX, stock prices, the option chain, PCR and Nifty max pain show NSE's 4 Dec close (bhavcopy). FII/DII rows show Friday's NSE provisional figures (AIR News, 21:09 IST). GIFT Nifty is Quantsapp's 18:21 IST evening-session reading (no later timestamped quote was found). The F&O ban rows show Friday's list; Monday's list was not yet found at 23:15 IST. Asia rows are Friday's closes. Brent, the dollar index and the US 10-year are from a Reuters report around 10:45 a.m. ET (21:15 IST); gold is Kitco's spot price in the US morning; USD/INR is Friday's close (Reuters via Business Recorder); US index rows are Thursday's closes, with Friday's 10:58 a.m. ET (Reuters) and 11:31 a.m. ET (Motley Fool) moves in the notes; US VIX is Friday's 8:09 a.m. ET reading. Kite was not used (per the runbook).",
+  "run": "Weekend brief",
+  "prepared_at": "Sat 5 Dec 2026, 16:45 IST",
+  "next_refresh": "Pre-open refresh ~07:00 IST Mon 7 Dec (Monday's F&O ban list and GIFT Nifty)",
+  "calendar_note": "Sat 5 Dec is a weekend; the NSE market was closed today. The last session was Fri 4 Dec and the next is Mon 7 Dec; NSE's next listed 2026 holiday is Fri 25 Dec (Christmas). Index charts, India VIX, stock prices, the option chain, PCR and Nifty max pain show NSE's 4 Dec close (bhavcopy). FII/DII rows show Friday's NSE provisional figures. GIFT Nifty is the last print of Friday's night session (~02:30 IST Saturday). US index rows, the US 10-year, dollar index and US VIX are Friday's closes; Brent is Friday's settlement; Asia rows and USD/INR are Friday's closes; gold is Kitco's Friday-morning US spot quote (no later spot close was found). The F&O ban rows show Friday's list; Monday's list was not found by 16:45 IST Saturday. Kite was not used (per the runbook).",
   "calendar_source": "NSE trading holidays 2026 (circular FAOP71777)",
   "calendar_url": "https://nsearchives.nseindia.com/content/circulars/FAOP71777.pdf",
-  "headline": "Nifty gains on RBI-hike day; Nvidia slide drags US tech lower"
+  "headline": "Nvidia-led 2.4% Nasdaq slide follows Nifty's RBI-hike gain"
  }
 ]
