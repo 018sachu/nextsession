@@ -70,11 +70,11 @@
   "date": "2026-12-10",
   "day": "Thu 10 Dec",
   "time_ist": "~00:30",
-  "event": "US Fed decision after its 8–9 Dec meeting; markets price a possible quarter-point hike",
+  "event": "US Fed decision after its 8–9 Dec meeting; all 93 economists in a Reuters poll expect a quarter-point hike to 4.00–4.25%",
   "affects": "Global risk, rupee, FPI flows",
   "priority": "High",
-  "source": "Univest US week ahead",
-  "source_url": "https://univest.in/blogs/us-markets-week-ahead-30-november-4-december-2026-ism-adp-jobs-report-fed-8-9-december-hike-odds-ist-timings-india-impact"
+  "source": "Newsquawk week in focus (Reuters poll)",
+  "source_url": "https://www.newsquawk.com/headlines/week-in-focus-december-7-11th-2026---highlights-include-fomc-us-cpi-rba-rbnz-snb-boc-and-uk-gdp"
  },
  {
   "id": "e12",
