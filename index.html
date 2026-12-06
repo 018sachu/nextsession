@@ -6,7 +6,7 @@
 <meta name="description" content="NextSession: a pre-open briefing for NIFTY and BANK NIFTY traders. Overnight cues, key levels, F&amp;O positioning, flows and the week's events.">
 <link rel="canonical" href="https://brief.nextsession.in/">
 <meta name="referrer" content="no-referrer">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-Uj67HNDNC+0vR3y2MetgTKZHTMPwIYKXO33vSVwOayY='; style-src 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'none'; base-uri 'none'; form-action 'none'; object-src 'none'; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-XerHS5Fqk4AxpxV6/K7U9EnMBhD8A2ZCndSxdsk9x70='; style-src 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'none'; base-uri 'none'; form-action 'none'; object-src 'none'; upgrade-insecure-requests">
 <title>NextSession · Pre-open briefing</title>
 <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%2230%22%20height%3D%2230%22%20viewBox%3D%220%200%2030%2030%22%3E%3Crect%20width%3D%2230%22%20height%3D%2230%22%20rx%3D%228%22%20fill%3D%22%23e6f5c8%22/%3E%3Cpath%20d%3D%22M6%2020l6-6%204%204%208-9%22%20fill%3D%22none%22%20stroke%3D%22%2300463c%22%20stroke-width%3D%223%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22/%3E%3Ccircle%20cx%3D%2224%22%20cy%3D%229%22%20r%3D%222.6%22%20fill%3D%22%23ff6f59%22/%3E%3C/svg%3E">
 <style>
@@ -370,8 +370,7 @@ footer a:hover{color:var(--g)}
 <!-- TODAY -->
 <section class="page" id="p-today">
   <div class="hero band"><div class="wrap">
-    <p class="kick">Pre-open briefing · For <b id="sess"></b> · <span id="prep"></span><span id="stock-news-update" hidden></span></p>
-    <p class="kick" id="brief-status" hidden></p>
+    <p class="kick">Pre-open briefing for <b id="sess"></b> · Last updated <b id="prep"></b></p>
     <h1 id="hero">IT-led selling meets a firmer global open</h1>
     <p class="lede" id="lede"></p>
     <div class="fig" id="fig" role="img" aria-label="NIFTY 50 daily closes for the last 30 sessions with the previous session's high, low and pivot"></div>
@@ -550,29 +549,8 @@ const cls = (v, inv) => v == null || v === 0 ? '' : ((v > 0) !== !!inv ? 'up' : 
 
 const b = D.brief[0];
 const evs = D.events.slice().sort((a, c) => a.date.localeCompare(c.date));
-$('sess').textContent = b.session; $('prep').textContent = b.run + ' prepared ' + b.prepared_at;
-if (b.stock_news_updated_at) {
-  const newsUpdate = $('stock-news-update');
-  newsUpdate.textContent = ' · Stocks in focus updated ' + b.stock_news_updated_at;
-  newsUpdate.hidden = false;
-}
-// Briefing times are stored as "Sun 6 Dec 2026, 17:20 IST".
-const prepared = /^[A-Za-z]{3} (\d{1,2}) ([A-Za-z]{3}) (\d{4}), (\d{2}:\d{2}) IST$/.exec(b.prepared_at);
-if (prepared) {
-  const [, day, month, year, time] = prepared;
-  const months = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
-  const monthNumber = months.indexOf(month) + 1;
-  if (monthNumber) {
-    const publishedAt = Date.parse(`${year}-${String(monthNumber).padStart(2, '0')}-${day.padStart(2, '0')}T${time}:00+05:30`);
-    const status = $('brief-status');
-    status.textContent = 'Full commentary is from the last briefing. Stock news and NSE data can update separately.';
-    const showBriefStatus = () => { status.hidden = Date.now() - publishedAt < 90 * 60 * 1000; };
-    if (Number.isFinite(publishedAt)) {
-      showBriefStatus();
-      setInterval(showBriefStatus, 60 * 1000);
-    }
-  }
-}
+$('sess').textContent = b.session;
+$('prep').textContent = b.stock_news_updated_at || b.prepared_at;
 if (b.headline) $('hero').textContent = b.headline; // written by each briefing run (RUNBOOK section 4)
 
 const idx = Object.fromEntries(D.indices.map((r) => [r.symbol, r]));
