@@ -8,6 +8,7 @@
 <meta name="referrer" content="no-referrer">
 <meta http-equiv="Content-Security-Policy" content="__CSP__">
 <title>NextSession · Pre-open briefing</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%2230%22%20height%3D%2230%22%20viewBox%3D%220%200%2030%2030%22%3E%3Crect%20width%3D%2230%22%20height%3D%2230%22%20rx%3D%228%22%20fill%3D%22%23e6f5c8%22/%3E%3Cpath%20d%3D%22M6%2020l6-6%204%204%208-9%22%20fill%3D%22none%22%20stroke%3D%22%2300463c%22%20stroke-width%3D%223%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22/%3E%3Ccircle%20cx%3D%2224%22%20cy%3D%229%22%20r%3D%222.6%22%20fill%3D%22%23ff6f59%22/%3E%3C/svg%3E">
 <style>
 /* VOICE: a dealer's pre-open run sheet — terse, sourced, calm
    IDEA: the departures board of a market morning: what leaves at 09:15
@@ -261,7 +262,7 @@ a{text-underline-offset:3px;text-decoration-thickness:1px}
 /* header */
 .site{background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px)}
 .site .in{padding:14px max(5vw,20px);gap:32px}
-.brand,footer .brand{font:400 21px/1 var(--serif);color:var(--ink);gap:0}
+.brand,footer .brand{font:700 19px/1 var(--sans);letter-spacing:-.02em;color:var(--ink);gap:10px}
 .brand i{font-style:normal;color:var(--g)}
 .menu{gap:26px}
 .menu a{padding:6px 0;min-height:0;font-size:13.5px;border-radius:0}
@@ -345,7 +346,7 @@ footer a:hover{color:var(--g)}
 </head>
 <body>
 <header class="site"><div class="in">
-  <a class="brand" href="#today" aria-label="NextSession home">Next Session<i>.</i></a>
+  <a class="brand" href="#today" aria-label="NextSession home"><svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true"><rect width="30" height="30" rx="8" fill="#e6f5c8"/><path d="M6 20l6-6 4 4 8-9" fill="none" stroke="#00463c" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><circle cx="24" cy="9" r="2.6" fill="#ff6f59"/></svg>NextSession</a>
   <nav class="menu" aria-label="Main"><a href="#today">Today</a><a href="#markets">Markets</a><a href="#fno">F&amp;O</a><a href="#sebi">SEBI</a><a href="#calendar">Calendar</a><a href="#about">About</a></nav>
   <span class="pill" id="pill"></span>
 </div></header>
@@ -511,7 +512,7 @@ footer a:hover{color:var(--g)}
 
 <footer class="sitef band"><div class="wrap">
   <div class="cols">
-    <div><a class="brand" href="#today" style="margin-bottom:12px">Next Session<i>.</i></a><p style="margin:0">A pre-open briefing for NIFTY and BANK NIFTY traders.</p><p style="margin:8px 0 0"><a href="https://brief.nextsession.in/">brief.nextsession.in</a> · <a href="https://nextsession.in/">More tools</a></p></div>
+    <div><a class="brand" href="#today" style="margin-bottom:12px"><svg width="26" height="26" viewBox="0 0 30 30" aria-hidden="true"><rect width="26" height="26" rx="8" fill="#e6f5c8"/><path d="M6 20l6-6 4 4 8-9" fill="none" stroke="#00463c" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><circle cx="24" cy="9" r="2.6" fill="#ff6f59"/></svg>NextSession</a><p style="margin:0">A pre-open briefing for NIFTY and BANK NIFTY traders.</p><p style="margin:8px 0 0"><a href="https://brief.nextsession.in/">brief.nextsession.in</a> · <a href="https://nextsession.in/">More tools</a></p></div>
     <div><h4>Briefing</h4><ul><li><a href="#today">Today</a></li><li><a href="#markets">Markets</a></li><li><a href="#fno">F&amp;O</a></li><li><a href="#sebi">SEBI</a></li><li><a href="#calendar">Calendar</a></li><li><a href="#about">About</a></li></ul></div>
     <div><h4>Key sources</h4><ul id="fsrc"></ul></div>
   </div>
