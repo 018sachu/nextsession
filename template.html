@@ -134,7 +134,7 @@ summary{cursor:pointer;font-weight:600;min-height:32px}
 @media(max-width:520px){.mv{grid-template-columns:1fr}}
 .mv table td{padding:7px 8px 7px 0}
 .page[hidden]{display:none}
-@media(max-width:700px){.site{position:static}.pill{display:none}.menu{flex-wrap:nowrap;overflow-x:auto;width:100%;scrollbar-width:none}.menu::-webkit-scrollbar{display:none}.menu a{padding:10px 9px;flex:none}}
+@media(max-width:700px){.site{position:static}.pill{width:100%;white-space:normal}.menu{flex-wrap:nowrap;overflow-x:auto;width:100%;scrollbar-width:none}.menu::-webkit-scrollbar{display:none}.menu a{padding:10px 9px;flex:none}}
 .hero .kick{font-size:14px;opacity:.85;margin:0 0 10px}
 .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
 .card{border:1px solid var(--rule);border-radius:12px;padding:18px;background:var(--bg);text-decoration:none;color:inherit;display:block}
@@ -362,7 +362,7 @@ footer a:hover{color:var(--g)}
 <header class="site"><div class="in">
   <a class="brand" href="#today" aria-label="NextSession home"><svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true"><rect width="30" height="30" rx="8" fill="#e6f5c8"/><path d="M6 20l6-6 4 4 8-9" fill="none" stroke="#00463c" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><circle cx="24" cy="9" r="2.6" fill="#ff6f59"/></svg>NextSession</a>
   <nav class="menu" aria-label="Main"><a href="#today">Today</a><a href="#markets">Markets</a><a href="#fno">F&amp;O</a><a href="#sebi">SEBI</a><a href="#calendar">Calendar</a><a href="#about">About</a></nav>
-  <span class="pill" id="pill"></span>
+  <span class="pill">Pre-open briefing for <b id="sess"></b> · Last updated <b id="prep"></b></span>
 </div></header>
 <div class="ticker" aria-label="Market ticker"><div class="track" id="ticker"></div></div>
 
@@ -370,7 +370,6 @@ footer a:hover{color:var(--g)}
 <!-- TODAY -->
 <section class="page" id="p-today">
   <div class="hero band"><div class="wrap">
-    <p class="kick">Pre-open briefing for <b id="sess"></b> · Last updated <b id="prep"></b></p>
     <h1 id="hero">IT-led selling meets a firmer global open</h1>
     <p class="lede" id="lede"></p>
     <div class="fig" id="fig" role="img" aria-label="NIFTY 50 daily closes for the last 30 sessions with the previous session's high, low and pivot"></div>
@@ -630,7 +629,6 @@ const one = tk.map(([k, v, c, inv]) => `<span><b>${esc(k)}</b>${v == null ? '' :
 $('ticker').innerHTML = one + one;
 const lastBar = D.nifty[D.nifty.length - 1].date;
 const closeLbl = new Date(lastBar + 'T00:00:00Z').toLocaleDateString('en-IN', {weekday: 'short', day: 'numeric', month: 'short', timeZone: 'UTC'});
-$('pill').textContent = 'NSE data: ' + D.snapshot;
 $('legal').textContent = 'Prices as of the ' + closeLbl.replace(',', '') + ' close (NSE end-of-day data). Briefing updated ' + b.prepared_at + '. Market information only, not investment advice. Prices can move sharply before the open.';
 
 // footer
