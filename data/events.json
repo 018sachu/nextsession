@@ -55,6 +55,17 @@
   "source_url": "https://dhan.co/blog/ipo/upcoming-ipos-in-dec-26-mainboards-and-smes/"
  },
  {
+  "id": "e34",
+  "date": "2026-12-09",
+  "day": "Wed 9 Dec",
+  "time_ist": "Market hours",
+  "event": "InCred Holdings IPO opens (₹1,494 cr, ₹123–130 a share; closes 11 Dec, listing 16 Dec)",
+  "affects": "IPO market, NBFC peers",
+  "priority": "Background",
+  "source": "Upstox week ahead",
+  "source_url": "https://upstox.com/news/market-news/trading/week-ahead-us-fed-meeting-inflation-data-crude-oil-prices-and-fi-is-activity-among-key-market-triggers-to-watch/article-204531/"
+ },
+ {
   "id": "e32",
   "date": "2026-12-10",
   "day": "Thu 10 Dec",
@@ -75,6 +86,17 @@
   "priority": "High",
   "source": "Newsquawk week in focus (Reuters poll)",
   "source_url": "https://www.newsquawk.com/headlines/week-in-focus-december-7-11th-2026---highlights-include-fomc-us-cpi-rba-rbnz-snb-boc-and-uk-gdp"
+ },
+ {
+  "id": "e35",
+  "date": "2026-12-10",
+  "day": "Thu 10 Dec",
+  "time_ist": "US time (evening IST)",
+  "event": "Nvidia CEO Jensen Huang due at a classified US House Intelligence Committee hearing",
+  "affects": "Global tech and AI-linked stocks, Indian IT sentiment",
+  "priority": "Medium",
+  "source": "Reuters via Business Standard",
+  "source_url": "https://www.business-standard.com/world-news/nvidia-delays-10-q-admits-management-failings-amid-mounting-scrutiny-126120600120_1.html"
  },
  {
   "id": "e12",
