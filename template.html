@@ -248,8 +248,9 @@ footer a{color:var(--mute)}
 footer .brand{color:var(--ink)}
 footer .legal{border-color:var(--rule)}
 /* ---- refined pass: matches nextsession.in (warm neutrals, serif display type, hairlines, no boxes) ---- */
-:root{--bg:light-dark(#fafaf8,#0b0b0a);--ink:light-dark(#141413,#ecebe6);--mute:light-dark(#7b7972,#8f8d85);--rule:light-dark(#e7e5df,#23221f);
+:root{--bg:light-dark(#ffffff,#0c0b0a);--ink:light-dark(#16140f,#efece6);--mute:light-dark(#8a857a,#8f8a80);--rule:light-dark(#ece8e1,#25221e);
 --g:light-dark(#2f7d55,#7fd3a0);--up:light-dark(#2f7d55,#7fd3a0);--coral:light-dark(#c8402f,#ef7d68);--band:var(--bg);
+--or:light-dark(#e8590c,#fb8a3c);--or-ink:light-dark(#c2410c,#fb8a3c);--bg2:light-dark(#faf8f5,#131210);
 --serif:"Iowan Old Style","Palatino Linotype",Palatino,"Book Antiqua",Charter,"Bitstream Charter",Georgia,serif;
 --sans:ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;--mono:ui-monospace,"SF Mono","Cascadia Mono",Consolas,monospace}
 body{font:15.5px/1.65 var(--sans);-webkit-font-smoothing:antialiased}
@@ -337,6 +338,19 @@ summary{font-weight:500}
 .cues td:last-child{white-space:normal!important;color:var(--mute);font-size:12.5px!important;line-height:1.5}
 .cues td small.keep a{color:var(--mute)}
 .cues tr.grp td{font:400 18px/1.3 var(--serif)!important;color:var(--ink)!important}
+/* orange accent (shared with nextsession.in) */
+.hero .kick{color:var(--or-ink)}
+.hero .kick b{color:var(--or-ink)}
+.menu a[aria-current=page],:root[data-theme=dark] .menu a[aria-current=page]{box-shadow:inset 0 -2px 0 var(--or);color:var(--ink)}
+.menu a:hover{color:var(--or-ink)}
+.btn{background:var(--or);color:#fff}
+.btn:hover{background:var(--or-ink)}
+.top .n{color:var(--or)!important}
+a.card:hover h3,.mini a:hover b,footer a:hover{color:var(--or-ink)}
+.wrap>p>a,.wrap>div>p>a{color:var(--ink);text-decoration-color:var(--or)}
+.alt{background:var(--bg2)}
+.regf button[aria-pressed=true]{background:var(--or);border-color:var(--or);color:#fff}
+.figs .k,.glance .k{color:var(--mute)}
 /* footer */
 footer.sitef{font-size:13.5px}
 footer h4{font:10.5px var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--mute)}
