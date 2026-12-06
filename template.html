@@ -370,8 +370,7 @@ footer a:hover{color:var(--g)}
 <!-- TODAY -->
 <section class="page" id="p-today">
   <div class="hero band"><div class="wrap">
-    <p class="kick">Pre-open briefing · For <b id="sess"></b> · <span id="prep"></span><span id="stock-news-update" hidden></span></p>
-    <p class="kick" id="brief-status" hidden></p>
+    <p class="kick">Pre-open briefing for <b id="sess"></b> · Last updated <b id="prep"></b></p>
     <h1 id="hero">IT-led selling meets a firmer global open</h1>
     <p class="lede" id="lede"></p>
     <div class="fig" id="fig" role="img" aria-label="NIFTY 50 daily closes for the last 30 sessions with the previous session's high, low and pivot"></div>
@@ -550,29 +549,8 @@ const cls = (v, inv) => v == null || v === 0 ? '' : ((v > 0) !== !!inv ? 'up' : 
 
 const b = D.brief[0];
 const evs = D.events.slice().sort((a, c) => a.date.localeCompare(c.date));
-$('sess').textContent = b.session; $('prep').textContent = b.run + ' prepared ' + b.prepared_at;
-if (b.stock_news_updated_at) {
-  const newsUpdate = $('stock-news-update');
-  newsUpdate.textContent = ' · Stocks in focus updated ' + b.stock_news_updated_at;
-  newsUpdate.hidden = false;
-}
-// Briefing times are stored as "Sun 6 Dec 2026, 17:20 IST".
-const prepared = /^[A-Za-z]{3} (\d{1,2}) ([A-Za-z]{3}) (\d{4}), (\d{2}:\d{2}) IST$/.exec(b.prepared_at);
-if (prepared) {
-  const [, day, month, year, time] = prepared;
-  const months = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
-  const monthNumber = months.indexOf(month) + 1;
-  if (monthNumber) {
-    const publishedAt = Date.parse(`${year}-${String(monthNumber).padStart(2, '0')}-${day.padStart(2, '0')}T${time}:00+05:30`);
-    const status = $('brief-status');
-    status.textContent = 'Full commentary is from the last briefing. Stock news and NSE data can update separately.';
-    const showBriefStatus = () => { status.hidden = Date.now() - publishedAt < 90 * 60 * 1000; };
-    if (Number.isFinite(publishedAt)) {
-      showBriefStatus();
-      setInterval(showBriefStatus, 60 * 1000);
-    }
-  }
-}
+$('sess').textContent = b.session;
+$('prep').textContent = b.stock_news_updated_at || b.prepared_at;
 if (b.headline) $('hero').textContent = b.headline; // written by each briefing run (RUNBOOK section 4)
 
 const idx = Object.fromEntries(D.indices.map((r) => [r.symbol, r]));
