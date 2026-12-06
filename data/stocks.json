@@ -1,5 +1,22 @@
 [
  {
+  "symbol": "ADANIPORTS",
+  "name": "Adani Ports and Special Economic Zone",
+  "tags": [
+   "Deal",
+   "Expansion"
+  ],
+  "impact": "Medium",
+  "headline": "NCLT clears ₹682 crore Karanja Terminal acquisition",
+  "detail": "The NCLT Mumbai Bench approved Adani Ports’ ₹682 crore resolution plan for Karanja Terminal in Maharashtra. Adani Ports plans to invest over ₹2,000 crore over 10 years to double annual cargo handling capacity from 5 million to 10 million tonnes.",
+  "watch": "Further exchange disclosures on completion and the terminal expansion timetable.",
+  "source": "Business Standard",
+  "source_url": "https://www.business-standard.com/companies/news/adani-ports-acquires-karanja-terminal-for-682-crore-after-nclt-approval-126120600528_1.html",
+  "last": null,
+  "prev": null,
+  "pct": null
+ },
+ {
   "symbol": "APLAPOLLO",
   "name": "APL Apollo Tubes",
   "tags": [
