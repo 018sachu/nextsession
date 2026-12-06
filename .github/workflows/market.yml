@@ -1,14 +1,15 @@
 # Fills NextSession's market data (indices, charts, VIX, options, futures, movers, stock prices) from NSE's
 # public end-of-day files, rebuilds index.html and pushes. Replaces the Kite connector, whose login expired daily.
 #
-# Runs after every push to main (i.e. right after each briefing run commits), plus in the evening once NSE has
-# published the day's files. Pushes made by this job don't trigger it again (GitHub doesn't for GITHUB_TOKEN).
+# Polls NSE hourly without a briefing push and keeps the two targeted evening checks.
+# A push to main also triggers a refresh. Pushes made by this job don't trigger it again (GitHub doesn't for GITHUB_TOKEN).
 name: market data
 
 on:
   push:
     branches: [main]
   schedule:
+    - cron: "55 * * * *" # hourly at :25 IST
     - cron: "17 13 * * 1-5" # 18:47 IST, after NSE's bhavcopies are out
     - cron: "17 15 * * 1-5" # 20:47 IST, in case they were late
   workflow_dispatch:
@@ -39,7 +40,7 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           for attempt in 1 2 3; do
             git fetch -q origin main && git reset -q --hard origin/main   # start from the latest briefing
-            python3 market_data.py || { echo "NSE not reachable: nothing to do"; exit 0; }
+            python3 market_data.py
             python3 build.py
             git add data/market.json data/extra.json data/stocks.json fo_symbols.txt index.html _headers
             if git diff --cached --quiet; then echo "market data unchanged"; exit 0; fi
