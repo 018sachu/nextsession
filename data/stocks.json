@@ -12,7 +12,7 @@
   "watch": "Further exchange disclosures on completion and the terminal expansion timetable.",
   "source": "Business Standard",
   "source_url": "https://www.business-standard.com/companies/news/adani-ports-acquires-karanja-terminal-for-682-crore-after-nclt-approval-126120600528_1.html",
-  "last": 1917,
+  "last": 1917.0,
   "prev": 1921.9,
   "pct": -0.25
  },
@@ -30,7 +30,7 @@
   "source": "Kotak Neo; ClearStrike",
   "source_url": "https://www.kotakneo.com/news/stocks/tata-steel-scraps-rs-28000-crore-apollo-asset-sale/",
   "last": 1587.7,
-  "prev": 1575,
+  "prev": 1575.0,
   "pct": 0.81
  },
  {
@@ -47,8 +47,8 @@
   "source": "Equitypandit; Upstox",
   "source_url": "https://www.equitypandit.com/max-healthcare-shares-gain-4-as-company-plans-rs-12682-crore-expansion/",
   "last": 1087.8,
-  "prev": 1110,
-  "pct": -2
+  "prev": 1110.0,
+  "pct": -2.0
  },
  {
   "symbol": "FORTIS",
@@ -78,7 +78,7 @@
   "watch": "Successor announcement and any management comment.",
   "source": "Upstox",
   "source_url": "https://upstox.com/news/market-news/stocks/share-market-live-news-updates-nse-nifty-bse-sensex-share-price-today-on-december-3-2026/liveblog-204370/",
-  "last": 192,
+  "last": 192.0,
   "prev": 193.57,
   "pct": -0.81
  },
@@ -95,7 +95,7 @@
   "source": "Kotak Neo",
   "source_url": "https://www.kotakneo.com/news/stocks/tata-steel-scraps-rs-28000-crore-apollo-asset-sale/",
   "last": 161.9,
-  "prev": 161,
+  "prev": 161.0,
   "pct": 0.56
  },
  {
@@ -111,7 +111,7 @@
   "source": "ClearStrike; Quantsapp",
   "source_url": "https://clearstrike.in/en/fno-ban-list",
   "last": 266.85,
-  "prev": 265,
+  "prev": 265.0,
   "pct": 0.7
  },
  {
@@ -126,7 +126,7 @@
   "watch": "Watch the next published market-wide position limit reading.",
   "source": "ClearStrike; Quantsapp",
   "source_url": "https://clearstrike.in/en/fno-ban-list",
-  "last": 368,
+  "last": 368.0,
   "prev": 374.85,
   "pct": -1.83
  },
@@ -142,8 +142,8 @@
   "watch": "Watch the next published market-wide position limit reading.",
   "source": "ClearStrike; Quantsapp",
   "source_url": "https://clearstrike.in/en/fno-ban-list",
-  "last": 2747,
-  "prev": 2940,
+  "last": 2747.0,
+  "prev": 2940.0,
   "pct": -6.56
  },
  {
@@ -192,7 +192,7 @@
   "source": "L&T press release; Business Today",
   "source_url": "https://www.larsentoubro.com/pressreleases/2026/2026-12-02-lt-wins-major-order-for-bengaluru-airport-expansion",
   "last": 4110.7,
-  "prev": 4130,
+  "prev": 4130.0,
   "pct": -0.47
  },
  {
@@ -208,7 +208,7 @@
   "watch": "Deal value and funding in the exchange filing; any FDA announcement.",
   "source": "Marketcalls post-market report",
   "source_url": "https://www.marketcalls.in/futures-and-options/post-market-report-30-november-2026.html",
-  "last": 1188,
+  "last": 1188.0,
   "prev": 1205.8,
   "pct": -1.48
  },
@@ -256,8 +256,8 @@
   "watch": "Tariff and contract terms in the company's filing.",
   "source": "Business Standard; Upstox",
   "source_url": "https://www.business-standard.com/markets/news/stocks-to-watch-december-4-rate-sensitive-stocks-paras-defence-tata-power-refex-126120400062_1.html",
-  "last": 323,
-  "prev": 327,
+  "last": 323.0,
+  "prev": 327.0,
   "pct": -1.22
  },
  {
