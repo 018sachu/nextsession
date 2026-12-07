@@ -362,7 +362,7 @@ footer a:hover{color:var(--g)}
 <header class="site"><div class="in">
   <a class="brand" href="#today" aria-label="NextSession home"><svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true"><rect width="30" height="30" rx="8" fill="#e6f5c8"/><path d="M6 20l6-6 4 4 8-9" fill="none" stroke="#00463c" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><circle cx="24" cy="9" r="2.6" fill="#ff6f59"/></svg>NextSession</a>
   <nav class="menu" aria-label="Main"><a href="#today">Today</a><a href="#markets">Markets</a><a href="#fno">F&amp;O</a><a href="#sebi">SEBI</a><a href="#calendar">Calendar</a><a href="#about">About</a></nav>
-  <span class="pill">Pre-open briefing for <b id="sess"></b> · Last updated <b id="prep"></b></span>
+  <span class="pill">Last updated <b id="prep"></b></span>
 </div></header>
 <div class="ticker" aria-label="Market ticker"><div class="track" id="ticker"></div></div>
 
@@ -548,8 +548,8 @@ const cls = (v, inv) => v == null || v === 0 ? '' : ((v > 0) !== !!inv ? 'up' : 
 
 const b = D.brief[0];
 const evs = D.events.slice().sort((a, c) => a.date.localeCompare(c.date));
-$('sess').textContent = b.session;
-$('prep').textContent = b.prepared_at;
+const pageUpdated = "__PAGE_UPDATED__";
+$('prep').textContent = pageUpdated;
 if (b.headline) $('hero').textContent = b.headline; // written by each briefing run (RUNBOOK section 4)
 
 const idx = Object.fromEntries(D.indices.map((r) => [r.symbol, r]));
@@ -629,7 +629,7 @@ const one = tk.map(([k, v, c, inv]) => `<span><b>${esc(k)}</b>${v == null ? '' :
 $('ticker').innerHTML = one + one;
 const lastBar = D.nifty[D.nifty.length - 1].date;
 const closeLbl = new Date(lastBar + 'T00:00:00Z').toLocaleDateString('en-IN', {weekday: 'short', day: 'numeric', month: 'short', timeZone: 'UTC'});
-$('legal').textContent = 'Prices as of the ' + closeLbl.replace(',', '') + ' close (NSE end-of-day data). Briefing updated ' + b.prepared_at + '. Market information only, not investment advice. Prices can move sharply before the open.';
+$('legal').textContent = 'Prices as of the ' + closeLbl.replace(',', '') + ' close (NSE end-of-day data). Market information only, not investment advice. Prices can move sharply before the open.';
 
 // footer
 const seen = new Set(); const fs = [];
