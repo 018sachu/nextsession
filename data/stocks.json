@@ -1,5 +1,21 @@
 [
  {
+  "symbol": "DRREDDY",
+  "name": "Dr. Reddy’s Laboratories",
+  "tags": [
+   "US FDA"
+  ],
+  "impact": "High",
+  "headline": "FDA approves two Dr. Reddy’s denosumab biosimilars",
+  "detail": "In a 5 December exchange filing, Dr. Reddy’s announced US FDA approval for Sybdensi and Fidoncy, biosimilars to Prolia and Xgeva respectively. Alvotech developed and manufactures both products. Dr. Reddy’s will market them exclusively in the US, its first biosimilars to be commercialised there through its own sales operation.",
+  "watch": "US launch timing and commercial updates from Dr. Reddy’s and Alvotech.",
+  "source": "Dr. Reddy’s NSE filing, 5 Dec",
+  "source_url": "https://nsearchives.nseindia.com/corporate/DRREDDY_05122026090321_DRL_SE_intimation_Press_release_05122026_Signed.pdf",
+  "last": null,
+  "prev": null,
+  "pct": null
+ },
+ {
   "symbol": "ADANIPORTS",
   "name": "Adani Ports and Special Economic Zone",
   "tags": [
