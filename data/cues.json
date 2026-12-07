@@ -81,14 +81,14 @@
   "id": "hsi",
   "group": "Asia (Mon snapshot)",
   "name": "Hang Seng",
-  "level": 22381.71,
-  "change": null,
-  "change_pct": 0.5,
+  "level": 22351.86,
+  "change": 79.34,
+  "change_pct": 0.36,
   "good_when": "up",
-  "as_of": "7 Dec, 12:10 IST AP report",
-  "note": "Asian session snapshot; percentage change rounded as reported by AP.",
-  "source": "Associated Press via WDBO",
-  "source_url": "https://www.wdbo.com/news/business/asian-shares-trade/GFZULQYHNI37PFYAE7HVZCACEE/?outputType=amp"
+  "as_of": "7 Dec close, published 13:38 IST",
+  "note": "The index provider posted 22,351.86 at 16:08 Hong Kong time.",
+  "source": "Hang Seng Indexes",
+  "source_url": "https://www.hsi.com.hk/en-hk/home/"
  },
  {
   "id": "shcomp",
