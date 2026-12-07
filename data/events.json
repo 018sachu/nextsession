@@ -152,5 +152,16 @@
   "priority": "Medium",
   "source": "Press Information Bureau",
   "source_url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2336762&lang=1&reg=3"
+ },
+ {
+  "id": "e-india-nov-cpi",
+  "date": "2026-12-14",
+  "day": "Mon 14 Dec",
+  "time_ist": "Scheduled",
+  "event": "India November retail inflation (CPI)",
+  "affects": "Rupee, yields, rate-sensitive stocks",
+  "priority": "High",
+  "source": "MoSPI via Press Information Bureau",
+  "source_url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2335416&lang=1&reg=1"
  }
 ]

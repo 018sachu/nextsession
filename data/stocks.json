@@ -50,6 +50,22 @@
   "pct": -1.74
  },
  {
+  "symbol": "HDFCBANK",
+  "name": "HDFC Bank",
+  "tags": [
+   "Management change"
+  ],
+  "impact": "Medium",
+  "headline": "HDFC Bank discloses senior executive Rakesh Singh’s resignation",
+  "detail": "In a 7 December exchange filing, HDFC Bank said senior management member Rakesh Singh resigned to pursue other interests. The resignation takes effect on 28 February 2027.",
+  "watch": "The resignation letter and any follow-up on management responsibilities.",
+  "source": "HDFC Bank NSE filing, 7 Dec 23:22 IST",
+  "source_url": "https://nsearchives.nseindia.in/corporate/HDFCBANK3_07122026232143_SE_Intimation-_Rakesh_Singh.pdf",
+  "last": null,
+  "prev": null,
+  "pct": null
+ },
+ {
   "symbol": "AUBANK",
   "name": "AU Small Finance Bank",
   "tags": [
@@ -64,23 +80,6 @@
   "last": 971.8,
   "prev": 963.0,
   "pct": 0.91
- },
- {
-  "symbol": "MAXHEALTH",
-  "name": "Max Healthcare Institute",
-  "tags": [
-   "Expansion",
-   "Price move"
-  ],
-  "impact": "Medium",
-  "headline": "Top Nifty gainer, up 5.9%, after laying out a plan to more than double beds",
-  "detail": "An investor presentation filed on 2 Dec sets a target of 14,094 beds by FY32 from 6,024 in September 2026, an addition of about 8,070 beds at an estimated ₹12,682 crore excluding land. The board approved a Kanpur site (~₹402 crore) and a 275-bed Bengaluru hospital (~₹360 crore) on 1 Dec. The stock closed 5.92% higher on Thursday, leading Nifty gainers.",
-  "watch": "Follow-through in hospital stocks and any brokerage notes on the capex plan.",
-  "source": "Equitypandit; Upstox",
-  "source_url": "https://www.equitypandit.com/max-healthcare-shares-gain-4-as-company-plans-rs-12682-crore-expansion/",
-  "last": 1088.7,
-  "prev": 1087.8,
-  "pct": 0.08
  },
  {
   "symbol": "FORTIS",
