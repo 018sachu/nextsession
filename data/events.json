@@ -130,5 +130,16 @@
   "priority": "Background",
   "source": "Dhan IPO calendar",
   "source_url": "https://dhan.co/blog/ipo/upcoming-ipos-in-dec-26-mainboards-and-smes/"
+ },
+ {
+  "id": "e-prism",
+  "date": "2026-12-11",
+  "day": "Fri 11 Dec",
+  "time_ist": "Subscription opens",
+  "event": "PRISM (OYO parent) opens ₹3,350 crore IPO at ₹12–13 per share. Anchor bidding is 10 Dec and public subscription closes 15 Dec.",
+  "affects": "Indian primary market",
+  "priority": "Medium",
+  "source": "Moneycontrol",
+  "source_url": "https://www.moneycontrol.com/news/business/ipo/oyo-parent-prism-sets-price-band-at-rs-12-13-for-rs-3-350-crore-ipo-seeks-valuation-of-around-rs-23-000-crore-14097289.html"
  }
 ]
