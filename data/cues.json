@@ -68,14 +68,14 @@
   "id": "nikkei",
   "group": "Asia (Mon snapshot)",
   "name": "Nikkei 225",
-  "level": 59729.82,
-  "change": null,
-  "change_pct": -0.4,
+  "level": 59623.36,
+  "change": -321.37,
+  "change_pct": -0.54,
   "good_when": "up",
-  "as_of": "7 Dec, 12:10 IST AP report",
-  "note": "Asian session snapshot; percentage change rounded as reported by AP.",
-  "source": "Associated Press via WDBO",
-  "source_url": "https://www.wdbo.com/news/business/asian-shares-trade/GFZULQYHNI37PFYAE7HVZCACEE/?outputType=amp"
+  "as_of": "7 Dec, Tokyo close (12:00 IST)",
+  "note": "The index reversed early gains to finish lower for a second session.",
+  "source": "Nikkei Indexes",
+  "source_url": "https://indexes.nikkei.co.jp/nkave/archives/summary?dt=20261207&idx=nk225"
  },
  {
   "id": "hsi",

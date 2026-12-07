@@ -5,15 +5,15 @@
   "rank": 1,
   "priority": "High",
   "headline": "Nifty IT gains about 4% as the benchmark edges higher",
-  "what": "The Economic Times reported at 12:27 IST that Nifty IT had climbed about 4% while Nifty 50 was about 0.3% higher. LTM gained about 5%, with Coforge, Tech Mahindra and Infosys up about 4% each. The 12:46 IST update still had IT leading the sectors.",
+  "what": "The Economic Times reported at 12:27 IST that Nifty IT had climbed about 4% while Nifty 50 was about 0.3% higher. LTM gained about 5%, with Coforge, Tech Mahindra and Infosys up about 4% each. The 12:46 IST update still had IT leading the sectors. By the 13:31 IST update, LTM, Coforge and Tech Mahindra were among the IT names up as much as 6%.",
   "who": "Indian IT exporters and Nifty 50",
   "why": "IT led early domestic gains after Friday’s technology sell-off in the US.",
   "watch": "Whether IT holds its early gains as the session progresses.",
   "symbols": "LTM, COFORGE, HCLTECH",
   "source": "The Economic Times live market coverage",
   "source_url": "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-adani-enterprises-iocl-share-price-07-december-2026/liveblog/136512124.cms",
-  "event_time": "7 Dec, 12:27–12:46 IST reports",
-  "updated": "Mon 7 Dec 2026, 13:02 IST"
+  "event_time": "7 Dec, 12:27–13:31 IST reports",
+  "updated": "Mon 7 Dec 2026, 14:04 IST"
  },
  {
   "id": "t1",
@@ -128,20 +128,20 @@
   "updated": "4 Dec, 16:40 IST"
  },
  {
-  "id": "b2",
+  "id": "b-apollo",
   "section": "background",
   "rank": 4,
   "priority": "Background",
-  "headline": "Swara Baby cuts IPO size ahead of tentative listing",
-  "what": "Brainbees disclosed on 6 December that Swara Baby’s IPO was resized to ₹631.69 crore from ₹800 crore after it drew 66% subscription. Swara Baby and Monomark Engineering are tentatively due to list on 9 December. Matangi Rubber is tentatively due on 8 December, when Integris Medtech’s offer closes.",
-  "who": "Primary-market investors",
-  "why": "Listing performance is a gauge of risk appetite after weak recent debuts.",
-  "watch": "Subscription figures and listing-day moves.",
-  "symbols": "",
-  "source": "Moneycontrol, citing Brainbees’ exchange disclosure; Dhan IPO calendar",
-  "source_url": "https://www.moneycontrol.com/news/business/markets/firstcry-parent-cuts-swara-baby-ipo-to-rs-632-crore-after-66-subscription-14097001.html",
-  "event_time": "6 Dec disclosure; 8–9 Dec scheduled IPO events",
-  "updated": "7 Dec, 08:02 IST"
+  "headline": "Apollo Micro Systems discloses ₹439.77 crore of orders",
+  "what": "Apollo Micro Systems disclosed orders totalling ₹439.769 crore from DRDO, defence public-sector companies and private companies in its 7 December exchange notice.",
+  "who": "Apollo Micro Systems and defence suppliers",
+  "why": "The orders add to the company’s contracted work.",
+  "watch": "Any subsequent disclosure of delivery schedules.",
+  "symbols": "APOLLO",
+  "source": "Apollo Micro Systems exchange filing via BazaarWatch",
+  "source_url": "https://bazaarwatch.com/announcement/364990/apollo-micro-systems-limited-general-updates",
+  "event_time": "7 Dec, 08:56 IST exchange filing",
+  "updated": "Mon 7 Dec 2026, 14:04 IST"
  },
  {
   "id": "b3",
