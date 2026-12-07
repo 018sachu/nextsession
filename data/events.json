@@ -55,6 +55,28 @@
   "source_url": "https://dhan.co/blog/ipo/upcoming-ipos-in-dec-26-mainboards-and-smes/"
  },
  {
+  "id": "e-mehta-hitech",
+  "date": "2026-12-08",
+  "day": "Tue 8 Dec",
+  "time_ist": "Subscription opens",
+  "event": "Mehta Hitech Industries IPO opens at ₹225–240 per share. Bidding closes 10 December.",
+  "affects": "Primary market, capital goods",
+  "priority": "Background",
+  "source": "NSE issue information",
+  "source_url": "https://www.nseindia.in/market-data/issue-information?series=EQ&symbol=MEHTAHITEC&type=Active+Issues"
+ },
+ {
+  "id": "e-milestone-gears",
+  "date": "2026-12-08",
+  "day": "Tue 8 Dec",
+  "time_ist": "Subscription opens",
+  "event": "Milestone Gears opens its ₹975 crore IPO at ₹211–222 per share. Bidding closes 10 December.",
+  "affects": "Primary market, auto components",
+  "priority": "Background",
+  "source": "NSE issue information",
+  "source_url": "https://www.nseindia.in/market-data/issue-information?series=EQ&symbol=MILEGEARS&type=Active+Issues"
+ },
+ {
   "id": "e31",
   "date": "2026-12-09",
   "day": "Wed 9 Dec",
@@ -152,6 +174,17 @@
   "priority": "Medium",
   "source": "Moneycontrol",
   "source_url": "https://www.moneycontrol.com/news/business/ipo/oyo-parent-prism-sets-price-band-at-rs-12-13-for-rs-3-350-crore-ipo-seeks-valuation-of-around-rs-23-000-crore-14097289.html"
+ },
+ {
+  "id": "e-atomberg",
+  "date": "2026-12-11",
+  "day": "Fri 11 Dec",
+  "time_ist": "Subscription opens",
+  "event": "Atomberg Technologies IPO opens. The public offer closes 15 December.",
+  "affects": "Primary market, consumer durables",
+  "priority": "Background",
+  "source": "Atomberg abridged prospectus filed with SEBI",
+  "source_url": "https://www.sebi.gov.in/sebi_data/commondocs/dec-2026/Atomberg%20Technologies%20Limited-p_p.pdf"
  },
  {
   "id": "e-wpi",
