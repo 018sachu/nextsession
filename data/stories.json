@@ -84,16 +84,16 @@
   "section": "background",
   "rank": 5,
   "priority": "Medium",
-  "headline": "February Brent recovers to $92.79 in Asian trading",
-  "what": "ICE February Brent reversed early losses on Monday and was quoted at $92.79 per barrel in Business Standard’s 08:30 IST report.",
+  "headline": "Brent rises 1.5% to $92.98 in Asian trading",
+  "what": "The Associated Press reported Brent at $92.98 a barrel, up 1.5%, in its Monday morning snapshot. The Nikkei and Shanghai Composite were each down about 0.5%, while the Hang Seng was little changed.",
   "who": "Oil marketers (BPCL, HPCL, IOC), paints, aviation, the rupee",
   "why": "Crude prices affect India’s import bill and inflation outlook, as well as costs for fuel-intensive businesses.",
   "watch": "Check whether Brent holds its early rebound and whether Gulf shipping faces disruptions.",
   "symbols": "BPCL, HINDPETRO, IOC",
-  "source": "Business Standard, citing ICE",
-  "source_url": "https://www.business-standard.com/markets/news/stock-market-live-december-7-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-ipo-today-126120700064_1.html",
-  "event_time": "7 Dec 2026, 08:30 IST report",
-  "updated": "Mon 7 Dec 2026, 09:03 IST"
+  "source": "Associated Press",
+  "source_url": "https://apnews.com/article/stocks-markets-nvidia-ai-oil-795ecad8f6e3515f40aa5e31b46a5fb4",
+  "event_time": "7 Dec, 10:32 IST AP report",
+  "updated": "Mon 7 Dec 2026, 11:06 IST"
  },
  {
   "id": "t5",
