@@ -1,8 +1,24 @@
 [
  {
-  "id": "t1",
+  "id": "t-open",
   "section": "top",
   "rank": 1,
+  "priority": "High",
+  "headline": "Nifty opens above 25,750 and IT leads early gains",
+  "what": "The Economic Times reported Nifty above 25,750 in its 09:17 IST opening update and said Nifty IT had gained as much as 3% by its 09:35 IST update, with LTM and Coforge among the leaders.",
+  "who": "Indian IT exporters and Nifty 50",
+  "why": "IT led early domestic gains after Friday’s technology sell-off in the US.",
+  "watch": "Whether IT holds its early gains as the session progresses.",
+  "symbols": "LTM, COFORGE, HCLTECH",
+  "source": "The Economic Times live market coverage",
+  "source_url": "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-adani-enterprises-iocl-share-price-07-december-2026/liveblog/136512124.cms",
+  "event_time": "7 Dec 2026, 09:17–09:35 IST",
+  "updated": "Mon 7 Dec 2026, 09:57 IST"
+ },
+ {
+  "id": "t1",
+  "section": "top",
+  "rank": 2,
   "priority": "High",
   "headline": "RBI hikes repo 50 bp to 6%; banks and IT lift Nifty 0.2% to 25,698.90",
   "what": "The Monetary Policy Committee raised the repo rate by 50 basis points to 6% on Friday, double the 25 bp most had expected and its second straight hike after October; five of six members voted for 50 bp and the stance stays 'calibrated tightening'. It raised its FY27 GDP forecast to 7.5% from 7.1% and its FY27 inflation projection to 5.3%, with 6.3% in Oct–Dec. After an early dip, the Nifty 50 closed up 50.40 pts (0.20%) at 25,698.90 and the Sensex up 429.57 pts (0.52%) at 83,796.94, snapping three days of losses. PSU banks (+1.95%), IT (+1.94%) and Bank Nifty (+1.33%) led; HCL Technologies (+4.4%), Axis Bank (+2.5%) and Kotak Mahindra Bank (+2.4%) were the top Nifty gainers, while Bajaj Finance (−2.8%) and Bajaj Finserv (−2.3%) fell most. Bank Nifty swung between 62,616 and 64,380 during the day. Breadth was negative (1,673 advances, 1,945 declines) and the midcap and smallcap indices ended slightly lower.",
@@ -18,7 +34,7 @@
  {
   "id": "t2",
   "section": "top",
-  "rank": 2,
+  "rank": 3,
   "priority": "High",
   "headline": "Nvidia delays 10-Q, citing control lapses, after Friday's AI sell-off",
   "what": "Late Friday (US time) Nvidia filed with the SEC to delay its quarterly 10-Q, saying senior management had not reported relationships as its code of conduct requires, so its internal controls were not effective. The review covers CEO Jensen Huang's links to a former Megaspeed executive, his relationships with staff, and whether another executive broke policy. Nvidia said the weaknesses did not misstate earlier results and it plans to file within the five-day extension; PwC's report on its internal controls should no longer be relied on. The shares fell another 3.5% in extended trading after closing 7.81% lower, and Huang is due at a classified House Intelligence Committee hearing on 10 Dec. Earlier on Friday an OpenAI revenue report had hit Asia: the Kospi closed down 5.01% at 5,241.55 and the Nikkei 225 2.70% at 59,944.73. In New York the Nasdaq Composite ended down 2.37% at 24,186.78 and the S&P 500 1.47% at 7,297.07; the VIX rose to 21.80. Indian indices had closed before the US sell-off.",
@@ -34,7 +50,7 @@
  {
   "id": "t-cas",
   "section": "top",
-  "rank": 3,
+  "rank": 4,
   "priority": "High",
   "headline": "New NSE closing auction and 3:45 pm F&O close start Monday",
   "what": "From Mon 7 Dec, NSE sets the closing price of shares that have derivatives through a closing auction from 3:30 to 3:40 pm (matching until 3:45 pm, post-close 3:50–4:00 pm), with a 3% band around a 3:15–3:30 pm VWAP reference price. Stock futures and options and non-expiring index contracts will trade until 3:45 pm; index contracts expiring that day still stop at 3:30 pm. Expiry settlement uses the 3:00–3:30 pm VWAP, and the daily derivatives closing price moves to the 3:15–3:45 pm VWAP. NSE announced the changes in two circulars dated 6 Nov.",
@@ -50,7 +66,7 @@
  {
   "id": "t3",
   "section": "top",
-  "rank": 4,
+  "rank": 5,
   "priority": "High",
   "headline": "US payrolls fall by 6,000 in November; Fed decision Wednesday, CPI Thursday",
   "what": "US employers cut 6,000 jobs in November against forecasts of a gain of roughly 86,000–90,000, and the jobless rate eased to 4.0% from 4.1%; September and October were revised lower. The 10-year Treasury yield ended Friday about 5 bps lower near 5.02% and the dollar index slipped 0.1% to about 104.94. Markets still expect a quarter-point Fed hike at the 8–9 Dec meeting; the decision is due around 00:30 IST Thursday and US November CPI at 19:00 IST Thursday 10 Dec. A US funding bill also has to pass by Friday 11 Dec to avoid a government shutdown.",
@@ -65,7 +81,7 @@
  },
  {
   "id": "t4",
-  "section": "top",
+  "section": "background",
   "rank": 5,
   "priority": "Medium",
   "headline": "February Brent recovers to $92.79 in Asian trading",

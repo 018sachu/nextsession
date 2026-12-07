@@ -120,14 +120,14 @@
   "id": "usdinr",
   "group": "Commodities & FX",
   "name": "USD/INR",
-  "level": 92.97,
-  "change": 0.01,
-  "change_pct": 0.01,
+  "level": 92.94,
+  "change": -0.03,
+  "change_pct": -0.03,
   "good_when": "down",
-  "as_of": "4 Dec close (Reuters via Business Recorder, 15:50 IST)",
-  "note": "The rupee closed at 92.97 per dollar against Thursday's 92.96, nearly flat on the day and the week. The RBI's larger-than-expected hike helped it hold ground while the dollar touched a 21-month high against major currencies.",
-  "source": "Reuters via Business Recorder",
-  "source_url": "https://www.brecorder.com/news/40452094/outsized-rbi-rate-hike-helps-indian-indian-rupee-hold-ground-in-face-of-firmer-dollar"
+  "as_of": "7 Dec open, reported at 09:03 IST",
+  "note": "The rupee opened at 92.94 per dollar versus Friday’s 92.97 close.",
+  "source": "The Economic Times",
+  "source_url": "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-adani-enterprises-iocl-share-price-07-december-2026/liveblog/136512124.cms"
  },
  {
   "id": "fii",
