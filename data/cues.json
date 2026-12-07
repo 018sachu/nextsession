@@ -106,15 +106,15 @@
  {
   "id": "brent",
   "group": "Commodities & FX",
-  "name": "Brent crude",
-  "level": 92.87,
-  "change": null,
-  "change_pct": 1.4,
+  "name": "Brent crude futures",
+  "level": 93.0,
+  "change": 1.37,
+  "change_pct": 1.5,
   "good_when": "down",
-  "as_of": "7 Dec, 12:10 IST AP report",
-  "note": "Asian session snapshot; percentage change rounded as reported by AP.",
-  "source": "Associated Press via WDBO",
-  "source_url": "https://www.wdbo.com/news/business/asian-shares-trade/GFZULQYHNI37PFYAE7HVZCACEE/?outputType=amp"
+  "as_of": "7 Dec, 13:53 IST",
+  "note": "Reuters reported supply concerns and disruption to Middle Eastern tanker traffic.",
+  "source": "Reuters via Euronext",
+  "source_url": "https://live.euronext.com/en/financial-news/oil-rises-much-150-barrel-supply-concerns-tanker-attacks"
  },
  {
   "id": "usdinr",

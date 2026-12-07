@@ -68,16 +68,16 @@
   "section": "top",
   "rank": 5,
   "priority": "Medium",
-  "headline": "Brent gains as Asian benchmarks mostly close lower",
-  "what": "AP reported Brent at $92.87, up 1.4%, at 12:10 IST. Shanghai later closed down 0.50% at 3,600.62, according to Xinhua. Yonhap reported a 0.34% decline at the Seoul close, leaving the KOSPI at 5,223.94.",
+  "headline": "Brent reaches $93 as supply concerns lift oil",
+  "what": "Reuters quoted Brent futures at $93.00 a barrel at 13:53 IST, up $1.37. The report cited tightening supply and attacks on tankers in the Middle East. Shanghai and Seoul closed 0.50% and 0.34% lower, respectively.",
   "who": "Oil marketers (BPCL, HPCL, IOC), paints, aviation, the rupee",
   "why": "Higher crude costs can affect India’s import bill and fuel-intensive industries.",
   "watch": "Brent in Tuesday’s Asian session and the Reserve Bank of Australia decision at 09:00 IST.",
   "symbols": "BPCL, HINDPETRO, IOC",
-  "source": "Associated Press via WDBO",
-  "source_url": "https://www.wdbo.com/news/business/asian-shares-trade/GFZULQYHNI37PFYAE7HVZCACEE/?outputType=amp",
-  "event_time": "7 Dec, AP snapshot and Asian closes",
-  "updated": "Mon 7 Dec 2026, 16:05 IST"
+  "source": "Reuters via Euronext; Xinhua; Yonhap",
+  "source_url": "https://live.euronext.com/en/financial-news/oil-rises-much-150-barrel-supply-concerns-tanker-attacks",
+  "event_time": "7 Dec, 13:53 IST oil quote",
+  "updated": "Mon 7 Dec 2026, 18:02 IST"
  },
  {
   "id": "b1",
@@ -126,5 +126,21 @@
   "source_url": "https://www.tatasteel.com/media/26715/tata-steel-announcement-bm-apl.pdf",
   "event_time": "Tue 8 Dec",
   "updated": "Mon 7 Dec 2026, 16:05 IST"
+ },
+ {
+  "id": "b-steelx",
+  "section": "background",
+  "rank": 5,
+  "priority": "Medium",
+  "headline": "Steel Exchange India details ₹5,194 crore plant plan",
+  "what": "The company’s exchange release describes a proposed one-million-tonne-per-year specialty steel plant in Andhra Pradesh. The state approved land and infrastructure support and fiscal incentives of up to ₹1,715.50 crore.",
+  "who": "Steel Exchange India and regional steel suppliers",
+  "why": "The proposed facility would expand the company’s production capacity.",
+  "watch": "Project financing and construction milestones.",
+  "symbols": "STEELXIND",
+  "source": "Steel Exchange India exchange release via BazaarWatch",
+  "source_url": "https://bazaarwatch.com/announcement/365296/steel-exchange-india-limited-press-release",
+  "event_time": "Mon 7 Dec, 14:04 IST exchange release",
+  "updated": "Mon 7 Dec 2026, 18:02 IST"
  }
 ]
