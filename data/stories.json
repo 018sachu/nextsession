@@ -23,13 +23,13 @@
   "headline": "US tech shares slide again as Nvidia weighs on Nasdaq",
   "what": "In AP’s Monday report, the Nasdaq Composite was down 1.3% and the S&P 500 was down 0.6% at 09:58 Eastern time. Nvidia fell 6.9% after delaying its quarterly filing. Friday’s Nasdaq close was down 2.37%.",
   "who": "Indian IT exporters, FII flows, global risk appetite, AI-linked hardware and semiconductor names",
-  "why": "Monday is the first Indian session since both Friday's Wall Street slide and Nvidia's weekend-hours disclosure, so IT names and foreign flows meet these moves for the first time.",
+  "why": "Monday’s US regular-session sell-off came after the Indian close and adds a fresh cue for Indian IT stocks and foreign flows on Tuesday.",
   "watch": "The US close, Nvidia’s delayed filing and the Fed decision.",
   "symbols": "",
   "source": "Associated Press",
   "source_url": "https://apnews.com/article/795ecad8f6e3515f40aa5e31b46a5fb4",
   "event_time": "Mon 7 Dec, 20:28 IST US intraday snapshot",
-  "updated": "Mon 7 Dec 2026, 21:03 IST"
+  "updated": "Mon 7 Dec 2026, 22:05 IST"
  },
  {
   "id": "t-cas",
@@ -68,16 +68,16 @@
   "section": "top",
   "rank": 5,
   "priority": "Medium",
-  "headline": "Brent reaches $93 as supply concerns lift oil",
-  "what": "Reuters quoted Brent futures at $93.00 a barrel at 13:53 IST, up $1.37. The report cited tightening supply and attacks on tankers in the Middle East. Shanghai and Seoul closed 0.50% and 0.34% lower, respectively.",
+  "headline": "Brent pares gains to $92.18 after tanker attacks",
+  "what": "Reuters quoted Brent at $92.18 a barrel at 19:43 IST, up $0.55 (0.60%). Its earlier 13:53 IST reading was $93.00. The report cited supply concerns after attacks on tankers off the UAE. Shanghai and Seoul closed 0.50% and 0.34% lower, respectively.",
   "who": "Oil marketers (BPCL, HPCL, IOC), paints, aviation, the rupee",
   "why": "Higher crude costs can affect India’s import bill and fuel-intensive industries.",
   "watch": "Brent in Tuesday’s Asian session and the Reserve Bank of Australia decision at 09:00 IST.",
   "symbols": "BPCL, HINDPETRO, IOC",
   "source": "Reuters via Euronext; Xinhua; Yonhap",
-  "source_url": "https://live.euronext.com/en/financial-news/oil-rises-much-150-barrel-supply-concerns-tanker-attacks",
-  "event_time": "7 Dec, 13:53 IST oil quote",
-  "updated": "Mon 7 Dec 2026, 18:02 IST"
+  "source_url": "https://live.euronext.com/en/financial-news/oil-rises-tanker-attacks-add-supply-concerns",
+  "event_time": "7 Dec, 19:43 IST oil quote",
+  "updated": "Mon 7 Dec 2026, 22:05 IST"
  },
  {
   "id": "b1",
