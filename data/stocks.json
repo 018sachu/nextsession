@@ -12,7 +12,7 @@
   "watch": "Further exchange disclosures on completion and the terminal expansion timetable.",
   "source": "Business Standard",
   "source_url": "https://www.business-standard.com/companies/news/adani-ports-acquires-karanja-terminal-for-682-crore-after-nclt-approval-126120600528_1.html",
-  "last": 1917.0,
+  "last": 1917,
   "prev": 1921.9,
   "pct": -0.25
  },
@@ -24,13 +24,13 @@
    "Deal"
   ],
   "impact": "High",
-  "headline": "Tata Steel scraps ₹28,000 cr asset sale; stays in the F&O ban on Friday",
-  "detail": "On 1 Dec Tata Steel ended its agreements to sell Tata Steel Colors (₹16,300 crore) and its tubes business (up to ₹11,700 crore) to APL Apollo after shareholder concerns. It will now buy 16.47% from the promoter group at ₹2,100 instead of 26.38%, and keeps the open offer for 26% at ₹2,301.40 (deadline 8 Dec). Trendlyne showed the stock up about 2.4% on Wednesday afternoon. Kotak Neo's ban list for 4 Dec keeps it in the ban at 87.84% of its market-wide limit; a stock leaves the ban only below 80%.",
-  "watch": "While in ban only position-reducing F&O trades are allowed; the open offer closes 8 Dec. NSE's list for Mon 7 Dec comes after Friday's close.",
-  "source": "Kotak Neo; Trendlyne; Tapetide",
+  "headline": "Tata Steel scraps asset sale; APL Apollo remains in Monday’s F&O ban",
+  "detail": "On 1 Dec Tata Steel ended its agreements to sell Tata Steel Colors (₹16,300 crore) and its tubes business (up to ₹11,700 crore) to APL Apollo after shareholder concerns. It will now buy 16.47% from the promoter group at ₹2,100 instead of 26.38%, and keeps the open offer for 26% at ₹2,301.40 (deadline 8 Dec). Trendlyne showed the stock up about 2.4% on Wednesday afternoon. The reported Monday list includes APL Apollo at 86.7% of its market-wide position limit.",
+  "watch": "The open offer closes 8 Dec. Watch the next exchange ban list.",
+  "source": "Kotak Neo; ClearStrike",
   "source_url": "https://www.kotakneo.com/news/stocks/tata-steel-scraps-rs-28000-crore-apollo-asset-sale/",
   "last": 1587.7,
-  "prev": 1575.0,
+  "prev": 1575,
   "pct": 0.81
  },
  {
@@ -47,8 +47,8 @@
   "source": "Equitypandit; Upstox",
   "source_url": "https://www.equitypandit.com/max-healthcare-shares-gain-4-as-company-plans-rs-12682-crore-expansion/",
   "last": 1087.8,
-  "prev": 1110.0,
-  "pct": -2.0
+  "prev": 1110,
+  "pct": -2
  },
  {
   "symbol": "FORTIS",
@@ -78,7 +78,7 @@
   "watch": "Successor announcement and any management comment.",
   "source": "Upstox",
   "source_url": "https://upstox.com/news/market-news/stocks/share-market-live-news-updates-nse-nifty-bse-sensex-share-price-today-on-december-3-2026/liveblog-204370/",
-  "last": 192.0,
+  "last": 192,
   "prev": 193.57,
   "pct": -0.81
  },
@@ -95,23 +95,23 @@
   "source": "Kotak Neo",
   "source_url": "https://www.kotakneo.com/news/stocks/tata-steel-scraps-rs-28000-crore-apollo-asset-sale/",
   "last": 161.9,
-  "prev": 161.0,
+  "prev": 161,
   "pct": 0.56
  },
  {
   "symbol": "MANAPPURAM",
   "name": "Manappuram Finance",
   "tags": [
-   "In F&O ban (Thu)"
+   "MWPL watch"
   ],
   "impact": "Medium",
-  "headline": "Friday's ban status unclear: lists differ",
-  "detail": "Manappuram Finance was in Thursday's F&O ban (since 23 Nov). Kotak Neo's list for 4 Dec leaves it out but shows it at 81.27% of its market-wide limit, still above the 80% exit level, while Rupeezy and Tapetide (on Wednesday's data) still list it in ban. NSE's own list is the reference.",
-  "watch": "NSE's ban list confirms whether it is still in the ban; while in ban only position-reducing F&O trades are allowed. NSE's list for Mon 7 Dec comes after Friday's close.",
-  "source": "Kotak Neo; Rupeezy",
-  "source_url": "https://www.kotakneo.com/futures-and-options/nse-fno-ban-list/",
+  "headline": "Outside Monday’s F&O ban at 85.3% of its limit",
+  "detail": "Manappuram Finance is outside Monday’s reported ban list. Friday’s open interest used 85.3% of its market-wide position limit.",
+  "watch": "Watch the next exchange ban list.",
+  "source": "ClearStrike; Quantsapp",
+  "source_url": "https://clearstrike.in/en/fno-ban-list",
   "last": 266.85,
-  "prev": 265.0,
+  "prev": 265,
   "pct": 0.7
  },
  {
@@ -121,12 +121,12 @@
    "In F&O ban"
   ],
   "impact": "Medium",
-  "headline": "Stays in the F&O ban on Friday at about 95.6% of its limit",
-  "detail": "Kotak Neo's list for 4 Dec shows Ambuja Cements in the NSE F&O ban at 95.58% of its market-wide position limit (Rupeezy gives the same figure); it entered the ban on Thursday. It fell 1.07% on Thursday.",
-  "watch": "While in ban only position-reducing F&O trades are allowed; it leaves the ban once below 80%. NSE's list for Mon 7 Dec comes after Friday's close.",
-  "source": "Kotak Neo; Rupeezy",
-  "source_url": "https://www.kotakneo.com/futures-and-options/nse-fno-ban-list/",
-  "last": 368.0,
+  "headline": "Continues in Monday’s F&O ban at 94.4% of its limit",
+  "detail": "Ambuja Cements remains on Monday’s reported ban list, with 94.4% of its market-wide position limit used at Friday’s close.",
+  "watch": "Watch the next published market-wide position limit reading.",
+  "source": "ClearStrike; Quantsapp",
+  "source_url": "https://clearstrike.in/en/fno-ban-list",
+  "last": 368,
   "prev": 374.85,
   "pct": -1.83
  },
@@ -134,30 +134,30 @@
   "symbol": "KAYNES",
   "name": "Kaynes Technology",
   "tags": [
-   "Near F&O ban"
+   "In F&O ban"
   ],
   "impact": "Medium",
-  "headline": "Not in Friday's ban, but near it at about 94% of its F&O limit",
-  "detail": "Kotak Neo lists Kaynes Technology as a possible entrant at 93.88% of its market-wide position limit for 4 Dec, after it rose 8.65% on Thursday; ScanX's 3 Dec report had put it above 100% on a different basis. A stock enters the ban above 95%.",
-  "watch": "Whether NSE's next ban list includes it; if so only position-reducing F&O trades are allowed. NSE's list for Mon 7 Dec comes after Friday's close.",
-  "source": "Kotak Neo; ScanX",
-  "source_url": "https://www.kotakneo.com/futures-and-options/nse-fno-ban-list/",
-  "last": 2747.0,
-  "prev": 2940.0,
+  "headline": "Enters Monday’s F&O ban at 107.8% of its limit",
+  "detail": "Monday’s reported ban list includes Kaynes Technology after open interest reached 107.8% of its market-wide position limit.",
+  "watch": "Watch the next published market-wide position limit reading.",
+  "source": "ClearStrike; Quantsapp",
+  "source_url": "https://clearstrike.in/en/fno-ban-list",
+  "last": 2747,
+  "prev": 2940,
   "pct": -6.56
  },
  {
   "symbol": "BANDHANBNK",
   "name": "Bandhan Bank",
   "tags": [
-   "Near F&O ban"
+   "MWPL watch"
   ],
   "impact": "Medium",
-  "headline": "Near the F&O ban at about 87% of its limit",
-  "detail": "Tapetide put Bandhan Bank at 87.0% of its market-wide position limit on 1 Dec (86.5% the day before).",
-  "watch": "Whether NSE's ban list for Friday, due after Thursday's close, includes it; if so only position-reducing F&O trades are allowed. NSE's list for Mon 7 Dec comes after Friday's close.",
-  "source": "Tapetide F&O ban list",
-  "source_url": "https://tapetide.com/insight/fno-ban-list",
+  "headline": "Closest to the F&O ban at 88.2% of its limit",
+  "detail": "Bandhan Bank is outside Monday’s reported ban list. It had the highest limit usage among stocks outside the ban, at 88.2%.",
+  "watch": "Watch the next exchange ban list.",
+  "source": "ClearStrike; Quantsapp",
+  "source_url": "https://clearstrike.in/en/fno-ban-list",
   "last": 157.15,
   "prev": 161.5,
   "pct": -2.69
@@ -192,7 +192,7 @@
   "source": "L&T press release; Business Today",
   "source_url": "https://www.larsentoubro.com/pressreleases/2026/2026-12-02-lt-wins-major-order-for-bengaluru-airport-expansion",
   "last": 4110.7,
-  "prev": 4130.0,
+  "prev": 4130,
   "pct": -0.47
  },
  {
@@ -208,7 +208,7 @@
   "watch": "Deal value and funding in the exchange filing; any FDA announcement.",
   "source": "Marketcalls post-market report",
   "source_url": "https://www.marketcalls.in/futures-and-options/post-market-report-30-november-2026.html",
-  "last": 1188.0,
+  "last": 1188,
   "prev": 1205.8,
   "pct": -1.48
  },
@@ -256,8 +256,8 @@
   "watch": "Tariff and contract terms in the company's filing.",
   "source": "Business Standard; Upstox",
   "source_url": "https://www.business-standard.com/markets/news/stocks-to-watch-december-4-rate-sensitive-stocks-paras-defence-tata-power-refex-126120400062_1.html",
-  "last": 323.0,
-  "prev": 327.0,
+  "last": 323,
+  "prev": 327,
   "pct": -1.22
  },
  {
