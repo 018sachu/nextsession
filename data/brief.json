@@ -3,12 +3,12 @@
   "session": "Mon 7 Dec 2026",
   "session_date": "2026-12-07",
   "run": "Pre-open refresh",
-  "prepared_at": "Mon 7 Dec 2026, 08:02 IST",
+  "prepared_at": "Mon 7 Dec 2026, 09:03 IST",
   "next_refresh": "During Monday’s trading session",
-  "calendar_note": "Domestic cash and derivatives data use the 4 December NSE close. GIFT Nifty is the 7 December 07:15 IST provider snapshot. The Kospi, Nikkei and Hang Seng are from Monday’s 07:16 IST report. Shanghai and US cash indices retain Friday’s closes. The reported 7 December F&O ban list includes Kaynes Technology, Ambuja Cements and APL Apollo Tubes.",
+  "calendar_note": "Domestic cash and derivatives data use the 4 December NSE close. Reuters quoted GIFT Nifty at 08:07 IST and Business Standard reported February Brent at 08:30 IST. Shanghai is at Monday’s open. The Kospi, Nikkei and Hang Seng retain their 07:16 IST report. US cash indices retain Friday’s closes. Kotak Neo and Quantsapp list Kaynes Technology, Ambuja Cements and APL Apollo Tubes in the 7 December F&O ban.",
   "calendar_source": "NSE trading holidays 2026 (circular FAOP71777)",
   "calendar_url": "https://nsearchives.nseindia.com/content/circulars/FAOP71777.pdf",
-  "headline": "Nikkei and Kospi give up early gains as Fed week begins",
-  "stock_news_updated_at": "Mon 7 Dec 2026, 07:06 IST"
+  "headline": "Brent reverses early losses as markets await the Fed",
+  "stock_news_updated_at": "Mon 7 Dec 2026, 09:03 IST"
  }
 ]

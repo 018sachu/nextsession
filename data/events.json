@@ -73,8 +73,8 @@
   "event": "US November CPI inflation",
   "affects": "Global risk, NIFTY IT, rupee",
   "priority": "Medium",
-  "source": "Continuum Economics preview",
-  "source_url": "https://continuumeconomics.com/a/709c624a/preview-due-december-10-us-november-cpi-gasoline-to-slip-but-core-rate-to-remain-firm"
+  "source": "US Bureau of Labor Statistics",
+  "source_url": "https://www.bls.gov/schedule/news_release/cpi.htm"
  },
  {
   "id": "e25",

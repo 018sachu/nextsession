@@ -291,5 +291,21 @@
   "last": 1341.6,
   "prev": 1335.7,
   "pct": 0.44
+ },
+ {
+  "symbol": "ADANIENT",
+  "name": "Adani Enterprises",
+  "tags": [
+   "Fund raising"
+  ],
+  "impact": "Medium",
+  "headline": "Committee approves prospectus for up to ₹1,000 crore of NCDs",
+  "detail": "The company’s 2 December exchange filing disclosed a ₹500 crore base issue with an option to retain another ₹500 crore. The Economic Times reported that the management committee approved the prospectus on 4 December.",
+  "watch": "Check the final issue terms and subscription dates.",
+  "source": "Economic Times, following the 2 December NSE filing",
+  "source_url": "https://m.economictimes.com/markets/stocks/news/stocks-in-news-adani-enterprises-adani-ports-iocl-spicejet-and-brainbees-solutions/articleshow/136505477.cms",
+  "last": null,
+  "prev": null,
+  "pct": null
  }
 ]
