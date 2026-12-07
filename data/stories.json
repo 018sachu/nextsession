@@ -4,16 +4,16 @@
   "section": "top",
   "rank": 1,
   "priority": "High",
-  "headline": "Nifty opens above 25,750 and IT leads early gains",
-  "what": "The Economic Times reported Nifty above 25,750 in its 09:17 IST opening update and said Nifty IT had gained as much as 3% by its 09:35 IST update, with LTM and Coforge among the leaders.",
+  "headline": "Nifty IT gains about 4% as the benchmark edges higher",
+  "what": "The Economic Times reported at 12:27 IST that Nifty IT had climbed about 4% while Nifty 50 was about 0.3% higher. LTM gained about 5%, with Coforge, Tech Mahindra and Infosys up about 4% each. The 12:46 IST update still had IT leading the sectors.",
   "who": "Indian IT exporters and Nifty 50",
   "why": "IT led early domestic gains after Friday’s technology sell-off in the US.",
   "watch": "Whether IT holds its early gains as the session progresses.",
   "symbols": "LTM, COFORGE, HCLTECH",
   "source": "The Economic Times live market coverage",
   "source_url": "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-adani-enterprises-iocl-share-price-07-december-2026/liveblog/136512124.cms",
-  "event_time": "7 Dec 2026, 09:17–09:35 IST",
-  "updated": "Mon 7 Dec 2026, 09:57 IST"
+  "event_time": "7 Dec, 12:27–12:46 IST reports",
+  "updated": "Mon 7 Dec 2026, 13:02 IST"
  },
  {
   "id": "t1",
@@ -84,16 +84,16 @@
   "section": "background",
   "rank": 5,
   "priority": "Medium",
-  "headline": "Brent rises 1.5% to $92.98 in Asian trading",
-  "what": "The Associated Press reported Brent at $92.98 a barrel, up 1.5%, in its Monday morning snapshot. The Nikkei and Shanghai Composite were each down about 0.5%, while the Hang Seng was little changed.",
+  "headline": "Brent gains 1.4% as most Asian benchmarks decline",
+  "what": "In its 12:10 IST update, AP reported Brent at $92.87 a barrel, up 1.4%. The Kospi was down 0.7% and Shanghai was down 0.9%, while the Hang Seng rose 0.5%.",
   "who": "Oil marketers (BPCL, HPCL, IOC), paints, aviation, the rupee",
   "why": "Crude prices affect India’s import bill and inflation outlook, as well as costs for fuel-intensive businesses.",
   "watch": "Check whether Brent holds its early rebound and whether Gulf shipping faces disruptions.",
   "symbols": "BPCL, HINDPETRO, IOC",
-  "source": "Associated Press",
-  "source_url": "https://apnews.com/article/stocks-markets-nvidia-ai-oil-795ecad8f6e3515f40aa5e31b46a5fb4",
-  "event_time": "7 Dec, 10:32 IST AP report",
-  "updated": "Mon 7 Dec 2026, 11:06 IST"
+  "source": "Associated Press via WDBO",
+  "source_url": "https://www.wdbo.com/news/business/asian-shares-trade/GFZULQYHNI37PFYAE7HVZCACEE/?outputType=amp",
+  "event_time": "7 Dec, 12:10 IST AP report",
+  "updated": "Mon 7 Dec 2026, 13:02 IST"
  },
  {
   "id": "t5",
