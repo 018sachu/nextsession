@@ -240,8 +240,8 @@
   "watch": "Next exchange limit reading and dated ban list.",
   "source": "Equity Timer and Strota, citing NSE end-of-day data",
   "source_url": "https://equitytimer.com/market-data/fo-ban-list/",
-  "last": null,
-  "prev": null,
-  "pct": null
+  "last": 268.85,
+  "prev": 266.85,
+  "pct": 0.75
  }
 ]
