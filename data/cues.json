@@ -55,14 +55,14 @@
   "id": "kospi",
   "group": "Asia (Mon snapshot)",
   "name": "Kospi",
-  "level": 5203.28,
-  "change": null,
-  "change_pct": -0.7,
+  "level": 5223.94,
+  "change": -17.61,
+  "change_pct": -0.34,
   "good_when": "up",
-  "as_of": "7 Dec, 12:10 IST AP report",
-  "note": "Asian session snapshot; percentage change rounded as reported by AP.",
-  "source": "Associated Press via WDBO",
-  "source_url": "https://www.wdbo.com/news/business/asian-shares-trade/GFZULQYHNI37PFYAE7HVZCACEE/?outputType=amp"
+  "as_of": "7 Dec, Seoul close (12:00 IST)",
+  "note": "The KOSPI recovered from an intraday low of 5,128.12 but finished lower.",
+  "source": "Yonhap",
+  "source_url": "https://en.yna.co.kr/view/AEN20261207006300320"
  },
  {
   "id": "nikkei",
@@ -94,14 +94,14 @@
   "id": "shcomp",
   "group": "Asia (Fri close)",
   "name": "Shanghai Composite",
-  "level": 3586.08,
+  "level": 3600.62,
   "change": null,
-  "change_pct": -0.9,
+  "change_pct": -0.5,
   "good_when": "up",
-  "as_of": "7 Dec, 12:10 IST AP report",
-  "note": "Asian session snapshot; percentage change rounded as reported by AP.",
-  "source": "Associated Press via WDBO",
-  "source_url": "https://www.wdbo.com/news/business/asian-shares-trade/GFZULQYHNI37PFYAE7HVZCACEE/?outputType=amp"
+  "as_of": "7 Dec, Shanghai close (12:30 IST)",
+  "note": "Shanghai closed lower, while the Shenzhen Component fell 0.95%.",
+  "source": "Xinhua via NAMPA",
+  "source_url": "https://www.nampa.org/text/23084033"
  },
  {
   "id": "brent",
