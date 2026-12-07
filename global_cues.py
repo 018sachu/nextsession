@@ -1,4 +1,4 @@
-"""Refresh US index cues from Yahoo Finance regular-session quotes."""
+"""Refresh US and European index cues from Yahoo Finance regular-session quotes."""
 import json
 import math
 import sys
@@ -8,8 +8,14 @@ from urllib.parse import quote
 from urllib.request import Request, urlopen
 from zoneinfo import ZoneInfo
 
-SYMBOLS = {"spx": "^GSPC", "ixic": "^IXIC", "dji": "^DJI"}
-NEW_YORK = ZoneInfo("America/New_York")
+MARKETS = {
+    "spx": ("^GSPC", "America/New_York"),
+    "ixic": ("^IXIC", "America/New_York"),
+    "dji": ("^DJI", "America/New_York"),
+    "ftse": ("^FTSE", "Europe/London"),
+    "dax": ("^GDAXI", "Europe/Berlin"),
+    "cac": ("^FCHI", "Europe/Paris"),
+}
 INDIA = ZoneInfo("Asia/Kolkata")
 CUES = Path(__file__).resolve().parent / "data" / "cues.json"
 
@@ -27,10 +33,10 @@ def fetch_quote(symbol):
     return None
 
 
-def update_row(row, symbol, meta, now):
+def update_row(row, symbol, exchange_zone, meta, now):
     stamp = datetime.fromtimestamp(meta["regularMarketTime"], timezone.utc)
     previous_stamp = row.get("quote_at")
-    if stamp > now or stamp.astimezone(NEW_YORK).date() != now.astimezone(NEW_YORK).date():
+    if stamp > now or stamp.astimezone(exchange_zone).date() != now.astimezone(exchange_zone).date():
         return
     if previous_stamp and stamp < datetime.fromisoformat(previous_stamp):
         return
@@ -42,9 +48,8 @@ def update_row(row, symbol, meta, now):
     regular = meta.get("currentTradingPeriod", {}).get("regular", {})
     is_close = regular.get("end") == meta["regularMarketTime"]
     local = stamp.astimezone(INDIA)
-    session = "US close" if is_close else "US session quote"
+    session = "close" if is_close else "session quote"
     row.update(
-        group="US markets",
         level=round(price, 2),
         change=round(change, 2),
         change_pct=round(change / previous_close * 100, 2),
@@ -61,15 +66,16 @@ def main():
     rows = json.loads(original)
     updated = False
     for row in rows:
-        symbol = SYMBOLS.get(row["id"])
-        if symbol is None:
+        market = MARKETS.get(row["id"])
+        if market is None:
             continue
+        symbol, zone_name = market
         meta = fetch_quote(symbol)
         if meta is None:
             continue
         before = row.copy()
         try:
-            update_row(row, symbol, meta, datetime.now(timezone.utc))
+            update_row(row, symbol, ZoneInfo(zone_name), meta, datetime.now(timezone.utc))
         except (KeyError, OSError, OverflowError, TypeError, ValueError) as error:
             print(f"{symbol}: invalid quote: {error}", file=sys.stderr)
         updated |= row != before
