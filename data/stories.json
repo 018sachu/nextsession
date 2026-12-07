@@ -20,16 +20,16 @@
   "section": "top",
   "rank": 4,
   "priority": "High",
-  "headline": "Nvidia delays 10-Q, citing control lapses, after Friday's AI sell-off",
-  "what": "Late Friday (US time) Nvidia filed with the SEC to delay its quarterly 10-Q, saying senior management had not reported relationships as its code of conduct requires, so its internal controls were not effective. The review covers CEO Jensen Huang's links to a former Megaspeed executive, his relationships with staff, and whether another executive broke policy. Nvidia said the weaknesses did not misstate earlier results and it plans to file within the five-day extension; PwC's report on its internal controls should no longer be relied on. The shares fell another 3.5% in extended trading after closing 7.81% lower, and Huang is due at a classified House Intelligence Committee hearing on 10 Dec. Earlier on Friday an OpenAI revenue report had hit Asia: the Kospi closed down 5.01% at 5,241.55 and the Nikkei 225 2.70% at 59,944.73. In New York the Nasdaq Composite ended down 2.37% at 24,186.78 and the S&P 500 1.47% at 7,297.07; the VIX rose to 21.80. Indian indices had closed before the US sell-off.",
+  "headline": "US tech shares slide again as Nvidia weighs on Nasdaq",
+  "what": "In AP’s Monday report, the Nasdaq Composite was down 1.3% and the S&P 500 was down 0.6% at 09:58 Eastern time. Nvidia fell 6.9% after delaying its quarterly filing. Friday’s Nasdaq close was down 2.37%.",
   "who": "Indian IT exporters, FII flows, global risk appetite, AI-linked hardware and semiconductor names",
   "why": "Monday is the first Indian session since both Friday's Wall Street slide and Nvidia's weekend-hours disclosure, so IT names and foreign flows meet these moves for the first time.",
-  "watch": "Monday's Asian open, GIFT Nifty in the morning, Nvidia's delayed 10-Q filing, Huang's 10 Dec House hearing, and FII flows.",
+  "watch": "The US close, Nvidia’s delayed filing and the Fed decision.",
   "symbols": "",
-  "source": "Reuters via Business Standard; N Globe News (Reuters); Seoul Economic Daily",
-  "source_url": "https://www.business-standard.com/world-news/nvidia-delays-10-q-admits-management-failings-amid-mounting-scrutiny-126120600120_1.html",
-  "event_time": "Fri 4 Dec, Asian session to US after-hours",
-  "updated": "6 Dec, 16:30 IST"
+  "source": "Associated Press",
+  "source_url": "https://apnews.com/article/795ecad8f6e3515f40aa5e31b46a5fb4",
+  "event_time": "Mon 7 Dec, 20:28 IST US intraday snapshot",
+  "updated": "Mon 7 Dec 2026, 21:03 IST"
  },
  {
   "id": "t-cas",

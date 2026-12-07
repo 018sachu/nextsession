@@ -3,14 +3,14 @@
   "id": "gift",
   "group": "India pre-open",
   "name": "GIFT Nifty (Dec futures)",
-  "level": 25879.5,
-  "change": 44,
-  "change_pct": 0.17,
+  "level": 25989,
+  "change": -5,
+  "change_pct": -0.02,
   "good_when": "up",
-  "as_of": "7 Dec, 14:12 IST provider snapshot",
-  "note": "The provider quoted December GIFT Nifty futures up 44 points against its 25,835.50 reference close. Futures typically trade at a premium to Nifty spot.",
-  "source": "GIFT City Nifty",
-  "source_url": "https://giftcitynifty.com/"
+  "as_of": "7 Dec, 17:13 IST provider snapshot",
+  "note": "Downstox quoted the EquityPandit snapshot at 25,989 against its 25,994 contract reference. The futures contract typically trades at a premium to Nifty spot.",
+  "source": "Downstox via EquityPandit",
+  "source_url": "https://downstox.com/gift-nifty"
  },
  {
   "id": "spx",

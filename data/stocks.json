@@ -37,14 +37,14 @@
   "name": "APL Apollo Tubes",
   "tags": [
    "Deal",
-   "Prior F&O ban"
+   "In F&O ban"
   ],
   "impact": "High",
-  "headline": "In Monday’s reported ban; Tuesday status pending",
-  "detail": "Monday’s ban list used the 4 December close, when the stock was at 86.71% of its market-wide position limit. Tuesday’s list was pending independent verification. Tata Steel’s detailed public statement and draft letter of offer are due on 8 December.",
-  "watch": "Check the dated NSE list for 8 December.",
-  "source": "Quantsapp, 7 Dec session list",
-  "source_url": "https://www.quantsapp.com/fo-ban-list",
+  "headline": "On the reported 8 December F&O ban list",
+  "detail": "Strota and Equity Timer list the stock in the ban for Tuesday. It used 86.5% of its market-wide position limit at the 7 December close. Only position-reducing derivatives trades are allowed during the ban. Tata Steel’s detailed public statement and draft letter of offer are due on 8 December.",
+  "watch": "Next dated NSE ban list and market-wide position limit reading.",
+  "source": "Equity Timer and Strota, citing NSE end-of-day data",
+  "source_url": "https://equitytimer.com/market-data/fo-ban-list/",
   "last": 1560.0,
   "prev": 1587.7,
   "pct": -1.74
@@ -102,14 +102,14 @@
   "symbol": "AMBUJACEM",
   "name": "Ambuja Cements",
   "tags": [
-   "Prior F&O ban"
+   "In F&O ban"
   ],
   "impact": "Medium",
-  "headline": "In Monday’s reported ban; Tuesday status pending",
-  "detail": "Monday’s ban list used the 4 December close, when the stock was at 94.44% of its market-wide position limit. Tuesday’s list was pending independent verification.",
-  "watch": "Check the dated NSE list for 8 December.",
-  "source": "Quantsapp, 7 Dec session list",
-  "source_url": "https://www.quantsapp.com/fo-ban-list",
+  "headline": "On the reported 8 December F&O ban list",
+  "detail": "Strota and Equity Timer list the stock in the ban for Tuesday. It used 94.1% of its market-wide position limit at the 7 December close. Only position-reducing derivatives trades are allowed during the ban.",
+  "watch": "Next dated NSE ban list and market-wide position limit reading.",
+  "source": "Equity Timer and Strota, citing NSE end-of-day data",
+  "source_url": "https://equitytimer.com/market-data/fo-ban-list/",
   "last": 367.1,
   "prev": 368.0,
   "pct": -0.24
@@ -118,14 +118,14 @@
   "symbol": "KAYNES",
   "name": "Kaynes Technology",
   "tags": [
-   "Prior F&O ban"
+   "In F&O ban"
   ],
   "impact": "Medium",
-  "headline": "In Monday’s reported ban; Tuesday status pending",
-  "detail": "Monday’s ban list used the 4 December close, when the stock was at 107.80% of its market-wide position limit. Tuesday’s list was pending independent verification.",
-  "watch": "Check the dated NSE list for 8 December.",
-  "source": "Quantsapp, 7 Dec session list",
-  "source_url": "https://www.quantsapp.com/fo-ban-list",
+  "headline": "On the reported 8 December F&O ban list",
+  "detail": "Strota and Equity Timer list the stock in the ban for Tuesday. It used 104.1% of its market-wide position limit at the 7 December close. Only position-reducing derivatives trades are allowed during the ban.",
+  "watch": "Next dated NSE ban list and market-wide position limit reading.",
+  "source": "Equity Timer and Strota, citing NSE end-of-day data",
+  "source_url": "https://equitytimer.com/market-data/fo-ban-list/",
   "last": 2723.0,
   "prev": 2747.0,
   "pct": -0.87
@@ -227,5 +227,21 @@
   "last": 2613.9,
   "prev": 2612.9,
   "pct": 0.04
+ },
+ {
+  "symbol": "MANAPPURAM",
+  "name": "Manappuram Finance",
+  "tags": [
+   "Near F&O ban"
+  ],
+  "impact": "Medium",
+  "headline": "MWPL rises to 91.2% at Monday’s close",
+  "detail": "Equity Timer and Strota report that 91.2% of the market-wide position limit was used at the 7 December close. Both sources list the stock outside the 8 December ban.",
+  "watch": "Next exchange limit reading and dated ban list.",
+  "source": "Equity Timer and Strota, citing NSE end-of-day data",
+  "source_url": "https://equitytimer.com/market-data/fo-ban-list/",
+  "last": null,
+  "prev": null,
+  "pct": null
  }
 ]
