@@ -383,13 +383,18 @@
    "date": "2026-12-04",
    "fii": -456.31,
    "dii": 743.19
+  },
+  {
+   "date": "2026-12-07",
+   "fii": 683.64,
+   "dii": 3344.6
   }
  ],
  "flows_src": {
-  "name": "NiftyTrader; Trendlyne; CNBC-TV18 via TheReader; Upstox (1–3 Dec); AIR News (4 Dec provisional); Kotak Neo month total",
-  "url": "https://www.niftytrader.in/fii-dii-data",
-  "mtd_fii": 340.07,
-  "mtd_dii": 2909.89
+  "name": "Prior December totals through 4 Dec plus 7 Dec provisional NSE cash flows reported by FinanceJi and Jivani Markets",
+  "url": "https://financeji.in/news/fii-dii-data-7-december-2026",
+  "mtd_fii": 1023.71,
+  "mtd_dii": 6254.49
  },
  "movers": [
   {
