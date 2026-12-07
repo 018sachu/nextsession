@@ -61,9 +61,9 @@
   "watch": "The final issue price, size and share allotment.",
   "source": "AU Small Finance Bank exchange disclosure; Moneycontrol and Mint",
   "source_url": "https://www.moneycontrol.com/news/business/banks/au-small-finance-bank-opens-rs-4-000-cr-qip-with-upsize-option-sets-floor-price-at-rs-992-25-share-14098199.html",
-  "last": null,
-  "prev": null,
-  "pct": null
+  "last": 971.8,
+  "prev": 963.0,
+  "pct": 0.91
  },
  {
   "symbol": "MAXHEALTH",
