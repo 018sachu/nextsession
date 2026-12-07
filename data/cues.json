@@ -3,14 +3,14 @@
   "id": "gift",
   "group": "India pre-open",
   "name": "GIFT Nifty (Dec futures)",
-  "level": 25871,
-  "change": 120.5,
-  "change_pct": 0.47,
+  "level": 25895.5,
+  "change": 60,
+  "change_pct": 0.23,
   "good_when": "up",
-  "as_of": "5 Dec, ~02:30 IST, end of Friday's night session (5paisa; NiftyTrader)",
-  "note": "Last print of Friday’s NSE IX night session was 25,871. The change is +120.50 points (+0.47%) versus the 25,750.50 reference close reported with that snapshot by 5paisa and NiftyTrader. Earlier reports used a different reference close. The session range was 25,570–25,951.50. GIFT Nifty does not trade over the weekend.",
-  "source": "5paisa; NiftyTrader",
-  "source_url": "https://www.5paisa.com/share-market-today/gift-nifty"
+  "as_of": "7 Dec, 05:35 IST, indicative provider snapshot",
+  "note": "The provider reported 25,895.50 against its reference close of 25,835.50. This is a timestamped snapshot of the futures contract.",
+  "source": "GIFT City Nifty",
+  "source_url": "https://giftcitynifty.com/"
  },
  {
   "id": "spx",
