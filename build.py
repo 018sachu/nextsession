@@ -6,6 +6,7 @@ Checks that each data file parses and has its required keys, then writes index.h
 """
 import json, sys, pathlib
 import re, hashlib
+from datetime import datetime, timedelta, timezone
 
 NUMERIC = {"level", "change", "change_pct", "last", "prev", "pct", "prev_close", "open", "high",
            "low", "close", "oi", "ce", "pe", "strike", "fii", "dii", "spot", "pcr", "max_pain",
@@ -84,6 +85,17 @@ def main():
     if tpl.count("<script") != 1:
         sys.exit("template.html must contain exactly one inline <script>")
     out = tpl.replace("__DATA__", dump(D)).replace("__EXTRA__", dump(extra))
+    index = ROOT / "index.html"
+    if "__PAGE_UPDATED__" in out:
+        fingerprint = hashlib.sha256(out.encode("utf-8")).hexdigest()
+        previous = index.read_text(encoding="utf-8") if index.exists() else ""
+        stamp = re.search(r'const pageUpdated = "([^"]+)"; // ([0-9a-f]{64})', previous)
+        if stamp and stamp[2] == fingerprint:
+            updated = stamp[1]
+        else:
+            now = datetime.now(timezone(timedelta(hours=5, minutes=30)))
+            updated = f"{now:%a} {now.day} {now:%b %Y, %H:%M} IST"
+        out = out.replace('"__PAGE_UPDATED__";', f'"{updated}"; // {fingerprint}', 1)
     body = out[out.index("<script>") + len("<script>"):out.rindex("</script>")]
     digest = "sha256-" + __import__("base64").b64encode(hashlib.sha256(body.encode("utf-8")).digest()).decode()
     csp = ("default-src 'none'; script-src '" + digest + "'; style-src 'unsafe-inline' https://fonts.googleapis.com; "
@@ -92,7 +104,7 @@ def main():
     if out.count("__CSP__") != 1:
         sys.exit("template.html must contain the __CSP__ placeholder once")
     out = out.replace("__CSP__", csp)
-    (ROOT / "index.html").write_text(out, encoding="utf-8")
+    index.write_text(out, encoding="utf-8")
     (ROOT / "_headers").write_text(HEADERS.replace("{script_hash}", digest), encoding="utf-8")
     print(f"index.html written ({len(out):,} bytes), snapshot {market['snapshot']}")
 
