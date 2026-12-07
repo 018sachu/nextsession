@@ -11,6 +11,17 @@
   "source_url": "https://www.rba.gov.au/coming-up/index.html"
  },
  {
+  "id": "e-fortis-ballot",
+  "date": "2026-12-08",
+  "day": "Tue 8 Dec",
+  "time_ist": "09:00",
+  "event": "Fortis shareholder voting opens on Gleneagles deal and preferential issues",
+  "affects": "FORTIS, hospital stocks",
+  "priority": "Medium",
+  "source": "Fortis Healthcare postal ballot notice",
+  "source_url": "https://www.fortishealthcare.com/investor/general%20meeting%20and%20postal%20ballots/postal%20ballot%20notice%20dec%2007%202026#page=3"
+ },
+ {
   "id": "e-nifty",
   "date": "2026-12-08",
   "day": "Tue 8 Dec",
