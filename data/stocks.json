@@ -36,15 +36,15 @@
   "symbol": "APLAPOLLO",
   "name": "APL Apollo Tubes",
   "tags": [
-   "In F&O ban",
-   "Deal"
+   "Deal",
+   "Prior F&O ban"
   ],
   "impact": "High",
-  "headline": "Tata Steel scraps asset sale; APL Apollo remains in Monday’s F&O ban",
-  "detail": "On 1 Dec Tata Steel ended its agreements to sell Tata Steel Colors (₹16,300 crore) and its tubes business (up to ₹11,700 crore) to APL Apollo after shareholder concerns. It will now buy 16.47% from the promoter group at ₹2,100 instead of 26.38%, and keeps the open offer for 26% at ₹2,301.40 (deadline 8 Dec). Trendlyne showed the stock up about 2.4% on Wednesday afternoon. The reported Monday list includes APL Apollo at 86.7% of its market-wide position limit.",
-  "watch": "The open offer closes 8 Dec. Watch the next exchange ban list.",
-  "source": "Kotak Neo; ClearStrike",
-  "source_url": "https://www.kotakneo.com/news/stocks/tata-steel-scraps-rs-28000-crore-apollo-asset-sale/",
+  "headline": "In Monday’s reported ban; Tuesday status pending",
+  "detail": "Monday’s ban list used the 4 December close, when the stock was at 86.71% of its market-wide position limit. Tuesday’s list was pending independent verification. Tata Steel’s detailed public statement and draft letter of offer are due on 8 December.",
+  "watch": "Check the dated NSE list for 8 December.",
+  "source": "Quantsapp, 7 Dec session list",
+  "source_url": "https://www.quantsapp.com/fo-ban-list",
   "last": 1587.7,
   "prev": 1575.0,
   "pct": 0.81
@@ -83,22 +83,6 @@
   "pct": -1.4
  },
  {
-  "symbol": "CROMPTON",
-  "name": "Crompton Greaves Consumer Electricals",
-  "tags": [
-   "Management exit"
-  ],
-  "impact": "Medium",
-  "headline": "Fell up to 9% after its group CFO resigned",
-  "detail": "Group CFO Kaleeswaran Arunachalam resigned, and the shares dropped as much as 8.97% intraday on Thursday.",
-  "watch": "Successor announcement and any management comment.",
-  "source": "Upstox",
-  "source_url": "https://upstox.com/news/market-news/stocks/share-market-live-news-updates-nse-nifty-bse-sensex-share-price-today-on-december-3-2026/liveblog-204370/",
-  "last": 192.0,
-  "prev": 193.57,
-  "pct": -0.81
- },
- {
   "symbol": "TATASTEEL",
   "name": "Tata Steel",
   "tags": [
@@ -107,41 +91,25 @@
   "impact": "Medium",
   "headline": "Drops planned asset sale to APL Apollo, trims stake purchase",
   "detail": "Tata Steel's board on 1 Dec cancelled the sale of Tata Steel Colors and the tubes business to APL Apollo (about ₹28,000 crore combined) after investor concerns, and cut its planned promoter-stake purchase in APL Apollo to 16.47% at ₹2,100. The open offer for 26% at ₹2,301.40 stays, capping its maximum holding at 42.47%. The stock closed at ₹163.02 on Tuesday, down 1.65%.",
-  "watch": "Exchange filings on the revised terms and any change to the open offer.",
-  "source": "Kotak Neo",
-  "source_url": "https://www.kotakneo.com/news/stocks/tata-steel-scraps-rs-28000-crore-apollo-asset-sale/",
+  "watch": "Detailed public statement and draft letter of offer due 8 December.",
+  "source": "Tata Steel exchange disclosure",
+  "source_url": "https://www.tatasteel.com/media/26715/tata-steel-announcement-bm-apl.pdf",
   "last": 161.9,
   "prev": 161.0,
   "pct": 0.56
  },
  {
-  "symbol": "MANAPPURAM",
-  "name": "Manappuram Finance",
-  "tags": [
-   "MWPL watch"
-  ],
-  "impact": "Medium",
-  "headline": "Outside Monday’s F&O ban at 85.3% of its limit",
-  "detail": "Manappuram Finance is outside Monday’s reported ban list. Friday’s open interest used 85.3% of its market-wide position limit.",
-  "watch": "Watch the next exchange ban list.",
-  "source": "ClearStrike; Quantsapp",
-  "source_url": "https://clearstrike.in/en/fno-ban-list",
-  "last": 266.85,
-  "prev": 265.0,
-  "pct": 0.7
- },
- {
   "symbol": "AMBUJACEM",
   "name": "Ambuja Cements",
   "tags": [
-   "In F&O ban"
+   "Prior F&O ban"
   ],
   "impact": "Medium",
-  "headline": "Continues in Monday’s F&O ban at 94.4% of its limit",
-  "detail": "Ambuja Cements remains on Monday’s reported ban list, with 94.4% of its market-wide position limit used at Friday’s close.",
-  "watch": "Watch the next published market-wide position limit reading.",
-  "source": "ClearStrike; Quantsapp",
-  "source_url": "https://clearstrike.in/en/fno-ban-list",
+  "headline": "In Monday’s reported ban; Tuesday status pending",
+  "detail": "Monday’s ban list used the 4 December close, when the stock was at 94.44% of its market-wide position limit. Tuesday’s list was pending independent verification.",
+  "watch": "Check the dated NSE list for 8 December.",
+  "source": "Quantsapp, 7 Dec session list",
+  "source_url": "https://www.quantsapp.com/fo-ban-list",
   "last": 368.0,
   "prev": 374.85,
   "pct": -1.83
@@ -150,33 +118,17 @@
   "symbol": "KAYNES",
   "name": "Kaynes Technology",
   "tags": [
-   "In F&O ban"
+   "Prior F&O ban"
   ],
   "impact": "Medium",
-  "headline": "Enters Monday’s F&O ban at 107.8% of its limit",
-  "detail": "Monday’s reported ban list includes Kaynes Technology after open interest reached 107.8% of its market-wide position limit.",
-  "watch": "Watch the next published market-wide position limit reading.",
-  "source": "ClearStrike; Quantsapp",
-  "source_url": "https://clearstrike.in/en/fno-ban-list",
+  "headline": "In Monday’s reported ban; Tuesday status pending",
+  "detail": "Monday’s ban list used the 4 December close, when the stock was at 107.80% of its market-wide position limit. Tuesday’s list was pending independent verification.",
+  "watch": "Check the dated NSE list for 8 December.",
+  "source": "Quantsapp, 7 Dec session list",
+  "source_url": "https://www.quantsapp.com/fo-ban-list",
   "last": 2747.0,
   "prev": 2940.0,
   "pct": -6.56
- },
- {
-  "symbol": "BANDHANBNK",
-  "name": "Bandhan Bank",
-  "tags": [
-   "MWPL watch"
-  ],
-  "impact": "Medium",
-  "headline": "Closest to the F&O ban at 88.2% of its limit",
-  "detail": "Bandhan Bank is outside Monday’s reported ban list. It had the highest limit usage among stocks outside the ban, at 88.2%.",
-  "watch": "Watch the next exchange ban list.",
-  "source": "ClearStrike; Quantsapp",
-  "source_url": "https://clearstrike.in/en/fno-ban-list",
-  "last": 157.15,
-  "prev": 161.5,
-  "pct": -2.69
  },
  {
   "symbol": "BSE",
@@ -245,22 +197,6 @@
   "pct": 1.25
  },
  {
-  "symbol": "VOLTAS",
-  "name": "Voltas",
-  "tags": [
-   "Pricing"
-  ],
-  "impact": "Background",
-  "headline": "Up about 3% on reports of AC price increases from January",
-  "detail": "Reports said air-conditioner makers plan 6–8% price increases from 1 Jan (channel checks suggest about 5%); Voltas rose 2.93% in the morning.",
-  "watch": "Confirmation of price increases by AC makers.",
-  "source": "Upstox",
-  "source_url": "https://upstox.com/news/market-news/stocks/share-market-live-news-updates-nse-nifty-bse-sensex-share-price-today-on-december-3-2026/liveblog-204370/",
-  "last": 1194.5,
-  "prev": 1214.3,
-  "pct": -1.63
- },
- {
   "symbol": "TATAPOWER",
   "name": "Tata Power",
   "tags": [
@@ -275,22 +211,6 @@
   "last": 323.0,
   "prev": 327.0,
   "pct": -1.22
- },
- {
-  "symbol": "RELIANCE",
-  "name": "Reliance Industries",
-  "tags": [
-   "Promoter buying"
-  ],
-  "impact": "Medium",
-  "headline": "Promoter entities bought ₹1,360 cr of shares in late November",
-  "detail": "A disclosure on Friday showed two Reliance promoter-group entities bought about 99.2 lakh shares, worth about ₹1,360.4 cr, between 16 and 30 November (Trendlyne's 4 Dec market report).",
-  "watch": "Whether further promoter purchases are disclosed, and how the stock trades against the Nifty on Monday given its index weight.",
-  "source": "Trendlyne",
-  "source_url": "https://trendlyne.com/posts/5973762/market-closes-higher-as-banking-stocks-rally-after-rbis-50-bps-rate-hike",
-  "last": 1341.6,
-  "prev": 1335.7,
-  "pct": 0.44
  },
  {
   "symbol": "ADANIENT",

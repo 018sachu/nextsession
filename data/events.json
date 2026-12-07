@@ -1,36 +1,36 @@
 [
  {
-  "id": "e-cas",
-  "date": "2026-12-07",
-  "day": "Mon 7 Dec",
-  "time_ist": "15:30–16:00",
-  "event": "NSE closing auction session begins for F&O stocks; stock and non-expiring index derivatives trade until 15:45",
-  "affects": "All F&O stocks, NIFTY, BANKNIFTY, brokers",
-  "priority": "High",
-  "source": "INDIA IPO (citing CNBC-TV18)",
-  "source_url": "https://www.indiaipo.in/news/detail/nse-to-revise-closing-auction-session-fo-trading-hours-from-december-7"
+  "id": "e-rba",
+  "date": "2026-12-08",
+  "day": "Tue 8 Dec",
+  "time_ist": "09:00",
+  "event": "Reserve Bank of Australia policy decision",
+  "affects": "Asian markets, AUD",
+  "priority": "Medium",
+  "source": "Reserve Bank of Australia",
+  "source_url": "https://www.rba.gov.au/coming-up/index.html"
  },
  {
-  "id": "e18",
-  "date": "2026-12-07",
-  "day": "Mon 7 Dec",
-  "time_ist": "Market hours",
-  "event": "Zee Entertainment buyback tender closes",
-  "affects": "ZEEL",
-  "priority": "Background",
-  "source": "DSIJ pre-market update",
-  "source_url": "https://insights.dsij.in/dsijarticledetail/pre-market-update-gift-nifty-signals-higher-opening-for-indian-benchmarks-gdp-iip-data-rbi-policy-in-focus-60683"
+  "id": "e-nifty",
+  "date": "2026-12-08",
+  "day": "Tue 8 Dec",
+  "time_ist": "15:30",
+  "event": "Nifty weekly expiry; expiring index options stop trading at 15:30 IST",
+  "affects": "Nifty options",
+  "priority": "High",
+  "source": "NSE circular FAOP77753",
+  "source_url": "https://nsearchives.nseindia.in/content/circulars/FAOP77753.pdf"
  },
  {
   "id": "e19",
   "date": "2026-12-08",
   "day": "Tue 8 Dec",
   "time_ist": "Deadline",
-  "event": "Extended deadline for Tata Steel's open offer for APL Apollo Tubes; Nifty weekly expiry",
+  "event": "Tata Steel deadline for detailed public statement and draft letter of offer for APL Apollo",
   "affects": "APLAPOLLO, TATASTEEL, NIFTY",
   "priority": "Medium",
-  "source": "ImpressiveTimes stocks to watch",
-  "source_url": "https://impressivetimes.com/latest/suzlon-tata-group-and-zee-entertainment-among-stocks-to-watch-on-november-30/"
+  "source": "Tata Steel exchange disclosure",
+  "source_url": "https://www.tatasteel.com/media/26715/tata-steel-announcement-bm-apl.pdf"
  },
  {
   "id": "e30",
@@ -66,6 +66,17 @@
   "source_url": "https://upstox.com/news/market-news/trading/week-ahead-us-fed-meeting-inflation-data-crude-oil-prices-and-fi-is-activity-among-key-market-triggers-to-watch/article-204531/"
  },
  {
+  "id": "e25",
+  "date": "2026-12-10",
+  "day": "Thu 10 Dec",
+  "time_ist": "00:30",
+  "event": "US Fed policy decision after its 8–9 December meeting",
+  "affects": "Global risk, rupee, FPI flows",
+  "priority": "High",
+  "source": "Federal Reserve",
+  "source_url": "https://www.federalreserve.gov/newsevents/2026-December.htm"
+ },
+ {
   "id": "e32",
   "date": "2026-12-10",
   "day": "Thu 10 Dec",
@@ -75,17 +86,6 @@
   "priority": "Medium",
   "source": "US Bureau of Labor Statistics",
   "source_url": "https://www.bls.gov/schedule/news_release/cpi.htm"
- },
- {
-  "id": "e25",
-  "date": "2026-12-10",
-  "day": "Thu 10 Dec",
-  "time_ist": "~00:30",
-  "event": "US Fed decision after its 8–9 Dec meeting; all 93 economists in a Reuters poll expect a quarter-point hike to 4.00–4.25%",
-  "affects": "Global risk, rupee, FPI flows",
-  "priority": "High",
-  "source": "Newsquawk week in focus (Reuters poll)",
-  "source_url": "https://www.newsquawk.com/headlines/week-in-focus-december-7-11th-2026---highlights-include-fomc-us-cpi-rba-rbnz-snb-boc-and-uk-gdp"
  },
  {
   "id": "e35",
@@ -141,5 +141,16 @@
   "priority": "Medium",
   "source": "Moneycontrol",
   "source_url": "https://www.moneycontrol.com/news/business/ipo/oyo-parent-prism-sets-price-band-at-rs-12-13-for-rs-3-350-crore-ipo-seeks-valuation-of-around-rs-23-000-crore-14097289.html"
+ },
+ {
+  "id": "e-wpi",
+  "date": "2026-12-14",
+  "day": "Mon 14 Dec",
+  "time_ist": "Scheduled",
+  "event": "India November WPI and producer price indices",
+  "affects": "Indian yields, INR",
+  "priority": "Medium",
+  "source": "Press Information Bureau",
+  "source_url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2336762&lang=1&reg=3"
  }
 ]
