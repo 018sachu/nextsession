@@ -133,14 +133,14 @@
   "rank": 3,
   "priority": "High",
   "headline": "FIIs sell ₹10,230 crore net on day of large Adani Power block deals",
-  "what": "Foreign institutions were net sellers of ₹10,230 crore in Tuesday’s cash market while domestic institutions bought a net ₹14,879 crore, per NSE-based figures published by Chartix. The same morning, about ₹13,650 crore of Adani Power shares changed hands in block deals at around ₹187 a share; reports said a global fund was the likely seller and domestic mutual funds the likely buyers.",
+  "what": "Foreign institutions were net sellers of ₹10,230 crore in Tuesday’s cash market while domestic institutions bought a net ₹14,879 crore, per NSE provisional figures (published by Chartix and matched by Tapetide). The same morning, about ₹13,650 crore of Adani Power shares changed hands in block deals at around ₹187 a share; reports said a global fund was the likely seller and domestic mutual funds the likely buyers.",
   "who": "Adani Power and Adani group stocks, overall foreign-flow tallies, the rupee",
   "why": "A single large foreign exit can swing the daily flow figure sharply, which matters when reading December’s month-to-date foreign flows (now net negative).",
-  "watch": "Exchange block-deal disclosures naming the parties, and whether NSE’s official provisional figures match.",
+  "watch": "Exchange block-deal disclosures naming the parties.",
   "symbols": "ADANIPOWER",
-  "source": "Chartix (NSE cash flows); Kotak Neo (block deal)",
-  "source_url": "https://chartix.in/tools/fii-dii",
+  "source": "Tapetide and Chartix (NSE provisional flows); Kotak Neo (block deal)",
+  "source_url": "https://tapetide.com/insight/reports/fii-dii-flows/2026-12",
   "event_time": "Tue 8 Dec, 18:30 IST",
-  "updated": "Tue 8 Dec 2026, 18:40 IST"
+  "updated": "Tue 8 Dec 2026, 22:35 IST"
  }
 ]

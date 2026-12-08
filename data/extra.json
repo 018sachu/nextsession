@@ -391,15 +391,15 @@
   },
   {
    "date": "2026-12-08",
-   "fii": -10230.0,
-   "dii": 14879.0
+   "fii": -10230.39,
+   "dii": 14879.4
   }
  ],
  "flows_src": {
-  "name": "December totals through 7 Dec (Kotak Neo, NSE provisional) plus 8 Dec cash flows reported by Chartix citing NSE",
-  "url": "https://chartix.in/tools/fii-dii",
-  "mtd_fii": -9206.29,
-  "mtd_dii": 21133.49
+  "name": "December totals, 1–8 Dec (NSE provisional, via Tapetide; 8 Dec also matches Chartix)",
+  "url": "https://tapetide.com/insight/reports/fii-dii-flows/2026-12",
+  "mtd_fii": -9206.68,
+  "mtd_dii": 21133.89
  },
  "movers": [
   {

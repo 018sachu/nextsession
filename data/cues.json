@@ -182,27 +182,27 @@
   "id": "fii",
   "group": "Flows & positioning",
   "name": "FII/FPI net cash (₹ cr)",
-  "level": -10230.0,
+  "level": -10230.39,
   "change": null,
   "change_pct": null,
   "good_when": "up",
   "as_of": "8 Dec cash session (published 18:30 IST)",
-  "note": "Net selling of ₹10,230 crore (bought ₹18,908 cr, sold ₹29,138 cr). The same session saw about ₹13,650 crore of Adani Power block deals. Only one source had published the 8 Dec figures when checked.",
-  "source": "Chartix, citing NSE cash-market data",
-  "source_url": "https://chartix.in/tools/fii-dii"
+  "note": "Net selling of ₹10,230 crore (bought ₹18,908 cr, sold ₹29,138 cr). The same session saw about ₹13,650 crore of Adani Power block deals. Tapetide's NSE provisional table shows the same figures as Chartix.",
+  "source": "Tapetide (NSE provisional); matches Chartix",
+  "source_url": "https://tapetide.com/insight/reports/fii-dii-flows/2026-12"
  },
  {
   "id": "dii",
   "group": "Flows & positioning",
   "name": "DII net cash (₹ cr)",
-  "level": 14879.0,
+  "level": 14879.4,
   "change": null,
   "change_pct": null,
   "good_when": "up",
   "as_of": "8 Dec cash session (published 18:30 IST)",
-  "note": "Net buying of ₹14,879 crore (bought ₹30,565 cr, sold ₹15,686 cr). Only one source had published the 8 Dec figures when checked.",
-  "source": "Chartix, citing NSE cash-market data",
-  "source_url": "https://chartix.in/tools/fii-dii"
+  "note": "Net buying of ₹14,879 crore (bought ₹30,565 cr, sold ₹15,686 cr). Tapetide's NSE provisional table shows the same figures as Chartix.",
+  "source": "Tapetide (NSE provisional); matches Chartix",
+  "source_url": "https://tapetide.com/insight/reports/fii-dii-flows/2026-12"
  },
  {
   "id": "maxpain",
