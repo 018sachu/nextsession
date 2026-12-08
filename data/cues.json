@@ -127,14 +127,14 @@
   "id": "hsi",
   "group": "Asia (Tue morning)",
   "name": "Hang Seng",
-  "level": 22351.86,
-  "change": 79.34,
-  "change_pct": 0.36,
+  "level": 22398.0,
+  "change": 46.14,
+  "change_pct": 0.21,
   "good_when": "up",
-  "as_of": "7 Dec close (16:08 HKT / 13:38 IST); Hong Kong opens 09:30 HKT (07:00 IST)",
-  "note": "The index provider posted 22,351.86 at 16:08 Hong Kong time.",
-  "source": "Hang Seng Indexes",
-  "source_url": "https://www.hsi.com.hk/en-hk/home/"
+  "as_of": "8 Dec, 09:27 HKT / 06:57 IST (opening quote)",
+  "note": "Hong Kong opened slightly higher on Tuesday at about 22,398, up 46 points, with the Hang Seng Tech index up 0.4%. Change is versus Monday’s 22,351.86 close.",
+  "source": "DimSum Daily",
+  "source_url": "https://www.dimsumdaily.hk/hong-kong-stocks-open-higher-with-hang-seng-index-up-46-points%EF%BF%BC/"
  },
  {
   "id": "shcomp",
@@ -144,7 +144,7 @@
   "change": null,
   "change_pct": -0.5,
   "good_when": "up",
-  "as_of": "7 Dec close (15:00 CST / 12:30 IST); Shanghai opens 09:30 CST (07:00 IST)",
+  "as_of": "7 Dec close (15:00 CST / 12:30 IST); no Tuesday opening level found by 07:20 IST",
   "note": "Shanghai closed lower, while the Shenzhen Component fell 0.95%.",
   "source": "Xinhua via NAMPA",
   "source_url": "https://www.nampa.org/text/23084033"
