@@ -20,16 +20,16 @@
   "section": "top",
   "rank": 4,
   "priority": "High",
-  "headline": "S&P 500 and Dow turn lower after a firmer open",
-  "what": "At 21:57 IST on Tuesday, the S&P 500 traded at 7,214.94 (−0.11%), the Dow at 50,382.01 (−0.08%) and the Nasdaq Composite at 23,836.22 (+0.04%). All three had risen shortly after the open.",
+  "headline": "Nasdaq leads as US benchmarks return to positive territory",
+  "what": "At 23:05 IST on Tuesday, the Nasdaq Composite was at 23,954.06 (+0.54%), the S&P 500 at 7,232.45 (+0.14%), and the Dow at 50,472.86 (+0.10%). The S&P 500 and Dow had traded below Monday’s closes earlier in the session.",
   "who": "Global equities, foreign flows and Indian IT exporters",
-  "why": "The early US rebound faded ahead of the Fed decision.",
+  "why": "All three US benchmarks recovered from their earlier levels ahead of the Fed decision.",
   "watch": "Tuesday’s US cash-market close and Nvidia’s delayed quarterly filing.",
   "symbols": "",
   "source": "Yahoo Finance, US cash-market quotes",
   "source_url": "https://finance.yahoo.com/markets/world-indices/",
-  "event_time": "Tue 8 Dec, 21:57 IST",
-  "updated": "Tue 8 Dec 2026, 21:58 IST"
+  "event_time": "Tue 8 Dec, 23:05 IST",
+  "updated": "Tue 8 Dec 2026, 23:06 IST"
  },
  {
   "id": "t-incred",
