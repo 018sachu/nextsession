@@ -101,11 +101,11 @@
   "name": "APL Apollo Tubes",
   "tags": [
    "Deal",
-   "In F&O ban"
+   "8 Dec restriction"
   ],
   "impact": "High",
-  "headline": "On NSE’s 8 December F&O ban list",
-  "detail": "NSE lists the stock in the ban for Tuesday. It used 86.5% of its market-wide position limit at the 7 December close. Only position-reducing derivatives trades are allowed during the ban. Tata Steel’s detailed public statement and draft letter of offer are due on 8 December.",
+  "headline": "8 December restriction verified; 9 December status pending",
+  "detail": "NSE listed the stock in the 8 December ban. The 9 December list is pending. It used 86.5% of its market-wide position limit at the 7 December close. Only position-reducing derivatives trades are allowed during the ban. Tata Steel’s detailed public statement and draft letter of offer are due on 8 December.",
   "watch": "Next dated NSE ban list and market-wide position limit reading.",
   "source": "NSE ban file; MWPL from Equity Timer and Strota",
   "source_url": "https://archives.nseindia.com/content/fo/fo_secban.csv",
@@ -182,11 +182,11 @@
   "symbol": "AMBUJACEM",
   "name": "Ambuja Cements",
   "tags": [
-   "In F&O ban"
+   "8 Dec restriction"
   ],
   "impact": "Medium",
-  "headline": "On NSE’s 8 December F&O ban list",
-  "detail": "NSE lists the stock in the ban for Tuesday. It used 94.1% of its market-wide position limit at the 7 December close. Only position-reducing derivatives trades are allowed during the ban.",
+  "headline": "8 December restriction verified; 9 December status pending",
+  "detail": "NSE listed the stock in the 8 December ban. The 9 December list is pending. It used 94.1% of its market-wide position limit at the 7 December close. Only position-reducing derivatives trades are allowed during the ban.",
   "watch": "Next dated NSE ban list and market-wide position limit reading.",
   "source": "NSE ban file; MWPL from Equity Timer and Strota",
   "source_url": "https://archives.nseindia.com/content/fo/fo_secban.csv",
@@ -198,11 +198,11 @@
   "symbol": "KAYNES",
   "name": "Kaynes Technology",
   "tags": [
-   "In F&O ban"
+   "8 Dec restriction"
   ],
   "impact": "Medium",
-  "headline": "On NSE’s 8 December F&O ban list",
-  "detail": "NSE lists the stock in the ban for Tuesday. It used 104.1% of its market-wide position limit at the 7 December close. Only position-reducing derivatives trades are allowed during the ban.",
+  "headline": "8 December restriction verified; 9 December status pending",
+  "detail": "NSE listed the stock in the 8 December ban. The 9 December list is pending. It used 104.1% of its market-wide position limit at the 7 December close. Only position-reducing derivatives trades are allowed during the ban.",
   "watch": "Next dated NSE ban list and market-wide position limit reading.",
   "source": "NSE ban file; MWPL from Equity Timer and Strota",
   "source_url": "https://archives.nseindia.com/content/fo/fo_secban.csv",
@@ -230,11 +230,11 @@
   "symbol": "MANAPPURAM",
   "name": "Manappuram Finance",
   "tags": [
-   "Near F&O ban"
+   "MWPL watch"
   ],
   "impact": "Medium",
   "headline": "MWPL rises to 91.2% at Monday’s close",
-  "detail": "Equity Timer and Strota report that 91.2% of the market-wide position limit was used at the 7 December close. Both sources list the stock outside the 8 December ban.",
+  "detail": "Market-wide position limit usage was 91.2% at the 7 December close. The stock was outside the 8 December ban. The 9 December list and updated usage are pending.",
   "watch": "Next exchange limit reading and dated ban list.",
   "source": "Equity Timer and Strota, citing NSE end-of-day data",
   "source_url": "https://equitytimer.com/market-data/fo-ban-list/",

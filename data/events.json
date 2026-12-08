@@ -1,137 +1,5 @@
 [
  {
-  "id": "e-japan-q3-gdp",
-  "date": "2026-12-08",
-  "day": "Tue 8 Dec",
-  "time_ist": "05:20",
-  "event": "Japan’s real GDP fell 0.8% annualised in July–September, revised from a 0.1% decline.",
-  "affects": "Yen, Japanese equities, Asian markets",
-  "priority": "Medium",
-  "source": "Cabinet Office of Japan, second preliminary estimates",
-  "source_url": "https://www.esri.cao.go.jp/en/sna/data/sokuhou/files/2026/qe263_2/pdf/gaiyou2632_e.pdf"
- },
- {
-  "id": "e-rba",
-  "date": "2026-12-08",
-  "day": "Tue 8 Dec",
-  "time_ist": "09:00",
-  "event": "RBA holds cash rate at 4.85%; flags persistent inflation",
-  "affects": "Asian markets, AUD",
-  "priority": "Medium",
-  "source": "Reserve Bank of Australia policy statement",
-  "source_url": "https://www.rba.gov.au/media-releases/2026/mr-26-33.html"
- },
- {
-  "id": "e-fortis-ballot",
-  "date": "2026-12-08",
-  "day": "Tue 8 Dec",
-  "time_ist": "09:00",
-  "event": "Fortis shareholder voting opens on Gleneagles deal and preferential issues",
-  "affects": "FORTIS, hospital stocks",
-  "priority": "Medium",
-  "source": "Fortis Healthcare postal ballot notice",
-  "source_url": "https://www.fortishealthcare.com/investor/general%20meeting%20and%20postal%20ballots/postal%20ballot%20notice%20dec%2007%202026#page=3"
- },
- {
-  "id": "e-nifty",
-  "date": "2026-12-08",
-  "day": "Tue 8 Dec",
-  "time_ist": "15:30",
-  "event": "Nifty weekly expiry; expiring index options stop trading at 15:30 IST",
-  "affects": "Nifty options",
-  "priority": "High",
-  "source": "NSE circular FAOP77753",
-  "source_url": "https://nsearchives.nseindia.in/content/circulars/FAOP77753.pdf"
- },
- {
-  "id": "e19",
-  "date": "2026-12-08",
-  "day": "Tue 8 Dec",
-  "time_ist": "Deadline",
-  "event": "Tata Steel deadline for detailed public statement and draft letter of offer for APL Apollo",
-  "affects": "APLAPOLLO, TATASTEEL, NIFTY",
-  "priority": "Medium",
-  "source": "Tata Steel exchange disclosure",
-  "source_url": "https://www.tatasteel.com/media/26715/tata-steel-announcement-bm-apl.pdf"
- },
- {
-  "id": "e-matangi-debut",
-  "date": "2026-12-08",
-  "day": "Tue 8 Dec",
-  "time_ist": "Reported 10:03",
-  "event": "Matangi Rubber debuts at ₹172 on NSE and ₹173 on BSE against an issue price of ₹172",
-  "affects": "IPO market sentiment",
-  "priority": "Background",
-  "source": "The Economic Times",
-  "source_url": "https://m.economictimes.com/markets/stocks/news/matangi-rubber-shares-make-muted-d-street-debut-list-at-0-58-premium-over-ipo-price/articleshow/136547854.cms"
- },
- {
-  "id": "e30",
-  "date": "2026-12-08",
-  "day": "Tue 8 Dec",
-  "time_ist": "Subscription closes",
-  "event": "Integris Medtech IPO closes",
-  "affects": "IPO market sentiment",
-  "priority": "Background",
-  "source": "Dhan IPO calendar",
-  "source_url": "https://dhan.co/blog/ipo/upcoming-ipos-in-dec-26-mainboards-and-smes/"
- },
- {
-  "id": "e-mehta-hitech",
-  "date": "2026-12-08",
-  "day": "Tue 8 Dec",
-  "time_ist": "Subscription opens",
-  "event": "Mehta Hitech Industries IPO opens at ₹225–240 per share. Bidding closes 10 December.",
-  "affects": "Primary market, capital goods",
-  "priority": "Background",
-  "source": "NSE issue information",
-  "source_url": "https://www.nseindia.in/market-data/issue-information?series=EQ&symbol=MEHTAHITEC&type=Active+Issues"
- },
- {
-  "id": "e-milestone-gears",
-  "date": "2026-12-08",
-  "day": "Tue 8 Dec",
-  "time_ist": "Subscription opens",
-  "event": "Milestone Gears opens its ₹975 crore IPO at ₹211–222 per share. Bidding closes 10 December.",
-  "affects": "Primary market, auto components",
-  "priority": "Background",
-  "source": "NSE issue information",
-  "source_url": "https://www.nseindia.in/market-data/issue-information?series=EQ&symbol=MILEGEARS&type=Active+Issues"
- },
- {
-  "id": "e-china-nov-trade",
-  "date": "2026-12-08",
-  "day": "Tue 8 Dec",
-  "time_ist": "Reported 08:14",
-  "event": "China’s November exports rose 30.2% year over year; January–November trade surplus reached $1.16 trillion",
-  "affects": "Asian markets, metals",
-  "priority": "Medium",
-  "source": "Reuters, citing China customs data",
-  "source_url": "https://www.reuters.com/world/chinas-november-exports-grow-302-yy-trade-surplus-hits-116-trillion-2026-12-08/"
- },
- {
-  "id": "e-tmc-ipo-close",
-  "date": "2026-12-08",
-  "day": "Tue 8 Dec",
-  "time_ist": "Subscription closes",
-  "event": "TMC Transformers (India) IPO closes",
-  "affects": "Primary market, power equipment",
-  "priority": "Background",
-  "source": "NSE issue information",
-  "source_url": "https://www.nseindia.in/market-data/issue-information?series=Equity&symbol=TMCINDIA&type=Active"
- },
- {
-  "id": "e-travelstack-ipo-close",
-  "date": "2026-12-08",
-  "day": "Tue 8 Dec",
-  "time_ist": "Subscription closes",
-  "event": "Travelstack Tech IPO closes",
-  "affects": "Primary market, travel services",
-  "priority": "Background",
-  "source": "NSE issue information",
-  "source_url": "https://www.nseindia.in/market-data/issue-information?series=EQ&symbol=TRAVELPLUS&type=Active+Issues"
- },
- {
   "id": "e31",
   "date": "2026-12-09",
   "day": "Wed 9 Dec",
@@ -152,6 +20,50 @@
   "priority": "Background",
   "source": "Upstox week ahead",
   "source_url": "https://upstox.com/news/market-news/trading/week-ahead-us-fed-meeting-inflation-data-crude-oil-prices-and-fi-is-activity-among-key-market-triggers-to-watch/article-204531/"
+ },
+ {
+  "id": "e-rbnz",
+  "date": "2026-12-09",
+  "day": "Wed 9 Dec",
+  "time_ist": "Scheduled",
+  "event": "Reserve Bank of New Zealand monetary policy statement",
+  "affects": "NZD, Asia-Pacific market sentiment",
+  "priority": "Medium",
+  "source": "Reserve Bank of New Zealand",
+  "source_url": "https://www.rbnz.govt.nz/news-and-events/news/2025/10/monetary-policy-and-financial-stability-report-dates-august-2026-to-february-2027"
+ },
+ {
+  "id": "e-veritas",
+  "date": "2026-12-09",
+  "day": "Wed 9 Dec",
+  "time_ist": "Subscription opens",
+  "event": "Veritas Finance IPO opens at ₹333–351 a share",
+  "affects": "IPO market and NBFC peers",
+  "priority": "Background",
+  "source": "Business Standard",
+  "source_url": "https://www.business-standard.com/markets/ipo/incred-holdings-sets-ipo-band-at-123-130-veritas-finance-at-333-351-126120401137_1.html"
+ },
+ {
+  "id": "e-boc",
+  "date": "2026-12-09",
+  "day": "Wed 9 Dec",
+  "time_ist": "20:15",
+  "event": "Bank of Canada policy rate decision",
+  "affects": "CAD and global rate expectations",
+  "priority": "Medium",
+  "source": "Bank of Canada",
+  "source_url": "https://www.bankofcanada.ca/2026/12/bank-of-canada-interest-rate-announcement-2026-12-9/"
+ },
+ {
+  "id": "e-fortis-vote",
+  "date": "2026-12-09",
+  "day": "Wed 9 Dec",
+  "time_ist": "Voting underway",
+  "event": "Fortis shareholder voting on Gleneagles acquisition and preferential issues",
+  "affects": "FORTIS",
+  "priority": "Medium",
+  "source": "Fortis postal ballot notice",
+  "source_url": "https://www.fortishealthcare.com/investor/general%20meeting%20and%20postal%20ballots/postal%20ballot%20notice%20dec%2007%202026#page=3"
  },
  {
   "id": "e25",
@@ -262,5 +174,27 @@
   "priority": "High",
   "source": "MoSPI via Press Information Bureau",
   "source_url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2335416&lang=1&reg=1"
+ },
+ {
+  "id": "e-nifty-dec15",
+  "date": "2026-12-15",
+  "day": "Tue 15 Dec",
+  "time_ist": "15:30",
+  "event": "Nifty weekly expiry",
+  "affects": "Nifty options",
+  "priority": "High",
+  "source": "NSE circular FAOP77753",
+  "source_url": "https://nsearchives.nseindia.in/content/circulars/FAOP77753.pdf"
+ },
+ {
+  "id": "e-us-ppi",
+  "date": "2026-12-15",
+  "day": "Tue 15 Dec",
+  "time_ist": "19:00",
+  "event": "US November producer price index",
+  "affects": "US yields, dollar and global equities",
+  "priority": "Medium",
+  "source": "US Bureau of Labor Statistics",
+  "source_url": "https://www.bls.gov/schedule/news_release/ppi.htm"
  }
 ]

@@ -1,14 +1,14 @@
 [
  {
-  "session": "Tue 8 Dec 2026",
-  "session_date": "2026-12-08",
-  "run": "Pre-open refresh",
-  "prepared_at": "Tue 8 Dec 2026, 15:06 IST",
-  "next_refresh": "Tuesday during NSE trading hours",
-  "calendar_note": "Domestic indices, options positioning and provisional institutional cash flows use 7 December data. Kospi, Nikkei and Shanghai use Tuesday’s closes. The Hang Seng uses Tuesday’s close. European indexes use Tuesday’s opening-hour readings. GIFT Nifty uses Tuesday’s 13:48 IST intraday quote. US index figures cover Monday’s regular-session close. NSE confirms three names in the 8 December F&O ban: AMBUJACEM, APLAPOLLO and KAYNES. US 10-year yield, gold and VIX use Monday’s US close. The US dollar index uses Tuesday’s 07:55 IST quote. Kite was not used: prices come from NSE’s public files, so domestic market data is the 7 December close. The lead story includes Tuesday’s intraday Nifty and Sensex readings. The market tables show Monday’s close.",
+  "session": "Wed 9 Dec 2026",
+  "session_date": "2026-12-09",
+  "run": "Evening brief",
+  "prepared_at": "Tue 8 Dec 2026, 16:01 IST",
+  "next_refresh": "Wednesday before the NSE open",
+  "calendar_note": "Tuesday’s cash close is in the lead story. The market tables, options snapshot and provisional institutional flows show their latest available NSE dates. Asian indexes use Tuesday’s closes and European readings are intraday. Tuesday’s GIFT Nifty quote is from 15:39 IST. The 9 December NSE F&O ban file is pending. The latest dated list covers 8 December only.",
   "calendar_source": "NSE trading holidays 2026 (circular FAOP71777)",
   "calendar_url": "https://nsearchives.nseindia.com/content/circulars/FAOP71777.pdf",
-  "headline": "Nifty gives up most of its gains ahead of weekly expiry",
+  "headline": "Fed in focus after Nifty ends Tuesday nearly flat",
   "stock_news_updated_at": "Tue 8 Dec 2026, 13:06 IST"
  }
 ]

@@ -716,15 +716,15 @@
    "id": "dxy",
    "group": "Global macro",
    "name": "US dollar index",
-   "level": 104.715,
-   "change": 0.071,
-   "change_pct": 0.07,
+   "level": 104.767,
+   "change": 0.123,
+   "change_pct": 0.12,
    "good_when": "down",
-   "as_of": "8 Dec, 07:55 IST (session quote)",
+   "as_of": "8 Dec, 15:50 IST (session quote)",
    "note": "Tuesday session quote compared with Monday’s 104.644 close.",
    "source": "Yahoo Finance",
    "source_url": "https://finance.yahoo.com/quote/DX-Y.NYB/",
-   "quote_at": "2026-12-08T02:25:40+00:00"
+   "quote_at": "2026-12-08T10:20:01+00:00"
   },
   {
    "id": "gold",
