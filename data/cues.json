@@ -114,15 +114,15 @@
   "id": "nikkei",
   "group": "Asia (Tue morning)",
   "name": "Nikkei 225",
-  "level": 59195.54,
-  "change": -427.82,
-  "change_pct": -0.72,
+  "level": 59357.21,
+  "change": -266.15,
+  "change_pct": -0.45,
   "good_when": "up",
-  "as_of": "8 Dec, 11:20 JST / 07:50 IST",
+  "as_of": "8 Dec, 11:35 JST / 08:05 IST",
   "note": "Tuesday morning cash-market quote. Change is versus Monday’s close.",
   "source": "Yahoo Finance",
   "source_url": "https://finance.yahoo.com/quote/%5EN225/",
-  "quote_at": "2026-12-08T02:20:40+00:00"
+  "quote_at": "2026-12-08T02:35:03+00:00"
  },
  {
   "id": "hsi",
@@ -142,15 +142,15 @@
   "id": "shcomp",
   "group": "Asia (Tue morning)",
   "name": "Shanghai Composite",
-  "level": 3606.17,
-  "change": 5.55,
-  "change_pct": 0.15,
+  "level": 3619.2,
+  "change": 18.58,
+  "change_pct": 0.52,
   "good_when": "up",
-  "as_of": "8 Dec, 10:20 CST / 07:50 IST",
+  "as_of": "8 Dec, 11:16 CST / 08:46 IST",
   "note": "Tuesday morning cash-market quote. Change is versus Monday’s close.",
   "source": "Yahoo Finance",
   "source_url": "https://finance.yahoo.com/quote/000001.SS/",
-  "quote_at": "2026-12-08T02:20:40+00:00"
+  "quote_at": "2026-12-08T03:16:05+00:00"
  },
  {
   "id": "brent",

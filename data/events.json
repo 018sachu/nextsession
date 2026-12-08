@@ -15,11 +15,11 @@
   "date": "2026-12-08",
   "day": "Tue 8 Dec",
   "time_ist": "09:00",
-  "event": "Reserve Bank of Australia policy decision",
+  "event": "RBA holds cash rate at 4.85%; flags persistent inflation",
   "affects": "Asian markets, AUD",
   "priority": "Medium",
-  "source": "Reserve Bank of Australia",
-  "source_url": "https://www.rba.gov.au/coming-up/index.html"
+  "source": "Reserve Bank of Australia policy statement",
+  "source_url": "https://www.rba.gov.au/media-releases/2026/mr-26-33.html"
  },
  {
   "id": "e-fortis-ballot",
