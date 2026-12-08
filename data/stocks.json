@@ -1,5 +1,21 @@
 [
  {
+  "symbol": "BHARATFORG",
+  "name": "Bharat Forge",
+  "tags": [
+   "Defence project"
+  ],
+  "impact": "High",
+  "headline": "Reuters reports Bharat Forge consortium selected for defence project",
+  "detail": "Reuters reported on 7 December, citing a government source, that a group comprising Bharat Forge, BEML and Data Patterns was selected for India’s fighter aircraft development project.",
+  "watch": "Any exchange filing or formal award notice confirming the consortium’s scope and terms.",
+  "source": "Reuters, 7 Dec 20:37 IST",
+  "source_url": "https://www.reuters.com/world/india/consortium-including-bharat-forge-develop-indias-fifth-generation-fighter-jets-2026-12-07/",
+  "last": null,
+  "prev": null,
+  "pct": null
+ },
+ {
   "symbol": "GODREJPROP",
   "name": "Godrej Properties",
   "tags": [
@@ -194,23 +210,6 @@
   "last": 4150.0,
   "prev": 4110.7,
   "pct": 0.96
- },
- {
-  "symbol": "ZYDUSLIFE",
-  "name": "Zydus Lifesciences",
-  "tags": [
-   "Deal",
-   "US FDA"
-  ],
-  "impact": "Medium",
-  "headline": "Agrees to buy Swiss injectables maker Sintetica; FDA outcome still pending",
-  "detail": "Zydus agreed to acquire all of Sintetica SA, a Swiss maker of sterile injectables; Marketcalls did not report the price. Separately, the US FDA's target date for saroglitazar in primary biliary cholangitis was 27 Nov, and we found no company announcement of the outcome by Monday evening.",
-  "watch": "Deal value and funding in the exchange filing; any FDA announcement.",
-  "source": "Marketcalls post-market report",
-  "source_url": "https://www.marketcalls.in/futures-and-options/post-market-report-30-november-2026.html",
-  "last": 1205.0,
-  "prev": 1188.0,
-  "pct": 1.43
  },
  {
   "symbol": "ADANIENT",

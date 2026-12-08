@@ -91,12 +91,12 @@
   "id": "e-china-nov-trade",
   "date": "2026-12-08",
   "day": "Tue 8 Dec",
-  "time_ist": "Time unconfirmed",
-  "event": "China November merchandise trade figures due",
+  "time_ist": "Reported 08:14",
+  "event": "China’s November exports rose 30.2% year over year; January–November trade surplus reached $1.16 trillion",
   "affects": "Asian markets, metals",
   "priority": "Medium",
-  "source": "ING Asia week ahead",
-  "source_url": "https://think.ing.com/downloads/pdf/article/asia-week-ahead-041226#page=3"
+  "source": "Reuters, citing China customs data",
+  "source_url": "https://www.reuters.com/world/chinas-november-exports-grow-302-yy-trade-surplus-hits-116-trillion-2026-12-08/"
  },
  {
   "id": "e-tmc-ipo-close",
