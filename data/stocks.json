@@ -1,5 +1,21 @@
 [
  {
+  "symbol": "GODREJPROP",
+  "name": "Godrej Properties",
+  "tags": [
+   "Real estate sales"
+  ],
+  "impact": "High",
+  "headline": "Godrej Properties reports ₹2,300 crore in Bandra Bay launch-day sales",
+  "detail": "In its 8 December NSE filing, Godrej Properties reported ₹2,300 crore in home sales on the launch day of Godrej Bandra Bay in Mumbai, a project it is developing with RC Group. The company said this was its highest single-day sales value for any project.",
+  "watch": "Booking and collection figures in the next operational update.",
+  "source": "Godrej Properties NSE filing, 8 Dec 05:54 IST",
+  "source_url": "https://nsearchives.nseindia.in/corporate/GODREJPROP_08122026055433_SEIntimation081226.pdf",
+  "last": null,
+  "prev": null,
+  "pct": null
+ },
+ {
   "symbol": "DRREDDY",
   "name": "Dr. Reddy’s Laboratories",
   "tags": [
@@ -195,22 +211,6 @@
   "last": 1205.0,
   "prev": 1188.0,
   "pct": 1.43
- },
- {
-  "symbol": "IDFCFIRSTB",
-  "name": "IDFC First Bank",
-  "tags": [
-   "Fund raising"
-  ],
-  "impact": "High",
-  "headline": "Board approves ₹7,500 cr preferential issue at ₹84.09 to ADIA, CPP, Warburg, LIC",
-  "detail": "On 4 Dec the board approved issuing equity shares and warrants worth up to ₹7,500 crore at ₹84.09 each: ADIA's unit ₹3,160 cr, a CPP Investments affiliate ₹1,810 cr, a Warburg Pincus affiliate ₹1,030 cr, LIC ₹1,000 cr and SBI Pension Funds ₹500 cr. About 61% is paid on allotment and the rest when warrants are exercised. The bank put pro forma capital adequacy at 16.68% (30 Sep basis, after conversion). Stock exchange and shareholder approvals are still needed. The issue price is below Thursday's close of ₹85.43.",
-  "watch": "Monday's reaction to the price and dilution, and the dates for the shareholder vote.",
-  "source": "PTI release via The Tribune; Sahi",
-  "source_url": "https://www.tribuneindia.com/news/business/idfc-first-bank-to-raise-inr-7500-crore-from-leading-global-and-domestic-institutional-investor",
-  "last": 83.98,
-  "prev": 86.5,
-  "pct": -2.91
  },
  {
   "symbol": "ADANIENT",
