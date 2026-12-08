@@ -117,12 +117,12 @@
   "name": "APL Apollo Tubes",
   "tags": [
    "Deal",
-   "8 Dec restriction"
+   "In F&O ban"
   ],
   "impact": "High",
-  "headline": "8 December restriction verified; 9 December status pending",
-  "detail": "NSE listed the stock in the 8 December ban. The 9 December list is pending. It used 86.5% of its market-wide position limit at the 7 December close. Only position-reducing derivatives trades are allowed during the ban. Tata Steel’s detailed public statement and draft letter of offer are due on 8 December.",
-  "watch": "Next dated NSE ban list and market-wide position limit reading.",
+  "headline": "NSE confirms 9 December F&O ban",
+  "detail": "NSE’s dated file lists the stock in the 9 December ban. It used 86.5% of its market-wide position limit at the 7 December close. Only position-reducing derivatives trades are allowed during the ban. Tata Steel’s previously announced deadline for the detailed statement and draft offer letter was 8 December.",
+  "watch": "The next dated NSE ban list and market-wide position limit reading.",
   "source": "NSE ban file; MWPL from Equity Timer and Strota",
   "source_url": "https://archives.nseindia.com/content/fo/fo_secban.csv",
   "last": 1568.2,
@@ -198,12 +198,12 @@
   "symbol": "AMBUJACEM",
   "name": "Ambuja Cements",
   "tags": [
-   "8 Dec restriction"
+   "In F&O ban"
   ],
   "impact": "Medium",
-  "headline": "8 December restriction verified; 9 December status pending",
-  "detail": "NSE listed the stock in the 8 December ban. The 9 December list is pending. It used 94.1% of its market-wide position limit at the 7 December close. Only position-reducing derivatives trades are allowed during the ban.",
-  "watch": "Next dated NSE ban list and market-wide position limit reading.",
+  "headline": "NSE confirms 9 December F&O ban",
+  "detail": "NSE’s dated file lists the stock in the 9 December ban. It used 94.1% of its market-wide position limit at the 7 December close. Only position-reducing derivatives trades are allowed during the ban.",
+  "watch": "The next dated NSE ban list and market-wide position limit reading.",
   "source": "NSE ban file; MWPL from Equity Timer and Strota",
   "source_url": "https://archives.nseindia.com/content/fo/fo_secban.csv",
   "last": 373.4,
@@ -214,12 +214,12 @@
   "symbol": "KAYNES",
   "name": "Kaynes Technology",
   "tags": [
-   "8 Dec restriction"
+   "In F&O ban"
   ],
   "impact": "Medium",
-  "headline": "8 December restriction verified; 9 December status pending",
-  "detail": "NSE listed the stock in the 8 December ban. The 9 December list is pending. It used 104.1% of its market-wide position limit at the 7 December close. Only position-reducing derivatives trades are allowed during the ban.",
-  "watch": "Next dated NSE ban list and market-wide position limit reading.",
+  "headline": "NSE confirms 9 December F&O ban",
+  "detail": "NSE’s dated file lists the stock in the 9 December ban. It used 104.1% of its market-wide position limit at the 7 December close. Only position-reducing derivatives trades are allowed during the ban.",
+  "watch": "The next dated NSE ban list and market-wide position limit reading.",
   "source": "NSE ban file; MWPL from Equity Timer and Strota",
   "source_url": "https://archives.nseindia.com/content/fo/fo_secban.csv",
   "last": 2743.0,
@@ -250,10 +250,10 @@
   ],
   "impact": "Medium",
   "headline": "MWPL rises to 91.2% at Monday’s close",
-  "detail": "Market-wide position limit usage was 91.2% at the 7 December close. The stock was outside the 8 December ban. The 9 December list and updated usage are pending.",
+  "detail": "Market-wide position limit usage was 91.2% at the 7 December close. The stock does not appear in NSE’s 9 December ban file.",
   "watch": "Next exchange limit reading and dated ban list.",
-  "source": "Equity Timer and Strota, citing NSE end-of-day data",
-  "source_url": "https://equitytimer.com/market-data/fo-ban-list/",
+  "source": "NSE ban file; historical MWPL from Equity Timer and Strota",
+  "source_url": "https://archives.nseindia.com/content/fo/fo_secban.csv",
   "last": 275.85,
   "prev": 268.85,
   "pct": 2.6
