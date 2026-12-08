@@ -68,16 +68,16 @@
   "section": "top",
   "rank": 5,
   "priority": "Medium",
-  "headline": "Brent trades near $90 before the US session",
-  "what": "Brent crude futures were at $89.99 a barrel at 15:49 IST, near Monday’s $89.89 settlement. Chinese customs data showed November crude imports averaged 12.24 million barrels a day, Reuters reported.",
+  "headline": "Brent moves back above $90 in European trading",
+  "what": "Brent crude futures rose to $90.61 a barrel at 16:51 IST, up 0.80% from Monday’s $89.89 settlement. Chinese customs data showed November crude imports averaged 12.24 million barrels a day, Reuters reported.",
   "who": "Oil marketers (BPCL, HPCL, IOC), paints, aviation, the rupee",
   "why": "Crude volatility can affect India’s import bill, the rupee and fuel-intensive businesses.",
   "watch": "US-session oil prices and updates on supply and shipping.",
   "symbols": "BPCL, HINDPETRO, IOC",
   "source": "Yahoo Finance (Tuesday quote); Reuters (China customs data)",
   "source_url": "https://finance.yahoo.com/quote/BZ%3DF/",
-  "event_time": "Tue 8 Dec, 15:49 IST",
-  "updated": "Tue 8 Dec 2026, 16:01 IST"
+  "event_time": "Tue 8 Dec, 16:51 IST",
+  "updated": "Tue 8 Dec 2026, 17:02 IST"
  },
  {
   "id": "b1",
