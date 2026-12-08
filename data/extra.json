@@ -703,14 +703,14 @@
    "id": "us10y",
    "group": "Global macro",
    "name": "US 10-year yield (%)",
-   "level": 5.022,
-   "change": -0.054,
+   "level": 5.02,
+   "change": 0.0,
    "change_pct": null,
    "good_when": "none",
-   "as_of": "4 Dec close (Portfolio Terminal)",
-   "note": "The 10-year Treasury yield ended Friday at about 5.02%, down about 5 bps on the day after November payrolls showed a 6,000 job loss and unemployment at 4.0%. Markets still expect a quarter-point Fed hike at the 8–9 Dec meeting.",
-   "source": "Portfolio Terminal; AP via BNN Bloomberg",
-   "source_url": "https://portfolio-terminal.com/markets/stock-market-close/december-4-2026"
+   "as_of": "7 Dec close (Investrade, 16:05 ET / 02:35 IST)",
+   "note": "The 10-year Treasury yield was little changed near 5.02% on Monday as stocks fell, ahead of the Fed decision due Wednesday 9 Dec, where a quarter-point hike is expected. The source gives no finer change than 0.00.",
+   "source": "Investrade (Quotemedia data, Hammerstone Markets commentary)",
+   "source_url": "https://investrade.com/market-review-december-07-2026/"
   },
   {
    "id": "dxy",
@@ -729,27 +729,27 @@
    "id": "gold",
    "group": "Global macro",
    "name": "Gold, spot ($/oz)",
-   "level": 3793.4,
-   "change": 60.7,
-   "change_pct": 1.63,
+   "level": 3784.8,
+   "change": 1.5,
+   "change_pct": 0.04,
    "good_when": "none",
-   "as_of": "4 Dec, late US trading Fri (Kitco PM report, published 5:24 p.m. ET / 03:54 IST Sat)",
-   "note": "Spot gold was near $3,793 late on Friday, up $60.70 (1.63%), after falling below $3,650 earlier in the session; it rallied as weak November payrolls pulled Treasury yields lower. Sources differ slightly on the exact New York close (Wallstreetcn via Longbridge reports spot up 1.54% with a high of $3,794.36; COMEX futures ended the week at $3,815.70, up about 4%). Gold markets are shut at the weekend.",
-   "source": "Kitco; Longbridge (Wallstreetcn)",
-   "source_url": "https://www.kitco.com/news/article/2026-12-04/gold-climbs-toward-3800-silver-gains-weak-us-jobs-data-lifts-metals-kitco"
+   "as_of": "7 Dec close (Investrade, 16:05 ET / 02:35 IST)",
+   "note": "Gold was near $3,785 at Monday’s close, up $1.50, holding Friday’s payrolls-driven gain. The source does not say whether the quote is spot or futures; its text gives $3,784.50.",
+   "source": "Investrade (Quotemedia data)",
+   "source_url": "https://investrade.com/market-review-december-07-2026/"
   },
   {
    "id": "usvix",
    "group": "Global macro",
    "name": "US VIX",
-   "level": 21.8,
-   "change": 3.34,
-   "change_pct": 18.09,
+   "level": 23.25,
+   "change": null,
+   "change_pct": 7.29,
    "good_when": "down",
-   "as_of": "4 Dec close (Portfolio Terminal)",
-   "note": "The VIX closed at 21.80, up 3.34 points (percentage computed) as the Nvidia and AI-stock sell-off lifted demand for hedges.",
-   "source": "Portfolio Terminal",
-   "source_url": "https://portfolio-terminal.com/markets/stock-market-close/december-4-2026"
+   "as_of": "7 Dec close (TheStreet, 16:35 ET / 03:05 IST)",
+   "note": "The VIX rose about 7.3% to 23.25 as the tech and AI sell-off deepened. Another report puts the close at 23.45 (+8.21%); point change not given by the cited source.",
+   "source": "TheStreet (Doug’s Daily Diary)",
+   "source_url": "https://pro.thestreet.com/dougs-daily-diary/2026-12-07"
   }
  ]
 }
