@@ -6,7 +6,7 @@
 <meta name="description" content="NextSession: a pre-open briefing for NIFTY and BANK NIFTY traders. Overnight cues, key levels, F&amp;O positioning, flows and the week's events.">
 <link rel="canonical" href="https://brief.nextsession.in/">
 <meta name="referrer" content="no-referrer">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-J+Bz94suSmdV/JoSjhrA4NO/e27UQIAxO3jSbTOECMk='; style-src 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'none'; base-uri 'none'; form-action 'none'; object-src 'none'; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-ESZxF6sCcgY220hNJrMDwL/aE1kSwn/OE95WODGQsFk='; style-src 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'none'; base-uri 'none'; form-action 'none'; object-src 'none'; upgrade-insecure-requests">
 <title>NextSession · Pre-open briefing</title>
 <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%2230%22%20height%3D%2230%22%20viewBox%3D%220%200%2030%2030%22%3E%3Crect%20width%3D%2230%22%20height%3D%2230%22%20rx%3D%228%22%20fill%3D%22%23e6f5c8%22/%3E%3Cpath%20d%3D%22M6%2020l6-6%204%204%208-9%22%20fill%3D%22none%22%20stroke%3D%22%2300463c%22%20stroke-width%3D%223%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22/%3E%3Ccircle%20cx%3D%2224%22%20cy%3D%229%22%20r%3D%222.6%22%20fill%3D%22%23ff6f59%22/%3E%3C/svg%3E">
 <style>
@@ -356,19 +356,11 @@ footer.sitef{font-size:13.5px}
 footer h4{font:10.5px var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--mute)}
 footer a{color:var(--ink);text-decoration:none}
 footer a:hover{color:var(--g)}
-/* suite bar: back to nextsession.in and across to the other tools */
-.suite{border-bottom:1px solid var(--rule);font:12px/1 var(--mono);letter-spacing:.02em;background:var(--bg)}
-.suite .in{max-width:calc(1120px + 2 * max(5vw,20px));margin:0 auto;padding:10px max(5vw,20px);display:flex;justify-content:space-between;gap:16px}
-.suite a{color:var(--mute);text-decoration:none}
-.suite a:hover{color:var(--or-ink)}
-.suite a[aria-current]{color:var(--ink)}
-.suite span{display:flex;gap:18px}
 </style>
 </head>
 <body>
-<div class="suite"><div class="in"><a href="https://nextsession.in/">← Next Session</a><span><a href="https://brief.nextsession.in/" aria-current="page">Brief</a><a href="https://margins.nextsession.in/">Margins</a><a href="https://scanner.nextsession.in/">Scanner</a></span></div></div>
 <header class="site"><div class="in">
-  <a class="brand" href="#today" aria-label="NextSession home"><svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true"><rect width="30" height="30" rx="8" fill="#e6f5c8"/><path d="M6 20l6-6 4 4 8-9" fill="none" stroke="#00463c" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><circle cx="24" cy="9" r="2.6" fill="#ff6f59"/></svg>NextSession</a>
+  <a class="brand" href="https://nextsession.in/" title="Next Session home" aria-label="Next Session home"><svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true"><rect width="30" height="30" rx="8" fill="#e6f5c8"/><path d="M6 20l6-6 4 4 8-9" fill="none" stroke="#00463c" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><circle cx="24" cy="9" r="2.6" fill="#ff6f59"/></svg>NextSession</a>
   <nav class="menu" aria-label="Main"><a href="#today">Today</a><a href="#markets">Markets</a><a href="#fno">F&amp;O</a><a href="#sebi">SEBI</a><a href="#calendar">Calendar</a><a href="#about">About</a></nav>
   <span class="pill">Last updated <b id="prep"></b></span>
 </div></header>
@@ -556,7 +548,7 @@ const cls = (v, inv) => v == null || v === 0 ? '' : ((v > 0) !== !!inv ? 'up' : 
 
 const b = D.brief[0];
 const evs = D.events.slice().sort((a, c) => a.date.localeCompare(c.date));
-const pageUpdated = "Tue 8 Dec 2026, 06:37 IST"; // e31e126c110adb34044e80776038ed0b4819c61ec66def849aabcce2ebae8d65
+const pageUpdated = "Tue 8 Dec 2026, 06:45 IST"; // 6c9342394199a7a69275f3fd26b86172afceea2dfdeb5358a3dd1d87d508e842
 $('prep').textContent = pageUpdated;
 if (b.headline) $('hero').textContent = b.headline; // written by each briefing run (RUNBOOK section 4)
 
