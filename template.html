@@ -543,11 +543,16 @@ footer a:hover{color:var(--g)}
 </div></footer>
 <script>
 {
-// theme: a saved choice wins, otherwise follow the device; the button flips it
-{const r=document.documentElement;try{const t=localStorage.getItem("ns-brief-theme");if(t==="dark"||t==="light")r.dataset.theme=t;}catch(e){}
-if(!r.dataset.theme)r.dataset.theme=matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light";
-const b=document.getElementById("themeBtn"),lbl=(b)=>{const d=document.documentElement.dataset.theme==="dark";const t=d?"Switch to light mode":"Switch to dark mode";b.setAttribute("aria-label",t);b.title=t;};lbl(b);
-b.addEventListener("click",()=>{r.dataset.theme=r.dataset.theme==="dark"?"light":"dark";try{localStorage.setItem("ns-brief-theme",r.dataset.theme);}catch(e){}lbl(b);});}
+// theme: one light/dark choice shared by every nextsession.in site, in the "ns-theme" cookie
+{const r=document.documentElement,b=document.getElementById("themeBtn");
+const read=()=>{const m=document.cookie.match(/(?:^|; )ns-theme=(dark|light)/);return m?m[1]:"light";};
+const lbl=()=>{const t=r.dataset.theme==="dark"?"Switch to light mode":"Switch to dark mode";b.setAttribute("aria-label",t);b.title=t;};
+const sync=()=>{r.dataset.theme=read();lbl();};
+sync();
+b.addEventListener("click",()=>{const t=r.dataset.theme==="dark"?"light":"dark";r.dataset.theme=t;const d=/(^|\.)nextsession\.in$/.test(location.hostname)?"; domain=nextsession.in":"";
+document.cookie = "ns-theme="+t+d+"; path=/; max-age=31536000; samesite=lax"+(location.protocol==="https:"?"; secure":"");lbl();});
+document.addEventListener("visibilitychange",()=>{if(document.visibilityState==="visible")sync();});
+addEventListener("pageshow",sync);addEventListener("focus",sync);}
 const D = __DATA__;
 D.extra = __EXTRA__;
 D.cues = D.cues.concat(D.extra.extra_cues);
