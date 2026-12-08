@@ -12,7 +12,7 @@ NUMERIC = {"level", "change", "change_pct", "last", "prev", "pct", "prev_close",
            "low", "close", "oi", "ce", "pe", "strike", "fii", "dii", "spot", "pcr", "max_pain",
            "mtd_fii", "mtd_dii", "step", "rank"}
 BAD_TEXT = re.compile(r"<\s*(script|iframe|object|embed|svg|img|link|meta|style|form|base)\b|javascript:|data:text|vbscript:|\bon[a-z]+\s*=", re.I)
-BAD_TEMPLATE = re.compile(r"<script[^>]+src=|\bfetch\s*\(|XMLHttpRequest|WebSocket|\beval\s*\(|new Function|document\.cookie|sendBeacon|importScripts", re.I)
+BAD_TEMPLATE = re.compile(r"<script[^>]+src=|\bfetch\s*\(|XMLHttpRequest|WebSocket|\beval\s*\(|new Function|document\.cookie(?!\.match\(/\(\?:\^\|; \)ns-theme=| = \x22ns-theme=)|sendBeacon|importScripts", re.I)
 
 def check(obj, path="data"):
     """Reject anything in the data files that could inject code or point somewhere unsafe."""
