@@ -4,16 +4,16 @@
   "section": "top",
   "rank": 2,
   "priority": "High",
-  "headline": "Nifty moves above Monday’s close after a flat open",
-  "what": "The Nifty 50 traded at 25,984.20, up 0.24% at 10:01 IST, after opening nearly flat. The Sensex was at 84,670.57, up 0.23% at 09:46 IST. Reuters reported that IT stocks pulled back early after leading Monday’s gains.",
+  "headline": "Nifty moves above 26,100 as morning gains extend",
+  "what": "The Nifty 50 reached 26,100.15, up 0.69% at 10:55 IST, from 25,984.20 at 10:01 IST. The Sensex was at 84,998.37, up 0.62% at 10:40 IST. Reuters reported that IT stocks pulled back early after leading Monday’s gains.",
   "who": "Indian IT exporters and Nifty 50",
-  "why": "The Nifty is trading above Monday’s 25,921.20 close on the first weekly expiry under NSE’s revised settlement rules.",
+  "why": "The morning advance comes on the first weekly expiry under NSE’s revised settlement rules.",
   "watch": "The 15:30 IST expiry for contracts expiring today and the US Fed decision later this week.",
   "symbols": "LTM, COFORGE, HCLTECH",
   "source": "Yahoo Finance (intraday quotes); Reuters (opening context)",
   "source_url": "https://finance.yahoo.com/quote/%5ENSEI/",
-  "event_time": "Tue 8 Dec, 09:46–10:01 IST",
-  "updated": "Tue 8 Dec 2026, 10:02 IST"
+  "event_time": "Tue 8 Dec, 10:40–10:55 IST",
+  "updated": "Tue 8 Dec 2026, 10:56 IST"
  },
  {
   "id": "t2",

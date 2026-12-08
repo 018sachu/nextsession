@@ -55,11 +55,22 @@
   "source_url": "https://www.tatasteel.com/media/26715/tata-steel-announcement-bm-apl.pdf"
  },
  {
+  "id": "e-matangi-debut",
+  "date": "2026-12-08",
+  "day": "Tue 8 Dec",
+  "time_ist": "Reported 10:03",
+  "event": "Matangi Rubber debuts at ₹172 on NSE and ₹173 on BSE against an issue price of ₹172",
+  "affects": "IPO market sentiment",
+  "priority": "Background",
+  "source": "The Economic Times",
+  "source_url": "https://m.economictimes.com/markets/stocks/news/matangi-rubber-shares-make-muted-d-street-debut-list-at-0-58-premium-over-ipo-price/articleshow/136547854.cms"
+ },
+ {
   "id": "e30",
   "date": "2026-12-08",
   "day": "Tue 8 Dec",
-  "time_ist": "Market hours",
-  "event": "Matangi Rubber lists (tentative); Integris Medtech IPO closes",
+  "time_ist": "Subscription closes",
+  "event": "Integris Medtech IPO closes",
   "affects": "IPO market sentiment",
   "priority": "Background",
   "source": "Dhan IPO calendar",
