@@ -708,14 +708,14 @@
    "id": "us10y",
    "group": "Global macro",
    "name": "US 10-year yield (%)",
-   "level": 5.02,
-   "change": 0.0,
+   "level": 4.99,
+   "change": -0.02,
    "change_pct": null,
    "good_when": "none",
-   "as_of": "7 Dec close (Investrade, 16:05 ET / 02:35 IST)",
-   "note": "The 10-year Treasury yield was little changed near 5.02% on Monday as stocks fell, ahead of the Fed decision due Wednesday 9 Dec, where a quarter-point hike is expected. The source gives no finer change than 0.00.",
-   "source": "Investrade (Quotemedia data, Hammerstone Markets commentary)",
-   "source_url": "https://investrade.com/market-review-december-07-2026/"
+   "as_of": "8 Dec 2026 (Trading Economics, intraday; time not shown)",
+   "note": "Trading Economics says the 10-year yield eased about 2 basis points to 4.99% on Tuesday, ahead of the Fed decision due Wednesday 9 Dec (US time). Its quote table shows a smaller move, so treat the change as approximate.",
+   "source": "Trading Economics",
+   "source_url": "https://tradingeconomics.com/united-states/government-bond-yield"
   },
   {
    "id": "dxy",
@@ -734,15 +734,15 @@
   {
    "id": "gold",
    "group": "Global macro",
-   "name": "Gold, spot ($/oz)",
-   "level": 3784.8,
-   "change": 1.5,
-   "change_pct": 0.04,
+   "name": "Gold ($/oz)",
+   "level": 3787.33,
+   "change": 6.61,
+   "change_pct": 0.17,
    "good_when": "none",
-   "as_of": "7 Dec close (Investrade, 16:05 ET / 02:35 IST)",
-   "note": "Gold was near $3,785 at Monday’s close, up $1.50, holding Friday’s payrolls-driven gain. The source does not say whether the quote is spot or futures; its text gives $3,784.50.",
-   "source": "Investrade (Quotemedia data)",
-   "source_url": "https://investrade.com/market-review-december-07-2026/"
+   "as_of": "8 Dec 2026 (Trading Economics, intraday; time not shown)",
+   "note": "Trading Economics put gold at $3,787.33 on Tuesday, against $3,780.72 the previous day; its summary table showed a slightly lower $3,778.62. The quote is based on OTC/CFD prices, not an official benchmark.",
+   "source": "Trading Economics",
+   "source_url": "https://tradingeconomics.com/commodity/gold"
   },
   {
    "id": "usvix",
