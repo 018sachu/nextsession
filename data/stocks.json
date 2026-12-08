@@ -27,9 +27,9 @@
   "watch": "NSE and BSE block-deal disclosures naming the seller and buyers, and whether the stock holds near the ₹187 deal price.",
   "source": "Kotak Neo, citing CNBC-TV18 sources",
   "source_url": "https://www.kotakneo.com/news/stocks/adani-power-block-deal-sees-734-crore-shares-worth-13650-crore-change-hands-as-global-fund-likely-exits/",
-  "last": null,
-  "prev": null,
-  "pct": null
+  "last": 186.94,
+  "prev": 197.76,
+  "pct": -5.47
  },
  {
   "symbol": "BHARATFORG",
