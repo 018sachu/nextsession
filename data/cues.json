@@ -98,7 +98,7 @@
  },
  {
   "id": "kospi",
-  "group": "Asia (Tue morning)",
+  "group": "Asia (Tue close)",
   "name": "Kospi",
   "level": 5328.41,
   "change": 104.47,
@@ -112,7 +112,7 @@
  },
  {
   "id": "nikkei",
-  "group": "Asia (Tue morning)",
+  "group": "Asia (Tue close)",
   "name": "Nikkei 225",
   "level": 60012.33,
   "change": 388.97,
@@ -126,7 +126,7 @@
  },
  {
   "id": "hsi",
-  "group": "Asia (Tue morning)",
+  "group": "Asia (Tue close)",
   "name": "Hang Seng",
   "level": 22555.34,
   "change": 203.48,
@@ -139,7 +139,7 @@
  },
  {
   "id": "shcomp",
-  "group": "Asia (Tue morning)",
+  "group": "Asia (Tue close)",
   "name": "Shanghai Composite",
   "level": 3639.6,
   "change": 38.98,
