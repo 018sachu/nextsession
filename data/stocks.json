@@ -11,9 +11,9 @@
   "watch": "Further commissioning disclosures for the Khavda project.",
   "source": "Adani Green exchange filing, reproduced by BazaarWatch",
   "source_url": "https://www.bazaarwatch.com/announcement/367630/adani-green-energy-limited-updates",
-  "last": 1205.0,
-  "prev": 1200.0,
-  "pct": 0.42
+  "last": 1210.5,
+  "prev": 1205.0,
+  "pct": 0.46
  },
  {
   "symbol": "BHARATFORG",
@@ -27,9 +27,9 @@
   "watch": "Any exchange filing or formal award notice confirming the consortium’s scope and terms.",
   "source": "Reuters, 7 Dec 20:37 IST",
   "source_url": "https://www.reuters.com/world/india/consortium-including-bharat-forge-develop-indias-fifth-generation-fighter-jets-2026-12-07/",
-  "last": 1842.0,
-  "prev": 1804.0,
-  "pct": 2.11
+  "last": 1967.2,
+  "prev": 1842.0,
+  "pct": 6.8
  },
  {
   "symbol": "NMDC",
@@ -43,9 +43,9 @@
   "watch": "Further pricing or sales-volume disclosures from NMDC.",
   "source": "NMDC NSE filing, 8 Dec 00:35 IST",
   "source_url": "https://nsearchives.nseindia.in/corporate/NMDC_08122026003519_NMDCIronoreprices08122026.pdf",
-  "last": 67.8,
-  "prev": 67.2,
-  "pct": 0.89
+  "last": 67.73,
+  "prev": 67.8,
+  "pct": -0.1
  },
  {
   "symbol": "GODREJPROP",
@@ -59,9 +59,9 @@
   "watch": "Booking and collection figures in the next operational update.",
   "source": "Godrej Properties NSE filing, 8 Dec 05:54 IST",
   "source_url": "https://nsearchives.nseindia.in/corporate/GODREJPROP_08122026055433_SEIntimation081226.pdf",
-  "last": 1791.0,
-  "prev": 1825.6,
-  "pct": -1.9
+  "last": 1873.1,
+  "prev": 1791.0,
+  "pct": 4.58
  },
  {
   "symbol": "DRREDDY",
@@ -75,9 +75,9 @@
   "watch": "US launch timing and commercial updates from Dr. Reddy’s and Alvotech.",
   "source": "Dr. Reddy’s NSE filing, 5 Dec",
   "source_url": "https://nsearchives.nseindia.com/corporate/DRREDDY_05122026090321_DRL_SE_intimation_Press_release_05122026_Signed.pdf",
-  "last": 1437.0,
-  "prev": 1383.6,
-  "pct": 3.86
+  "last": 1446.8,
+  "prev": 1437.0,
+  "pct": 0.68
  },
  {
   "symbol": "ADANIPORTS",
@@ -92,9 +92,9 @@
   "watch": "Further exchange disclosures on completion and the terminal expansion timetable.",
   "source": "Business Standard",
   "source_url": "https://www.business-standard.com/companies/news/adani-ports-acquires-karanja-terminal-for-682-crore-after-nclt-approval-126120600528_1.html",
-  "last": 1922.5,
-  "prev": 1917.0,
-  "pct": 0.29
+  "last": 1907.1,
+  "prev": 1922.5,
+  "pct": -0.8
  },
  {
   "symbol": "APLAPOLLO",
@@ -109,9 +109,9 @@
   "watch": "Next dated NSE ban list and market-wide position limit reading.",
   "source": "NSE ban file; MWPL from Equity Timer and Strota",
   "source_url": "https://archives.nseindia.com/content/fo/fo_secban.csv",
-  "last": 1560.0,
-  "prev": 1587.7,
-  "pct": -1.74
+  "last": 1568.2,
+  "prev": 1560.0,
+  "pct": 0.53
  },
  {
   "symbol": "HDFCBANK",
@@ -125,9 +125,9 @@
   "watch": "The resignation letter and any follow-up on management responsibilities.",
   "source": "HDFC Bank NSE filing, 7 Dec 23:22 IST",
   "source_url": "https://nsearchives.nseindia.in/corporate/HDFCBANK3_07122026232143_SE_Intimation-_Rakesh_Singh.pdf",
-  "last": 869.0,
-  "prev": 862.1,
-  "pct": 0.8
+  "last": 870.9,
+  "prev": 869.0,
+  "pct": 0.22
  },
  {
   "symbol": "AUBANK",
@@ -141,9 +141,9 @@
   "watch": "The final issue price, size and share allotment.",
   "source": "AU Small Finance Bank exchange disclosure; Moneycontrol and Mint",
   "source_url": "https://www.moneycontrol.com/news/business/banks/au-small-finance-bank-opens-rs-4-000-cr-qip-with-upsize-option-sets-floor-price-at-rs-992-25-share-14098199.html",
-  "last": 971.8,
-  "prev": 963.0,
-  "pct": 0.91
+  "last": 971.0,
+  "prev": 971.8,
+  "pct": -0.08
  },
  {
   "symbol": "FORTIS",
@@ -158,9 +158,9 @@
   "watch": "Shareholder voting opens 8 December at 09:00 IST and closes 6 January 2027 at 17:00 IST. Watch for the vote results and regulatory approvals.",
   "source": "Fortis exchange disclosures and postal ballot notice",
   "source_url": "https://www.fortishealthcare.com/investor/general%20meeting%20and%20postal%20ballots/postal%20ballot%20notice%20dec%2007%202026#page=3",
-  "last": 871.0,
-  "prev": 860.5,
-  "pct": 1.22
+  "last": 885.8,
+  "prev": 871.0,
+  "pct": 1.7
  },
  {
   "symbol": "TATASTEEL",
@@ -174,9 +174,9 @@
   "watch": "Detailed public statement and draft letter of offer due 8 December.",
   "source": "Tata Steel exchange disclosure",
   "source_url": "https://www.tatasteel.com/media/26715/tata-steel-announcement-bm-apl.pdf",
-  "last": 162.5,
-  "prev": 161.9,
-  "pct": 0.37
+  "last": 165.6,
+  "prev": 162.5,
+  "pct": 1.91
  },
  {
   "symbol": "AMBUJACEM",
@@ -190,9 +190,9 @@
   "watch": "Next dated NSE ban list and market-wide position limit reading.",
   "source": "NSE ban file; MWPL from Equity Timer and Strota",
   "source_url": "https://archives.nseindia.com/content/fo/fo_secban.csv",
-  "last": 367.1,
-  "prev": 368.0,
-  "pct": -0.24
+  "last": 373.4,
+  "prev": 367.1,
+  "pct": 1.72
  },
  {
   "symbol": "KAYNES",
@@ -206,9 +206,9 @@
   "watch": "Next dated NSE ban list and market-wide position limit reading.",
   "source": "NSE ban file; MWPL from Equity Timer and Strota",
   "source_url": "https://archives.nseindia.com/content/fo/fo_secban.csv",
-  "last": 2723.0,
-  "prev": 2747.0,
-  "pct": -0.87
+  "last": 2743.0,
+  "prev": 2723.0,
+  "pct": 0.73
  },
  {
   "symbol": "ADANIENT",
@@ -222,9 +222,9 @@
   "watch": "Subscription levels and final allotment.",
   "source": "The Economic Times, 7 Dec 09:00 IST",
   "source_url": "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-adani-enterprises-iocl-share-price-07-december-2026/liveblog/136512124.cms",
-  "last": 2613.9,
-  "prev": 2612.9,
-  "pct": 0.04
+  "last": 2566.8,
+  "prev": 2613.9,
+  "pct": -1.8
  },
  {
   "symbol": "MANAPPURAM",
@@ -238,8 +238,8 @@
   "watch": "Next exchange limit reading and dated ban list.",
   "source": "Equity Timer and Strota, citing NSE end-of-day data",
   "source_url": "https://equitytimer.com/market-data/fo-ban-list/",
-  "last": 268.85,
-  "prev": 266.85,
-  "pct": 0.75
+  "last": 275.85,
+  "prev": 268.85,
+  "pct": 2.6
  }
 ]
