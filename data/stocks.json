@@ -16,6 +16,22 @@
   "pct": 0.46
  },
  {
+  "symbol": "ADANIPOWER",
+  "name": "Adani Power",
+  "tags": [
+   "Block deal"
+  ],
+  "impact": "High",
+  "headline": "About ₹13,650 crore of Adani Power shares change hands in block deals",
+  "detail": "Soon after Tuesday’s open, about 73.4 crore shares (roughly 3.6–3.8% of equity) traded in block deals at around ₹187 each, according to reports citing CNBC-TV18 sources. The stock fell as much as about 9% intraday. Reports say a global fund was the likely seller and domestic mutual funds the likely buyers; Bloomberg named GQG Partners as the seller, but neither side had been confirmed by the exchange or the company in the reports read.",
+  "watch": "NSE and BSE block-deal disclosures naming the seller and buyers, and whether the stock holds near the ₹187 deal price.",
+  "source": "Kotak Neo, citing CNBC-TV18 sources",
+  "source_url": "https://www.kotakneo.com/news/stocks/adani-power-block-deal-sees-734-crore-shares-worth-13650-crore-change-hands-as-global-fund-likely-exits/",
+  "last": null,
+  "prev": null,
+  "pct": null
+ },
+ {
   "symbol": "BHARATFORG",
   "name": "Bharat Forge",
   "tags": [

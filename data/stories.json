@@ -34,7 +34,7 @@
  {
   "id": "t-incred",
   "section": "top",
-  "rank": 3,
+  "rank": 5,
   "priority": "Medium",
   "headline": "InCred and Veritas Finance open their IPOs Wednesday",
   "what": "InCred Holdings’ public offer opens on 9 December and closes on 11 December. Its price band is ₹123–130 per share. Veritas Finance also opens Wednesday at ₹333–351 per share.",
@@ -65,8 +65,8 @@
  },
  {
   "id": "t4",
-  "section": "top",
-  "rank": 5,
+  "section": "background",
+  "rank": 2,
   "priority": "Medium",
   "headline": "Brent moves back above $90 in European trading",
   "what": "Brent crude futures rose to $90.61 a barrel at 16:51 IST, up 0.80% from Monday’s $89.89 settlement. Chinese customs data showed November crude imports averaged 12.24 million barrels a day, Reuters reported.",
@@ -96,22 +96,6 @@
   "updated": "4 Dec, 16:40 IST"
  },
  {
-  "id": "b-apollo",
-  "section": "background",
-  "rank": 4,
-  "priority": "Background",
-  "headline": "Apollo Micro Systems discloses ₹439.77 crore of orders",
-  "what": "Apollo Micro Systems disclosed orders totalling ₹439.769 crore from DRDO, defence public-sector companies and private companies in its 7 December exchange notice.",
-  "who": "Apollo Micro Systems and defence suppliers",
-  "why": "The orders add to the company’s contracted work.",
-  "watch": "Any subsequent disclosure of delivery schedules.",
-  "symbols": "APOLLO",
-  "source": "Apollo Micro Systems exchange filing via BazaarWatch",
-  "source_url": "https://bazaarwatch.com/announcement/364990/apollo-micro-systems-limited-general-updates",
-  "event_time": "7 Dec, 08:56 IST exchange filing",
-  "updated": "Mon 7 Dec 2026, 14:04 IST"
- },
- {
   "id": "b-offer",
   "section": "background",
   "rank": 1,
@@ -130,7 +114,7 @@
  {
   "id": "b-steelx",
   "section": "background",
-  "rank": 5,
+  "rank": 4,
   "priority": "Medium",
   "headline": "Steel Exchange India details ₹5,194 crore plant plan",
   "what": "The company’s exchange release describes a proposed one-million-tonne-per-year specialty steel plant in Andhra Pradesh. The state approved land and infrastructure support and fiscal incentives of up to ₹1,715.50 crore.",
@@ -142,5 +126,21 @@
   "source_url": "https://bazaarwatch.com/announcement/365296/steel-exchange-india-limited-press-release",
   "event_time": "Mon 7 Dec, 14:04 IST exchange release",
   "updated": "Mon 7 Dec 2026, 18:02 IST"
+ },
+ {
+  "id": "t6",
+  "section": "top",
+  "rank": 3,
+  "priority": "High",
+  "headline": "FIIs sell ₹10,230 crore net on day of large Adani Power block deals",
+  "what": "Foreign institutions were net sellers of ₹10,230 crore in Tuesday’s cash market while domestic institutions bought a net ₹14,879 crore, per NSE-based figures published by Chartix. The same morning, about ₹13,650 crore of Adani Power shares changed hands in block deals at around ₹187 a share; reports said a global fund was the likely seller and domestic mutual funds the likely buyers.",
+  "who": "Adani Power and Adani group stocks, overall foreign-flow tallies, the rupee",
+  "why": "A single large foreign exit can swing the daily flow figure sharply, which matters when reading December’s month-to-date foreign flows (now net negative).",
+  "watch": "Exchange block-deal disclosures naming the parties, and whether NSE’s official provisional figures match.",
+  "symbols": "ADANIPOWER",
+  "source": "Chartix (NSE cash flows); Kotak Neo (block deal)",
+  "source_url": "https://chartix.in/tools/fii-dii",
+  "event_time": "Tue 8 Dec, 18:30 IST",
+  "updated": "Tue 8 Dec 2026, 18:40 IST"
  }
 ]

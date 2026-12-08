@@ -182,27 +182,27 @@
   "id": "fii",
   "group": "Flows & positioning",
   "name": "FII/FPI net cash (₹ cr)",
-  "level": 683.64,
+  "level": -10230.0,
   "change": null,
   "change_pct": null,
   "good_when": "up",
-  "as_of": "7 Dec cash session (reported 19:10 IST)",
-  "note": "Provisional net buying in the combined NSE, BSE and MSEI cash market.",
-  "source": "FinanceJi and Jivani Markets, citing NSE provisional data",
-  "source_url": "https://financeji.in/news/fii-dii-data-7-december-2026"
+  "as_of": "8 Dec cash session (published 18:30 IST)",
+  "note": "Net selling of ₹10,230 crore (bought ₹18,908 cr, sold ₹29,138 cr). The same session saw about ₹13,650 crore of Adani Power block deals. Only one source had published the 8 Dec figures when checked.",
+  "source": "Chartix, citing NSE cash-market data",
+  "source_url": "https://chartix.in/tools/fii-dii"
  },
  {
   "id": "dii",
   "group": "Flows & positioning",
   "name": "DII net cash (₹ cr)",
-  "level": 3344.6,
+  "level": 14879.0,
   "change": null,
   "change_pct": null,
   "good_when": "up",
-  "as_of": "7 Dec cash session (reported 19:10 IST)",
-  "note": "Provisional net buying in the combined NSE, BSE and MSEI cash market.",
-  "source": "FinanceJi and Jivani Markets, citing NSE provisional data",
-  "source_url": "https://financeji.in/news/fii-dii-data-7-december-2026"
+  "as_of": "8 Dec cash session (published 18:30 IST)",
+  "note": "Net buying of ₹14,879 crore (bought ₹30,565 cr, sold ₹15,686 cr). Only one source had published the 8 Dec figures when checked.",
+  "source": "Chartix, citing NSE cash-market data",
+  "source_url": "https://chartix.in/tools/fii-dii"
  },
  {
   "id": "maxpain",
