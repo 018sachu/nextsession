@@ -16,6 +16,22 @@
   "pct": 2.11
  },
  {
+  "symbol": "NMDC",
+  "name": "NMDC",
+  "tags": [
+   "Pricing update"
+  ],
+  "impact": "Medium",
+  "headline": "NMDC sets iron ore prices effective 8 December",
+  "detail": "NMDC’s NSE filing puts lump ore at ₹5,400 per tonne and fines at ₹4,500 per tonne from 8 December. The prices exclude royalties, applicable taxes and other levies.",
+  "watch": "Further pricing or sales-volume disclosures from NMDC.",
+  "source": "NMDC NSE filing, 8 Dec 00:35 IST",
+  "source_url": "https://nsearchives.nseindia.in/corporate/NMDC_08122026003519_NMDCIronoreprices08122026.pdf",
+  "last": null,
+  "prev": null,
+  "pct": null
+ },
+ {
   "symbol": "GODREJPROP",
   "name": "Godrej Properties",
   "tags": [
@@ -72,11 +88,11 @@
    "In F&O ban"
   ],
   "impact": "High",
-  "headline": "On the reported 8 December F&O ban list",
-  "detail": "Strota and Equity Timer list the stock in the ban for Tuesday. It used 86.5% of its market-wide position limit at the 7 December close. Only position-reducing derivatives trades are allowed during the ban. Tata Steel’s detailed public statement and draft letter of offer are due on 8 December.",
+  "headline": "On NSE’s 8 December F&O ban list",
+  "detail": "NSE lists the stock in the ban for Tuesday. It used 86.5% of its market-wide position limit at the 7 December close. Only position-reducing derivatives trades are allowed during the ban. Tata Steel’s detailed public statement and draft letter of offer are due on 8 December.",
   "watch": "Next dated NSE ban list and market-wide position limit reading.",
-  "source": "Equity Timer and Strota, citing NSE end-of-day data",
-  "source_url": "https://equitytimer.com/market-data/fo-ban-list/",
+  "source": "NSE ban file; MWPL from Equity Timer and Strota",
+  "source_url": "https://archives.nseindia.com/content/fo/fo_secban.csv",
   "last": 1560.0,
   "prev": 1587.7,
   "pct": -1.74
@@ -153,11 +169,11 @@
    "In F&O ban"
   ],
   "impact": "Medium",
-  "headline": "On the reported 8 December F&O ban list",
-  "detail": "Strota and Equity Timer list the stock in the ban for Tuesday. It used 94.1% of its market-wide position limit at the 7 December close. Only position-reducing derivatives trades are allowed during the ban.",
+  "headline": "On NSE’s 8 December F&O ban list",
+  "detail": "NSE lists the stock in the ban for Tuesday. It used 94.1% of its market-wide position limit at the 7 December close. Only position-reducing derivatives trades are allowed during the ban.",
   "watch": "Next dated NSE ban list and market-wide position limit reading.",
-  "source": "Equity Timer and Strota, citing NSE end-of-day data",
-  "source_url": "https://equitytimer.com/market-data/fo-ban-list/",
+  "source": "NSE ban file; MWPL from Equity Timer and Strota",
+  "source_url": "https://archives.nseindia.com/content/fo/fo_secban.csv",
   "last": 367.1,
   "prev": 368.0,
   "pct": -0.24
@@ -169,11 +185,11 @@
    "In F&O ban"
   ],
   "impact": "Medium",
-  "headline": "On the reported 8 December F&O ban list",
-  "detail": "Strota and Equity Timer list the stock in the ban for Tuesday. It used 104.1% of its market-wide position limit at the 7 December close. Only position-reducing derivatives trades are allowed during the ban.",
+  "headline": "On NSE’s 8 December F&O ban list",
+  "detail": "NSE lists the stock in the ban for Tuesday. It used 104.1% of its market-wide position limit at the 7 December close. Only position-reducing derivatives trades are allowed during the ban.",
   "watch": "Next dated NSE ban list and market-wide position limit reading.",
-  "source": "Equity Timer and Strota, citing NSE end-of-day data",
-  "source_url": "https://equitytimer.com/market-data/fo-ban-list/",
+  "source": "NSE ban file; MWPL from Equity Timer and Strota",
+  "source_url": "https://archives.nseindia.com/content/fo/fo_secban.csv",
   "last": 2723.0,
   "prev": 2747.0,
   "pct": -0.87
@@ -194,22 +210,6 @@
   "last": 4078.9,
   "prev": 4121.4,
   "pct": -1.03
- },
- {
-  "symbol": "LT",
-  "name": "Larsen & Toubro",
-  "tags": [
-   "Order win"
-  ],
-  "impact": "High",
-  "headline": "Wins 'major' Bengaluru airport T2 order a day after navy corvette deal",
-  "detail": "On 2 Dec L&T said Bangalore International Airport Ltd awarded it the Phase-II expansion of Terminal 2 at Kempegowda airport, lifting capacity to 45 million passengers a year. L&T calls it a 'major' order, which Business Today puts at ₹5,000–10,000 crore. On 1 Dec it reported ₹10,000–15,000 crore of corvette orders from GRSE. Business Today had the stock about 0.9% lower intraday.",
-  "watch": "Order-inflow commentary; how the stock trades against a weak market.",
-  "source": "L&T press release; Business Today",
-  "source_url": "https://www.larsentoubro.com/pressreleases/2026/2026-12-02-lt-wins-major-order-for-bengaluru-airport-expansion",
-  "last": 4150.0,
-  "prev": 4110.7,
-  "pct": 0.96
  },
  {
   "symbol": "ADANIENT",
