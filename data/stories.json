@@ -4,16 +4,16 @@
   "section": "top",
   "rank": 2,
   "priority": "High",
-  "headline": "Nifty slips below 26,100 after morning advance",
-  "what": "The Nifty 50 was at 26,060.50, up 0.54% at 12:01 IST, after touching 26,100.15 at 10:55 IST. The Sensex stood at 85,148.53, up 0.79% at 11:46 IST. Reuters reported an early pullback in IT after Monday’s gains.",
-  "who": "Indian IT exporters and Nifty 50",
+  "headline": "Nifty trims gains while Nikkei closes above 60,000",
+  "what": "The Nifty 50 was at 26,014.55, up 0.36% at 13:05 IST, after reaching 26,100.15 earlier. The Sensex stood at 84,875.30, up 0.47% at 12:50 IST. Japan’s Nikkei closed at 60,012.33, up 0.65%, and South Korea’s Kospi closed 2.00% higher at 5,328.41.",
+  "who": "Nifty 50, Sensex and Asian equities",
   "why": "The Nifty gave back part of its morning advance on the first weekly expiry under NSE’s revised settlement rules.",
   "watch": "The 15:30 IST expiry for contracts expiring today and the US Fed decision later this week.",
   "symbols": "LTM, COFORGE, HCLTECH",
-  "source": "Yahoo Finance (intraday quotes); Reuters (opening context)",
+  "source": "Yahoo Finance (India); Nikkei Indexes and Yonhap (Asia)",
   "source_url": "https://finance.yahoo.com/quote/%5ENSEI/",
-  "event_time": "Tue 8 Dec, 11:46–12:01 IST",
-  "updated": "Tue 8 Dec 2026, 12:02 IST"
+  "event_time": "Tue 8 Dec, 12:00–13:05 IST",
+  "updated": "Tue 8 Dec 2026, 13:06 IST"
  },
  {
   "id": "t2",

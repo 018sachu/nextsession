@@ -1,5 +1,21 @@
 [
  {
+  "symbol": "ADANIGREEN",
+  "name": "Adani Green Energy",
+  "tags": [
+   "Capacity expansion"
+  ],
+  "impact": "Medium",
+  "headline": "Adani Green commissions 3,510 MWh of battery storage at Khavda",
+  "detail": "Adani Green said in its 8 December exchange disclosure that subsidiaries put 3,510 MWh of battery storage into commercial operation at Khavda, Gujarat. The additions brought its operational battery storage capacity to 10,142 MWh.",
+  "watch": "Further commissioning disclosures for the Khavda project.",
+  "source": "Adani Green exchange filing, reproduced by BazaarWatch",
+  "source_url": "https://www.bazaarwatch.com/announcement/367630/adani-green-energy-limited-updates",
+  "last": null,
+  "prev": null,
+  "pct": null
+ },
+ {
   "symbol": "BHARATFORG",
   "name": "Bharat Forge",
   "tags": [
@@ -193,23 +209,6 @@
   "last": 2723.0,
   "prev": 2747.0,
   "pct": -0.87
- },
- {
-  "symbol": "BSE",
-  "name": "BSE Ltd",
-  "tags": [
-   "Regulatory",
-   "New product"
-  ],
-  "impact": "Medium",
-  "headline": "SEBI nod for derivatives on the MSCI BSE India Index",
-  "detail": "BSE said SEBI approved cash-settled monthly futures and options on the MSCI BSE India Index (165 large and mid-cap companies, about 85% of the Indian equity universe), expiring on the last Thursday of each month; launch date and lot sizes are still to be announced. HDFC Sky had the stock up 1.29% at ₹4,021.10 around 10:20 IST.",
-  "watch": "The launch date and contract specifications from BSE.",
-  "source": "Business Today; HDFC Sky",
-  "source_url": "https://www.businesstoday.in/markets/stocks/story/bse-gets-sebi-nod-to-launch-derivatives-on-msci-bse-india-index-570889-2026-12-03",
-  "last": 4078.9,
-  "prev": 4121.4,
-  "pct": -1.03
  },
  {
   "symbol": "ADANIENT",
