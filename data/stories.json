@@ -20,16 +20,16 @@
   "section": "top",
   "rank": 4,
   "priority": "High",
-  "headline": "US stocks rise early after Monday’s tech sell-off",
-  "what": "At 20:02 IST on Tuesday, the S&P 500 traded at 7,243.80 (+0.29%), the Nasdaq Composite at 23,904.13 (+0.33%) and the Dow at 50,565.84 (+0.29%). The Nasdaq had fallen 1.49% at Monday’s close.",
+  "headline": "S&P 500 and Dow turn lower after a firmer open",
+  "what": "At 21:57 IST on Tuesday, the S&P 500 traded at 7,214.94 (−0.11%), the Dow at 50,382.01 (−0.08%) and the Nasdaq Composite at 23,836.22 (+0.04%). All three had risen shortly after the open.",
   "who": "Global equities, foreign flows and Indian IT exporters",
-  "why": "US cash indexes gained in early trading ahead of the Fed decision.",
+  "why": "The early US rebound faded ahead of the Fed decision.",
   "watch": "Tuesday’s US cash-market close and Nvidia’s delayed quarterly filing.",
   "symbols": "",
   "source": "Yahoo Finance, US cash-market quotes",
   "source_url": "https://finance.yahoo.com/markets/world-indices/",
-  "event_time": "Tue 8 Dec, 20:02 IST",
-  "updated": "Tue 8 Dec 2026, 20:03 IST"
+  "event_time": "Tue 8 Dec, 21:57 IST",
+  "updated": "Tue 8 Dec 2026, 21:58 IST"
  },
  {
   "id": "t-incred",
@@ -68,16 +68,16 @@
   "section": "background",
   "rank": 2,
   "priority": "Medium",
-  "headline": "Brent moves back above $90 in European trading",
-  "what": "Brent crude futures rose to $90.61 a barrel at 16:51 IST, up 0.80% from Monday’s $89.89 settlement. Chinese customs data showed November crude imports averaged 12.24 million barrels a day, Reuters reported.",
+  "headline": "Brent slips below $90 as European trading winds down",
+  "what": "Brent crude futures were $89.59 a barrel at 21:47 IST, down 0.33% from Monday’s $89.89 settlement. They traded at $90.61 earlier in the evening.",
   "who": "Oil marketers (BPCL, HPCL, IOC), paints, aviation, the rupee",
   "why": "Crude volatility can affect India’s import bill, the rupee and fuel-intensive businesses.",
   "watch": "US-session oil prices and updates on supply and shipping.",
   "symbols": "BPCL, HINDPETRO, IOC",
   "source": "Yahoo Finance (Tuesday quote); Reuters (China customs data)",
   "source_url": "https://finance.yahoo.com/quote/BZ%3DF/",
-  "event_time": "Tue 8 Dec, 16:51 IST",
-  "updated": "Tue 8 Dec 2026, 17:02 IST"
+  "event_time": "Tue 8 Dec, 21:47 IST",
+  "updated": "Tue 8 Dec 2026, 21:58 IST"
  },
  {
   "id": "b1",
