@@ -100,15 +100,14 @@
   "id": "kospi",
   "group": "Asia (Tue morning)",
   "name": "Kospi",
-  "level": 5263.17,
-  "change": 39.23,
-  "change_pct": 0.75,
+  "level": 5281.47,
+  "change": 57.53,
+  "change_pct": 1.1,
   "good_when": "up",
-  "as_of": "8 Dec, 11:15 KST / 07:45 IST",
-  "note": "Tuesday morning cash-market quote. Change is versus Monday’s close.",
-  "source": "Yahoo Finance",
-  "source_url": "https://finance.yahoo.com/quote/%5EKS11/",
-  "quote_at": "2026-12-08T02:15:40+00:00"
+  "as_of": "8 Dec, 11:39 KST / 08:09 IST",
+  "note": "Tuesday morning delayed reading. Change is versus Monday’s close of 5,223.94.",
+  "source": "Edge Consultancy Asia market wrap (Korea Exchange data)",
+  "source_url": "https://edgeconsultancykw.com/asia-market-wrap-8-december-2026/"
  },
  {
   "id": "nikkei",
