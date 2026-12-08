@@ -155,15 +155,15 @@
   "id": "brent",
   "group": "Commodities & FX",
   "name": "Brent crude futures",
-  "level": 90.64,
-  "change": 0.75,
-  "change_pct": 0.83,
+  "level": 90.75,
+  "change": 0.86,
+  "change_pct": 0.96,
   "good_when": "down",
-  "as_of": "9 Dec, 00:51 IST (futures quote)",
-  "note": "Futures quote compared with Monday’s $89.89 settlement.",
-  "source": "Yahoo Finance",
-  "source_url": "https://finance.yahoo.com/quote/BZ%3DF/",
-  "quote_at": "2026-12-08T19:21:50+00:00"
+  "as_of": "9 Dec, 01:00 IST (8 Dec ICE settlement)",
+  "note": "Reuters reported the ICE Brent settlement at $90.75 a barrel, up $0.86 from Monday’s $89.89 settlement.",
+  "source": "Reuters (ICE settlement)",
+  "source_url": "https://www.reuters.com/business/energy/oil-extends-decline-surplus-concern-outweighs-hormuz-shipping-risk-2026-12-08/",
+  "quote_at": "2026-12-08T19:30:00+00:00"
  },
  {
   "id": "usdinr",
@@ -187,9 +187,9 @@
   "change_pct": null,
   "good_when": "up",
   "as_of": "8 Dec cash session (published 18:30 IST)",
-  "note": "Net selling of ₹10,230 crore (bought ₹18,908 cr, sold ₹29,138 cr). The same session saw about ₹13,650 crore of Adani Power block deals. Tapetide's NSE provisional table shows the same figures as Chartix.",
-  "source": "Tapetide (NSE provisional); matches Chartix",
-  "source_url": "https://tapetide.com/insight/reports/fii-dii-flows/2026-12"
+  "note": "Net selling of ₹10,230.39 crore. The same session included ₹10,153.38 crore of reported Adani Power bulk sales by two GQG-linked funds. The NSE figures are aggregate cash flows.",
+  "source": "NSE provisional cash activity",
+  "source_url": "https://www.nseindia.com/reports/fii-dii"
  },
  {
   "id": "dii",

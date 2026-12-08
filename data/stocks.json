@@ -19,14 +19,14 @@
   "symbol": "ADANIPOWER",
   "name": "Adani Power",
   "tags": [
-   "Block deal"
+   "Bulk deal"
   ],
   "impact": "High",
-  "headline": "About ₹13,650 crore of Adani Power shares change hands in block deals",
-  "detail": "Soon after Tuesday’s open, about 73.4 crore shares (roughly 3.6–3.8% of equity) traded in block deals at around ₹187 each, according to reports citing CNBC-TV18 sources. The stock fell as much as about 9% intraday. Reports say a global fund was the likely seller and domestic mutual funds the likely buyers; Bloomberg named GQG Partners as the seller, but neither side had been confirmed by the exchange or the company in the reports read.",
-  "watch": "NSE and BSE block-deal disclosures naming the seller and buyers, and whether the stock holds near the ₹187 deal price.",
-  "source": "Kotak Neo, citing CNBC-TV18 sources",
-  "source_url": "https://www.kotakneo.com/news/stocks/adani-power-block-deal-sees-734-crore-shares-worth-13650-crore-change-hands-as-global-fund-likely-exits/",
+  "headline": "NSE records ₹10,153 crore of Adani Power sales by GQG-linked funds",
+  "detail": "NSE’s 8 December bulk-deal report records sales of 11.65 crore shares by GQG Partners Emerging Markets Equity Fund and 44.40 crore by a Goldman Sachs fund linked to GQG Partners. The two sales totalled 56.06 crore shares at an average ₹181.12 each, or ₹10,153.38 crore.",
+  "watch": "Further exchange disclosures on counterparties and ownership changes.",
+  "source": "NSE bulk-deal report, 8 Dec",
+  "source_url": "https://www.nseindia.com/report-detail/display-bulk-and-block-deals",
   "last": 186.94,
   "prev": 197.76,
   "pct": -5.47
@@ -121,8 +121,8 @@
   ],
   "impact": "High",
   "headline": "NSE confirms 9 December F&O ban",
-  "detail": "NSE’s dated file lists the stock in the 9 December ban. It used 86.5% of its market-wide position limit at the 7 December close. Only position-reducing derivatives trades are allowed during the ban. Tata Steel’s previously announced deadline for the detailed statement and draft offer letter was 8 December.",
-  "watch": "The next dated NSE ban list and market-wide position limit reading.",
+  "detail": "NSE’s dated file lists the stock in the 9 December ban. It used 86.5% of its market-wide position limit at the 7 December close. Only position-reducing derivatives trades are allowed during the ban. NSE logged Kotak Mahindra Capital’s submission of the detailed public statement for Tata Steel’s open offer at 13:19 IST on 8 December.",
+  "watch": "Next NSE ban list and SEBI’s processing of the draft letter of offer.",
   "source": "NSE ban file; MWPL from Equity Timer and Strota",
   "source_url": "https://archives.nseindia.com/content/fo/fo_secban.csv",
   "last": 1568.2,
@@ -185,11 +185,11 @@
    "Deal"
   ],
   "impact": "Medium",
-  "headline": "Drops planned asset sale to APL Apollo, trims stake purchase",
-  "detail": "Tata Steel's board on 1 Dec cancelled the sale of Tata Steel Colors and the tubes business to APL Apollo (about ₹28,000 crore combined) after investor concerns, and cut its planned promoter-stake purchase in APL Apollo to 16.47% at ₹2,100. The open offer for 26% at ₹2,301.40 stays, capping its maximum holding at 42.47%. The stock closed at ₹163.02 on Tuesday, down 1.65%.",
-  "watch": "Detailed public statement and draft letter of offer due 8 December.",
-  "source": "Tata Steel exchange disclosure",
-  "source_url": "https://www.tatasteel.com/media/26715/tata-steel-announcement-bm-apl.pdf",
+  "headline": "Detailed statement submitted for APL Apollo open offer",
+  "detail": "NSE logged Kotak Mahindra Capital’s submission of the detailed public statement for Tata Steel’s open offer at 13:19 IST on 8 December. Tata Steel previously disclosed an offer for up to 26% of APL Apollo at ₹2,301.40 a share.",
+  "watch": "SEBI’s processing of the draft letter of offer and publication of the tender dates.",
+  "source": "NSE corporate announcements, 8 Dec 13:19 IST",
+  "source_url": "https://www.nseindia.com/companies-listing/corporate-filings-announcements?symbol=APLAPOLLO",
   "last": 165.6,
   "prev": 162.5,
   "pct": 1.91
