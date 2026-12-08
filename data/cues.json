@@ -155,15 +155,15 @@
   "id": "brent",
   "group": "Commodities & FX",
   "name": "Brent crude futures",
-  "level": 89.59,
-  "change": -0.3,
-  "change_pct": -0.33,
+  "level": 90.11,
+  "change": 0.22,
+  "change_pct": 0.24,
   "good_when": "down",
-  "as_of": "8 Dec, 21:47 IST (futures quote)",
+  "as_of": "8 Dec, 23:49 IST (futures quote)",
   "note": "Futures quote compared with Monday’s $89.89 settlement.",
   "source": "Yahoo Finance",
   "source_url": "https://finance.yahoo.com/quote/BZ%3DF/",
-  "quote_at": "2026-12-08T16:17:31+00:00"
+  "quote_at": "2026-12-08T18:19:03+00:00"
  },
  {
   "id": "usdinr",
