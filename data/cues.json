@@ -128,15 +128,15 @@
   "id": "hsi",
   "group": "Asia (Tue morning)",
   "name": "Hang Seng",
-  "level": 22514.6,
-  "change": 162.74,
-  "change_pct": 0.73,
+  "level": 22584.0,
+  "change": 232.14,
+  "change_pct": 1.04,
   "good_when": "up",
-  "as_of": "8 Dec, 10:20 HKT / 07:50 IST",
-  "note": "Tuesday morning cash-market quote. Change is versus Monday’s close.",
-  "source": "Yahoo Finance",
-  "source_url": "https://finance.yahoo.com/quote/%5EHSI/",
-  "quote_at": "2026-12-08T02:20:40+00:00"
+  "as_of": "8 Dec, 12:00 HKT / 09:30 IST (morning-session close)",
+  "note": "Tuesday morning-session close. Change is versus Monday’s close.",
+  "source": "Bastille Post via Longbridge",
+  "source_url": "https://longbridge.com/en/news/308025269",
+  "quote_at": "2026-12-08T04:00:00+00:00"
  },
  {
   "id": "shcomp",
