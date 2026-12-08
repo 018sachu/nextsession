@@ -20,16 +20,16 @@
   "section": "top",
   "rank": 4,
   "priority": "High",
-  "headline": "Nasdaq leads as US benchmarks return to positive territory",
-  "what": "At 23:05 IST on Tuesday, the Nasdaq Composite was at 23,954.06 (+0.54%), the S&P 500 at 7,232.45 (+0.14%), and the Dow at 50,472.86 (+0.10%). The S&P 500 and Dow had traded below Monday’s closes earlier in the session.",
+  "headline": "Nasdaq gains 0.86% as Wall Street’s recovery extends",
+  "what": "At 01:57 IST on Wednesday, the Dow was at 50,740.13 (+0.63%), the Nasdaq Composite at 24,030.14 (+0.86%) and the S&P 500 at 7,259.69 (+0.51%). The S&P 500 and Dow had traded lower earlier in the session.",
   "who": "Global equities, foreign flows and Indian IT exporters",
-  "why": "All three US benchmarks recovered from their earlier levels ahead of the Fed decision.",
+  "why": "US benchmarks extended their recovery ahead of the Fed decision.",
   "watch": "Tuesday’s US cash-market close and Nvidia’s delayed quarterly filing.",
   "symbols": "",
   "source": "Yahoo Finance, US cash-market quotes",
   "source_url": "https://finance.yahoo.com/markets/world-indices/",
-  "event_time": "Tue 8 Dec, 23:05 IST",
-  "updated": "Tue 8 Dec 2026, 23:06 IST"
+  "event_time": "Wed 9 Dec, 01:57 IST",
+  "updated": "Wed 9 Dec 2026, 01:57 IST"
  },
  {
   "id": "t-incred",
