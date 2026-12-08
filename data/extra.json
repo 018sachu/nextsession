@@ -716,14 +716,15 @@
    "id": "dxy",
    "group": "Global macro",
    "name": "US dollar index",
-   "level": 104.94,
-   "change": null,
-   "change_pct": -0.1,
+   "level": 104.715,
+   "change": 0.071,
+   "change_pct": 0.07,
    "good_when": "down",
-   "as_of": "4 Dec close (Portfolio Terminal)",
-   "note": "The dollar index ended Friday near 104.94, down 0.10%, after easing on the weak payrolls report; it had been near its 52-week high around 105.2 before the release. Point change not given by the source.",
-   "source": "Portfolio Terminal",
-   "source_url": "https://portfolio-terminal.com/markets/stock-market-close/december-4-2026"
+   "as_of": "8 Dec, 07:55 IST (session quote)",
+   "note": "Tuesday session quote compared with Monday’s 104.644 close.",
+   "source": "Yahoo Finance",
+   "source_url": "https://finance.yahoo.com/quote/DX-Y.NYB/",
+   "quote_at": "2026-12-08T02:25:40+00:00"
   },
   {
    "id": "gold",
