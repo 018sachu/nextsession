@@ -35,17 +35,34 @@
   "symbol": "BHARATFORG",
   "name": "Bharat Forge",
   "tags": [
+   "Stake sale",
    "Defence project"
   ],
   "impact": "High",
-  "headline": "Reuters reports Bharat Forge consortium selected for defence project",
-  "detail": "Reuters reported on 7 December, citing a government source, that a group comprising Bharat Forge, BEML and Data Patterns was selected for India’s fighter aircraft development project.",
+  "headline": "Bharat Forge unit completes $16.78 million Harbinger stake sale",
+  "detail": "Bharat Forge disclosed that its subsidiary Kalyani Mobility sold its entire stake in Harbinger Motors, equivalent to 13,982,725 shares on a fully diluted basis. The sale closed and Kalyani received $16,779,270 in cash on 8 December. Separately, Reuters reported on 7 December that a consortium including Bharat Forge was selected for India’s fighter aircraft development project.",
   "watch": "Any exchange filing or formal award notice confirming the consortium’s scope and terms.",
-  "source": "Reuters, 7 Dec 20:37 IST",
-  "source_url": "https://www.reuters.com/world/india/consortium-including-bharat-forge-develop-indias-fifth-generation-fighter-jets-2026-12-07/",
+  "source": "Bharat Forge NSE filing, 8 Dec 18:15 IST",
+  "source_url": "https://nsearchives.nseindia.com/corporate/ANILSHINDE_08122026181254_SEIntimation_KMI_Harbinger_sd.pdf",
   "last": 1967.2,
   "prev": 1842.0,
   "pct": 6.8
+ },
+ {
+  "symbol": "GODREJCP",
+  "name": "Godrej Consumer Products",
+  "tags": [
+   "Management change"
+  ],
+  "impact": "Medium",
+  "headline": "Godrej Consumer appoints Suman Hegde as CFO",
+  "detail": "The board appointed Suman Hegde as CFO effective 11 January 2027. Interim CFO Vishal Kedia hands over after 10 January and retains his strategy, financial planning and investor relations role. The company also disclosed that marketing and category executive Ashwin Moorthy will leave on 8 March 2027.",
+  "watch": "Management handover and any update on the marketing leadership role.",
+  "source": "Godrej Consumer Products NSE board filing, 8 Dec 18:42 IST",
+  "source_url": "https://nsearchives.nseindia.com/corporate/GODREJCP_08122026184139_SE_Disclosure_signed.pdf",
+  "last": null,
+  "prev": null,
+  "pct": null
  },
  {
   "symbol": "NMDC",
@@ -96,23 +113,6 @@
   "pct": 0.68
  },
  {
-  "symbol": "ADANIPORTS",
-  "name": "Adani Ports and Special Economic Zone",
-  "tags": [
-   "Deal",
-   "Expansion"
-  ],
-  "impact": "Medium",
-  "headline": "NCLT clears ₹682 crore Karanja Terminal acquisition",
-  "detail": "The NCLT Mumbai Bench approved Adani Ports’ ₹682 crore resolution plan for Karanja Terminal in Maharashtra. Adani Ports plans to invest over ₹2,000 crore over 10 years to double annual cargo handling capacity from 5 million to 10 million tonnes.",
-  "watch": "Further exchange disclosures on completion and the terminal expansion timetable.",
-  "source": "Business Standard",
-  "source_url": "https://www.business-standard.com/companies/news/adani-ports-acquires-karanja-terminal-for-682-crore-after-nclt-approval-126120600528_1.html",
-  "last": 1907.1,
-  "prev": 1922.5,
-  "pct": -0.8
- },
- {
   "symbol": "APLAPOLLO",
   "name": "APL Apollo Tubes",
   "tags": [
@@ -128,22 +128,6 @@
   "last": 1568.2,
   "prev": 1560.0,
   "pct": 0.53
- },
- {
-  "symbol": "HDFCBANK",
-  "name": "HDFC Bank",
-  "tags": [
-   "Management change"
-  ],
-  "impact": "Medium",
-  "headline": "HDFC Bank discloses senior executive Rakesh Singh’s resignation",
-  "detail": "In a 7 December exchange filing, HDFC Bank said senior management member Rakesh Singh resigned to pursue other interests. The resignation takes effect on 28 February 2027.",
-  "watch": "The resignation letter and any follow-up on management responsibilities.",
-  "source": "HDFC Bank NSE filing, 7 Dec 23:22 IST",
-  "source_url": "https://nsearchives.nseindia.in/corporate/HDFCBANK3_07122026232143_SE_Intimation-_Rakesh_Singh.pdf",
-  "last": 870.9,
-  "prev": 869.0,
-  "pct": 0.22
  },
  {
   "symbol": "AUBANK",
