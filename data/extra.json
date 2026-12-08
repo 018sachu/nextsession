@@ -748,14 +748,14 @@
    "id": "usvix",
    "group": "Global macro",
    "name": "US VIX",
-   "level": 23.25,
+   "level": 21.73,
    "change": null,
-   "change_pct": 7.29,
+   "change_pct": -6.58,
    "good_when": "down",
-   "as_of": "7 Dec close (TheStreet, 16:35 ET / 03:05 IST)",
-   "note": "The VIX rose about 7.3% to 23.25 as the tech and AI sell-off deepened. Another report puts the close at 23.45 (+8.21%); point change not given by the cited source.",
+   "as_of": "8 Dec close (TheStreet, posted 16:45 ET / 03:15 IST)",
+   "note": "The VIX fell 6.58% to 21.73 as US stocks rebounded ahead of the Fed decision. The cited source gives no point change.",
    "source": "TheStreet (Doug’s Daily Diary)",
-   "source_url": "https://pro.thestreet.com/dougs-daily-diary/2026-12-07"
+   "source_url": "https://pro.thestreet.com/dougs-daily-diary/2026-12-08"
   }
  ]
 }
