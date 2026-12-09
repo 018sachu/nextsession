@@ -11,9 +11,9 @@
   "watch": "Regulatory submissions and decisions in the US and Canada.",
   "source": "Zydus Lifesciences NSE filing, 9 Dec 19:00 IST",
   "source_url": "https://archives.nseindia.com/corporate/Cadilahc_09122026185126_PressRelease09122026.pdf?file=1",
-  "last": null,
-  "prev": null,
-  "pct": null
+  "last": 1230.0,
+  "prev": 1205.0,
+  "pct": 2.07
  },
  {
   "symbol": "UPL",
