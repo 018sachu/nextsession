@@ -3,12 +3,12 @@
   "session": "Wed 9 Dec 2026",
   "session_date": "2026-12-09",
   "run": "Pre-open refresh",
-  "prepared_at": "Wed 9 Dec 2026, 12:30 IST",
+  "prepared_at": "Wed 9 Dec 2026, 13:03 IST",
   "next_refresh": "Wednesday during market hours",
-  "calendar_note": "The lead story uses NSE’s 11:55 IST index snapshot. The Markets tables, cash flows and 15 December Nifty options snapshot use 8 December closing data. Global and currency quotes carry individual timestamps; Tokyo and Seoul show Wednesday’s closes. NSE lists AMBUJACEM, APLAPOLLO and KAYNES in the 9 December F&O ban.",
+  "calendar_note": "The lead story uses NSE’s 13:01 IST index snapshot. The Markets tables, cash flows and 15 December Nifty options snapshot use 8 December closing data. Global and currency quotes carry individual timestamps. NSE lists AMBUJACEM, APLAPOLLO and KAYNES in the 9 December F&O ban.",
   "calendar_source": "NSE trading holidays 2026 (circular FAOP71777)",
   "calendar_url": "https://nsearchives.nseindia.com/content/circulars/FAOP71777.pdf",
-  "headline": "Nifty recovers near midday as bank shares rebound",
+  "headline": "Nifty trades near flat as IT gains and autos fall",
   "stock_news_updated_at": "Wed 9 Dec 2026, 11:58 IST"
  }
 ]
