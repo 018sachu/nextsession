@@ -3,12 +3,12 @@
   "id": "e31",
   "date": "2026-12-09",
   "day": "Wed 9 Dec",
-  "time_ist": "Market hours",
-  "event": "Swara Baby Products lists on NSE",
+  "time_ist": "Listed",
+  "event": "Swara Baby Products debuts on NSE at ₹112.10 versus ₹111 issue price",
   "affects": "IPO market sentiment",
   "priority": "Background",
-  "source": "NSE listing circular CML77838",
-  "source_url": "https://nsearchives.nseindia.com/content/circulars/CML77838.zip"
+  "source": "Reuters",
+  "source_url": "https://www.reuters.com/world/india/swara-baby-products-rises-1-trading-debut-2026-12-09/"
  },
  {
   "id": "e-monomark",
