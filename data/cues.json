@@ -3,12 +3,12 @@
   "id": "gift",
   "group": "India pre-open",
   "name": "GIFT Nifty (Dec futures)",
-  "level": 26092.0,
-  "change": 87.5,
-  "change_pct": 0.34,
+  "level": 26118.0,
+  "change": 113.5,
+  "change_pct": 0.44,
   "good_when": "up",
-  "as_of": "9 Dec, 18:02 IST (delayed futures quote)",
-  "note": "BazaarWatch’s NSE IX feed recorded 26,092.00 versus the previous futures close of 26,004.50. Downstox reported 26,091.50 at 18:00 IST. GIFT futures typically trade at a premium to the Nifty cash index.",
+  "as_of": "9 Dec, 18:58 IST (delayed futures quote)",
+  "note": "BazaarWatch’s NSE IX feed recorded 26,118.00 versus the previous futures close of 26,004.50. Downstox reported 26,123.00 at 18:56 IST. GIFT futures typically trade at a premium to the Nifty cash index.",
   "source": "BazaarWatch (NSE IX feed)",
   "source_url": "https://bazaarwatch.in/",
   "quote_at": "2026-12-09T12:32:00+00:00"
@@ -214,9 +214,9 @@
   "change": null,
   "change_pct": null,
   "good_when": "none",
-  "as_of": "8 Dec 2026 close (NSE F&O bhavcopy)",
-  "note": "Max pain for the Tue 15 Dec 2026 (weekly) Nifty expiry, calculated from exchange open interest. Put-call ratio 0.8.",
+  "as_of": "9 Dec 2026 close (NSE F&O bhavcopy)",
+  "note": "Max pain for the Tue 15 Dec 2026 (weekly) Nifty expiry, calculated from exchange open interest. Put-call ratio 0.84 for strikes 24,400–27,500.",
   "source": "NSE F&O bhavcopy",
-  "source_url": "https://www.nseindia.com/all-reports"
+  "source_url": "https://nsearchives.nseindia.in/content/fo/BhavCopy_NSE_FO_0_0_0_20261209_F_0000.csv.zip"
  }
 ]

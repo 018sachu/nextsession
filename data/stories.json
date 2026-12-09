@@ -64,36 +64,20 @@
   "updated": "Wed 9 Dec 2026, 16:03 IST"
  },
  {
-  "id": "t4",
-  "section": "background",
-  "rank": 2,
-  "priority": "Medium",
-  "headline": "Brent holds near Tuesday’s settlement",
-  "what": "Brent futures traded at $90.74 a barrel at 18:04 IST, one cent below Tuesday’s $90.75 settlement.",
-  "who": "Oil marketers (BPCL, HPCL, IOC), paints, aviation, the rupee",
-  "why": "Crude volatility can affect India’s import bill, the rupee and fuel-intensive businesses.",
-  "watch": "Official US crude inventory data and developments affecting Middle East shipping.",
-  "symbols": "BPCL, HINDPETRO, IOC",
-  "source": "Investing.com and Reuters",
-  "source_url": "https://www.investing.com/commodities/brent-oil",
-  "event_time": "Wed 9 Dec, 18:04 IST",
-  "updated": "Wed 9 Dec 2026, 18:06 IST"
- },
- {
   "id": "b-hfcl-demerger",
   "section": "background",
   "rank": 3,
   "priority": "Medium",
   "headline": "HFCL board approves proposed EPC business demerger",
-  "what": "HFCL’s board approved a plan to transfer its engineering, procurement, construction and systems integration business to HFCL Connectivity Systems. HFCL shareholders would receive shares in the resulting company in proportion to their holdings. The new company’s listing and the scheme require approvals.",
+  "what": "HFCL’s board approved a plan to transfer its engineering, procurement, construction and systems integration business to HFCL Connectivity Systems. The unit accounted for ₹1,661.63 crore, or about 36.7%, of HFCL’s standalone turnover in the year ended March 2026. HFCL shareholders would receive shares in the resulting company in proportion to their holdings, subject to approvals.",
   "who": "HFCL shareholders and telecom infrastructure companies",
   "why": "The proposal would separate the EPC business into a listed company if it receives the required approvals.",
   "watch": "Exchange, SEBI, tribunal and shareholder approvals and any record date.",
   "symbols": "HFCL",
-  "source": "HFCL NSE filing, 9 Dec 17:51 IST",
-  "source_url": "https://nsearchives.nseindia.com/corporate/AHMED_09122026175054_HFCL_STX_Outcome_BM_09122026.pdf",
-  "event_time": "Wed 9 Dec, 17:51 IST",
-  "updated": "Wed 9 Dec 2026, 18:06 IST"
+  "source": "HFCL NSE filing, 9 Dec 18:14 IST",
+  "source_url": "https://archives.nseindia.com/corporate/AHMED_09122026181353_HFCL_STX_Outcome_BM_09122026.pdf?file=1",
+  "event_time": "Wed 9 Dec, filing at 18:14 IST",
+  "updated": "Wed 9 Dec 2026, 19:04 IST"
  },
  {
   "id": "b-jsw-port",
@@ -142,5 +126,21 @@
   "source_url": "https://nsearchives.nseindia.com/corporate/POWERGRID1_09122026152410_BSENSEReg30DT09122026LOI_Signed.pdf",
   "event_time": "Wed 9 Dec, 15:24 IST",
   "updated": "Wed 9 Dec 2026, 16:03 IST"
+ },
+ {
+  "id": "b-jsw-boskalis",
+  "section": "background",
+  "rank": 2,
+  "priority": "Medium",
+  "headline": "JSW Infrastructure and Boskalis sign dredging venture agreements",
+  "what": "JSW Infrastructure and Boskalis signed agreements to form an equally owned Indian joint venture. They plan to fund the purchase of the Beachway dredger for up to €24.5 million plus taxes and charges.",
+  "who": "JSW Infrastructure and port services companies",
+  "why": "The venture would add dredging capacity for JSW’s ports and for third-party clients.",
+  "watch": "Incorporation of the joint venture and completion of the dredger purchase.",
+  "symbols": "JSWINFRA",
+  "source": "JSW Infrastructure NSE filing, 9 Dec 18:47 IST",
+  "source_url": "https://archives.nseindia.com/corporate/JSWINFRA_09122026184248_SE_Intimation-Boskalis.pdf?file=1",
+  "event_time": "Wed 9 Dec, filing at 18:47 IST",
+  "updated": "Wed 9 Dec 2026, 19:04 IST"
  }
 ]

@@ -1,5 +1,21 @@
 [
  {
+  "symbol": "ZYDUSLIFE",
+  "name": "Zydus Lifesciences",
+  "tags": [
+   "Licensing deal"
+  ],
+  "impact": "High",
+  "headline": "Zydus signs North American licensing deal for biosimilar candidate",
+  "detail": "In a filing NSE logged at 19:00 IST on 9 December, Zydus said Polpharma Biologics will develop and manufacture PB019, a proposed biosimilar to Tremfya. Zydus has exclusive commercial rights in the US and Canada, subject to regulatory approvals.",
+  "watch": "Regulatory submissions and decisions in the US and Canada.",
+  "source": "Zydus Lifesciences NSE filing, 9 Dec 19:00 IST",
+  "source_url": "https://archives.nseindia.com/corporate/Cadilahc_09122026185126_PressRelease09122026.pdf?file=1",
+  "last": null,
+  "prev": null,
+  "pct": null
+ },
+ {
   "symbol": "UPL",
   "name": "UPL",
   "tags": [
@@ -31,23 +47,6 @@
   "last": 185.7,
   "prev": 186.94,
   "pct": -0.66
- },
- {
-  "symbol": "BHARATFORG",
-  "name": "Bharat Forge",
-  "tags": [
-   "Stake sale",
-   "Exchange clarification"
-  ],
-  "impact": "High",
-  "headline": "Harbinger stake sale closes and consortium award awaits confirmation",
-  "detail": "Bharat Forge’s subsidiary closed its $16.78 million sale of its Harbinger Motors stake on 8 December. Consortium member Data Patterns separately told the exchanges that it had yet to receive the outcome of the AMCA tender.",
-  "watch": "Formal communication on the AMCA tender outcome.",
-  "source": "Bharat Forge and Data Patterns exchange filings",
-  "source_url": "https://nsearchives.nseindia.in/corporate/Datapatterns_08122026121051_ReplytoNSeBSEforRumourverification.pdf",
-  "last": 1888.5,
-  "prev": 1967.2,
-  "pct": -4.0
  },
  {
   "symbol": "KFINTECH",
@@ -118,13 +117,13 @@
   "name": "APL Apollo Tubes",
   "tags": [
    "Deal",
-   "9 Dec ban"
+   "In F&O ban"
   ],
   "impact": "High",
-  "headline": "NSE confirms 9 December ban; 10 December status pending",
-  "detail": "NSE’s dated file lists the stock in the 9 December ban. It used 86.5% of its market-wide position limit at the 7 December close. On 9 December only position-reducing derivatives trades were allowed. NSE logged Kotak Mahindra Capital’s submission of the detailed public statement for Tata Steel’s open offer at 13:19 IST on 8 December.",
-  "watch": "NSE’s dated ban list for 10 December.",
-  "source": "NSE ban file; MWPL from Equity Timer and Strota",
+  "headline": "NSE continues the F&O ban for 10 December",
+  "detail": "APL Apollo Tubes remains on NSE’s 10 December list. Only position-reducing derivatives trades are permitted during the ban. It used 86.5% of its market-wide position limit at the 7 December close, per Equity Timer and Strota. NSE logged the detailed statement for Tata Steel’s offer for up to 26% of APL Apollo at ₹2,301.40 a share at 13:19 IST on 8 December.",
+  "watch": "NSE’s next dated ban file and any change in the restriction.",
+  "source": "NSE dated F&O ban file",
   "source_url": "https://archives.nseindia.com/content/fo/fo_secban.csv",
   "last": 1615.2,
   "prev": 1568.2,
@@ -164,32 +163,16 @@
   "pct": -0.74
  },
  {
-  "symbol": "TATASTEEL",
-  "name": "Tata Steel",
-  "tags": [
-   "Deal"
-  ],
-  "impact": "Medium",
-  "headline": "Detailed statement submitted for APL Apollo open offer",
-  "detail": "NSE logged Kotak Mahindra Capital’s submission of the detailed public statement for Tata Steel’s open offer at 13:19 IST on 8 December. Tata Steel previously disclosed an offer for up to 26% of APL Apollo at ₹2,301.40 a share.",
-  "watch": "SEBI’s processing of the draft letter of offer and publication of the tender dates.",
-  "source": "NSE corporate announcements, 8 Dec 13:19 IST",
-  "source_url": "https://www.nseindia.com/companies-listing/corporate-filings-announcements?symbol=APLAPOLLO",
-  "last": 163.75,
-  "prev": 165.6,
-  "pct": -1.12
- },
- {
   "symbol": "AMBUJACEM",
   "name": "Ambuja Cements",
   "tags": [
-   "9 Dec ban"
+   "In F&O ban"
   ],
   "impact": "Medium",
-  "headline": "NSE confirms 9 December ban; 10 December status pending",
-  "detail": "NSE’s dated file lists the stock in the 9 December ban. It used 94.1% of its market-wide position limit at the 7 December close. On 9 December only position-reducing derivatives trades were allowed.",
-  "watch": "NSE’s dated ban list for 10 December.",
-  "source": "NSE ban file; MWPL from Equity Timer and Strota",
+  "headline": "NSE continues the F&O ban for 10 December",
+  "detail": "Ambuja Cements remains on NSE’s 10 December list. Only position-reducing derivatives trades are permitted during the ban. It used 94.1% of its market-wide position limit at the 7 December close, per Equity Timer and Strota.",
+  "watch": "NSE’s next dated ban file and any change in the restriction.",
+  "source": "NSE dated F&O ban file",
   "source_url": "https://archives.nseindia.com/content/fo/fo_secban.csv",
   "last": 366.9,
   "prev": 373.4,
@@ -199,13 +182,13 @@
   "symbol": "KAYNES",
   "name": "Kaynes Technology",
   "tags": [
-   "9 Dec ban"
+   "In F&O ban"
   ],
   "impact": "Medium",
-  "headline": "NSE confirms 9 December ban; 10 December status pending",
-  "detail": "NSE’s dated file lists the stock in the 9 December ban. It used 104.1% of its market-wide position limit at the 7 December close. On 9 December only position-reducing derivatives trades were allowed.",
-  "watch": "NSE’s dated ban list for 10 December.",
-  "source": "NSE ban file; MWPL from Equity Timer and Strota",
+  "headline": "NSE continues the F&O ban for 10 December",
+  "detail": "Kaynes Technology remains on NSE’s 10 December list. Only position-reducing derivatives trades are permitted during the ban. It used 104.1% of its market-wide position limit at the 7 December close, per Equity Timer and Strota.",
+  "watch": "NSE’s next dated ban file and any change in the restriction.",
+  "source": "NSE dated F&O ban file",
   "source_url": "https://archives.nseindia.com/content/fo/fo_secban.csv",
   "last": 2715.0,
   "prev": 2743.0,
@@ -231,14 +214,14 @@
   "symbol": "MANAPPURAM",
   "name": "Manappuram Finance",
   "tags": [
-   "Near F&O ban"
+   "In F&O ban"
   ],
   "impact": "Medium",
-  "headline": "MWPL usage rises to 93.6% at Tuesday’s close",
-  "detail": "Market-wide position limit usage was 93.62% after the 8 December close, up from 91.2% a day earlier, per Quantsapp’s reading of NSE’s 8 December file. The stock was not in the 9 December ban; it enters the ban if usage crosses 95%.",
-  "watch": "NSE’s dated ban list for 10 December, due after the close.",
-  "source": "Quantsapp (NSE file of 8 Dec)",
-  "source_url": "https://www.quantsapp.com/fo-ban-list",
+  "headline": "NSE adds Manappuram Finance to the 10 December F&O ban",
+  "detail": "Manappuram Finance joins NSE’s 10 December list after being outside the 9 December ban. Only position-reducing derivatives trades are permitted during the ban. It used 93.62% of its market-wide position limit at the 8 December close, per Quantsapp.",
+  "watch": "NSE’s next dated ban file and any change in the restriction.",
+  "source": "NSE dated F&O ban file",
+  "source_url": "https://archives.nseindia.com/content/fo/fo_secban.csv",
   "last": 271.3,
   "prev": 275.85,
   "pct": -1.65
@@ -247,14 +230,14 @@
   "symbol": "BANDHANBNK",
   "name": "Bandhan Bank",
   "tags": [
-   "Near F&O ban"
+   "8 Dec MWPL"
   ],
   "impact": "Medium",
-  "headline": "MWPL usage at 91.2% after Tuesday’s close",
-  "detail": "Quantsapp lists Bandhan Bank as a possible ban entrant, with 91.15% of its market-wide position limit used after the 8 December close, per NSE’s 8 December file. It was not in the 9 December ban.",
-  "watch": "NSE’s dated ban list for 10 December, due after the close.",
-  "source": "Quantsapp (NSE file of 8 Dec)",
-  "source_url": "https://www.quantsapp.com/fo-ban-list",
+  "headline": "Bandhan Bank is outside the 10 December F&O ban",
+  "detail": "NSE’s 10 December ban file does not list Bandhan Bank. Its last checked market-wide position limit reading was 91.15% at the 8 December close, as reported by Quantsapp.",
+  "watch": "The next verified exchange-wide position-limit reading.",
+  "source": "NSE dated F&O ban file; Quantsapp (8 Dec MWPL)",
+  "source_url": "https://archives.nseindia.com/content/fo/fo_secban.csv",
   "last": 160.25,
   "prev": 157.9,
   "pct": 1.49
