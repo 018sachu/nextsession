@@ -21,11 +21,11 @@
   "change": 0.99,
   "change_pct": 0.01,
   "good_when": "up",
-  "as_of": "10 Dec, 02:50 IST (session quote)",
+  "as_of": "10 Dec, 03:22 IST (session quote)",
   "note": "Regular-session index reading. Change is versus the previous close.",
   "source": "Yahoo Finance",
   "source_url": "https://finance.yahoo.com/quote/%5EGSPC/",
-  "quote_at": "2026-12-09T21:20:01+00:00"
+  "quote_at": "2026-12-09T21:52:42+00:00"
  },
  {
   "id": "ixic",
@@ -35,11 +35,11 @@
   "change": 37.28,
   "change_pct": 0.16,
   "good_when": "up",
-  "as_of": "10 Dec, 03:00 IST (session quote)",
+  "as_of": "10 Dec, 03:45 IST (session quote)",
   "note": "Regular-session index reading. Change is versus the previous close.",
   "source": "Yahoo Finance",
   "source_url": "https://finance.yahoo.com/quote/%5EIXIC/",
-  "quote_at": "2026-12-09T21:30:12+00:00"
+  "quote_at": "2026-12-09T22:15:59+00:00"
  },
  {
   "id": "dji",
@@ -49,11 +49,11 @@
   "change": -3.63,
   "change_pct": -0.01,
   "good_when": "up",
-  "as_of": "10 Dec, 02:50 IST (session quote)",
+  "as_of": "10 Dec, 03:22 IST (session quote)",
   "note": "Regular-session index reading. Change is versus the previous close.",
   "source": "Yahoo Finance",
   "source_url": "https://finance.yahoo.com/quote/%5EDJI/",
-  "quote_at": "2026-12-09T21:20:01+00:00"
+  "quote_at": "2026-12-09T21:52:59+00:00"
  },
  {
   "id": "ftse",
