@@ -50,20 +50,20 @@
   "pct": 6.8
  },
  {
-  "symbol": "GODREJCP",
-  "name": "Godrej Consumer Products",
+  "symbol": "KFINTECH",
+  "name": "KFin Technologies",
   "tags": [
-   "Management change"
+   "Merger"
   ],
   "impact": "Medium",
-  "headline": "Godrej Consumer appoints Suman Hegde as CFO",
-  "detail": "The board appointed Suman Hegde as CFO effective 11 January 2027. Interim CFO Vishal Kedia hands over after 10 January and retains his strategy, financial planning and investor relations role. The company also disclosed that marketing and category executive Ashwin Moorthy will leave on 8 March 2027.",
-  "watch": "Management handover and any update on the marketing leadership role.",
-  "source": "Godrej Consumer Products NSE board filing, 8 Dec 18:42 IST",
-  "source_url": "https://nsearchives.nseindia.com/corporate/GODREJCP_08122026184139_SE_Disclosure_signed.pdf",
-  "last": 898.7,
-  "prev": 925.0,
-  "pct": -2.84
+  "headline": "Tribunal admits KFin Technologies’ subsidiary merger scheme",
+  "detail": "KFin said the Mumbai bench of the National Company Law Tribunal admitted its scheme to merge WebileApps (India), Hexagram Fintech and WebileApps Technology Services into KFin Technologies. The scheme still requires final tribunal sanction and other approvals.",
+  "watch": "Final NCLT sanction and completion of the scheme conditions.",
+  "source": "KFin Technologies NSE filing, 9 Dec 17:00 IST",
+  "source_url": "https://nsearchives.nseindia.com/corporate/KFINTECHNSE_09122026165946_Intimation.pdf",
+  "last": null,
+  "prev": null,
+  "pct": null
  },
  {
   "symbol": "SWIGGY",
