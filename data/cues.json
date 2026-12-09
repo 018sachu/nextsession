@@ -3,15 +3,15 @@
   "id": "gift",
   "group": "India pre-open",
   "name": "GIFT Nifty (Dec futures)",
-  "level": 26118.0,
-  "change": 113.5,
-  "change_pct": 0.44,
+  "level": 26091.0,
+  "change": 86.5,
+  "change_pct": 0.33,
   "good_when": "up",
-  "as_of": "9 Dec, 18:58 IST (delayed futures quote)",
-  "note": "BazaarWatch’s NSE IX feed recorded 26,118.00 versus the previous futures close of 26,004.50. Downstox reported 26,123.00 at 18:56 IST. GIFT futures typically trade at a premium to the Nifty cash index.",
+  "as_of": "9 Dec, 19:55 IST (delayed futures quote)",
+  "note": "BazaarWatch’s NSE IX feed and Downstox both showed 26,091.00 at 19:55 IST. The previous futures close was 26,004.50. GIFT futures typically trade at a premium to the Nifty cash index.",
   "source": "BazaarWatch (NSE IX feed)",
   "source_url": "https://bazaarwatch.in/",
-  "quote_at": "2026-12-09T12:32:00+00:00"
+  "quote_at": "2026-12-09T14:25:00+00:00"
  },
  {
   "id": "spx",
@@ -157,15 +157,15 @@
   "id": "brent",
   "group": "Commodities & FX",
   "name": "Brent crude futures",
-  "level": 90.74,
-  "change": -0.01,
-  "change_pct": -0.01,
+  "level": 90.93,
+  "change": 0.18,
+  "change_pct": 0.2,
   "good_when": "down",
-  "as_of": "9 Dec, 18:04 IST (Brent futures quote)",
-  "note": "Investing.com’s timestamped Brent quote was one cent below Tuesday’s $90.75 settlement.",
+  "as_of": "9 Dec, 19:56 IST (Brent futures quote)",
+  "note": "Investing.com quoted Brent at $90.93 a barrel, up $0.18 from Tuesday’s $90.75 settlement.",
   "source": "Investing.com",
   "source_url": "https://www.investing.com/commodities/brent-oil",
-  "quote_at": "2026-12-09T12:34:05+00:00"
+  "quote_at": "2026-12-09T14:26:59.115+00:00"
  },
  {
   "id": "usdinr",

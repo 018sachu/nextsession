@@ -96,22 +96,6 @@
   "updated": "Wed 9 Dec 2026, 13:03 IST"
  },
  {
-  "id": "b-hal-order",
-  "section": "background",
-  "rank": 4,
-  "priority": "Medium",
-  "headline": "HAL signs ₹650 crore contract for Coast Guard aircraft upgrades",
-  "what": "The Ministry of Defence said it signed a ₹650 crore contract with HAL for equipment upgrades on 32 Indian Coast Guard Dornier aircraft.",
-  "who": "HAL and aerospace suppliers",
-  "why": "The award adds a disclosed contract to HAL’s order book.",
-  "watch": "HAL’s implementation and delivery disclosures.",
-  "symbols": "HAL",
-  "source": "Ministry of Defence, 9 Dec 14:25 IST",
-  "source_url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2347380&lang=1&reg=3",
-  "event_time": "Wed 9 Dec, 14:25 IST",
-  "updated": "Wed 9 Dec 2026, 16:03 IST"
- },
- {
   "id": "t-powergrid",
   "section": "top",
   "rank": 3,
@@ -128,19 +112,35 @@
   "updated": "Wed 9 Dec 2026, 16:03 IST"
  },
  {
-  "id": "b-jsw-boskalis",
+  "id": "b-aurionpro-metro",
   "section": "background",
   "rank": 2,
   "priority": "Medium",
-  "headline": "JSW Infrastructure and Boskalis sign dredging venture agreements",
-  "what": "JSW Infrastructure and Boskalis signed agreements to form an equally owned Indian joint venture. They plan to fund the purchase of the Beachway dredger for up to €24.5 million plus taxes and charges.",
-  "who": "JSW Infrastructure and port services companies",
-  "why": "The venture would add dredging capacity for JSW’s ports and for third-party clients.",
-  "watch": "Incorporation of the joint venture and completion of the dredger purchase.",
-  "symbols": "JSWINFRA",
-  "source": "JSW Infrastructure NSE filing, 9 Dec 18:47 IST",
-  "source_url": "https://archives.nseindia.com/corporate/JSWINFRA_09122026184248_SE_Intimation-Boskalis.pdf?file=1",
-  "event_time": "Wed 9 Dec, filing at 18:47 IST",
-  "updated": "Wed 9 Dec 2026, 19:04 IST"
+  "headline": "Aurionpro wins ₹150 crore Nagpur Metro fare systems order",
+  "what": "Maharashtra Metro Rail Corporation awarded Aurionpro a ₹150 crore contract to supply, install and maintain fare collection systems for Nagpur Metro Phase 2. Aurionpro disclosed a four-year execution schedule.",
+  "who": "Aurionpro Solutions and transit technology companies",
+  "why": "The award adds a multi-year project to Aurionpro’s transit business.",
+  "watch": "Project execution and contract revenue disclosures.",
+  "symbols": "AURIONPRO",
+  "source": "Aurionpro NSE filing, 9 Dec 19:55 IST",
+  "source_url": "https://archives.nseindia.com/corporate/AURIONPRO_09122026195457_Bagging_of_Order_Nagpur_Metro_7760_SD.pdf?file=1",
+  "event_time": "Wed 9 Dec, filing at 19:55 IST",
+  "updated": "Wed 9 Dec 2026, 19:59 IST"
+ },
+ {
+  "id": "b-wabag-water",
+  "section": "background",
+  "rank": 4,
+  "priority": "Medium",
+  "headline": "WABAG and partners launch $100 million-plus water platform",
+  "what": "WABAG, IFC, Norfund and WaterEquity signed agreements to launch a platform aiming to invest more than US$100 million in equity in Indian municipal water and wastewater projects. WABAG will take a minority stake and serve as the platform’s exclusive engineering and operations partner.",
+  "who": "VA Tech WABAG and water infrastructure companies",
+  "why": "The signed agreements advance an earlier non-binding proposal and give WABAG a role in future projects.",
+  "watch": "Project awards and the timing of capital commitments.",
+  "symbols": "WABAG",
+  "source": "VA Tech WABAG NSE filing, 9 Dec 19:08 IST",
+  "source_url": "https://archives.nseindia.com/corporate/VATECH_09122026190639_SI_PressRelease_Jupiter.pdf?file=1",
+  "event_time": "Wed 9 Dec, filing at 19:08 IST",
+  "updated": "Wed 9 Dec 2026, 19:59 IST"
  }
 ]
