@@ -48,20 +48,20 @@
   "updated": "Wed 9 Dec 2026, 16:03 IST"
  },
  {
-  "id": "b-hfcl-demerger",
+  "id": "b-boc-hike",
   "section": "background",
   "rank": 3,
   "priority": "Medium",
-  "headline": "HFCL board approves proposed EPC business demerger",
-  "what": "HFCL’s board approved a plan to transfer its engineering, procurement, construction and systems integration business to HFCL Connectivity Systems. The unit accounted for ₹1,661.63 crore, or about 36.7%, of HFCL’s standalone turnover in the year ended March 2026. HFCL shareholders would receive shares in the resulting company in proportion to their holdings, subject to approvals.",
-  "who": "HFCL shareholders and telecom infrastructure companies",
-  "why": "The proposal would separate the EPC business into a listed company if it receives the required approvals.",
-  "watch": "Exchange, SEBI, tribunal and shareholder approvals and any record date.",
-  "symbols": "HFCL",
-  "source": "HFCL NSE filing, 9 Dec 18:14 IST",
-  "source_url": "https://archives.nseindia.com/corporate/AHMED_09122026181353_HFCL_STX_Outcome_BM_09122026.pdf?file=1",
-  "event_time": "Wed 9 Dec, filing at 18:14 IST",
-  "updated": "Wed 9 Dec 2026, 19:04 IST"
+  "headline": "Bank of Canada raises policy rate to 2.75%",
+  "what": "The Bank of Canada lifted its overnight rate by 25 basis points to 2.75% on 9 December, its second consecutive increase. Governor Tiff Macklem said the rate is now at the midpoint of the bank’s estimated neutral range.",
+  "who": "Canadian dollar, Canadian bonds and global rate markets",
+  "why": "The decision adds policy context ahead of the US Federal Reserve announcement.",
+  "watch": "The US Fed decision at 00:30 IST and press conference at 01:00 IST on Thursday.",
+  "symbols": "",
+  "source": "Bank of Canada and Reuters",
+  "source_url": "https://www.reuters.com/markets/us/bank-canada-hikes-rates-says-it-is-well-placed-manage-risks-2026-12-09/",
+  "event_time": "Wed 9 Dec, 20:15 IST",
+  "updated": "Wed 9 Dec 2026, 21:08 IST"
  },
  {
   "id": "t-powergrid",
