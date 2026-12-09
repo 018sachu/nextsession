@@ -16,6 +16,22 @@
   "pct": 0.43
  },
  {
+  "symbol": "MPHASIS",
+  "name": "Mphasis",
+  "tags": [
+   "Proposed block deal"
+  ],
+  "impact": "High",
+  "headline": "Blackstone affiliate proposes Mphasis block sale",
+  "detail": "Business Standard and Moneycontrol reported reviewing a term sheet for a proposed sale by BCP Topco IX of up to 17.4 million Mphasis shares at a floor price of ₹2,390 each. At that floor, the maximum proposed size is approximately ₹4,159 crore. The proposed trade is scheduled for 10 December.",
+  "watch": "NSE or BSE block-deal disclosures for the executed size and price.",
+  "source": "Business Standard and Moneycontrol, 9 Dec",
+  "source_url": "https://www.business-standard.com/markets/news/blackstone-eyes-4-159-crore-mphasis-stake-sale-through-block-deal-126120901169_1.html",
+  "last": null,
+  "prev": null,
+  "pct": null
+ },
+ {
   "symbol": "COALINDIA",
   "name": "Coal India",
   "tags": [
@@ -128,22 +144,6 @@
   "last": 1615.2,
   "prev": 1568.2,
   "pct": 3.0
- },
- {
-  "symbol": "AUBANK",
-  "name": "AU Small Finance Bank",
-  "tags": [
-   "Fund raising"
-  ],
-  "impact": "High",
-  "headline": "AU Small Finance Bank opens institutional share placement",
-  "detail": "The bank opened its qualified institutional placement on 7 December and disclosed a regulatory floor price of ₹992.25 per share. Moneycontrol and Mint reported a possible issue of up to ₹6,000 crore, including ₹2,000 crore of potential extra allocation.",
-  "watch": "The final issue price, size and share allotment.",
-  "source": "AU Small Finance Bank exchange disclosure; Moneycontrol and Mint",
-  "source_url": "https://www.moneycontrol.com/news/business/banks/au-small-finance-bank-opens-rs-4-000-cr-qip-with-upsize-option-sets-floor-price-at-rs-992-25-share-14098199.html",
-  "last": 968.0,
-  "prev": 971.0,
-  "pct": -0.31
  },
  {
   "symbol": "FORTIS",
