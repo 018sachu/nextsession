@@ -93,9 +93,9 @@
   "watch": "The implementation schedule and further project disclosures.",
   "source": "Power Grid NSE filing, 9 Dec 15:24 IST",
   "source_url": "https://nsearchives.nseindia.com/corporate/POWERGRID1_09122026152410_BSENSEReg30DT09122026LOI_Signed.pdf",
-  "last": null,
-  "prev": null,
-  "pct": null
+  "last": 262.6,
+  "prev": 265.3,
+  "pct": -1.02
  },
  {
   "symbol": "TCS",
@@ -223,9 +223,9 @@
   "watch": "The company’s project implementation disclosures.",
   "source": "HAL exchange intimation and Ministry of Defence release, 9 Dec",
   "source_url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2347380&lang=1&reg=3",
-  "last": null,
-  "prev": null,
-  "pct": null
+  "last": 5505.0,
+  "prev": 5445.0,
+  "pct": 1.1
  },
  {
   "symbol": "MANAPPURAM",
