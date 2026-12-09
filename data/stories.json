@@ -1,19 +1,19 @@
 [
  {
-  "id": "t-live",
+  "id": "t-sail-ofs",
   "section": "top",
   "rank": 2,
   "priority": "High",
-  "headline": "Nifty closes 0.11% higher as IT and banks gain",
-  "what": "NSE’s 9 December closing file put the Nifty 50 at 25,963.35 (+0.11%), Nifty Bank at 64,295.95 (+0.22%) and Nifty IT at 35,143.75 (+1.41%). Nifty Auto fell 0.51%.",
-  "who": "Nifty 50, Sensex, banks, auto and IT shares",
-  "why": "IT led the gains while autos finished lower.",
-  "watch": "Thursday’s opening after the Federal Reserve decision.",
-  "symbols": "",
-  "source": "NSE daily closing index file, 9 December",
-  "source_url": "https://archives.nseindia.com/content/indices/ind_close_all_09122026.csv",
-  "event_time": "Wed 9 Dec, NSE close",
-  "updated": "Wed 9 Dec 2026, 18:06 IST"
+  "headline": "Government sets ₹148 floor for SAIL stake sale",
+  "what": "The Ministry of Steel announced an offer for sale of 3.5% of SAIL, with an option to sell another 3.5% if demand warrants it. The floor price is ₹148 a share. The non-retail window opens on 10 December and the retail and eligible employee window opens on 11 December.",
+  "who": "SAIL shareholders and the listed steel sector",
+  "why": "The proposed government stake sale creates a two-day supply event for SAIL shares.",
+  "watch": "Bids on 10 December and whether the government exercises the oversubscription option.",
+  "symbols": "SAIL",
+  "source": "Ministry of Steel NSE filing, 9 Dec 21:18 IST",
+  "source_url": "https://archives.nseindia.com/corporate/kavasare_09122026211359_OFS_Notice.pdf?file=1",
+  "event_time": "Wed 9 Dec, filing at 21:18 IST",
+  "updated": "Wed 9 Dec 2026, 22:05 IST"
  },
  {
   "id": "t-flows",

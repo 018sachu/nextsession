@@ -1,5 +1,16 @@
 [
  {
+  "id": "e-sail-ofs-non-retail",
+  "date": "2026-12-10",
+  "day": "Thu 10 Dec",
+  "time_ist": "09:15–15:30",
+  "event": "SAIL offer for sale opens to non-retail investors",
+  "affects": "SAIL and steel stocks",
+  "priority": "High",
+  "source": "Ministry of Steel NSE filing",
+  "source_url": "https://archives.nseindia.com/corporate/kavasare_09122026211359_OFS_Notice.pdf?file=1"
+ },
+ {
   "id": "e34",
   "date": "2026-12-10",
   "day": "Thu 10 Dec",
@@ -75,6 +86,17 @@
   "priority": "Medium",
   "source": "Reuters via Business Standard",
   "source_url": "https://www.business-standard.com/world-news/nvidia-delays-10-q-admits-management-failings-amid-mounting-scrutiny-126120600120_1.html"
+ },
+ {
+  "id": "e-sail-ofs-retail",
+  "date": "2026-12-11",
+  "day": "Fri 11 Dec",
+  "time_ist": "09:15–15:30",
+  "event": "SAIL offer for sale opens to retail and eligible employee bidders",
+  "affects": "SAIL and steel stocks",
+  "priority": "High",
+  "source": "Ministry of Steel NSE filing",
+  "source_url": "https://archives.nseindia.com/corporate/kavasare_09122026211359_OFS_Notice.pdf?file=1"
  },
  {
   "id": "e12",

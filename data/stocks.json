@@ -1,5 +1,21 @@
 [
  {
+  "symbol": "SAIL",
+  "name": "Steel Authority of India",
+  "tags": [
+   "Offer for sale"
+  ],
+  "impact": "High",
+  "headline": "Government puts up to 7% of SAIL on offer at ₹148 floor",
+  "detail": "The Ministry of Steel announced an offer for sale of 3.5% of SAIL, with an option to sell another 3.5% if demand warrants it. The floor price is ₹148 a share. The non-retail window opens on 10 December and the retail and eligible employee window opens on 11 December.",
+  "watch": "Bids on 10 December and whether the government exercises the oversubscription option.",
+  "source": "Ministry of Steel NSE filing, 9 Dec 21:18 IST",
+  "source_url": "https://archives.nseindia.com/corporate/kavasare_09122026211359_OFS_Notice.pdf?file=1",
+  "last": null,
+  "prev": null,
+  "pct": null
+ },
+ {
   "symbol": "COALINDIA",
   "name": "Coal India",
   "tags": [
@@ -81,22 +97,6 @@
   "pct": -2.34
  },
  {
-  "symbol": "ADANIPOWER",
-  "name": "Adani Power",
-  "tags": [
-   "Bulk deal"
-  ],
-  "impact": "High",
-  "headline": "NSE records ₹10,153 crore of Adani Power sales by GQG-linked funds",
-  "detail": "NSE’s 8 December bulk-deal report records sales of 11.65 crore shares by GQG Partners Emerging Markets Equity Fund and 44.40 crore by a Goldman Sachs fund linked to GQG Partners. The two sales totalled 56.06 crore shares at an average ₹181.12 each, or ₹10,153.38 crore.",
-  "watch": "Further exchange disclosures on counterparties and ownership changes.",
-  "source": "NSE bulk-deal report, 8 Dec",
-  "source_url": "https://www.nseindia.com/report-detail/display-bulk-and-block-deals",
-  "last": 185.7,
-  "prev": 186.94,
-  "pct": -0.66
- },
- {
   "symbol": "POWERGRID",
   "name": "Power Grid Corporation",
   "tags": [
@@ -121,9 +121,9 @@
   ],
   "impact": "High",
   "headline": "NSE continues the F&O ban for 10 December",
-  "detail": "APL Apollo Tubes remains on NSE’s 10 December list. Only position-reducing derivatives trades are permitted during the ban. It used 86.5% of its market-wide position limit at the 7 December close, per Equity Timer and Strota. NSE logged the detailed statement for Tata Steel’s offer for up to 26% of APL Apollo at ₹2,301.40 a share at 13:19 IST on 8 December.",
+  "detail": "APL Apollo Tubes remains on NSE’s 10 December list Only position-reducing derivatives trades are permitted during the ban. Strota’s reading of the 9 December combined open-interest data put market-wide position limit usage at 83.8%. NSE logged the detailed statement for Tata Steel’s offer for up to 26% of APL Apollo at ₹2,301.40 a share at 13:19 IST on 8 December.",
   "watch": "NSE’s next dated ban file and any change in the restriction.",
-  "source": "NSE dated F&O ban file",
+  "source": "NSE dated F&O ban file; MWPL from Strota (9 Dec)",
   "source_url": "https://archives.nseindia.com/content/fo/fo_secban.csv",
   "last": 1615.2,
   "prev": 1568.2,
@@ -170,9 +170,9 @@
   ],
   "impact": "Medium",
   "headline": "NSE continues the F&O ban for 10 December",
-  "detail": "Ambuja Cements remains on NSE’s 10 December list. Only position-reducing derivatives trades are permitted during the ban. It used 94.1% of its market-wide position limit at the 7 December close, per Equity Timer and Strota.",
+  "detail": "Ambuja Cements remains on NSE’s 10 December list Only position-reducing derivatives trades are permitted during the ban. Strota’s reading of the 9 December combined open-interest data put market-wide position limit usage at 93.2%.",
   "watch": "NSE’s next dated ban file and any change in the restriction.",
-  "source": "NSE dated F&O ban file",
+  "source": "NSE dated F&O ban file; MWPL from Strota (9 Dec)",
   "source_url": "https://archives.nseindia.com/content/fo/fo_secban.csv",
   "last": 366.9,
   "prev": 373.4,
@@ -186,29 +186,13 @@
   ],
   "impact": "Medium",
   "headline": "NSE continues the F&O ban for 10 December",
-  "detail": "Kaynes Technology remains on NSE’s 10 December list. Only position-reducing derivatives trades are permitted during the ban. It used 104.1% of its market-wide position limit at the 7 December close, per Equity Timer and Strota.",
+  "detail": "Kaynes Technology remains on NSE’s 10 December list Only position-reducing derivatives trades are permitted during the ban. Strota’s reading of the 9 December combined open-interest data put market-wide position limit usage at 100.9%.",
   "watch": "NSE’s next dated ban file and any change in the restriction.",
-  "source": "NSE dated F&O ban file",
+  "source": "NSE dated F&O ban file; MWPL from Strota (9 Dec)",
   "source_url": "https://archives.nseindia.com/content/fo/fo_secban.csv",
   "last": 2715.0,
   "prev": 2743.0,
   "pct": -1.02
- },
- {
-  "symbol": "HAL",
-  "name": "Hindustan Aeronautics",
-  "tags": [
-   "Order win"
-  ],
-  "impact": "Medium",
-  "headline": "HAL signs ₹650 crore Coast Guard aircraft upgrade contract",
-  "detail": "The Ministry of Defence signed a ₹650 crore contract with HAL for equipment upgrades on 32 Indian Coast Guard Dornier aircraft on 9 December.",
-  "watch": "The company’s project implementation disclosures.",
-  "source": "HAL exchange intimation and Ministry of Defence release, 9 Dec",
-  "source_url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2347380&lang=1&reg=3",
-  "last": 5438.0,
-  "prev": 5505.0,
-  "pct": -1.22
  },
  {
   "symbol": "MANAPPURAM",
@@ -218,9 +202,9 @@
   ],
   "impact": "Medium",
   "headline": "NSE adds Manappuram Finance to the 10 December F&O ban",
-  "detail": "Manappuram Finance joins NSE’s 10 December list after being outside the 9 December ban. Only position-reducing derivatives trades are permitted during the ban. It used 93.62% of its market-wide position limit at the 8 December close, per Quantsapp.",
+  "detail": "Manappuram Finance joins NSE’s 10 December list after being outside the 9 December ban Only position-reducing derivatives trades are permitted during the ban. Strota’s reading of the 9 December combined open-interest data put market-wide position limit usage at 95.7%.",
   "watch": "NSE’s next dated ban file and any change in the restriction.",
-  "source": "NSE dated F&O ban file",
+  "source": "NSE dated F&O ban file; MWPL from Strota (9 Dec)",
   "source_url": "https://archives.nseindia.com/content/fo/fo_secban.csv",
   "last": 271.3,
   "prev": 275.85,
@@ -230,16 +214,32 @@
   "symbol": "BANDHANBNK",
   "name": "Bandhan Bank",
   "tags": [
-   "8 Dec MWPL"
+   "Near F&O ban"
   ],
   "impact": "Medium",
-  "headline": "Bandhan Bank is outside the 10 December F&O ban",
-  "detail": "NSE’s 10 December ban file does not list Bandhan Bank. Its last checked market-wide position limit reading was 91.15% at the 8 December close, as reported by Quantsapp.",
-  "watch": "The next verified exchange-wide position-limit reading.",
-  "source": "NSE dated F&O ban file; Quantsapp (8 Dec MWPL)",
-  "source_url": "https://archives.nseindia.com/content/fo/fo_secban.csv",
+  "headline": "Bandhan Bank’s position-limit usage at 91.7%",
+  "detail": "Strota put futures-equivalent open interest at 91.7% of Bandhan Bank’s market-wide position limit at the 9 December close. NSE’s 10 December ban file excludes Bandhan Bank.",
+  "watch": "Next close’s position-limit reading and dated NSE ban list.",
+  "source": "Strota (9 Dec MWPL); NSE dated F&O ban file",
+  "source_url": "https://strota.in/fno-ban-list",
   "last": 160.25,
   "prev": 157.9,
   "pct": 1.49
+ },
+ {
+  "symbol": "LICHSGFIN",
+  "name": "LIC Housing Finance",
+  "tags": [
+   "Near F&O ban"
+  ],
+  "impact": "Medium",
+  "headline": "LIC Housing Finance’s position-limit usage at 91.6%",
+  "detail": "Strota put futures-equivalent open interest at 91.6% of LIC Housing Finance’s market-wide position limit at the 9 December close. NSE’s 10 December ban file excludes LIC Housing Finance.",
+  "watch": "Next close’s position-limit reading and dated NSE ban list.",
+  "source": "Strota (9 Dec MWPL); NSE dated F&O ban file",
+  "source_url": "https://strota.in/fno-ban-list",
+  "last": null,
+  "prev": null,
+  "pct": null
  }
 ]
