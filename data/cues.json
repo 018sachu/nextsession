@@ -188,7 +188,7 @@
   "change": null,
   "change_pct": null,
   "good_when": "up",
-  "as_of": "8 Dec cash session (published 18:30 IST)",
+  "as_of": "8 Dec cash session (provisional; 9 Dec figures after ~17:00 IST)",
   "note": "Net selling of ₹10,230.39 crore. The same session included ₹10,153.38 crore of reported Adani Power bulk sales by two GQG-linked funds. The NSE figures are aggregate cash flows.",
   "source": "NSE provisional cash activity",
   "source_url": "https://www.nseindia.com/reports/fii-dii"
@@ -201,7 +201,7 @@
   "change": null,
   "change_pct": null,
   "good_when": "up",
-  "as_of": "8 Dec cash session (published 18:30 IST)",
+  "as_of": "8 Dec cash session (provisional; 9 Dec figures after ~17:00 IST)",
   "note": "Net buying of ₹14,879 crore (bought ₹30,565 cr, sold ₹15,686 cr). Tapetide's NSE provisional table shows the same figures as Chartix.",
   "source": "Tapetide (NSE provisional); matches Chartix",
   "source_url": "https://tapetide.com/insight/reports/fii-dii-flows/2026-12"

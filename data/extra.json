@@ -735,14 +735,15 @@
    "id": "gold",
    "group": "Global macro",
    "name": "Gold ($/oz)",
-   "level": 3787.33,
-   "change": 6.61,
-   "change_pct": 0.17,
+   "level": 3755.69,
+   "change": null,
+   "change_pct": null,
    "good_when": "none",
-   "as_of": "8 Dec 2026 (Trading Economics, intraday; time not shown)",
-   "note": "Trading Economics put gold at $3,787.33 on Tuesday, against $3,780.72 the previous day; its summary table showed a slightly lower $3,778.62. The quote is based on OTC/CFD prices, not an official benchmark.",
-   "source": "Trading Economics",
-   "source_url": "https://tradingeconomics.com/commodity/gold"
+   "as_of": "9 Dec, 06:50 IST (01:20 GMT spot quote)",
+   "note": "Reuters said spot gold was little changed at $3,755.69 an ounce early Wednesday, ahead of the Fed decision due at 19:00 GMT; it gave no exact prior-close basis, so the change is left blank.",
+   "source": "Reuters via Business Recorder",
+   "source_url": "https://www.brecorder.com/news/40452763/gold-subdued-as-us-fed-rate-decision-looms",
+   "quote_at": "2026-12-09T01:20:00+00:00"
   },
   {
    "id": "usvix",
