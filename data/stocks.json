@@ -65,20 +65,20 @@
   "pct": -2.84
  },
  {
-  "symbol": "NMDC",
-  "name": "NMDC",
+  "symbol": "SWIGGY",
+  "name": "Swiggy",
   "tags": [
-   "Pricing update"
+   "Exchange clarification"
   ],
   "impact": "Medium",
-  "headline": "NMDC sets iron ore prices effective 8 December",
-  "detail": "NMDC’s NSE filing puts lump ore at ₹5,400 per tonne and fines at ₹4,500 per tonne from 8 December. The prices exclude royalties, applicable taxes and other levies.",
-  "watch": "Further pricing or sales-volume disclosures from NMDC.",
-  "source": "NMDC NSE filing, 8 Dec 00:35 IST",
-  "source_url": "https://nsearchives.nseindia.in/corporate/NMDC_08122026003519_NMDCIronoreprices08122026.pdf",
-  "last": 67.73,
-  "prev": 67.8,
-  "pct": -0.1
+  "headline": "NSE seeks clarification on reported Instamart city exits",
+  "detail": "At 10:38 IST on 9 December, NSE asked Swiggy to clarify a media report about Instamart withdrawing from 10 cities. The exchange record said the company’s response was awaited.",
+  "watch": "Swiggy’s exchange response and any confirmation of changes to Instamart’s footprint.",
+  "source": "NSE corporate announcements, 9 Dec 10:38 IST",
+  "source_url": "https://www.nseindia.com/companies-listing/corporate-filings-announcements?symbol=SWIGGY",
+  "last": null,
+  "prev": null,
+  "pct": null
  },
  {
   "symbol": "GODREJPROP",
