@@ -1,5 +1,53 @@
 [
  {
+  "symbol": "COALINDIA",
+  "name": "Coal India",
+  "tags": [
+   "Project award"
+  ],
+  "impact": "High",
+  "headline": "Coal India wins 975 MW Rajasthan solar and storage award",
+  "detail": "Coal India received a letter of award for 975 MW of solar generation with 2,540 MWh of battery storage at Pugal Solar Park in Rajasthan. The company put the estimated project cost at ₹8,000 crore and the execution period at 24 months from signing the power purchase agreement.",
+  "watch": "Signing of the power purchase agreement and the construction timetable.",
+  "source": "Coal India NSE filing, 9 Dec 20:18 IST",
+  "source_url": "https://archives.nseindia.com/corporate/COALINDIA_09122026201844_awardf.pdf?file=1",
+  "last": null,
+  "prev": null,
+  "pct": null
+ },
+ {
+  "symbol": "UNIONBANK",
+  "name": "Union Bank of India",
+  "tags": [
+   "Bond issue"
+  ],
+  "impact": "Medium",
+  "headline": "Union Bank accepts ₹7,000 crore of long-term bond bids",
+  "detail": "Union Bank accepted ₹7,000 crore of bids for infrastructure and affordable housing bonds at a 7.94% coupon. Total bids were ₹12,568 crore against a ₹2,000 crore base size. The deemed allotment date is 10 December.",
+  "watch": "Allotment and listing of the bonds.",
+  "source": "Union Bank NSE filing, 9 Dec 20:55 IST",
+  "source_url": "https://archives.nseindia.com/corporate/UNIONBANK_09122026205456_Fund_raising_09122026.pdf?file=1",
+  "last": null,
+  "prev": null,
+  "pct": null
+ },
+ {
+  "symbol": "ICICIGI",
+  "name": "ICICI Lombard General Insurance",
+  "tags": [
+   "Rating upgrade"
+  ],
+  "impact": "Medium",
+  "headline": "AM Best upgrades ICICI Lombard’s financial strength rating to A-",
+  "detail": "AM Best raised the insurer’s financial strength rating from B++ to A- and its long-term issuer credit rating from bbb+ to a-. The outlook on those ratings moved to stable from positive.",
+  "watch": "Subsequent funding and reinsurance disclosures.",
+  "source": "ICICI Lombard NSE filing, 9 Dec 20:18 IST",
+  "source_url": "https://archives.nseindia.com/corporate/ICICIGI_09122026201617_StockExchangeintimationAMBest.pdf?file=1",
+  "last": null,
+  "prev": null,
+  "pct": null
+ },
+ {
   "symbol": "ZYDUSLIFE",
   "name": "Zydus Lifesciences",
   "tags": [
@@ -49,38 +97,6 @@
   "pct": -0.66
  },
  {
-  "symbol": "KFINTECH",
-  "name": "KFin Technologies",
-  "tags": [
-   "Merger"
-  ],
-  "impact": "Medium",
-  "headline": "Tribunal admits KFin Technologies’ subsidiary merger scheme",
-  "detail": "KFin said the Mumbai bench of the National Company Law Tribunal admitted its scheme to merge WebileApps (India), Hexagram Fintech and WebileApps Technology Services into KFin Technologies. The scheme still requires final tribunal sanction and other approvals.",
-  "watch": "Final NCLT sanction and completion of the scheme conditions.",
-  "source": "KFin Technologies NSE filing, 9 Dec 17:00 IST",
-  "source_url": "https://nsearchives.nseindia.com/corporate/KFINTECHNSE_09122026165946_Intimation.pdf",
-  "last": 976.0,
-  "prev": 979.0,
-  "pct": -0.31
- },
- {
-  "symbol": "SWIGGY",
-  "name": "Swiggy",
-  "tags": [
-   "Exchange clarification"
-  ],
-  "impact": "Medium",
-  "headline": "Swiggy responds to NSE on Instamart’s market changes",
-  "detail": "Swiggy said Instamart is adjusting its footprint in some smaller markets, mainly tier-II and tier-III cities. The company said it expects no material impact on consolidated turnover, profitability or financial position. The filing gave no list of locations.",
-  "watch": "Future company disclosures on Instamart’s store network and unit economics.",
-  "source": "Swiggy NSE clarification, 9 Dec 13:18 IST",
-  "source_url": "https://nsearchives.nseindia.com/corporate/SWIGGY_09122026131829_Rumour_Verification_-_Stock_Exchange_Intimation_-_IM.pdf",
-  "last": 182.31,
-  "prev": 174.7,
-  "pct": 4.36
- },
- {
   "symbol": "POWERGRID",
   "name": "Power Grid Corporation",
   "tags": [
@@ -95,22 +111,6 @@
   "last": 269.0,
   "prev": 262.6,
   "pct": 2.44
- },
- {
-  "symbol": "TCS",
-  "name": "Tata Consultancy Services",
-  "tags": [
-   "Project award"
-  ],
-  "impact": "Medium",
-  "headline": "TCS selected to modernise India’s standards portal",
-  "detail": "TCS said the Bureau of Indian Standards chose it to modernise Manakonline. The project will bring certification, testing and other services into one platform that TCS expects to serve nearly 750,000 users.",
-  "watch": "Implementation milestones and any commercial terms disclosed by TCS.",
-  "source": "TCS NSE filing, 9 Dec 11:30 IST",
-  "source_url": "https://nsearchives.nseindia.com/corporate/TCS_CORPCS_09122026112958_PR_09Dec26_Signed.pdf",
-  "last": 2693.0,
-  "prev": 2667.1,
-  "pct": 0.97
  },
  {
   "symbol": "APLAPOLLO",

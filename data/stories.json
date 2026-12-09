@@ -32,22 +32,6 @@
   "updated": "Wed 9 Dec 2026, 18:06 IST"
  },
  {
-  "id": "t-incred",
-  "section": "top",
-  "rank": 5,
-  "priority": "Medium",
-  "headline": "InCred and Veritas IPOs enter their second subscription day",
-  "what": "Both public offers opened on 9 December and close on 11 December. InCred’s price band is ₹123–130 a share, and Veritas’s is ₹333–351.",
-  "who": "Indian primary market and listed lending peers",
-  "why": "Subscription across investor categories will provide a read on primary-market demand.",
-  "watch": "Subscription across investor categories.",
-  "symbols": "",
-  "source": "Business Standard; InCred prospectus",
-  "source_url": "https://www.business-standard.com/markets/ipo/incred-holdings-sets-ipo-band-at-123-130-veritas-finance-at-333-351-126120401137_1.html",
-  "event_time": "Thu 10 Dec, subscription day two",
-  "updated": "Wed 9 Dec 2026, 16:03 IST"
- },
- {
   "id": "t3",
   "section": "top",
   "rank": 1,
@@ -78,22 +62,6 @@
   "source_url": "https://archives.nseindia.com/corporate/AHMED_09122026181353_HFCL_STX_Outcome_BM_09122026.pdf?file=1",
   "event_time": "Wed 9 Dec, filing at 18:14 IST",
   "updated": "Wed 9 Dec 2026, 19:04 IST"
- },
- {
-  "id": "b-jsw-port",
-  "section": "background",
-  "rank": 1,
-  "priority": "Medium",
-  "headline": "JSW Infrastructure wins Ramayapatnam Port concession",
-  "what": "JSW Infrastructure disclosed an award from the Andhra Pradesh Maritime Board to develop, operate and maintain Ramayapatnam Port. The award carries a ₹1,500 crore upfront premium and a 30-year concession that can be extended by 20 years. The board will retain a 12% project stake throughout the concession.",
-  "who": "JSW Infrastructure and Indian port operators",
-  "why": "The award sets out the upfront premium and operating term for the new port project.",
-  "watch": "Execution of the concession agreement, scheduled within 60 days of the award unless extended.",
-  "symbols": "JSWINFRA",
-  "source": "JSW Infrastructure NSE filing, 9 Dec 12:41 IST",
-  "source_url": "https://archives.nseindia.com/corporate/JSWINFRA_09122026123916_SE_intimation.pdf",
-  "event_time": "Wed 9 Dec, filing at 12:41 IST",
-  "updated": "Wed 9 Dec 2026, 13:03 IST"
  },
  {
   "id": "t-powergrid",
@@ -142,5 +110,37 @@
   "source_url": "https://archives.nseindia.com/corporate/VATECH_09122026190639_SI_PressRelease_Jupiter.pdf?file=1",
   "event_time": "Wed 9 Dec, filing at 19:08 IST",
   "updated": "Wed 9 Dec 2026, 19:59 IST"
+ },
+ {
+  "id": "t-coal-pugal",
+  "section": "top",
+  "rank": 5,
+  "priority": "High",
+  "headline": "Coal India wins Rajasthan solar and storage award",
+  "what": "Coal India received a letter of award for 975 MW of solar generation with 2,540 MWh of battery storage at Pugal Solar Park in Rajasthan. The company put the estimated project cost at ₹8,000 crore and the execution period at 24 months from signing the power purchase agreement.",
+  "who": "Coal India and renewable power developers",
+  "why": "The award sets out the scale and timetable of a major Coal India investment in renewable generation and storage.",
+  "watch": "Signing of the power purchase agreement and the construction timetable.",
+  "symbols": "COALINDIA",
+  "source": "Coal India NSE filing, 9 Dec 20:18 IST",
+  "source_url": "https://archives.nseindia.com/corporate/COALINDIA_09122026201844_awardf.pdf?file=1",
+  "event_time": "Wed 9 Dec, filing at 20:18 IST",
+  "updated": "Wed 9 Dec 2026, 21:05 IST"
+ },
+ {
+  "id": "b-dcb-equity",
+  "section": "background",
+  "rank": 1,
+  "priority": "Medium",
+  "headline": "DCB Bank board approves up to ₹700 crore preferential issue",
+  "what": "DCB Bank’s board approved issuing up to 31.74 million shares at ₹220.53 apiece to five insurers, subject to shareholder and applicable regulatory approvals.",
+  "who": "DCB Bank shareholders and the proposed institutional investors",
+  "why": "The issue would raise equity capital and change the bank’s shareholding if approved.",
+  "watch": "Postal ballot notice and shareholder vote.",
+  "symbols": "DCBBANK",
+  "source": "DCB Bank NSE filing, 9 Dec 20:27 IST",
+  "source_url": "https://archives.nseindia.com/corporate/Priyeshjain_09122026202708_BSENSE_Outcome_of_Board_Meeting.pdf?file=1",
+  "event_time": "Wed 9 Dec, filing at 20:27 IST",
+  "updated": "Wed 9 Dec 2026, 21:05 IST"
  }
 ]

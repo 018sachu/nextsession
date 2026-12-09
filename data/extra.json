@@ -713,27 +713,27 @@
    "id": "us10y",
    "group": "Global macro",
    "name": "US 10-year yield (%)",
-   "level": 4.98,
+   "level": 4.965,
    "change": null,
    "change_pct": null,
    "good_when": "none",
-   "as_of": "9 Dec 2026 (Trading Economics quote table; time not shown)",
-   "note": "Wednesday reading from Trading Economics' cross-market table, ahead of the Fed decision. The table's change and percentage disagreed in sign, so the change is left blank.",
-   "source": "Trading Economics",
-   "source_url": "https://tradingeconomics.com/commodity/gold"
+   "as_of": "9 Dec, 20:48 IST (session quote)",
+   "note": "The US 10-year yield was down 3.9 basis points from the previous close shown by Yahoo Finance.",
+   "source": "Yahoo Finance",
+   "source_url": "https://finance.yahoo.com/quote/%5ETNX/"
   },
   {
    "id": "dxy",
    "group": "Global macro",
    "name": "US dollar index",
-   "level": 104.777,
-   "change": 0.033,
-   "change_pct": 0.03,
+   "level": 104.604,
+   "change": -0.14,
+   "change_pct": -0.13,
    "good_when": "down",
-   "as_of": "9 Dec 2026 (Trading Economics quote table; time not shown)",
-   "note": "Dollar index reading from Trading Economics' cross-market table on Wednesday, versus the previous close.",
-   "source": "Trading Economics",
-   "source_url": "https://tradingeconomics.com/commodity/gold"
+   "as_of": "9 Dec, 20:53 IST (session quote)",
+   "note": "Change is versus the previous close shown by Yahoo Finance.",
+   "source": "Yahoo Finance",
+   "source_url": "https://finance.yahoo.com/quote/DX-Y.NYB/"
   },
   {
    "id": "gold",
@@ -752,14 +752,14 @@
    "id": "usvix",
    "group": "Global macro",
    "name": "US VIX",
-   "level": 21.73,
-   "change": null,
-   "change_pct": -6.58,
+   "level": 21.0,
+   "change": -0.83,
+   "change_pct": -3.8,
    "good_when": "down",
-   "as_of": "8 Dec close (TheStreet, posted 16:45 ET / 03:15 IST)",
-   "note": "The VIX fell 6.58% to 21.73 as US stocks rebounded ahead of the Fed decision. The cited source gives no point change.",
-   "source": "TheStreet (Doug’s Daily Diary)",
-   "source_url": "https://pro.thestreet.com/dougs-daily-diary/2026-12-08"
+   "as_of": "9 Dec, 20:48 IST (session quote)",
+   "note": "Change is versus the previous close shown by Yahoo Finance.",
+   "source": "Yahoo Finance",
+   "source_url": "https://finance.yahoo.com/quote/%5EVIX/"
   }
  ]
 }

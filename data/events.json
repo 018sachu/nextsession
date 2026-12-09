@@ -1,16 +1,5 @@
 [
  {
-  "id": "e-boc",
-  "date": "2026-12-09",
-  "day": "Wed 9 Dec",
-  "time_ist": "20:15",
-  "event": "Bank of Canada policy rate decision",
-  "affects": "CAD and global rate expectations",
-  "priority": "Medium",
-  "source": "Bank of Canada",
-  "source_url": "https://www.bankofcanada.ca/2026/12/bank-of-canada-interest-rate-announcement-2026-12-9/"
- },
- {
   "id": "e34",
   "date": "2026-12-10",
   "day": "Thu 10 Dec",
@@ -42,6 +31,17 @@
   "priority": "Medium",
   "source": "Fortis postal ballot notice",
   "source_url": "https://www.fortishealthcare.com/investor/general%20meeting%20and%20postal%20ballots/postal%20ballot%20notice%20dec%2007%202026#page=3"
+ },
+ {
+  "id": "e-union-allotment",
+  "date": "2026-12-10",
+  "day": "Thu 10 Dec",
+  "time_ist": "Allotment date",
+  "event": "Union Bank’s deemed allotment date for ₹7,000 crore of long-term bonds",
+  "affects": "Union Bank of India and bank funding",
+  "priority": "Medium",
+  "source": "Union Bank NSE filing",
+  "source_url": "https://archives.nseindia.com/corporate/UNIONBANK_09122026205456_Fund_raising_09122026.pdf?file=1"
  },
  {
   "id": "e25",
