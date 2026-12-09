@@ -4,11 +4,22 @@
   "date": "2026-12-09",
   "day": "Wed 9 Dec",
   "time_ist": "Market hours",
-  "event": "Swara Baby Products (revised ₹631.69 crore IPO) and Monomark Engineering list (tentative)",
+  "event": "Swara Baby Products lists on NSE",
   "affects": "IPO market sentiment",
   "priority": "Background",
-  "source": "Dhan IPO calendar; Moneycontrol on revised issue size",
-  "source_url": "https://www.moneycontrol.com/news/business/markets/firstcry-parent-cuts-swara-baby-ipo-to-rs-632-crore-after-66-subscription-14097001.html"
+  "source": "NSE listing circular CML77838",
+  "source_url": "https://nsearchives.nseindia.com/content/circulars/CML77838.zip"
+ },
+ {
+  "id": "e-monomark",
+  "date": "2026-12-09",
+  "day": "Wed 9 Dec",
+  "time_ist": "Market hours",
+  "event": "Monomark Engineering expected to list",
+  "affects": "IPO market sentiment",
+  "priority": "Background",
+  "source": "Reuters",
+  "source_url": "https://www.reuters.com/world/india/indian-shares-set-positive-start-ahead-fed-rate-decision-2026-12-09/"
  },
  {
   "id": "e34",
