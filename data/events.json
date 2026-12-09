@@ -66,17 +66,6 @@
   "source_url": "https://archives.nseindia.com/corporate/UNIONBANK_09122026205456_Fund_raising_09122026.pdf?file=1"
  },
  {
-  "id": "e-broadcom-earnings",
-  "date": "2026-12-10",
-  "day": "Thu 10 Dec",
-  "time_ist": "03:30",
-  "event": "Broadcom earnings call after its results release",
-  "affects": "Semiconductors and global technology sentiment",
-  "priority": "High",
-  "source": "Broadcom Investor Relations",
-  "source_url": "https://investors.broadcom.com/news-releases/news-release-details/broadcom-inc-announce-fourth-quarter-and-fiscal-year-2026"
- },
- {
   "id": "e32",
   "date": "2026-12-10",
   "day": "Thu 10 Dec",

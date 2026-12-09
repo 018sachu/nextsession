@@ -2,7 +2,7 @@
  {
   "id": "t-sail-ofs",
   "section": "top",
-  "rank": 2,
+  "rank": 3,
   "priority": "High",
   "headline": "Government sets ₹148 floor for SAIL stake sale",
   "what": "The Ministry of Steel announced an offer for sale of 3.5% of SAIL, with an option to sell another 3.5% if demand warrants it. The floor price is ₹148 a share. The non-retail window opens on 10 December and the retail and eligible employee window opens on 11 December.",
@@ -18,7 +18,7 @@
  {
   "id": "t-flows",
   "section": "top",
-  "rank": 4,
+  "rank": 5,
   "priority": "High",
   "headline": "Foreign investors buy ₹3,412 crore as domestic funds sell",
   "what": "NSE’s provisional figures show foreign institutions bought a net ₹3,412.23 crore of cash equities on 9 December, after net selling ₹10,230.39 crore on 8 December. Domestic institutions sold a net ₹654.44 crore after buying ₹14,879.40 crore on 8 December.",
@@ -65,8 +65,8 @@
  },
  {
   "id": "t-powergrid",
-  "section": "top",
-  "rank": 3,
+  "section": "background",
+  "rank": 4,
   "priority": "High",
   "headline": "Power Grid allotted ₹31,428 crore Leh transmission scheme",
   "what": "Power Grid said the Ministry of Power approved it to implement a regulated-tariff transmission project for integrating 7.5 GW of renewable power from Leh. The National Committee on Transmission estimated the scheme cost at ₹31,427.54 crore.",
@@ -82,13 +82,13 @@
  {
   "id": "t-broadcom-results",
   "section": "top",
-  "rank": 5,
+  "rank": 4,
   "priority": "High",
   "headline": "Broadcom quarterly revenue rises 97% to $35.4 billion",
   "what": "Broadcom reported fiscal fourth-quarter revenue of US$35.4 billion, up 97% year on year. AI semiconductor revenue reached US$22.3 billion, up 245%. The company forecast about US$38.7 billion in total revenue for the first quarter of fiscal 2027.",
   "who": "Semiconductor companies and global technology stocks",
   "why": "Broadcom’s results and revenue outlook give investors a benchmark for AI infrastructure spending.",
-  "watch": "Broadcom’s 03:30 IST conference call and the reaction across chip stocks.",
+  "watch": "Asian chip stocks and technology shares after Broadcom’s results.",
   "symbols": "",
   "source": "Broadcom earnings release filed with the SEC",
   "source_url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-11012026x8kxex99.htm",
@@ -128,19 +128,19 @@
   "updated": "Wed 9 Dec 2026, 23:03 IST"
  },
  {
-  "id": "b-pcj-qip",
-  "section": "background",
-  "rank": 4,
-  "priority": "Medium",
-  "headline": "PC Jeweller prices ₹520.30 crore institutional placement",
-  "what": "PC Jeweller closed its qualified institutions placement on 9 December after receiving applications and funds for 381,172,152 shares. The committee set the issue price at ₹13.65 a share, 4.75% below the ₹14.33 floor. The issue price and share count imply ₹520.30 crore in gross proceeds.",
-  "who": "PC Jeweller shareholders and participating institutional investors",
-  "why": "The filing sets the share count and price for the equity raise.",
-  "watch": "Final allotment and the listing of the new shares.",
-  "symbols": "PCJEWELLER",
-  "source": "PC Jeweller NSE filing, 9 Dec 23:46 IST",
-  "source_url": "https://archives.nseindia.com/corporate/PCJEWELLER_09122026234631_QIPCommitteeOutcome.pdf?file=1",
-  "event_time": "Wed 9 Dec, filing at 23:46 IST",
-  "updated": "Thu 10 Dec 2026, 00:03 IST"
+  "id": "t-nvidia-10q",
+  "section": "top",
+  "rank": 2,
+  "priority": "High",
+  "headline": "Nvidia files delayed 10-Q and details control weaknesses",
+  "what": "The SEC accepted Nvidia’s delayed quarterly report at 03:11 IST. Nvidia said the identified weaknesses in financial reporting controls did not cause a misstatement in the latest quarter or prior consolidated financial statements. The filing also disclosed that a U.S. grand jury subpoena sought information about Megaspeed and related parties.",
+  "who": "Nvidia, semiconductor stocks and Asian technology suppliers",
+  "why": "The filing brings the delayed quarterly disclosure current while the company continues work on its controls and responds to government inquiries.",
+  "watch": "Updates on the controls review and Jensen Huang’s scheduled U.S. House Intelligence Committee appearance.",
+  "symbols": "",
+  "source": "Nvidia Form 10-Q filed with the SEC",
+  "source_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm",
+  "event_time": "Thu 10 Dec, SEC accepted at 03:11 IST",
+  "updated": "Thu 10 Dec 2026, 04:00 IST"
  }
 ]
