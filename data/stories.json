@@ -4,16 +4,16 @@
   "section": "top",
   "rank": 1,
   "priority": "High",
-  "headline": "Nifty rises 0.22% as IT gains 1.20% in early trade",
-  "what": "At 10:01 IST, NSE showed Nifty 50 at 25,992.35 (+0.22%), Nifty Bank at 64,348.20 (+0.30%) and Nifty IT at 35,070.50 (+1.20%). The Nifty opened at 25,937.90 after closing Tuesday at 25,935.35. India VIX rose to 14.52 (+0.60%).",
-  "who": "Nifty 50, bank and technology shares, and equity derivatives",
+  "headline": "Nifty at 25,992 and Sensex at 84,757 in early trade",
+  "what": "At 10:01 IST, NSE showed Nifty 50 at 25,992.35 (+0.22%), Nifty Bank at 64,348.20 (+0.30%) and Nifty IT at 35,070.50 (+1.20%). At 10:00 IST, Business Standard put the Sensex at 84,756.93, up 349.99 points (+0.41%), with PSU and private bank indices among the stronger sectors and FMCG among the weaker ones. The Nifty opened at 25,937.90 after closing Tuesday at 25,935.35.",
+  "who": "Nifty 50 and Sensex constituents, bank and technology shares, and equity derivatives",
   "why": "Technology shares outpaced the benchmark as it moved higher from the opening level.",
   "watch": "How the indices trade through the session ahead of the Fed decision early Thursday IST.",
   "symbols": "",
-  "source": "NSE live indices, 9 December",
+  "source": "NSE live indices and Business Standard live blog, 9 December",
   "source_url": "https://www.nseindia.com/market-data/live-market-indices",
-  "event_time": "Wed 9 Dec, 10:01 IST",
-  "updated": "Wed 9 Dec 2026, 10:04 IST"
+  "event_time": "Wed 9 Dec, 10:00–10:01 IST",
+  "updated": "Wed 9 Dec 2026, 10:25 IST"
  },
  {
   "id": "t2",
