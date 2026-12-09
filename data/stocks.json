@@ -76,9 +76,9 @@
   "watch": "Swiggy’s exchange response and any confirmation of changes to Instamart’s footprint.",
   "source": "NSE corporate announcements, 9 Dec 10:38 IST",
   "source_url": "https://www.nseindia.com/companies-listing/corporate-filings-announcements?symbol=SWIGGY",
-  "last": null,
-  "prev": null,
-  "pct": null
+  "last": 174.7,
+  "prev": 177.0,
+  "pct": -1.3
  },
  {
   "symbol": "GODREJPROP",
