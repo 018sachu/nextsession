@@ -32,6 +32,22 @@
   "pct": 2.66
  },
  {
+  "symbol": "COFORGE",
+  "name": "Coforge",
+  "tags": [
+   "Margin guidance"
+  ],
+  "impact": "High",
+  "headline": "Coforge guides for 17% FY28 EBIT margin",
+  "detail": "In an investor-call transcript NSE posted at 04:24 IST, Coforge reaffirmed 16% reported EBIT margin guidance for FY27 and a 17% fourth-quarter exit margin. Management set FY28 EBIT margin guidance at 17% and said it expects strong December-quarter revenue growth even if net headcount declines.",
+  "watch": "December-quarter revenue and reported EBIT margin.",
+  "source": "Coforge investor-call transcript, NSE filing at 04:24 IST",
+  "source_url": "https://investors.coforge.com/hubfs/Analyst-and-Investor-Meet-Presentation-Transcript.pdf",
+  "last": null,
+  "prev": null,
+  "pct": null
+ },
+ {
   "symbol": "COALINDIA",
   "name": "Coal India",
   "tags": [
@@ -62,22 +78,6 @@
   "last": 211.0,
   "prev": 212.2,
   "pct": -0.57
- },
- {
-  "symbol": "ICICIGI",
-  "name": "ICICI Lombard General Insurance",
-  "tags": [
-   "Rating upgrade"
-  ],
-  "impact": "Medium",
-  "headline": "AM Best upgrades ICICI Lombard’s financial strength rating to A-",
-  "detail": "AM Best raised the insurer’s financial strength rating from B++ to A- and its long-term issuer credit rating from bbb+ to a-. The outlook on those ratings moved to stable from positive.",
-  "watch": "Subsequent funding and reinsurance disclosures.",
-  "source": "ICICI Lombard NSE filing, 9 Dec 20:18 IST",
-  "source_url": "https://archives.nseindia.com/corporate/ICICIGI_09122026201617_StockExchangeintimationAMBest.pdf?file=1",
-  "last": 1681.9,
-  "prev": 1711.7,
-  "pct": -1.74
  },
  {
   "symbol": "ZYDUSLIFE",
