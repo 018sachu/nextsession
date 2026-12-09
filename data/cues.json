@@ -21,8 +21,8 @@
   "change": 0.99,
   "change_pct": 0.01,
   "good_when": "up",
-  "as_of": "9 Dec US close (quote at 03:22 IST)",
-  "note": "Final regular-session reading for 9 December. Change is versus the previous close.",
+  "as_of": "10 Dec, 03:22 IST (session quote)",
+  "note": "Regular-session index reading. Change is versus the previous close.",
   "source": "Yahoo Finance",
   "source_url": "https://finance.yahoo.com/quote/%5EGSPC/",
   "quote_at": "2026-12-09T21:52:42+00:00"
@@ -35,8 +35,8 @@
   "change": 37.28,
   "change_pct": 0.16,
   "good_when": "up",
-  "as_of": "9 Dec US close (quote at 03:45 IST)",
-  "note": "Final regular-session reading for 9 December. Change is versus the previous close.",
+  "as_of": "10 Dec, 03:45 IST (session quote)",
+  "note": "Regular-session index reading. Change is versus the previous close.",
   "source": "Yahoo Finance",
   "source_url": "https://finance.yahoo.com/quote/%5EIXIC/",
   "quote_at": "2026-12-09T22:15:59+00:00"
@@ -49,8 +49,8 @@
   "change": -3.63,
   "change_pct": -0.01,
   "good_when": "up",
-  "as_of": "9 Dec US close (quote at 03:22 IST)",
-  "note": "Final regular-session reading for 9 December. Change is versus the previous close.",
+  "as_of": "10 Dec, 03:22 IST (session quote)",
+  "note": "Regular-session index reading. Change is versus the previous close.",
   "source": "Yahoo Finance",
   "source_url": "https://finance.yahoo.com/quote/%5EDJI/",
   "quote_at": "2026-12-09T21:52:59+00:00"
