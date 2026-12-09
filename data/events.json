@@ -22,17 +22,6 @@
   "source_url": "https://upstox.com/news/market-news/trading/week-ahead-us-fed-meeting-inflation-data-crude-oil-prices-and-fi-is-activity-among-key-market-triggers-to-watch/article-204531/"
  },
  {
-  "id": "e-rbnz",
-  "date": "2026-12-09",
-  "day": "Wed 9 Dec",
-  "time_ist": "06:30",
-  "event": "Reserve Bank of New Zealand monetary policy statement and rate decision",
-  "affects": "NZD, Asia-Pacific market sentiment",
-  "priority": "Medium",
-  "source": "Reserve Bank of New Zealand",
-  "source_url": "https://www.rbnz.govt.nz/"
- },
- {
   "id": "e-veritas",
   "date": "2026-12-09",
   "day": "Wed 9 Dec",
