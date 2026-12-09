@@ -3,15 +3,15 @@
   "id": "gift",
   "group": "India pre-open",
   "name": "GIFT Nifty (Dec futures)",
-  "level": 25999.5,
-  "change": -5.0,
-  "change_pct": -0.02,
+  "level": 26006.5,
+  "change": 2.0,
+  "change_pct": 0.01,
   "good_when": "up",
-  "as_of": "10 Dec, 02:00 IST (delayed futures quote)",
-  "note": "BazaarWatch’s NSE IX feed showed 25,999.50 against the previous futures close of 26,004.50. Downstox’s earlier 01:57 IST quote was 25,973.00. GIFT futures typically trade at a premium to the Nifty cash index.",
+  "as_of": "10 Dec, 02:45 IST (last overnight quote)",
+  "note": "Downstox showed 26,006.50 at 02:45 IST, against the previous futures close of 26,004.50. BazaarWatch showed the same price at 02:44 IST. GIFT futures typically trade at a premium to the Nifty cash index.",
   "source": "BazaarWatch (NSE IX feed)",
   "source_url": "https://bazaarwatch.in/",
-  "quote_at": "2026-12-09T20:30:00+00:00"
+  "quote_at": "2026-12-09T21:15:00+00:00"
  },
  {
   "id": "spx",
@@ -157,15 +157,15 @@
   "id": "brent",
   "group": "Commodities & FX",
   "name": "Brent crude futures",
-  "level": 89.5,
-  "change": -1.25,
-  "change_pct": -1.38,
+  "level": 90.12,
+  "change": -0.63,
+  "change_pct": -0.69,
   "good_when": "down",
-  "as_of": "10 Dec, 02:01 IST (Brent futures quote)",
-  "note": "Investing.com quoted Brent at $89.50 a barrel, down $1.25 from Tuesday’s settlement. The US EIA reported a 2.4 million-barrel build in commercial crude inventories for the week ended 4 December.",
+  "as_of": "10 Dec, 02:55 IST (Brent futures quote)",
+  "note": "Investing.com quoted Brent at $90.12 a barrel. Reuters reported the 9 December settlement at $89.70, down 1.16%. The US EIA reported a 2.4 million-barrel build in commercial crude inventories.",
   "source": "Investing.com",
   "source_url": "https://www.investing.com/commodities/brent-oil",
-  "quote_at": "2026-12-09T20:31:18.716+00:00"
+  "quote_at": "2026-12-09T21:25:29+00:00"
  },
  {
   "id": "usdinr",
