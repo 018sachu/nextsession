@@ -15,11 +15,11 @@
   "date": "2026-12-09",
   "day": "Wed 9 Dec",
   "time_ist": "Market hours",
-  "event": "Monomark Engineering expected to list",
-  "affects": "IPO market sentiment",
+  "event": "Monomark Engineering lists on NSE in the BE series (trade for trade)",
+  "affects": "Monomark Engineering cash-market trading and IPO investors",
   "priority": "Background",
-  "source": "Reuters",
-  "source_url": "https://www.reuters.com/world/india/indian-shares-set-positive-start-ahead-fed-rate-decision-2026-12-09/"
+  "source": "NSE listing circular CML77837",
+  "source_url": "https://nsearchives.nseindia.com/content/circulars/CML77837.zip"
  },
  {
   "id": "e34",
