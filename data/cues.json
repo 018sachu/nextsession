@@ -99,7 +99,7 @@
  },
  {
   "id": "kospi",
-  "group": "Asia (Wed morning)",
+  "group": "Asia (Wed close)",
   "name": "Kospi",
   "level": 5260.88,
   "change": -67.53,
@@ -113,7 +113,7 @@
  },
  {
   "id": "nikkei",
-  "group": "Asia (Wed morning)",
+  "group": "Asia (Wed close)",
   "name": "Nikkei 225",
   "level": 59354.99,
   "change": -657.34,
@@ -127,7 +127,7 @@
  },
  {
   "id": "hsi",
-  "group": "Asia (Wed morning)",
+  "group": "Asia (Wed close)",
   "name": "Hang Seng",
   "level": 22443.29,
   "change": -109.49,
@@ -141,7 +141,7 @@
  },
  {
   "id": "shcomp",
-  "group": "Asia (Wed morning)",
+  "group": "Asia (Wed close)",
   "name": "Shanghai Composite",
   "level": 3635.07,
   "change": -4.52,
@@ -171,14 +171,14 @@
   "id": "usdinr",
   "group": "Commodities & FX",
   "name": "USD/INR",
-  "level": 92.67,
-  "change": 0.135,
-  "change_pct": 0.15,
+  "level": 92.53,
+  "change": -0.005,
+  "change_pct": -0.01,
   "good_when": "down",
-  "as_of": "9 Dec, 09:00 IST (onshore opening)",
-  "note": "The rupee opened Wednesday at 92.67 per dollar, weaker than Tuesday’s close of 92.535 (Reuters), ahead of the US Fed decision. A later early-trade report of 92.61 could not be fully read, so it is not used.",
-  "source": "TheReader.ai (citing CNBC-TV18 and Reuters)",
-  "source_url": "https://thereader.ai/news/market/rupee-today-indian-currency-opens-weaker-at-9267-against-us-dollar-ahead-of-us-fed-decision-6b18d3f69b9280974b63a161"
+  "as_of": "9 Dec onshore close",
+  "note": "Reuters reported the rupee closed at 92.53 per dollar, barely changed from Tuesday’s 92.535, as forward premiums eased ahead of the US Fed decision.",
+  "source": "Reuters via Business Recorder",
+  "source_url": "https://www.brecorder.com/news/40452806/indian-rupee-ends-flat-forward-premiums-slip-with-focus-turning-to-fed-decision"
  },
  {
   "id": "fii",

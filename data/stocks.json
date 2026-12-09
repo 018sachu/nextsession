@@ -231,16 +231,32 @@
   "symbol": "MANAPPURAM",
   "name": "Manappuram Finance",
   "tags": [
-   "MWPL watch"
+   "Near F&O ban"
   ],
   "impact": "Medium",
-  "headline": "MWPL rises to 91.2% at Monday’s close",
-  "detail": "Market-wide position limit usage was 91.2% at the 7 December close. The stock does not appear in NSE’s 9 December ban file.",
-  "watch": "Next exchange limit reading and dated ban list.",
-  "source": "NSE ban file; historical MWPL from Equity Timer and Strota",
-  "source_url": "https://archives.nseindia.com/content/fo/fo_secban.csv",
+  "headline": "MWPL usage rises to 93.6% at Tuesday’s close",
+  "detail": "Market-wide position limit usage was 93.62% after the 8 December close, up from 91.2% a day earlier, per Quantsapp’s reading of NSE’s 8 December file. The stock was not in the 9 December ban; it enters the ban if usage crosses 95%.",
+  "watch": "NSE’s dated ban list for 10 December, due after the close.",
+  "source": "Quantsapp (NSE file of 8 Dec)",
+  "source_url": "https://www.quantsapp.com/fo-ban-list",
   "last": 275.85,
   "prev": 268.85,
   "pct": 2.6
+ },
+ {
+  "symbol": "BANDHANBNK",
+  "name": "Bandhan Bank",
+  "tags": [
+   "Near F&O ban"
+  ],
+  "impact": "Medium",
+  "headline": "MWPL usage at 91.2% after Tuesday’s close",
+  "detail": "Quantsapp lists Bandhan Bank as a possible ban entrant, with 91.15% of its market-wide position limit used after the 8 December close, per NSE’s 8 December file. It was not in the 9 December ban.",
+  "watch": "NSE’s dated ban list for 10 December, due after the close.",
+  "source": "Quantsapp (NSE file of 8 Dec)",
+  "source_url": "https://www.quantsapp.com/fo-ban-list",
+  "last": null,
+  "prev": null,
+  "pct": null
  }
 ]
