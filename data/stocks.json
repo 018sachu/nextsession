@@ -11,9 +11,9 @@
   "watch": "Bids on 10 December and whether the government exercises the oversubscription option.",
   "source": "Ministry of Steel NSE filing, 9 Dec 21:18 IST",
   "source_url": "https://archives.nseindia.com/corporate/kavasare_09122026211359_OFS_Notice.pdf?file=1",
-  "last": null,
-  "prev": null,
-  "pct": null
+  "last": 162.25,
+  "prev": 161.55,
+  "pct": 0.43
  },
  {
   "symbol": "COALINDIA",
@@ -238,8 +238,8 @@
   "watch": "Next close’s position-limit reading and dated NSE ban list.",
   "source": "Strota (9 Dec MWPL); NSE dated F&O ban file",
   "source_url": "https://strota.in/fno-ban-list",
-  "last": null,
-  "prev": null,
-  "pct": null
+  "last": 590.3,
+  "prev": 603.75,
+  "pct": -2.23
  }
 ]
