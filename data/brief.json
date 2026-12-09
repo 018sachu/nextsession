@@ -3,12 +3,12 @@
   "session": "Wed 9 Dec 2026",
   "session_date": "2026-12-09",
   "run": "Pre-open refresh",
-  "prepared_at": "Wed 9 Dec 2026, 05:04 IST",
+  "prepared_at": "Wed 9 Dec 2026, 06:02 IST",
   "next_refresh": "Wednesday before the NSE open",
-  "calendar_note": "Tuesday’s official NSE cash close is in the market recap. The market tables and cash-flow figures are dated 8 December. The options snapshot uses the 8 December NSE F&O file and covers the 15 December Nifty weekly expiry. Asian indexes use Tuesday’s closes until Tokyo and Seoul open at about 05:30 IST and European readings are intraday. GIFT Nifty uses Wednesday’s 02:45 IST overnight-session close. NSE confirms AMBUJACEM, APLAPOLLO and KAYNES are in the F&O ban for 9 December.",
+  "calendar_note": "Tuesday’s NSE cash close, flows and options snapshot are dated 8 December. The Nifty weekly options snapshot covers the 15 December expiry. Tokyo and Seoul use Wednesday morning quotes. Hong Kong and Shanghai use Tuesday’s closes. GIFT Nifty uses the latest available quote at 06:00 IST. NSE lists AMBUJACEM, APLAPOLLO and KAYNES in the 9 December F&O ban.",
   "calendar_source": "NSE trading holidays 2026 (circular FAOP71777)",
   "calendar_url": "https://nsearchives.nseindia.com/content/circulars/FAOP71777.pdf",
-  "headline": "Wall Street closes higher ahead of the Fed decision",
+  "headline": "Tokyo and Seoul fall after Wall Street closes higher",
   "stock_news_updated_at": "Wed 9 Dec 2026, 05:04 IST"
  }
 ]

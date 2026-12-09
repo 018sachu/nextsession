@@ -20,16 +20,16 @@
   "section": "top",
   "rank": 4,
   "priority": "High",
-  "headline": "Nasdaq leads US benchmarks higher into the Fed decision",
-  "what": "The Nasdaq Composite closed Tuesday at 24,026.10 (+0.84%), the Dow at 50,738.80 (+0.63%), and the S&P 500 at 7,257.08 (+0.48%). The S&P 500 and Dow had traded lower earlier in the session.",
+  "headline": "Tokyo and Seoul slip after US stocks close higher",
+  "what": "The Nikkei 225 fell 0.89% to 59,476.31 at 06:00 IST and the Kospi fell 0.69% to 5,291.43 at 06:01 IST. On Tuesday, the Nasdaq Composite closed at 24,026.10 (+0.84%), the Dow at 50,738.80 (+0.63%), and the S&P 500 at 7,257.08 (+0.48%).",
   "who": "Global equities, foreign flows and Indian IT exporters",
-  "why": "US equities rebounded from Monday’s decline ahead of the Fed decision.",
+  "why": "Japanese and Korean shares opened Wednesday below their Tuesday closes despite gains on Wall Street. The Fed decision is due after India’s cash session.",
   "watch": "The Fed’s rate decision and Nvidia’s delayed quarterly filing.",
   "symbols": "",
-  "source": "The Wall Street Journal; Yahoo Finance",
-  "source_url": "https://www.wsj.com/finance/stocks/u-s-stocks-up-ahead-of-fed-decision-d6270cb5",
-  "event_time": "Tue 8 Dec US close (Wed 9 Dec, 02:30 IST)",
-  "updated": "Wed 9 Dec 2026, 03:02 IST"
+  "source": "Nikkei Indexes, Naver Finance and The Wall Street Journal",
+  "source_url": "https://indexes.nikkei.co.jp/en/nkave/",
+  "event_time": "Wed 9 Dec, 06:00–06:01 IST",
+  "updated": "Wed 9 Dec 2026, 06:02 IST"
  },
  {
   "id": "t-incred",

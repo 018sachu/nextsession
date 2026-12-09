@@ -25,12 +25,12 @@
   "id": "e-rbnz",
   "date": "2026-12-09",
   "day": "Wed 9 Dec",
-  "time_ist": "Scheduled",
-  "event": "Reserve Bank of New Zealand monetary policy statement",
+  "time_ist": "06:30",
+  "event": "Reserve Bank of New Zealand monetary policy statement and rate decision",
   "affects": "NZD, Asia-Pacific market sentiment",
   "priority": "Medium",
   "source": "Reserve Bank of New Zealand",
-  "source_url": "https://www.rbnz.govt.nz/news-and-events/news/2025/10/monetary-policy-and-financial-stability-report-dates-august-2026-to-february-2027"
+  "source_url": "https://www.rbnz.govt.nz/"
  },
  {
   "id": "e-veritas",
