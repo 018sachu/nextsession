@@ -1,19 +1,19 @@
 [
  {
-  "id": "t-open",
+  "id": "t-live",
   "section": "top",
-  "rank": 2,
+  "rank": 1,
   "priority": "High",
-  "headline": "Nifty closes nearly flat after trading above 26,100",
-  "what": "NSE confirmed that Nifty 50 closed Tuesday at 25,935.35, up 14.15 points (0.05%), after trading as high as 26,142.05. Nifty Bank ended 0.17% lower at 64,155.65, and India VIX fell 3.53% to 14.43. Tuesday was the first weekly expiry under NSE’s revised settlement rules.",
-  "who": "Nifty 50, Nifty Bank and equity derivatives",
-  "why": "The benchmark erased most of its intraday gain while bank shares finished lower.",
-  "watch": "Wednesday’s global cues ahead of the Fed decision.",
+  "headline": "Nifty at 25,949 and Sensex at 84,633 shortly after the open",
+  "what": "Kite’s exchange feed showed the Nifty 50 at 25,949.10 at about 09:16 IST, up 13.75 points (0.05%) from Tuesday’s 25,935.35 close, after opening at 25,937.90. The Sensex was at 84,632.66, up 225.72 points (0.27%) from 84,406.94, after opening at 84,692.28. Nifty Bank was at 64,309.85, up 0.24%. On Tuesday the Nifty had closed nearly flat after trading as high as 26,142.05.",
+  "who": "Nifty 50, Sensex, Nifty Bank and equity derivatives",
+  "why": "The first minutes of trade show the indices opening close to Tuesday’s levels while Asian benchmarks trade lower.",
+  "watch": "How the indices trade through the session ahead of the Fed decision early Thursday IST.",
   "symbols": "",
-  "source": "NSE index closing file, 8 December",
-  "source_url": "https://archives.nseindia.com/content/indices/ind_close_all_08122026.csv",
-  "event_time": "Tue 8 Dec, NSE close",
-  "updated": "Tue 8 Dec 2026, 18:03 IST"
+  "source": "Zerodha Kite market data (NSE and BSE feeds); NSE index closing file for 8 December",
+  "source_url": "https://kite.zerodha.com/",
+  "event_time": "Wed 9 Dec, 09:15–09:16 IST",
+  "updated": "Wed 9 Dec 2026, 09:16 IST"
  },
  {
   "id": "t2",
@@ -50,7 +50,7 @@
  {
   "id": "t3",
   "section": "top",
-  "rank": 1,
+  "rank": 2,
   "priority": "High",
   "headline": "Fed decision due after Wednesday’s NSE session",
   "what": "The Federal Reserve’s decision is due at 00:30 IST on Thursday, 10 December, followed by its press conference at 01:00 IST. The US Bureau of Labor Statistics schedules November CPI for 19:00 IST on Thursday.",
