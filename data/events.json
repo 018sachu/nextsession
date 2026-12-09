@@ -1,5 +1,16 @@
 [
  {
+  "id": "e-dcb-ballot",
+  "date": "2026-12-10",
+  "day": "Thu 10 Dec",
+  "time_ist": "09:00",
+  "event": "DCB Bank shareholder voting opens on the proposed preferential issue",
+  "affects": "DCB Bank and the proposed institutional investors",
+  "priority": "Medium",
+  "source": "DCB Bank NSE postal ballot notice",
+  "source_url": "https://archives.nseindia.com/corporate/Priyeshjain_09122026222747_BSENSEDCBBankLtdBpostalBallotNoticeDecember2026.pdf?file=1"
+ },
+ {
   "id": "e-sail-ofs-non-retail",
   "date": "2026-12-10",
   "day": "Thu 10 Dec",

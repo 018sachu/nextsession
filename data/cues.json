@@ -3,15 +3,15 @@
   "id": "gift",
   "group": "India pre-open",
   "name": "GIFT Nifty (Dec futures)",
-  "level": 26063.5,
-  "change": 59.0,
-  "change_pct": 0.23,
+  "level": 26033.5,
+  "change": 29.0,
+  "change_pct": 0.11,
   "good_when": "up",
-  "as_of": "9 Dec, 21:02 IST (delayed futures quote)",
-  "note": "BazaarWatch’s NSE IX feed showed 26,063.50 at 21:02 IST versus a previous futures close of 26,004.50. Downstox showed 26,084.50 at 20:49 IST. GIFT futures typically trade at a premium to the Nifty cash index.",
+  "as_of": "9 Dec, 23:00 IST (delayed futures quote)",
+  "note": "BazaarWatch’s NSE IX feed showed 26,033.50, compared with the previous futures close of 26,004.50. Downstox showed 26,034.50 at 22:59 IST. GIFT futures typically trade at a premium to the Nifty cash index.",
   "source": "BazaarWatch (NSE IX feed)",
   "source_url": "https://bazaarwatch.in/",
-  "quote_at": "2026-12-09T15:32:00+00:00"
+  "quote_at": "2026-12-09T17:30:00+00:00"
  },
  {
   "id": "spx",
@@ -157,15 +157,15 @@
   "id": "brent",
   "group": "Commodities & FX",
   "name": "Brent crude futures",
-  "level": 90.39,
-  "change": -0.36,
-  "change_pct": -0.4,
+  "level": 89.94,
+  "change": -0.81,
+  "change_pct": -0.89,
   "good_when": "down",
-  "as_of": "9 Dec, 22:02 IST (Brent futures quote)",
-  "note": "Investing.com quoted Brent at $90.39 a barrel, down $0.36 from Tuesday’s settlement. In its 9 December report, the US EIA said commercial crude inventories rose 2.4 million barrels to 424.6 million in the week ended 4 December.",
+  "as_of": "9 Dec, 23:01 IST (Brent futures quote)",
+  "note": "Investing.com quoted Brent at $89.94 a barrel, down $0.81 from Tuesday’s settlement. The US EIA reported commercial crude inventories rose 2.4 million barrels to 424.6 million in the week ended 4 December.",
   "source": "Investing.com",
   "source_url": "https://www.investing.com/commodities/brent-oil",
-  "quote_at": "2026-12-09T16:32:56.335+00:00"
+  "quote_at": "2026-12-09T17:31:31.221+00:00"
  },
  {
   "id": "usdinr",
