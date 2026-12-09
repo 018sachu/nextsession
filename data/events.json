@@ -1,49 +1,5 @@
 [
  {
-  "id": "e31",
-  "date": "2026-12-09",
-  "day": "Wed 9 Dec",
-  "time_ist": "Listed",
-  "event": "Swara Baby Products debuts on NSE at ₹112.10 versus ₹111 issue price",
-  "affects": "IPO market sentiment",
-  "priority": "Background",
-  "source": "Reuters",
-  "source_url": "https://www.reuters.com/world/india/swara-baby-products-rises-1-trading-debut-2026-12-09/"
- },
- {
-  "id": "e-monomark",
-  "date": "2026-12-09",
-  "day": "Wed 9 Dec",
-  "time_ist": "Market hours",
-  "event": "Monomark Engineering lists on NSE in the BE series (trade for trade)",
-  "affects": "Monomark Engineering cash-market trading and IPO investors",
-  "priority": "Background",
-  "source": "NSE listing circular CML77837",
-  "source_url": "https://nsearchives.nseindia.com/content/circulars/CML77837.zip"
- },
- {
-  "id": "e34",
-  "date": "2026-12-09",
-  "day": "Wed 9 Dec",
-  "time_ist": "Market hours",
-  "event": "InCred Holdings IPO opens (₹1,494 cr, ₹123–130 a share; closes 11 Dec, listing 16 Dec)",
-  "affects": "IPO market, NBFC peers",
-  "priority": "Background",
-  "source": "Upstox week ahead",
-  "source_url": "https://upstox.com/news/market-news/trading/week-ahead-us-fed-meeting-inflation-data-crude-oil-prices-and-fi-is-activity-among-key-market-triggers-to-watch/article-204531/"
- },
- {
-  "id": "e-veritas",
-  "date": "2026-12-09",
-  "day": "Wed 9 Dec",
-  "time_ist": "Subscription opens",
-  "event": "Veritas Finance IPO opens at ₹333–351 a share",
-  "affects": "IPO market and NBFC peers",
-  "priority": "Background",
-  "source": "Business Standard",
-  "source_url": "https://www.business-standard.com/markets/ipo/incred-holdings-sets-ipo-band-at-123-130-veritas-finance-at-333-351-126120401137_1.html"
- },
- {
   "id": "e-boc",
   "date": "2026-12-09",
   "day": "Wed 9 Dec",
@@ -55,9 +11,31 @@
   "source_url": "https://www.bankofcanada.ca/2026/12/bank-of-canada-interest-rate-announcement-2026-12-9/"
  },
  {
+  "id": "e34",
+  "date": "2026-12-10",
+  "day": "Thu 10 Dec",
+  "time_ist": "Subscription",
+  "event": "InCred Holdings IPO subscription continues (closes 11 Dec)",
+  "affects": "IPO market, NBFC peers",
+  "priority": "Background",
+  "source": "Upstox week ahead",
+  "source_url": "https://upstox.com/news/market-news/trading/week-ahead-us-fed-meeting-inflation-data-crude-oil-prices-and-fi-is-activity-among-key-market-triggers-to-watch/article-204531/"
+ },
+ {
+  "id": "e-veritas",
+  "date": "2026-12-10",
+  "day": "Thu 10 Dec",
+  "time_ist": "Subscription",
+  "event": "Veritas Finance IPO subscription continues (closes 11 Dec)",
+  "affects": "IPO market and NBFC peers",
+  "priority": "Background",
+  "source": "Business Standard",
+  "source_url": "https://www.business-standard.com/markets/ipo/incred-holdings-sets-ipo-band-at-123-130-veritas-finance-at-333-351-126120401137_1.html"
+ },
+ {
   "id": "e-fortis-vote",
-  "date": "2026-12-09",
-  "day": "Wed 9 Dec",
+  "date": "2026-12-10",
+  "day": "Thu 10 Dec",
   "time_ist": "Voting underway",
   "event": "Fortis shareholder voting on Gleneagles acquisition and preferential issues",
   "affects": "FORTIS",
@@ -196,5 +174,16 @@
   "priority": "Medium",
   "source": "US Bureau of Labor Statistics",
   "source_url": "https://www.bls.gov/schedule/news_release/ppi.htm"
+ },
+ {
+  "id": "e-us-retail-dec16",
+  "date": "2026-12-16",
+  "day": "Wed 16 Dec",
+  "time_ist": "19:00",
+  "event": "US November retail sales",
+  "affects": "US yields, dollar and global equities",
+  "priority": "Medium",
+  "source": "US Census Bureau",
+  "source_url": "https://www.census.gov/retail/release_schedule.html"
  }
 ]

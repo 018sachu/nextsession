@@ -37,14 +37,14 @@
   "name": "Bharat Forge",
   "tags": [
    "Stake sale",
-   "Defence project"
+   "Exchange clarification"
   ],
   "impact": "High",
-  "headline": "Bharat Forge unit completes $16.78 million Harbinger stake sale",
-  "detail": "Bharat Forge disclosed that its subsidiary Kalyani Mobility sold its entire stake in Harbinger Motors, equivalent to 13,982,725 shares on a fully diluted basis. The sale closed and Kalyani received $16,779,270 in cash on 8 December. Separately, Reuters reported on 7 December that a consortium including Bharat Forge was selected for India’s fighter aircraft development project.",
-  "watch": "Any exchange filing or formal award notice confirming the consortium’s scope and terms.",
-  "source": "Bharat Forge NSE filing, 8 Dec 18:15 IST",
-  "source_url": "https://nsearchives.nseindia.com/corporate/ANILSHINDE_08122026181254_SEIntimation_KMI_Harbinger_sd.pdf",
+  "headline": "Harbinger stake sale closes and consortium award awaits confirmation",
+  "detail": "Bharat Forge’s subsidiary closed its $16.78 million sale of its Harbinger Motors stake on 8 December. Consortium member Data Patterns separately told the exchanges that it had yet to receive the outcome of the AMCA tender.",
+  "watch": "Formal communication on the AMCA tender outcome.",
+  "source": "Bharat Forge and Data Patterns exchange filings",
+  "source_url": "https://nsearchives.nseindia.in/corporate/Datapatterns_08122026121051_ReplytoNSeBSEforRumourverification.pdf",
   "last": 1967.2,
   "prev": 1842.0,
   "pct": 6.8
@@ -82,20 +82,20 @@
   "pct": -1.3
  },
  {
-  "symbol": "GODREJPROP",
-  "name": "Godrej Properties",
+  "symbol": "POWERGRID",
+  "name": "Power Grid Corporation",
   "tags": [
-   "Real estate sales"
+   "Project award"
   ],
   "impact": "High",
-  "headline": "Godrej Properties reports ₹2,300 crore in Bandra Bay launch-day sales",
-  "detail": "In its 8 December NSE filing, Godrej Properties reported ₹2,300 crore in home sales on the launch day of Godrej Bandra Bay in Mumbai, a project it is developing with RC Group. The company said this was its highest single-day sales value for any project.",
-  "watch": "Booking and collection figures in the next operational update.",
-  "source": "Godrej Properties NSE filing, 8 Dec 05:54 IST",
-  "source_url": "https://nsearchives.nseindia.in/corporate/GODREJPROP_08122026055433_SEIntimation081226.pdf",
-  "last": 1873.1,
-  "prev": 1791.0,
-  "pct": 4.58
+  "headline": "Power Grid allotted Leh transmission scheme",
+  "detail": "Power Grid disclosed that the Ministry of Power approved it to implement a regulated-tariff transmission scheme for integrating 7.5 GW of renewable power from Leh. The National Committee on Transmission estimated the scheme cost at ₹31,427.54 crore.",
+  "watch": "The implementation schedule and further project disclosures.",
+  "source": "Power Grid NSE filing, 9 Dec 15:24 IST",
+  "source_url": "https://nsearchives.nseindia.com/corporate/POWERGRID1_09122026152410_BSENSEReg30DT09122026LOI_Signed.pdf",
+  "last": null,
+  "prev": null,
+  "pct": null
  },
  {
   "symbol": "TCS",
@@ -118,12 +118,12 @@
   "name": "APL Apollo Tubes",
   "tags": [
    "Deal",
-   "In F&O ban"
+   "9 Dec ban"
   ],
   "impact": "High",
-  "headline": "NSE confirms 9 December F&O ban",
-  "detail": "NSE’s dated file lists the stock in the 9 December ban. It used 86.5% of its market-wide position limit at the 7 December close. Only position-reducing derivatives trades are allowed during the ban. NSE logged Kotak Mahindra Capital’s submission of the detailed public statement for Tata Steel’s open offer at 13:19 IST on 8 December.",
-  "watch": "Next NSE ban list and SEBI’s processing of the draft letter of offer.",
+  "headline": "NSE confirms 9 December ban; 10 December status pending",
+  "detail": "NSE’s dated file lists the stock in the 9 December ban. It used 86.5% of its market-wide position limit at the 7 December close. On 9 December only position-reducing derivatives trades were allowed. NSE logged Kotak Mahindra Capital’s submission of the detailed public statement for Tata Steel’s open offer at 13:19 IST on 8 December.",
+  "watch": "NSE’s dated ban list for 10 December.",
   "source": "NSE ban file; MWPL from Equity Timer and Strota",
   "source_url": "https://archives.nseindia.com/content/fo/fo_secban.csv",
   "last": 1568.2,
@@ -183,12 +183,12 @@
   "symbol": "AMBUJACEM",
   "name": "Ambuja Cements",
   "tags": [
-   "In F&O ban"
+   "9 Dec ban"
   ],
   "impact": "Medium",
-  "headline": "NSE confirms 9 December F&O ban",
-  "detail": "NSE’s dated file lists the stock in the 9 December ban. It used 94.1% of its market-wide position limit at the 7 December close. Only position-reducing derivatives trades are allowed during the ban.",
-  "watch": "The next dated NSE ban list and market-wide position limit reading.",
+  "headline": "NSE confirms 9 December ban; 10 December status pending",
+  "detail": "NSE’s dated file lists the stock in the 9 December ban. It used 94.1% of its market-wide position limit at the 7 December close. On 9 December only position-reducing derivatives trades were allowed.",
+  "watch": "NSE’s dated ban list for 10 December.",
   "source": "NSE ban file; MWPL from Equity Timer and Strota",
   "source_url": "https://archives.nseindia.com/content/fo/fo_secban.csv",
   "last": 373.4,
@@ -199,12 +199,12 @@
   "symbol": "KAYNES",
   "name": "Kaynes Technology",
   "tags": [
-   "In F&O ban"
+   "9 Dec ban"
   ],
   "impact": "Medium",
-  "headline": "NSE confirms 9 December F&O ban",
-  "detail": "NSE’s dated file lists the stock in the 9 December ban. It used 104.1% of its market-wide position limit at the 7 December close. Only position-reducing derivatives trades are allowed during the ban.",
-  "watch": "The next dated NSE ban list and market-wide position limit reading.",
+  "headline": "NSE confirms 9 December ban; 10 December status pending",
+  "detail": "NSE’s dated file lists the stock in the 9 December ban. It used 104.1% of its market-wide position limit at the 7 December close. On 9 December only position-reducing derivatives trades were allowed.",
+  "watch": "NSE’s dated ban list for 10 December.",
   "source": "NSE ban file; MWPL from Equity Timer and Strota",
   "source_url": "https://archives.nseindia.com/content/fo/fo_secban.csv",
   "last": 2743.0,
@@ -212,20 +212,20 @@
   "pct": 0.73
  },
  {
-  "symbol": "ADANIENT",
-  "name": "Adani Enterprises",
+  "symbol": "HAL",
+  "name": "Hindustan Aeronautics",
   "tags": [
-   "Fund raising"
+   "Order win"
   ],
   "impact": "Medium",
-  "headline": "₹1,000 crore Adani Enterprises bond issue opens 9 Dec",
-  "detail": "The Economic Times reported that subscription runs 9–22 December. The secured NCD issue has a ₹500 crore base and an option to retain a further ₹500 crore, with three- and five-year tenors.",
-  "watch": "Subscription levels and final allotment.",
-  "source": "The Economic Times, 7 Dec 09:00 IST",
-  "source_url": "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-adani-enterprises-iocl-share-price-07-december-2026/liveblog/136512124.cms",
-  "last": 2566.8,
-  "prev": 2613.9,
-  "pct": -1.8
+  "headline": "HAL signs ₹650 crore Coast Guard aircraft upgrade contract",
+  "detail": "The Ministry of Defence signed a ₹650 crore contract with HAL for equipment upgrades on 32 Indian Coast Guard Dornier aircraft on 9 December.",
+  "watch": "The company’s project implementation disclosures.",
+  "source": "HAL exchange intimation and Ministry of Defence release, 9 Dec",
+  "source_url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2347380&lang=1&reg=3",
+  "last": null,
+  "prev": null,
+  "pct": null
  },
  {
   "symbol": "MANAPPURAM",

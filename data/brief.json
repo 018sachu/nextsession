@@ -1,14 +1,14 @@
 [
  {
-  "session": "Wed 9 Dec 2026",
-  "session_date": "2026-12-09",
-  "run": "Pre-open refresh",
-  "prepared_at": "Wed 9 Dec 2026, 15:28 IST",
-  "next_refresh": "Wednesday during market hours",
-  "calendar_note": "The lead story uses NSE’s 14:55 IST index snapshot and a 10:00 IST Sensex reading (Business Standard); no later Sensex level was confirmed. The Markets tables, cash flows and 15 December Nifty options snapshot use 8 December closing data. Global and currency quotes carry individual timestamps. NSE lists AMBUJACEM, APLAPOLLO and KAYNES in the 9 December F&O ban.",
+  "session": "Thu 10 Dec 2026",
+  "session_date": "2026-12-10",
+  "run": "Evening brief",
+  "prepared_at": "Wed 9 Dec 2026, 16:03 IST",
+  "next_refresh": "Thursday before the NSE open",
+  "calendar_note": "The lead story uses NSE’s 9 December post-close index snapshot. The Markets tables show their own NSE snapshot date. The latest verified institutional cash-flow figures are from 8 December. NSE’s published ban file still covers 9 December. Thursday’s restrictions await a file dated 10 December.",
   "calendar_source": "NSE trading holidays 2026 (circular FAOP71777)",
   "calendar_url": "https://nsearchives.nseindia.com/content/circulars/FAOP71777.pdf",
-  "headline": "Nifty near flat at 14:55 IST; Sensex rose 0.4% in morning trade",
-  "stock_news_updated_at": "Wed 9 Dec 2026, 14:58 IST"
+  "headline": "Nifty ends slightly higher ahead of the Fed decision",
+  "stock_news_updated_at": "Wed 9 Dec 2026, 16:03 IST"
  }
 ]
