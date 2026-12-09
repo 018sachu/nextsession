@@ -255,8 +255,8 @@
   "watch": "NSE’s dated ban list for 10 December, due after the close.",
   "source": "Quantsapp (NSE file of 8 Dec)",
   "source_url": "https://www.quantsapp.com/fo-ban-list",
-  "last": null,
-  "prev": null,
-  "pct": null
+  "last": 157.9,
+  "prev": 158.9,
+  "pct": -0.63
  }
 ]
