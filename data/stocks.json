@@ -1,19 +1,20 @@
 [
  {
-  "symbol": "ADANIGREEN",
-  "name": "Adani Green Energy",
+  "symbol": "UPL",
+  "name": "UPL",
   "tags": [
-   "Capacity expansion"
+   "Restructuring",
+   "Deal"
   ],
-  "impact": "Medium",
-  "headline": "Adani Green commissions 3,510 MWh of battery storage at Khavda",
-  "detail": "Adani Green said in its 8 December exchange disclosure that subsidiaries put 3,510 MWh of battery storage into commercial operation at Khavda, Gujarat. The additions brought its operational battery storage capacity to 10,142 MWh.",
-  "watch": "Further commissioning disclosures for the Khavda project.",
-  "source": "Adani Green exchange filing, reproduced by BazaarWatch",
-  "source_url": "https://www.bazaarwatch.com/announcement/367630/adani-green-energy-limited-updates",
-  "last": 1210.5,
-  "prev": 1205.0,
-  "pct": 0.46
+  "impact": "High",
+  "headline": "UPL withdraws restructuring scheme and approves share swap",
+  "detail": "UPL’s board withdrew the composite arrangement announced in February. It approved a share swap for Upswing’s 5% holding in UPL Sustainable Agri Solutions and 16.69% in UPL Cayman. Wholly owned UPL Corporation will buy Upswing’s remaining 5.52% of UPL Cayman for US$150 million.",
+  "watch": "Shareholder and regulatory approvals and completion of the share swap and cash purchase.",
+  "source": "UPL board outcome, 8 Dec (RNS 3660G)",
+  "source_url": "https://www.lse.co.uk/rns/outcome-of-board-meeting-08-12-2026-wib9uva56dnp9qc.html?mobile_view=desktop",
+  "last": null,
+  "prev": null,
+  "pct": null
  },
  {
   "symbol": "ADANIPOWER",
