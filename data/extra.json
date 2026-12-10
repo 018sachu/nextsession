@@ -723,7 +723,7 @@
    "change_pct": -0.4,
    "good_when": "none",
    "as_of": "10 Dec close-of-day table (Trading Economics, read 02:15 IST 11 Dec)",
-   "note": "Trading Economics showed the 10-year yield at 4.936%, about 2 basis points lower on the day; FinScans put it at 4.911% at ~00:22 IST. The yield touched about 4.99% after the CPI release.",
+   "note": "Trading Economics showed the 10-year yield at 4.936%, about 2 basis points lower on the day; FinScans put it at 4.911% at ~00:22 IST. The yield touched about 4.99% after the CPI release. AP's closing-bell report said the yield dropped back to 4.92% after the 4.99% high.",
    "source": "Trading Economics",
    "source_url": "https://tradingeconomics.com/united-states/government-bond-yield"
   },
@@ -757,14 +757,14 @@
    "id": "usvix",
    "group": "Global macro",
    "name": "US VIX",
-   "level": 25.23,
-   "change": 4.5,
-   "change_pct": 21.67,
+   "level": 25.43,
+   "change": 4.7,
+   "change_pct": 22.61,
    "good_when": "down",
-   "as_of": "10 Dec, ~13:24 ET / 23:54 IST (intraday, session still open)",
-   "note": "Intraday reading; change is versus Wednesday's close.",
+   "as_of": "10 Dec, ~15:56 ET / 02:26 IST 11 Dec (final minutes of session)",
+   "note": "Yahoo Finance's ticker read with US markets closing in four minutes; change is versus Wednesday's close. No published final close was found by 03:15 IST.",
    "source": "Yahoo Finance live markets",
-   "source_url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-10-dow-sp-500-nasdaq-cpi-report-jensen-huang-135446470.html"
+   "source_url": "https://finance.yahoo.com/markets/live/stock-market-today-cpi-report-weighs-on-dow-nasdaq-sinks-with-jensen-huangs-congressional-hearing-in-focus-161819073.html"
   }
  ]
 }

@@ -2,7 +2,7 @@
  {
   "id": "t-close",
   "section": "top",
-  "rank": 1,
+  "rank": 2,
   "priority": "High",
   "headline": "Nifty ends 0.94% lower at 25,719 as all major sectors slip",
   "what": "The Nifty 50 closed at 25,719.45 on Thursday, down 243.90 points or 0.94%, and the Sensex ended 672.68 points (0.80%) lower at 83,839.77, ending a run of gains. Reliance Industries was the largest Nifty loser, down 3.48% at ₹1,278.80, followed by JSW Steel (−3.21%), HCLTech (−3.00%), Infosys (−1.98%) and Hindalco (−1.92%). Nifty IT fell 1.85%, Media 1.91% and Metal 1.62%; Bharat Electronics (+1.85%), Mahindra & Mahindra (+1.19%) and Maruti Suzuki (+1.18%) led the few gainers. Declining shares outnumbered advancers 2,297 to 1,306 on the NSE, and India VIX rose 0.84% to 14.57.",
@@ -18,18 +18,18 @@
  {
   "id": "t-fed-cpi",
   "section": "top",
-  "rank": 2,
+  "rank": 1,
   "priority": "High",
-  "headline": "Wall Street falls over 2% after in-line US CPI and the Fed’s hike",
-  "what": "US stocks fell sharply on Thursday. At about 13:24 ET (23:54 IST) the S&P 500 was down 2.48% at 7,077.95, the Nasdaq Composite 2.54% lower at 23,452.94 and the Dow down 1,369.83 points (2.70%) at 49,365.34, while the VIX volatility gauge jumped about 22% to 25.23. November consumer prices were in line with forecasts at 3.7% year on year (core 2.9%), but came a day after the Federal Reserve raised its target range to 4.00–4.25% and signalled further increases in 2027. AP reported pressure on AI-linked stocks after Nscale paused a planned West Virginia data centre over financing, with Nvidia also lower ahead of a congressional hearing for its chief executive; Caterpillar fell about 6%.",
+  "headline": "Wall Street closes about 3% lower as inflation and Fed worries bite",
+  "what": "US stocks ended Thursday with their steepest fall in this week's data. The S&P 500 closed down 211.50 points (2.91%) at 7,046.57, the Nasdaq Composite lost 729.04 points (3.03%) to 23,334.34 and the Dow dropped 1,586.58 points (3.13%) to 49,148.59, according to The Canadian Press. AP said about 94% of S&P 500 stocks fell and the index ended 9.9% below its record. November consumer prices rose 3.7% from a year earlier, a day after the Federal Reserve raised its target range to 4.00–4.25% and signalled more increases in 2027; AI-linked stocks also slid. The VIX was near 25.4 in the final minutes, up about 23%, while Brent settled 0.5% higher at $90.18.",
   "who": "Global equities, Indian IT exporters, the rupee and foreign flows",
-  "why": "It is the largest US fall in this week’s data and sets the overnight backdrop for Friday’s Indian open, with a stronger dollar and higher volatility.",
-  "watch": "The US close at 02:30 IST, GIFT Nifty and Asian markets from early morning, and Nifty IT at the open.",
+  "why": "It is the overnight backdrop for Friday's Indian open: a broad US sell-off, a stronger dollar and higher volatility, on top of Thursday's 0.94% Nifty fall.",
+  "watch": "GIFT Nifty and the Kospi and Nikkei from 05:30 IST, Hong Kong and Shanghai from 07:00 IST, and Nifty IT at the open.",
   "symbols": "",
-  "source": "Yahoo Finance live markets; FinanceFeeds (AP); CBS News",
-  "source_url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-10-dow-sp-500-nasdaq-cpi-report-jensen-huang-135446470.html",
-  "event_time": "Thu 10 Dec, US session (closes 02:30 IST)",
-  "updated": "Fri 11 Dec 2026, 00:30 IST"
+  "source": "BNN Bloomberg (The Canadian Press); WPTF (AP closing bell); Yahoo Finance",
+  "source_url": "https://www.bnnbloomberg.ca/markets/2026/12/10/sptsx-composite-down-nearly-600-points-us-stock-markets-also-sink",
+  "event_time": "Thu 10 Dec, US close 02:30 IST",
+  "updated": "Fri 11 Dec 2026, 03:15 IST"
  },
  {
   "id": "t-sail-ofs",
