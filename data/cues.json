@@ -143,15 +143,15 @@
   "id": "shcomp",
   "group": "Asia (Thu morning)",
   "name": "Shanghai Composite",
-  "level": 3672.39,
-  "change": 37.32,
-  "change_pct": 1.03,
+  "level": 3661.37,
+  "change": 26.3,
+  "change_pct": 0.72,
   "good_when": "up",
-  "as_of": "10 Dec, 08:55 IST (11:25 China time)",
-  "note": "Tencent Finance quoted the Shanghai Composite at 3,672.39, up from the 9 December close of 3,635.07. Sina Finance showed 3,672.28 two seconds later.",
+  "as_of": "10 Dec, 10:58 IST (13:28 China time)",
+  "note": "Tencent Finance quoted the Shanghai Composite at 3,661.37, above the 9 December close of 3,635.07. Sina Finance showed 3,661.56 two seconds later.",
   "source": "Tencent Finance and Sina Finance",
   "source_url": "https://gu.qq.com/sh000001",
-  "quote_at": "2026-12-10T03:25:48+00:00"
+  "quote_at": "2026-12-10T05:28:18+00:00"
  },
  {
   "id": "brent",

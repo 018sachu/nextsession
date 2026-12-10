@@ -113,20 +113,20 @@
   "pct": -2.34
  },
  {
-  "symbol": "POWERGRID",
-  "name": "Power Grid Corporation",
+  "symbol": "AUROPHARMA",
+  "name": "Aurobindo Pharma",
   "tags": [
-   "Project award"
+   "US FDA"
   ],
-  "impact": "High",
-  "headline": "Power Grid allotted Leh transmission scheme",
-  "detail": "Power Grid disclosed that the Ministry of Power approved it to implement a regulated-tariff transmission scheme for integrating 7.5 GW of renewable power from Leh. The National Committee on Transmission estimated the scheme cost at ₹31,427.54 crore.",
-  "watch": "The implementation schedule and further project disclosures.",
-  "source": "Power Grid NSE filing, 9 Dec 15:24 IST",
-  "source_url": "https://nsearchives.nseindia.com/corporate/POWERGRID1_09122026152410_BSENSEReg30DT09122026LOI_Signed.pdf",
-  "last": 269.0,
-  "prev": 262.6,
-  "pct": 2.44
+  "impact": "Medium",
+  "headline": "APL Healthcare’s FDA inspection ends with zero observations",
+  "detail": "Aurobindo disclosed at 10:26 IST on 10 December that the US FDA completed a pre-approval inspection at Unit IV of wholly owned APL Healthcare in Andhra Pradesh on 8–9 December and recorded zero observations.",
+  "watch": "Any subsequent FDA decision on the application tied to the inspection.",
+  "source": "Aurobindo Pharma filing to NSE, 10 Dec at 10:26 IST",
+  "source_url": "https://archives.nseindia.com/corporate/AUROPHARMA_10122026102615_LtrToSEsAPLHCUnitIVUSFDAInspection10122026.pdf",
+  "last": null,
+  "prev": null,
+  "pct": null
  },
  {
   "symbol": "APLAPOLLO",
