@@ -1,17 +1,17 @@
 [
  {
-  "id": "nse-cas-6nov",
-  "date": "2026-11-06",
+  "id": "r-mb-9dec",
+  "date": "2026-12-09",
   "type": "Circular",
-  "title": "NSE closing auction session and longer F&O hours from 7 Dec",
-  "summary": "NSE will set closing prices of shares with listed derivatives through a 3:30–3:40 pm closing auction, extend stock derivatives and non-expiring index derivatives trading to 3:45 pm, and base expiry settlement on the 3:00–3:30 pm VWAP of the underlying.",
-  "affects": "Cash and F&O traders, brokers, index funds and ETFs",
-  "effective": "7 Dec 2026 (treatment of some unexecuted orders from 8 Feb 2027)",
-  "impact": "High",
-  "source": "Kotak Neo",
-  "source_url": "https://www.kotakneo.com/news/regulations/nse-new-closing-auction-and-f-and-o-trading-rules-from-7-december/",
-  "alt_source": "INDIA IPO (citing CNBC-TV18)",
-  "alt_url": "https://www.indiaipo.in/news/detail/nse-to-revise-closing-auction-session-fo-trading-hours-from-december-7"
+  "title": "More time for merchant bankers to set up separate business units",
+  "summary": "SEBI extended by six months, to 30 June 2027, the deadline for merchant bankers to move non-SEBI-regulated activities into a separate business unit, and deferred the revised half-yearly report format until it is available on its SI portal.",
+  "affects": "Merchant bankers and IPO intermediaries",
+  "effective": "30 Jun 2027 (SBU); report format deferred",
+  "impact": "Background",
+  "source": "SEBI circular HO/49/14/15(6)2026-CFD-POD1/I/27406/2026",
+  "source_url": "https://www.sebi.gov.in/sebi_data/commondocs/dec-2026/Extension%20of%20timelines%20for%20compliance_p.pdf",
+  "alt_source": "Corplaw Updates",
+  "alt_url": "https://www.corplawupdates.in/updates/sebi-merchant-bankers-sbu-hyr-extension"
  },
  {
   "id": "bse-msci-3dec",
@@ -28,16 +28,18 @@
   "alt_url": "https://www.angelone.in/news/stocks/bse-share-price-gains-nearly-2-receives-sebi-approval-to-launch-msci-bse-india-index-derivatives"
  },
  {
-  "id": "r-pr77",
-  "date": "2026-11-27",
-  "type": "Press release",
-  "title": "SEBI clarifies its MII governance proposals",
-  "summary": "SEBI said its governance consultation does not propose banning exchanges or clearing corporations that offer a single product, that IFSC-based infrastructure institutions may offer several products, and that public-interest directors need not be common across group entities. Comments remain due by 11 Dec 2026.",
-  "affects": "Listed market infrastructure: BSE, MCX, CDSL",
-  "effective": "Clarification on a proposal (comments by 11 Dec)",
+  "id": "r-reit-3dec",
+  "date": "2026-12-03",
+  "type": "Circular",
+  "title": "Revised exit-offer rules when a REIT sponsor changes",
+  "summary": "SEBI revised the exit offer process for REIT unitholders who vote against a change in sponsor, setting fixed timelines for the tender and payment.",
+  "affects": "Listed REITs, their sponsors and unitholders",
+  "effective": "Immediately",
   "impact": "Background",
-  "source": "Corplaw Updates",
-  "source_url": "https://www.corplawupdates.in/updates/sebi-pr-77-2026-mii-governance-clarification-ifsc-pids"
+  "source": "SEBI circular",
+  "source_url": "https://www.sebi.gov.in/legal/circulars/dec-2026/review-of-framework-related-to-exit-offer-in-case-of-change-in-sponsor-for-reits-_84390.html",
+  "alt_source": "Corplaw Updates",
+  "alt_url": "https://www.corplawupdates.in/updates/sebi-reit-circular-2026-exit-offer-sponsor-change"
  },
  {
   "id": "r12",
@@ -52,16 +54,16 @@
   "source_url": "https://www.corplawupdates.in/updates/sebi-technology-governance-framework-mii-subsidiaries-2026"
  },
  {
-  "id": "r11",
-  "date": "2026-11-25",
-  "type": "Consultation paper",
-  "title": "Early pay-out for farmer producer organisations in commodity derivatives",
-  "summary": "SEBI proposes letting farmer producer organisations receive up to 80% of the sale value early, up to 30 days before contract expiry, after they make early pay-in of goods. Comments are due by 16 Dec 2026.",
-  "affects": "NCDEX, MCX agri contracts, commodity brokers",
-  "effective": "Proposal (comments by 16 Dec)",
+  "id": "r-pr77",
+  "date": "2026-11-27",
+  "type": "Press release",
+  "title": "SEBI clarifies its MII governance proposals",
+  "summary": "SEBI said its governance consultation does not propose banning exchanges or clearing corporations that offer a single product, that IFSC-based infrastructure institutions may offer several products, and that public-interest directors need not be common across group entities. Comments remain due by 11 Dec 2026.",
+  "affects": "Listed market infrastructure: BSE, MCX, CDSL",
+  "effective": "Clarification on a proposal (comments by 11 Dec)",
   "impact": "Background",
   "source": "Corplaw Updates",
-  "source_url": "https://www.corplawupdates.in/updates/sebi-consultation-early-pay-out-fpos-2026"
+  "source_url": "https://www.corplawupdates.in/updates/sebi-pr-77-2026-mii-governance-clarification-ifsc-pids"
  },
  {
   "id": "r1",
@@ -76,6 +78,30 @@
   "source_url": "https://taxguru.in/sebi/sebi-fpis-physically-settled-commodity-derivatives-june-2027.html",
   "alt_source": "CAclubindia (full circular text)",
   "alt_url": "https://www.caclubindia.com/notice_circulars/sebi-circular-no-ho-47-16-13-17-2026-mrd-pod1-i-26650-2026-fpis-allowed-in-physically-settled-non-agri-commodity-derivatives-11729.asp"
+ },
+ {
+  "id": "r11",
+  "date": "2026-11-25",
+  "type": "Consultation paper",
+  "title": "Early pay-out for farmer producer organisations in commodity derivatives",
+  "summary": "SEBI proposes letting farmer producer organisations receive up to 80% of the sale value early, up to 30 days before contract expiry, after they make early pay-in of goods. Comments are due by 16 Dec 2026.",
+  "affects": "NCDEX, MCX agri contracts, commodity brokers",
+  "effective": "Proposal (comments by 16 Dec)",
+  "impact": "Background",
+  "source": "Corplaw Updates",
+  "source_url": "https://www.corplawupdates.in/updates/sebi-consultation-early-pay-out-fpos-2026"
+ },
+ {
+  "id": "r7",
+  "date": "2026-11-25",
+  "type": "Circular",
+  "title": "KYC details centralised at KYC registration agencies",
+  "summary": "Common client information is to be held centrally at KRAs, so investors shouldn't need to resubmit the same details to each intermediary.",
+  "affects": "Brokers, KRAs (CDSL Ventures, CAMS), new account openings",
+  "effective": "24 Dec 2026",
+  "impact": "Background",
+  "source": "Corplaw Updates",
+  "source_url": "https://www.corplawupdates.in/updates/sebi-kra-client-onboarding-simplification-circular-2026"
  },
  {
   "id": "r2",
@@ -116,41 +142,17 @@
   "alt_url": "https://taxguru.in/sebi/sebi-commodity-derivatives-margins-1-december-2026-clearing-corporation-implementation-guide.html"
  },
  {
-  "id": "r5",
-  "date": "2026-11-05",
+  "id": "nse-cas-6nov",
+  "date": "2026-11-06",
   "type": "Circular",
-  "title": "Lower limit for currency derivatives without underlying exposure",
-  "summary": "Cuts the amount participants can trade in INR currency derivatives without showing an underlying exposure from USD 100 million to USD 5 million, across all INR pairs and exchanges.",
-  "affects": "Rupee futures and options volumes, NSE and BSE currency segments",
-  "effective": "In force",
-  "impact": "Medium",
-  "source": "SEBI circulars list",
-  "source_url": "https://www.sebi.gov.in/sebiweb/home/HomeAction.do?doListing=yes&sid=1&ssid=7&smid=0",
-  "alt_source": "Moneylife",
-  "alt_url": "https://www.moneylife.in/article/sebi-revises-us5mn-limit-for-unhedged-currency-derivative-positions/82143.html"
- },
- {
-  "id": "r7",
-  "date": "2026-11-25",
-  "type": "Circular",
-  "title": "KYC details centralised at KYC registration agencies",
-  "summary": "Common client information is to be held centrally at KRAs, so investors shouldn't need to resubmit the same details to each intermediary.",
-  "affects": "Brokers, KRAs (CDSL Ventures, CAMS), new account openings",
-  "effective": "24 Dec 2026",
-  "impact": "Background",
-  "source": "Corplaw Updates",
-  "source_url": "https://www.corplawupdates.in/updates/sebi-kra-client-onboarding-simplification-circular-2026"
- },
- {
-  "id": "r8",
-  "date": "2026-11-23",
-  "type": "Advisory",
-  "title": "Investors warned against relying on IPO grey-market premiums",
-  "summary": "SEBI cautioned investors that grey-market premiums are unofficial and are not a signal of listing prices.",
-  "affects": "IPO subscriptions and listings",
-  "effective": "—",
-  "impact": "Background",
-  "source": "Corplaw Updates",
-  "source_url": "https://www.corplawupdates.in/updates/sebi-gmp-advisory-grey-market-premium-ipos-2026"
+  "title": "NSE closing auction session and longer F&O hours from 7 Dec",
+  "summary": "NSE will set closing prices of shares with listed derivatives through a 3:30–3:40 pm closing auction, extend stock derivatives and non-expiring index derivatives trading to 3:45 pm, and base expiry settlement on the 3:00–3:30 pm VWAP of the underlying.",
+  "affects": "Cash and F&O traders, brokers, index funds and ETFs",
+  "effective": "7 Dec 2026 (treatment of some unexecuted orders from 8 Feb 2027)",
+  "impact": "High",
+  "source": "Kotak Neo",
+  "source_url": "https://www.kotakneo.com/news/regulations/nse-new-closing-auction-and-f-and-o-trading-rules-from-7-december/",
+  "alt_source": "INDIA IPO (citing CNBC-TV18)",
+  "alt_url": "https://www.indiaipo.in/news/detail/nse-to-revise-closing-auction-session-fo-trading-hours-from-december-7"
  }
 ]

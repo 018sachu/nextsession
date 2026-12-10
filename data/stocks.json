@@ -6,11 +6,11 @@
    "Offer for sale"
   ],
   "impact": "High",
-  "headline": "Government puts up to 7% of SAIL on offer at ₹148 floor",
-  "detail": "The Ministry of Steel announced an offer for sale of 3.5% of SAIL, with an option to sell another 3.5% if demand warrants it. The floor price is ₹148 a share. The non-retail window opens on 10 December and the retail and eligible employee window opens on 11 December. Univest reported SAIL at ₹155.26, down 4.31%, at about 10:55 IST on the first day of the offer, and Business Standard listed it among the top Nifty Metal losers at 13:10 IST.",
-  "watch": "Bids on 10 December and whether the government exercises the oversubscription option.",
-  "source": "Ministry of Steel NSE filing, 9 Dec 21:18 IST",
-  "source_url": "https://archives.nseindia.com/corporate/kavasare_09122026211359_OFS_Notice.pdf?file=1",
+  "headline": "SAIL offer for sale opens to retail bidders on Friday",
+  "detail": "The government is selling 3.5% of SAIL, with an option for another 3.5%, at a ₹148 floor, an 8.78% discount to the 9 December close. Non-retail bidding ran on 10 December; IPOGuru’s bid-book snapshot at 12:46 IST showed about 0.91 times the base size. The stock fell as much as 5.81% to ₹152.81 on Thursday. Retail and employee bids open on 11 December from 09:15 to 15:30 IST.",
+  "watch": "Final non-retail subscription, the oversubscription option decision and retail demand on 11 December.",
+  "source": "Upstox",
+  "source_url": "https://upstox.com/news/market-news/stocks/sail-shares-in-focus-as-govt-kicks-off-7-ofs-at-8-78-discount-when-can-retail-investors-bid/article-204777/",
   "last": 162.25,
   "prev": 161.55,
   "pct": 0.43
@@ -19,14 +19,14 @@
   "symbol": "MPHASIS",
   "name": "Mphasis",
   "tags": [
-   "Proposed block deal"
+   "Block deal"
   ],
   "impact": "High",
-  "headline": "Blackstone affiliate proposes Mphasis block sale",
-  "detail": "Business Standard and Moneycontrol reported reviewing a term sheet for a proposed sale by BCP Topco IX of up to 17.4 million Mphasis shares at a floor price of ₹2,390 each. At that floor, the maximum proposed size is approximately ₹4,159 crore. The proposed trade is scheduled for 10 December.",
-  "watch": "NSE or BSE block-deal disclosures for the executed size and price.",
-  "source": "Business Standard and Moneycontrol, 9 Dec",
-  "source_url": "https://www.business-standard.com/markets/news/blackstone-eyes-4-159-crore-mphasis-stake-sale-through-block-deal-126120901169_1.html",
+  "headline": "Mphasis sees ₹5,545 crore block trade",
+  "detail": "NSE’s initial data showed 226.30 lakh Mphasis shares worth ₹5,544.64 crore changing hands in a block on 10 December, after a term sheet showed a Blackstone affiliate offering up to 1.74 crore shares at a ₹2,390 floor. Upstox reported the issue size had been raised; the seller and buyers had not been confirmed in exchange data at the time.",
+  "watch": "Block and bulk deal disclosures naming the parties, and the remaining stake under lock-in.",
+  "source": "Upstox",
+  "source_url": "https://upstox.com/news/market-news/stocks/mphasis-sees-5-545-crore-block-deal-blackstone-likely-seller-meesho-also-witnesses-large-trade/article-204783/",
   "last": 2523.9,
   "prev": 2458.6,
   "pct": 2.66
@@ -48,22 +48,6 @@
   "pct": -1.22
  },
  {
-  "symbol": "COFORGE",
-  "name": "Coforge",
-  "tags": [
-   "Margin guidance"
-  ],
-  "impact": "High",
-  "headline": "Coforge guides for 17% FY28 EBIT margin",
-  "detail": "In an investor-call transcript NSE posted at 04:24 IST, Coforge reaffirmed 16% reported EBIT margin guidance for FY27 and a 17% fourth-quarter exit margin. Management set FY28 EBIT margin guidance at 17% and said it expects strong December-quarter revenue growth even if net headcount declines.",
-  "watch": "December-quarter revenue and reported EBIT margin.",
-  "source": "Coforge investor-call transcript, NSE filing at 04:24 IST",
-  "source_url": "https://investors.coforge.com/hubfs/Analyst-and-Investor-Meet-Presentation-Transcript.pdf",
-  "last": 2278.0,
-  "prev": 2268.5,
-  "pct": 0.42
- },
- {
   "symbol": "COALINDIA",
   "name": "Coal India",
   "tags": [
@@ -78,55 +62,6 @@
   "last": 389.2,
   "prev": 391.1,
   "pct": -0.49
- },
- {
-  "symbol": "HINDALCO",
-  "name": "Hindalco Industries",
-  "tags": [
-   "Bond financing"
-  ],
-  "impact": "Medium",
-  "headline": "Novelis raises $290.8 million via Alabama revenue bonds",
-  "detail": "Hindalco disclosed at 09:58 IST on 10 December that Novelis Corporation completed $290.8 million in financing on 8 December. The revenue bonds initially pay 5% and mature in 2056. The proceeds will cover part of the construction cost of solid-waste disposal facilities in Baldwin County, Alabama.",
-  "watch": "Funding disclosures for the Alabama facilities and the 2030 mandatory tender.",
-  "source": "Hindalco filing to NSE, 10 Dec at 09:58 IST",
-  "source_url": "https://archives.nseindia.com/corporate/HINDALCOIND_10122026095729_Novelis_8K_signed.pdf",
-  "last": 928.25,
-  "prev": 924.7,
-  "pct": 0.38
- },
- {
-  "symbol": "ZYDUSLIFE",
-  "name": "Zydus Lifesciences",
-  "tags": [
-   "Licensing deal"
-  ],
-  "impact": "High",
-  "headline": "Zydus signs North American licensing deal for biosimilar candidate",
-  "detail": "In a filing NSE logged at 19:00 IST on 9 December, Zydus said Polpharma Biologics will develop and manufacture PB019, a proposed biosimilar to Tremfya. Zydus has exclusive commercial rights in the US and Canada, subject to regulatory approvals.",
-  "watch": "Regulatory submissions and decisions in the US and Canada.",
-  "source": "Zydus Lifesciences NSE filing, 9 Dec 19:00 IST",
-  "source_url": "https://archives.nseindia.com/corporate/Cadilahc_09122026185126_PressRelease09122026.pdf?file=1",
-  "last": 1230.0,
-  "prev": 1205.0,
-  "pct": 2.07
- },
- {
-  "symbol": "UPL",
-  "name": "UPL",
-  "tags": [
-   "Restructuring",
-   "Deal"
-  ],
-  "impact": "High",
-  "headline": "UPL withdraws restructuring scheme and approves share swap",
-  "detail": "UPL’s board withdrew the composite arrangement announced in February. It approved a share swap for Upswing’s 5% holding in UPL Sustainable Agri Solutions and 16.69% in UPL Cayman. Wholly owned UPL Corporation will buy Upswing’s remaining 5.52% of UPL Cayman for US$150 million.",
-  "watch": "Shareholder and regulatory approvals and completion of the share swap and cash purchase.",
-  "source": "UPL board outcome, 8 Dec (RNS 3660G)",
-  "source_url": "https://www.lse.co.uk/rns/outcome-of-board-meeting-08-12-2026-wib9uva56dnp9qc.html?mobile_view=desktop",
-  "last": 551.8,
-  "prev": 565.0,
-  "pct": -2.34
  },
  {
   "symbol": "AUROPHARMA",
@@ -154,7 +89,7 @@
   "impact": "High",
   "headline": "NSE continues the F&O ban for 10 December",
   "detail": "APL Apollo Tubes remains on NSE’s 10 December list Only position-reducing derivatives trades are permitted during the ban. Strota’s reading of the 9 December combined open-interest data put market-wide position limit usage at 83.8%. NSE logged the detailed statement for Tata Steel’s offer for up to 26% of APL Apollo at ₹2,301.40 a share at 13:19 IST on 8 December.",
-  "watch": "NSE’s next dated ban file and any change in the restriction.",
+  "watch": "NSE’s ban file for 11 December, published after the 10 December close.",
   "source": "NSE dated F&O ban file; MWPL from Strota (9 Dec)",
   "source_url": "https://archives.nseindia.com/content/fo/fo_secban.csv",
   "last": 1615.2,
@@ -187,7 +122,7 @@
   "impact": "Medium",
   "headline": "NSE continues the F&O ban for 10 December",
   "detail": "Ambuja Cements remains on NSE’s 10 December list Only position-reducing derivatives trades are permitted during the ban. Strota’s reading of the 9 December combined open-interest data put market-wide position limit usage at 93.2%.",
-  "watch": "NSE’s next dated ban file and any change in the restriction.",
+  "watch": "NSE’s ban file for 11 December, published after the 10 December close.",
   "source": "NSE dated F&O ban file; MWPL from Strota (9 Dec)",
   "source_url": "https://archives.nseindia.com/content/fo/fo_secban.csv",
   "last": 366.9,
@@ -203,7 +138,7 @@
   "impact": "Medium",
   "headline": "NSE continues the F&O ban for 10 December",
   "detail": "Kaynes Technology remains on NSE’s 10 December list Only position-reducing derivatives trades are permitted during the ban. Strota’s reading of the 9 December combined open-interest data put market-wide position limit usage at 100.9%.",
-  "watch": "NSE’s next dated ban file and any change in the restriction.",
+  "watch": "NSE’s ban file for 11 December, published after the 10 December close.",
   "source": "NSE dated F&O ban file; MWPL from Strota (9 Dec)",
   "source_url": "https://archives.nseindia.com/content/fo/fo_secban.csv",
   "last": 2715.0,
@@ -219,7 +154,7 @@
   "impact": "Medium",
   "headline": "NSE adds Manappuram Finance to the 10 December F&O ban",
   "detail": "Manappuram Finance joins NSE’s 10 December list after being outside the 9 December ban Only position-reducing derivatives trades are permitted during the ban. Strota’s reading of the 9 December combined open-interest data put market-wide position limit usage at 95.7%.",
-  "watch": "NSE’s next dated ban file and any change in the restriction.",
+  "watch": "NSE’s ban file for 11 December, published after the 10 December close.",
   "source": "NSE dated F&O ban file; MWPL from Strota (9 Dec)",
   "source_url": "https://archives.nseindia.com/content/fo/fo_secban.csv",
   "last": 271.3,
@@ -266,13 +201,45 @@
    "Index heavyweight"
   ],
   "impact": "Medium",
-  "headline": "Reliance falls about 3% for a third day of losses",
-  "detail": "At 14:32 IST on 10 December Reliance was 2.9% lower at ₹1,282.90 on the BSE and had touched ₹1,279 intraday, its lowest since 3 November. Business Standard tied the slide, about 8% so far in December, to Citi's downgrade to Neutral earlier in the week (target ₹1,500); Jefferies and BNP Paribas kept positive ratings with targets of ₹1,650 and ₹1,800.",
-  "watch": "Its closing level and weight in the Nifty and Sensex, and any further brokerage revisions.",
-  "source": "Business Standard",
-  "source_url": "https://www.business-standard.com/markets/news/reliance-slips-3-trades-lower-for-third-day-down-8-thus-far-in-december-126121000642_1.html",
+  "headline": "Reliance falls 3.48% to lead Nifty losers",
+  "detail": "Reliance closed 3.48% lower at ₹1,278.80 on 10 December, the biggest loser in the Nifty 50, in a fourth straight session of declines according to Upstox. Business Standard linked the December slide to Citi’s downgrade to Neutral (target ₹1,500), while Jefferies and BNP Paribas kept positive ratings.",
+  "watch": "Whether selling persists and any further brokerage revisions; it is the largest weight in the Nifty.",
+  "source": "Upstox market wrap",
+  "source_url": "https://upstox.com/news/market-news/stocks/market-wrap-dec-10-sensex-declines-673-pts-nifty-50-ends-at-25-719-as-it-metal-stocks-drag-ril-dips-3/article-204829/",
   "last": 1324.9,
   "prev": 1327.1,
   "pct": -0.17
+ },
+ {
+  "symbol": "BEL",
+  "name": "Bharat Electronics",
+  "tags": [
+   "Order win"
+  ],
+  "impact": "Medium",
+  "headline": "BEL reports ₹755 crore of new orders and an RVNL pact",
+  "detail": "Bharat Electronics disclosed on 10 December orders worth ₹755 crore since its 13 November update and an MoU with RVNL covering railway and metro electronics, propulsion, train control software and cybersecurity. It was the top Nifty gainer on Thursday, up 1.85% at ₹419.30.",
+  "watch": "Order details and any value or timeline for the RVNL tie-up.",
+  "source": "EquityPandit",
+  "source_url": "https://www.equitypandit.com/bel-adds-%E2%82%B9755-crore-in-defence-orders-signs-rail-technology-pact-with-rvnl/",
+  "last": null,
+  "prev": null,
+  "pct": null
+ },
+ {
+  "symbol": "JSWSTEEL",
+  "name": "JSW Steel",
+  "tags": [
+   "Index mover"
+  ],
+  "impact": "Background",
+  "headline": "JSW Steel falls 3.21% as metals slide",
+  "detail": "JSW Steel was the second-largest Nifty loser on 10 December, down 3.21% at ₹1,315, as the Nifty Metal index fell 1.62% and SAIL’s offer for sale weighed on steel shares.",
+  "watch": "Steel peers during SAIL’s retail offer window on 11 December.",
+  "source": "Angel One top gainers and losers",
+  "source_url": "https://www.angelone.in/news/market-updates/top-gainers-and-losers-on-december-10-2026-bel-and-m-m-gain-while-reliance-drops-over-3",
+  "last": null,
+  "prev": null,
+  "pct": null
  }
 ]
