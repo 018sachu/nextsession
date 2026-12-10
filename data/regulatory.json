@@ -14,6 +14,20 @@
   "alt_url": "https://www.corplawupdates.in/updates/sebi-merchant-bankers-sbu-hyr-extension"
  },
  {
+  "id": "r13",
+  "date": "2026-12-03",
+  "type": "Circular",
+  "title": "Stricter disaster-recovery drills and resilience rules for MIIs",
+  "summary": "SEBI told exchanges and clearing corporations to run disaster-recovery drills that move live operations to the backup site for at least four hours on a non-working day, and set new fault-tolerance, stress-testing and logging requirements for their primary data centres. Exchanges may also recover lost trade data from clearing corporations; depositories get a separate drill mechanism later.",
+  "affects": "Listed market infrastructure: BSE, MCX, CDSL",
+  "effective": "Drills and trade-data recovery by 1 Mar 2027; primary-site resilience by 1 Jun 2027",
+  "impact": "Background",
+  "source": "SEBI circular (3 Dec 2026)",
+  "source_url": "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1796295889062.pdf",
+  "alt_source": "Corplaw Updates",
+  "alt_url": "https://www.corplawupdates.in/updates/sebi-bcp-dr-mii-circular-2026-dr-drills-4-hours"
+ },
+ {
   "id": "bse-msci-3dec",
   "date": "2026-12-03",
   "type": "Press release",
@@ -78,18 +92,6 @@
   "source_url": "https://taxguru.in/sebi/sebi-fpis-physically-settled-commodity-derivatives-june-2027.html",
   "alt_source": "CAclubindia (full circular text)",
   "alt_url": "https://www.caclubindia.com/notice_circulars/sebi-circular-no-ho-47-16-13-17-2026-mrd-pod1-i-26650-2026-fpis-allowed-in-physically-settled-non-agri-commodity-derivatives-11729.asp"
- },
- {
-  "id": "r11",
-  "date": "2026-11-25",
-  "type": "Consultation paper",
-  "title": "Early pay-out for farmer producer organisations in commodity derivatives",
-  "summary": "SEBI proposes letting farmer producer organisations receive up to 80% of the sale value early, up to 30 days before contract expiry, after they make early pay-in of goods. Comments are due by 16 Dec 2026.",
-  "affects": "NCDEX, MCX agri contracts, commodity brokers",
-  "effective": "Proposal (comments by 16 Dec)",
-  "impact": "Background",
-  "source": "Corplaw Updates",
-  "source_url": "https://www.corplawupdates.in/updates/sebi-consultation-early-pay-out-fpos-2026"
  },
  {
   "id": "r7",
