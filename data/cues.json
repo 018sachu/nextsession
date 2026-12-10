@@ -3,15 +3,15 @@
   "id": "gift",
   "group": "India pre-open",
   "name": "GIFT Nifty (Dec futures)",
-  "level": 25944.5,
-  "change": -60.0,
-  "change_pct": -0.23,
+  "level": 25813.5,
+  "change": -191.0,
+  "change_pct": -0.73,
   "good_when": "up",
-  "as_of": "10 Dec, 08:54 IST (delayed futures quote)",
-  "note": "BazaarWatch’s NSE IX feed showed 25,944.50 at 08:54 IST against the previous futures close of 26,004.50. Downstox showed 25,946.00 at 08:53 IST. GIFT futures typically trade at a premium to the Nifty cash index.",
-  "source": "BazaarWatch (NSE IX feed); Downstox (EquityPandit)",
-  "source_url": "https://bazaarwatch.in/",
-  "quote_at": "2026-12-10T03:24:20+00:00"
+  "as_of": "10 Dec, 19:09 IST (NSE IX day session, latest public snapshot)",
+  "note": "NiftyTrader's snapshot showed the Dec futures at 25,813.50 at 19:09 IST against the previous futures close of 26,004.50 (day range 25,775.50–26,115). No later timestamped quote from the overnight session was found by 02:20 IST. GIFT futures typically trade at a premium to the Nifty cash index.",
+  "source": "NiftyTrader (NSE IX data)",
+  "source_url": "https://www.niftytrader.in/gift-nifty-live",
+  "quote_at": "2026-12-10T13:39:00+00:00"
  },
  {
   "id": "spx",
