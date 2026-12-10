@@ -43,9 +43,9 @@
   "watch": "An exchange filing with the contract scope and delivery timeline.",
   "source": "Univest market blog, 10 Dec",
   "source_url": "https://univest.in/blogs/stock-market-today-10-december-2026-nifty-sensex-after-fed-hike-asia-relief-rally",
-  "last": null,
-  "prev": null,
-  "pct": null
+  "last": 5438.0,
+  "prev": 5505.0,
+  "pct": -1.22
  },
  {
   "symbol": "COFORGE",
