@@ -64,20 +64,20 @@
   "pct": -0.49
  },
  {
-  "symbol": "UNIONBANK",
-  "name": "Union Bank of India",
+  "symbol": "HINDALCO",
+  "name": "Hindalco Industries",
   "tags": [
-   "Bond issue"
+   "Bond financing"
   ],
   "impact": "Medium",
-  "headline": "Union Bank accepts ₹7,000 crore of long-term bond bids",
-  "detail": "Union Bank accepted ₹7,000 crore of bids for infrastructure and affordable housing bonds at a 7.94% coupon. Total bids were ₹12,568 crore against a ₹2,000 crore base size. The deemed allotment date is 10 December.",
-  "watch": "Allotment and listing of the bonds.",
-  "source": "Union Bank NSE filing, 9 Dec 20:55 IST",
-  "source_url": "https://archives.nseindia.com/corporate/UNIONBANK_09122026205456_Fund_raising_09122026.pdf?file=1",
-  "last": 211.0,
-  "prev": 212.2,
-  "pct": -0.57
+  "headline": "Novelis raises $290.8 million via Alabama revenue bonds",
+  "detail": "Hindalco disclosed at 09:58 IST on 10 December that Novelis Corporation completed $290.8 million in financing on 8 December. The revenue bonds initially pay 5% and mature in 2056. The proceeds will cover part of the construction cost of solid-waste disposal facilities in Baldwin County, Alabama.",
+  "watch": "Funding disclosures for the Alabama facilities and the 2030 mandatory tender.",
+  "source": "Hindalco filing to NSE, 10 Dec at 09:58 IST",
+  "source_url": "https://archives.nseindia.com/corporate/HINDALCOIND_10122026095729_Novelis_8K_signed.pdf",
+  "last": null,
+  "prev": null,
+  "pct": null
  },
  {
   "symbol": "ZYDUSLIFE",
