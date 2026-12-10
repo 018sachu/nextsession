@@ -53,7 +53,7 @@
   "rank": 4,
   "priority": "Medium",
   "headline": "Thursday’s FII and DII figures due after the sell-off",
-  "what": "NSE’s provisional figures show foreign institutions bought a net ₹3,412.23 crore of cash equities on 9 December and domestic institutions sold a net ₹654.44 crore. For December through 9 December, foreign institutions are net sellers of ₹5,794.45 crore and domestic institutions net buyers of ₹20,479.45 crore. Figures for Thursday’s session had not appeared in the sources checked by 20:25 IST.",
+  "what": "NSE’s provisional figures show foreign institutions bought a net ₹3,412.23 crore of cash equities on 9 December and domestic institutions sold a net ₹654.44 crore. For December through 9 December, foreign institutions are net sellers of ₹5,794.45 crore and domestic institutions net buyers of ₹20,479.45 crore. Figures for Thursday’s session had not appeared in the sources checked by 22:10 IST.",
   "who": "Nifty 50 constituents, foreign institutions and domestic funds",
   "why": "Both institutional groups reversed their previous session’s direction.",
   "watch": "NSE’s 10 December provisional cash-market figures, usually out after about 17:00 IST.",
@@ -61,7 +61,7 @@
   "source": "NSE provisional cash-market activity",
   "source_url": "https://www.nseindia.com/api/fiidiiTradeReact",
   "event_time": "Wed 9 Dec, cash session",
-  "updated": "Thu 10 Dec 2026, 20:25 IST"
+  "updated": "Thu 10 Dec 2026, 22:10 IST"
  },
  {
   "id": "t-broadcom-results",
