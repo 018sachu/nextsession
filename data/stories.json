@@ -112,20 +112,20 @@
   "updated": "Thu 10 Dec 2026, 17:00 IST"
  },
  {
-  "id": "t-powergrid",
+  "id": "t-fno-additions",
   "section": "background",
   "rank": 3,
-  "priority": "High",
-  "headline": "Power Grid allotted ₹31,428 crore Leh transmission scheme",
-  "what": "Power Grid said the Ministry of Power approved it to implement a regulated-tariff transmission project for integrating 7.5 GW of renewable power from Leh. The National Committee on Transmission estimated the scheme cost at ₹31,427.54 crore.",
-  "who": "Power Grid and power transmission companies",
-  "why": "The allotment identifies the implementation model, transmission capacity and estimated project cost.",
-  "watch": "Power Grid’s disclosures on project timing and expenditure.",
-  "symbols": "POWERGRID",
-  "source": "Power Grid NSE filing, 9 Dec 15:24 IST",
-  "source_url": "https://nsearchives.nseindia.com/corporate/POWERGRID1_09122026152410_BSENSEReg30DT09122026LOI_Signed.pdf",
-  "event_time": "Wed 9 Dec, 15:24 IST",
-  "updated": "Wed 9 Dec 2026, 16:03 IST"
+  "priority": "Medium",
+  "headline": "Seven stocks to join NSE's F&O segment from 30 December",
+  "what": "NSE said Cupid, Billionbrains Garage Ventures, HBL Engineering, Lenskart Solutions, Lloyds Metals and Energy, TD Power Systems and Wockhardt will be added to its derivatives segment from 30 December, subject to eligibility in the December-quarter review. Lot sizes and strike details are due in a separate circular on 29 December.",
+  "who": "Holders and traders of the seven stocks; F&O market participants",
+  "why": "Entry into F&O widens the ways these stocks can be traded and hedged, and changes the size of the derivatives universe.",
+  "watch": "NSE's 29 December circular on lot sizes and strikes.",
+  "symbols": "",
+  "source": "Business Today, 10 Dec 10:28 IST",
+  "source_url": "https://www.businesstoday.in/markets/stocks/story/these-seven-stocks-in-fo-segment-too-from-dec-30-check-market-reaction-572289-2026-12-10",
+  "event_time": "Thu 10 Dec",
+  "updated": "Thu 10 Dec 2026, 18:20 IST"
  },
  {
   "id": "t-nvidia-10q",
