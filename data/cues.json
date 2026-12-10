@@ -105,10 +105,10 @@
   "change": -67.53,
   "change_pct": -1.27,
   "good_when": "up",
-  "as_of": "9 Dec close (15:30 KST / 12:00 IST); Seoul opens 09:00 KST / 05:30 IST today",
-  "note": "Closing level reported by TokenPost, against Tuesday’s close of 5,328.41.",
-  "source": "TokenPost",
-  "source_url": "https://www.tokenpost.com/news/investing/71623",
+  "as_of": "9 Dec close (15:30 KST / 12:00 IST); Seoul opened 09:00 KST / 05:30 IST today, opening level not yet confirmed (checked 05:50 IST)",
+  "note": "Closing level 5,260.88, against Tuesday’s close of 5,328.41. A Yonhap market preview published at 08:10 KST today said KOSPI200 night futures rose 2.44% after the US Philadelphia semiconductor index gained 3.29%.",
+  "source": "Yonhap via Supple",
+  "source_url": "https://supple.kr/news/cmxgqqr2nnsfuffe84pdrxtmp",
   "quote_at": "2026-12-09T06:30:00+00:00"
  },
  {
@@ -119,10 +119,10 @@
   "change": -657.34,
   "change_pct": -1.1,
   "good_when": "up",
-  "as_of": "9 Dec close (15:30 JST / 12:00 IST); Tokyo opens 09:00 JST / 05:30 IST today",
-  "note": "Closing level reported by TokenPost, against Tuesday’s close of 60,012.33.",
-  "source": "TokenPost",
-  "source_url": "https://www.tokenpost.com/news/investing/71623",
+  "as_of": "9 Dec close (15:30 JST / 12:00 IST); Tokyo opened 09:00 JST / 05:30 IST today, cash opening level not yet confirmed (checked 05:50 IST)",
+  "note": "Closing level 59,354.99, against Tuesday’s close of 60,012.33. Kabutan reported that Nikkei 225 futures opened Thursday’s day session at 60,510, up 1,260 yen; that is the futures contract, not the cash index.",
+  "source": "Kabutan (futures open); TokenPost (9 Dec close)",
+  "source_url": "https://kabutan.jp/news/marketnews/?b=n202612100227",
   "quote_at": "2026-12-09T06:30:00+00:00"
  },
  {
