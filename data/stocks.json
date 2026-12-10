@@ -11,9 +11,9 @@
   "watch": "Final non-retail subscription, the oversubscription option decision and retail demand on 11 December.",
   "source": "Upstox",
   "source_url": "https://upstox.com/news/market-news/stocks/sail-shares-in-focus-as-govt-kicks-off-7-ofs-at-8-78-discount-when-can-retail-investors-bid/article-204777/",
-  "last": 162.25,
-  "prev": 161.55,
-  "pct": 0.43
+  "last": 158.74,
+  "prev": 162.25,
+  "pct": -2.16
  },
  {
   "symbol": "MPHASIS",
@@ -27,9 +27,9 @@
   "watch": "Block and bulk deal disclosures naming the parties, and the remaining stake under lock-in.",
   "source": "Upstox",
   "source_url": "https://upstox.com/news/market-news/stocks/mphasis-sees-5-545-crore-block-deal-blackstone-likely-seller-meesho-also-witnesses-large-trade/article-204783/",
-  "last": 2523.9,
-  "prev": 2458.6,
-  "pct": 2.66
+  "last": 2459.0,
+  "prev": 2523.9,
+  "pct": -2.57
  },
  {
   "symbol": "HAL",
@@ -43,9 +43,9 @@
   "watch": "An exchange filing with the contract scope and delivery timeline.",
   "source": "Univest market blog, 10 Dec",
   "source_url": "https://univest.in/blogs/stock-market-today-10-december-2026-nifty-sensex-after-fed-hike-asia-relief-rally",
-  "last": 5438.0,
-  "prev": 5505.0,
-  "pct": -1.22
+  "last": 5475.0,
+  "prev": 5438.0,
+  "pct": 0.68
  },
  {
   "symbol": "COALINDIA",
@@ -59,9 +59,9 @@
   "watch": "Signing of the power purchase agreement and the construction timetable.",
   "source": "Coal India NSE filing, 9 Dec 20:18 IST",
   "source_url": "https://archives.nseindia.com/corporate/COALINDIA_09122026201844_awardf.pdf?file=1",
-  "last": 389.2,
-  "prev": 391.1,
-  "pct": -0.49
+  "last": 385.9,
+  "prev": 389.2,
+  "pct": -0.85
  },
  {
   "symbol": "AUROPHARMA",
@@ -75,9 +75,9 @@
   "watch": "Any subsequent FDA decision on the application tied to the inspection.",
   "source": "Aurobindo Pharma filing to NSE, 10 Dec at 10:26 IST",
   "source_url": "https://archives.nseindia.com/corporate/AUROPHARMA_10122026102615_LtrToSEsAPLHCUnitIVUSFDAInspection10122026.pdf",
-  "last": 1900.0,
-  "prev": 1890.7,
-  "pct": 0.49
+  "last": 1865.3,
+  "prev": 1900.0,
+  "pct": -1.83
  },
  {
   "symbol": "APLAPOLLO",
@@ -92,9 +92,9 @@
   "watch": "NSE’s ban file for 11 December, published after the 10 December close.",
   "source": "NSE dated F&O ban file; MWPL from Strota (9 Dec)",
   "source_url": "https://archives.nseindia.com/content/fo/fo_secban.csv",
-  "last": 1615.2,
-  "prev": 1568.2,
-  "pct": 3.0
+  "last": 1613.0,
+  "prev": 1615.2,
+  "pct": -0.14
  },
  {
   "symbol": "FORTIS",
@@ -109,9 +109,9 @@
   "watch": "Shareholder voting opens 8 December at 09:00 IST and closes 6 January 2027 at 17:00 IST. Watch for the vote results and regulatory approvals.",
   "source": "Fortis exchange disclosures and postal ballot notice",
   "source_url": "https://www.fortishealthcare.com/investor/general%20meeting%20and%20postal%20ballots/postal%20ballot%20notice%20dec%2007%202026#page=3",
-  "last": 879.25,
-  "prev": 885.8,
-  "pct": -0.74
+  "last": 877.0,
+  "prev": 879.25,
+  "pct": -0.26
  },
  {
   "symbol": "AMBUJACEM",
@@ -125,9 +125,9 @@
   "watch": "NSE’s ban file for 11 December, published after the 10 December close.",
   "source": "NSE dated F&O ban file; MWPL from Strota (9 Dec)",
   "source_url": "https://archives.nseindia.com/content/fo/fo_secban.csv",
-  "last": 366.9,
-  "prev": 373.4,
-  "pct": -1.74
+  "last": 363.8,
+  "prev": 366.9,
+  "pct": -0.84
  },
  {
   "symbol": "KAYNES",
@@ -141,9 +141,9 @@
   "watch": "NSE’s ban file for 11 December, published after the 10 December close.",
   "source": "NSE dated F&O ban file; MWPL from Strota (9 Dec)",
   "source_url": "https://archives.nseindia.com/content/fo/fo_secban.csv",
-  "last": 2715.0,
-  "prev": 2743.0,
-  "pct": -1.02
+  "last": 2720.0,
+  "prev": 2715.0,
+  "pct": 0.18
  },
  {
   "symbol": "MANAPPURAM",
@@ -157,9 +157,9 @@
   "watch": "NSE’s ban file for 11 December, published after the 10 December close.",
   "source": "NSE dated F&O ban file; MWPL from Strota (9 Dec)",
   "source_url": "https://archives.nseindia.com/content/fo/fo_secban.csv",
-  "last": 271.3,
-  "prev": 275.85,
-  "pct": -1.65
+  "last": 265.5,
+  "prev": 271.3,
+  "pct": -2.14
  },
  {
   "symbol": "BANDHANBNK",
@@ -173,9 +173,9 @@
   "watch": "Next close’s position-limit reading and dated NSE ban list.",
   "source": "Strota (9 Dec MWPL); NSE dated F&O ban file",
   "source_url": "https://strota.in/fno-ban-list",
-  "last": 160.25,
-  "prev": 157.9,
-  "pct": 1.49
+  "last": 156.71,
+  "prev": 160.25,
+  "pct": -2.21
  },
  {
   "symbol": "LICHSGFIN",
@@ -189,9 +189,9 @@
   "watch": "Next close’s position-limit reading and dated NSE ban list.",
   "source": "Strota (9 Dec MWPL); NSE dated F&O ban file",
   "source_url": "https://strota.in/fno-ban-list",
-  "last": 590.3,
-  "prev": 603.75,
-  "pct": -2.23
+  "last": 575.5,
+  "prev": 590.3,
+  "pct": -2.51
  },
  {
   "symbol": "RELIANCE",
@@ -206,9 +206,9 @@
   "watch": "Whether selling persists and any further brokerage revisions; it is the largest weight in the Nifty.",
   "source": "Upstox market wrap",
   "source_url": "https://upstox.com/news/market-news/stocks/market-wrap-dec-10-sensex-declines-673-pts-nifty-50-ends-at-25-719-as-it-metal-stocks-drag-ril-dips-3/article-204829/",
-  "last": 1324.9,
-  "prev": 1327.1,
-  "pct": -0.17
+  "last": 1278.8,
+  "prev": 1324.9,
+  "pct": -3.48
  },
  {
   "symbol": "BEL",
@@ -222,9 +222,9 @@
   "watch": "Order details and any value or timeline for the RVNL tie-up.",
   "source": "EquityPandit",
   "source_url": "https://www.equitypandit.com/bel-adds-%E2%82%B9755-crore-in-defence-orders-signs-rail-technology-pact-with-rvnl/",
-  "last": 411.7,
-  "prev": 409.25,
-  "pct": 0.6
+  "last": 419.3,
+  "prev": 411.7,
+  "pct": 1.85
  },
  {
   "symbol": "JSWSTEEL",
@@ -238,8 +238,8 @@
   "watch": "Steel peers during SAIL’s retail offer window on 11 December.",
   "source": "Angel One top gainers and losers",
   "source_url": "https://www.angelone.in/news/market-updates/top-gainers-and-losers-on-december-10-2026-bel-and-m-m-gain-while-reliance-drops-over-3",
-  "last": 1358.6,
-  "prev": 1353.3,
-  "pct": 0.39
+  "last": 1315.0,
+  "prev": 1358.6,
+  "pct": -3.21
  }
 ]
