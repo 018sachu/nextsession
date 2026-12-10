@@ -3,13 +3,14 @@
   "symbol": "SAIL",
   "name": "Steel Authority of India",
   "tags": [
-   "Offer for sale"
+   "Offer for sale",
+   "Near F&O ban"
   ],
   "impact": "High",
   "headline": "SAIL offer for sale opens to retail bidders on Friday",
-  "detail": "The government is selling 3.5% of SAIL, with an option for another 3.5%, at a ₹148 floor, an 8.78% discount to the 9 December close. Non-retail bidding ran on 10 December; IPOGuru’s bid-book snapshot at 12:46 IST showed about 0.91 times the base size. The stock fell as much as 5.81% to ₹152.81 on Thursday. Retail and employee bids open on 11 December from 09:15 to 15:30 IST.",
-  "watch": "Final non-retail subscription, the oversubscription option decision and retail demand on 11 December.",
-  "source": "Upstox",
+  "detail": "The government is selling 3.5% of SAIL, with an option for another 3.5%, at a ₹148 floor, an 8.78% discount to the 9 December close. Non-retail bidding ran on 10 December; IPOGuru’s bid-book snapshot at 12:46 IST showed about 0.91 times the base size. The stock fell as much as 5.81% to ₹152.81 on Thursday. Retail and employee bids open on 11 December from 09:15 to 15:30 IST. Tapetide’s position-limit table showed SAIL’s futures open interest at 119.3% of its market-wide limit on 10 December data, up from 83.0%; Quantsapp had it at 82.95% on 9 December. NSE’s ban list for 11 December had not been confirmed in the sources checked by 20:25 IST.",
+  "watch": "Final non-retail subscription, the oversubscription option decision, retail demand on 11 December, and whether NSE’s 11 December ban file includes SAIL.",
+  "source": "Upstox; Tapetide (MWPL)",
   "source_url": "https://upstox.com/news/market-news/stocks/sail-shares-in-focus-as-govt-kicks-off-7-ofs-at-8-78-discount-when-can-retail-investors-bid/article-204777/",
   "last": 158.74,
   "prev": 162.25,

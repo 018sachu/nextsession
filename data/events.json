@@ -1,16 +1,5 @@
 [
  {
-  "id": "e32",
-  "date": "2026-12-10",
-  "day": "Thu 10 Dec",
-  "time_ist": "19:00",
-  "event": "US November CPI inflation (tonight, before Friday’s session)",
-  "affects": "Global risk, NIFTY IT, rupee",
-  "priority": "Medium",
-  "source": "US Bureau of Labor Statistics",
-  "source_url": "https://www.bls.gov/schedule/news_release/cpi.htm"
- },
- {
   "id": "e-sail-ofs-retail",
   "date": "2026-12-11",
   "day": "Fri 11 Dec",
