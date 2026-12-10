@@ -222,9 +222,9 @@
   "watch": "Order details and any value or timeline for the RVNL tie-up.",
   "source": "EquityPandit",
   "source_url": "https://www.equitypandit.com/bel-adds-%E2%82%B9755-crore-in-defence-orders-signs-rail-technology-pact-with-rvnl/",
-  "last": null,
-  "prev": null,
-  "pct": null
+  "last": 411.7,
+  "prev": 409.25,
+  "pct": 0.6
  },
  {
   "symbol": "JSWSTEEL",
@@ -238,8 +238,8 @@
   "watch": "Steel peers during SAIL’s retail offer window on 11 December.",
   "source": "Angel One top gainers and losers",
   "source_url": "https://www.angelone.in/news/market-updates/top-gainers-and-losers-on-december-10-2026-bel-and-m-m-gain-while-reliance-drops-over-3",
-  "last": null,
-  "prev": null,
-  "pct": null
+  "last": 1358.6,
+  "prev": 1353.3,
+  "pct": 0.39
  }
 ]
