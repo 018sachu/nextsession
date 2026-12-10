@@ -209,13 +209,13 @@
   "id": "maxpain",
   "group": "Flows & positioning",
   "name": "Nifty max pain, next weekly expiry",
-  "level": 26000,
+  "level": 25900,
   "change": null,
   "change_pct": null,
   "good_when": "none",
-  "as_of": "9 Dec 2026 close (NSE F&O bhavcopy)",
-  "note": "Max pain for the Tue 15 Dec 2026 (weekly) Nifty expiry, calculated from exchange open interest. Put-call ratio 0.84 for strikes 24,400–27,500.",
+  "as_of": "10 Dec 2026 close (NSE F&O bhavcopy)",
+  "note": "Max pain for the Tue 15 Dec 2026 (weekly) Nifty expiry, calculated from exchange open interest. Put-call ratio 0.65 for strikes 24,200–27,300.",
   "source": "NSE F&O bhavcopy",
-  "source_url": "https://nsearchives.nseindia.in/content/fo/BhavCopy_NSE_FO_0_0_0_20261209_F_0000.csv.zip"
+  "source_url": "https://nsearchives.nseindia.com/content/fo/BhavCopy_NSE_FO_0_0_0_20261210_F_0000.csv.zip"
  }
 ]
