@@ -726,14 +726,14 @@
    "id": "dxy",
    "group": "Global macro",
    "name": "US dollar index",
-   "level": 104.685,
-   "change": 0.032,
-   "change_pct": 0.03,
+   "level": 104.55,
+   "change": null,
+   "change_pct": null,
    "good_when": "down",
-   "as_of": "10 Dec, 07:50 IST (session quote)",
-   "note": "Change is versus the previous close shown by Yahoo Finance.",
-   "source": "Yahoo Finance",
-   "source_url": "https://finance.yahoo.com/quote/DX-Y.NYB/"
+   "as_of": "10 Dec, ~11:14 IST (Asian trade, report time)",
+   "note": "FinScans described the dollar index as near 104.55 in Asian trade; no comparison basis was given.",
+   "source": "FinScans",
+   "source_url": "https://finscans.com/news/2026/12/10/usdinr-bounces-to-9260-as-rupee-streak-ends-ahead-of-us-cpi"
   },
   {
    "id": "gold",

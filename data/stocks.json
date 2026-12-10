@@ -7,7 +7,7 @@
   ],
   "impact": "High",
   "headline": "Government puts up to 7% of SAIL on offer at ₹148 floor",
-  "detail": "The Ministry of Steel announced an offer for sale of 3.5% of SAIL, with an option to sell another 3.5% if demand warrants it. The floor price is ₹148 a share. The non-retail window opens on 10 December and the retail and eligible employee window opens on 11 December.",
+  "detail": "The Ministry of Steel announced an offer for sale of 3.5% of SAIL, with an option to sell another 3.5% if demand warrants it. The floor price is ₹148 a share. The non-retail window opens on 10 December and the retail and eligible employee window opens on 11 December. Univest reported SAIL at ₹155.26, down 4.31%, at about 10:55 IST on the first day of the offer, and Business Standard listed it among the top Nifty Metal losers at 13:10 IST.",
   "watch": "Bids on 10 December and whether the government exercises the oversubscription option.",
   "source": "Ministry of Steel NSE filing, 9 Dec 21:18 IST",
   "source_url": "https://archives.nseindia.com/corporate/kavasare_09122026211359_OFS_Notice.pdf?file=1",
@@ -30,6 +30,22 @@
   "last": 2523.9,
   "prev": 2458.6,
   "pct": 2.66
+ },
+ {
+  "symbol": "HAL",
+  "name": "Hindustan Aeronautics",
+  "tags": [
+   "Order win"
+  ],
+  "impact": "Medium",
+  "headline": "HAL reported to win ₹650 crore Coast Guard contract",
+  "detail": "Univest reported that Hindustan Aeronautics received a contract worth about ₹650 crore from the Indian Coast Guard, and showed the stock at ₹5,538, up 1.84%, at about 10:55 IST. Business Standard said the Nifty India Defence index was up 2.5% at 11:31 IST.",
+  "watch": "An exchange filing with the contract scope and delivery timeline.",
+  "source": "Univest market blog, 10 Dec",
+  "source_url": "https://univest.in/blogs/stock-market-today-10-december-2026-nifty-sensex-after-fed-hike-asia-relief-rally",
+  "last": null,
+  "prev": null,
+  "pct": null
  },
  {
   "symbol": "COFORGE",
