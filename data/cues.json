@@ -171,14 +171,14 @@
   "id": "usdinr",
   "group": "Commodities & FX",
   "name": "USD/INR",
-  "level": 92.53,
-  "change": -0.005,
-  "change_pct": -0.01,
+  "level": 92.55,
+  "change": 0.01,
+  "change_pct": 0.01,
   "good_when": "down",
-  "as_of": "9 Dec onshore close",
-  "note": "Reuters reported the rupee closed at 92.53 per dollar, barely changed from Tuesday’s 92.535, as forward premiums eased ahead of the US Fed decision.",
-  "source": "Reuters via Business Recorder",
-  "source_url": "https://www.brecorder.com/news/40452806/indian-rupee-ends-flat-forward-premiums-slip-with-focus-turning-to-fed-decision"
+  "as_of": "10 Dec, 09:01 IST (onshore opening rate)",
+  "note": "Business Standard reported the rupee opened at 92.55 per dollar against Wednesday's close of 92.54; change is versus that close. Reuters had put Wednesday's close at 92.53.",
+  "source": "Business Standard markets live blog",
+  "source_url": "https://www.business-standard.com/amp/markets/news/stock-market-live-december-10-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-us-fed-rate-hike-ipo-today-126121000027_1.html"
  },
  {
   "id": "fii",

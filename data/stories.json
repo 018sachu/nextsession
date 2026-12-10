@@ -1,25 +1,41 @@
 [
  {
+  "id": "t-open",
+  "section": "top",
+  "rank": 1,
+  "priority": "High",
+  "headline": "Nifty opens 0.35% lower at 25,874 while Sensex gains",
+  "what": "At 09:18 IST the Nifty 50 stood at 25,873.75, down 90 points or 0.35% from Wednesday's close of 25,963.35, while the Sensex was at 84,752.90, up 240 points or 0.28%. In the 09:12 IST pre-open the Nifty was at 25,891 and the Sensex at 84,600. The rupee opened at 92.55 per dollar.",
+  "who": "Nifty and Sensex constituents, index derivatives traders",
+  "why": "The first trades of the session show how Indian equities are absorbing the overnight Fed rate increase and the weaker GIFT Nifty quotes seen before the open.",
+  "watch": "Whether the two benchmarks keep diverging, the SAIL offer for sale, and US November CPI at 19:00 IST.",
+  "symbols": "NIFTY, SENSEX",
+  "source": "Business Standard markets live blog (09:12 and 09:18 IST entries)",
+  "source_url": "https://www.business-standard.com/amp/markets/news/stock-market-live-december-10-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-us-fed-rate-hike-ipo-today-126121000027_1.html",
+  "event_time": "Thu 10 Dec, 09:15 IST open",
+  "updated": "Thu 10 Dec 2026, 09:20 IST"
+ },
+ {
   "id": "t-sail-ofs",
   "section": "top",
-  "rank": 3,
+  "rank": 4,
   "priority": "High",
   "headline": "Government sets ₹148 floor for SAIL stake sale",
-  "what": "The Ministry of Steel announced an offer for sale of 3.5% of SAIL, with an option to sell another 3.5% if demand warrants it. The floor price is ₹148 a share. The non-retail window opens on 10 December and the retail and eligible employee window opens on 11 December.",
+  "what": "The Ministry of Steel announced an offer for sale of 3.5% of SAIL, with an option to sell another 3.5% if demand warrants it. The floor price is ₹148 a share. The non-retail window opens on 10 December and the retail and eligible employee window opens on 11 December. Business Standard's live blog headline on Thursday morning said SAIL shares fell 5% as the non-retail window opened; the blog gave no price.",
   "who": "SAIL shareholders and the listed steel sector",
   "why": "The proposed government stake sale creates a two-day supply event for SAIL shares.",
-  "watch": "Bids on 10 December and whether the government exercises the oversubscription option.",
+  "watch": "Non-retail bids on 10 December, the retail window on 11 December, and whether the government exercises the oversubscription option.",
   "symbols": "SAIL",
   "source": "Ministry of Steel NSE filing, 9 Dec 21:18 IST",
   "source_url": "https://archives.nseindia.com/corporate/kavasare_09122026211359_OFS_Notice.pdf?file=1",
   "event_time": "Wed 9 Dec, filing at 21:18 IST",
-  "updated": "Wed 9 Dec 2026, 22:05 IST"
+  "updated": "Thu 10 Dec 2026, 09:20 IST"
  },
  {
   "id": "t-flows",
-  "section": "top",
-  "rank": 5,
-  "priority": "High",
+  "section": "background",
+  "rank": 3,
+  "priority": "Medium",
   "headline": "Foreign investors buy ₹3,412 crore as domestic funds sell",
   "what": "NSE’s provisional figures show foreign institutions bought a net ₹3,412.23 crore of cash equities on 9 December, after net selling ₹10,230.39 crore on 8 December. Domestic institutions sold a net ₹654.44 crore after buying ₹14,879.40 crore on 8 December.",
   "who": "Nifty 50 constituents, foreign institutions and domestic funds",
@@ -34,7 +50,7 @@
  {
   "id": "t3",
   "section": "top",
-  "rank": 1,
+  "rank": 2,
   "priority": "High",
   "headline": "Fed raises rates by 25 basis points to 4.00–4.25%",
   "what": "The FOMC voted 12–0 to raise its target range to 4.00–4.25% at 00:30 IST. The median projection for the federal funds rate at the end of 2027 increased to 4.6% from 4.1% in September. At his press conference from 01:00 IST, Fed Chair Kevin Warsh described the US economy as vigorous, with strong growth and low unemployment, but said inflation was still too high.",
@@ -45,22 +61,6 @@
   "source": "Kiplinger Fed live blog (decision, projections and press conference)",
   "source_url": "https://www.kiplinger.com/investing/live/december-fed-meeting-2026-updates-and-commentary",
   "event_time": "Thu 10 Dec, 00:30 IST",
-  "updated": "Thu 10 Dec 2026, 02:58 IST"
- },
- {
-  "id": "b-us-close",
-  "section": "background",
-  "rank": 3,
-  "priority": "Medium",
-  "headline": "S&P 500 ends near flat after recovering from Fed-day losses",
-  "what": "The S&P 500 rose 0.99 points to 7,258.07. The Nasdaq Composite gained 37.28 points to 24,063.38 and the Dow fell 3.63 points to 50,735.17. The S&P 500 had been down as much as 1.4% after the Fed decision.",
-  "who": "Global equities and technology stocks",
-  "why": "The U.S. close gives a different picture from the initial selloff after the rate hike.",
-  "watch": "Asian equity trading and U.S. CPI later on Thursday.",
-  "symbols": "",
-  "source": "Associated Press, 9 Dec U.S. closing report",
-  "source_url": "https://apnews.com/article/462bbf048c25bf89daa57e629a7ef3ca",
-  "event_time": "Thu 10 Dec, 02:30 IST (9 Dec U.S. close)",
   "updated": "Thu 10 Dec 2026, 02:58 IST"
  },
  {
@@ -82,7 +82,7 @@
  {
   "id": "t-broadcom-results",
   "section": "top",
-  "rank": 4,
+  "rank": 5,
   "priority": "High",
   "headline": "Broadcom quarterly revenue rises 97% to $35.4 billion",
   "what": "Broadcom reported fiscal fourth-quarter revenue of US$35.4 billion, up 97% year on year. AI semiconductor revenue reached US$22.3 billion, up 245%. The company forecast about US$38.7 billion in total revenue for the first quarter of fiscal 2027.",
@@ -130,7 +130,7 @@
  {
   "id": "t-nvidia-10q",
   "section": "top",
-  "rank": 2,
+  "rank": 3,
   "priority": "High",
   "headline": "Nvidia files delayed 10-Q and details control weaknesses",
   "what": "The SEC accepted Nvidia’s delayed quarterly report at 03:11 IST. Nvidia said the identified weaknesses in financial reporting controls did not cause a misstatement in the latest quarter or prior consolidated financial statements. The filing also disclosed that a U.S. grand jury subpoena sought information about Megaspeed and related parties.",
