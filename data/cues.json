@@ -183,27 +183,27 @@
   "id": "fii",
   "group": "Flows & positioning",
   "name": "FII/FPI net cash (₹ cr)",
-  "level": 3412.23,
+  "level": 4985.56,
   "change": null,
   "change_pct": null,
   "good_when": "up",
-  "as_of": "9 Dec cash session (NSE provisional); 10 Dec figures not found in sources checked by 22:10 IST",
-  "note": "Foreign institutions bought ₹21,051.96 crore and sold ₹17,639.73 crore.",
-  "source": "NSE provisional cash-market activity",
-  "source_url": "https://www.nseindia.com/api/fiidiiTradeReact"
+  "as_of": "10 Dec cash session (NSE provisional, via CNBC-TV18)",
+  "note": "Foreign institutions bought ₹19,896.43 crore and sold ₹14,910.87 crore, a second straight session of net buying after ₹3,412.23 crore on 9 December.",
+  "source": "CNBC-TV18 (exchange provisional data)",
+  "source_url": "https://www.tradingview.com/news/cnbctv:dee11d677094b:0/"
  },
  {
   "id": "dii",
   "group": "Flows & positioning",
   "name": "DII net cash (₹ cr)",
-  "level": -654.44,
+  "level": 3944.39,
   "change": null,
   "change_pct": null,
   "good_when": "up",
-  "as_of": "9 Dec cash session (NSE provisional); 10 Dec figures not found in sources checked by 22:10 IST",
-  "note": "Domestic institutions bought ₹14,969.54 crore and sold ₹15,623.98 crore.",
-  "source": "NSE provisional cash-market activity",
-  "source_url": "https://www.nseindia.com/api/fiidiiTradeReact"
+  "as_of": "10 Dec cash session (NSE provisional, via CNBC-TV18)",
+  "note": "Domestic institutions bought ₹18,962.28 crore and sold ₹15,017.89 crore, after net selling of ₹654.44 crore on 9 December.",
+  "source": "CNBC-TV18 (exchange provisional data)",
+  "source_url": "https://www.tradingview.com/news/cnbctv:dee11d677094b:0/"
  },
  {
   "id": "maxpain",
