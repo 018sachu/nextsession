@@ -21,11 +21,11 @@
   "change": -211.5,
   "change_pct": -2.91,
   "good_when": "up",
-  "as_of": "10 Dec close (16:00 ET / 02:30 IST 11 Dec)",
-  "note": "Closing level per The Canadian Press market report (updated 16:26 ET); change is versus the 9 December close. AP's closing-bell report gave matching falls (S&P 500 −2.9%, Dow −3.1%, Nasdaq −3%).",
-  "source": "BNN Bloomberg (The Canadian Press)",
-  "source_url": "https://www.bnnbloomberg.ca/markets/2026/12/10/sptsx-composite-down-nearly-600-points-us-stock-markets-also-sink",
-  "quote_at": "2026-12-10T21:00:00+00:00"
+  "as_of": "11 Dec, 02:56 IST (session quote)",
+  "note": "Regular-session index reading. Change is versus the previous close.",
+  "source": "Yahoo Finance",
+  "source_url": "https://finance.yahoo.com/quote/%5EGSPC/",
+  "quote_at": "2026-12-10T21:26:47+00:00"
  },
  {
   "id": "ixic",
@@ -35,11 +35,11 @@
   "change": -729.04,
   "change_pct": -3.03,
   "good_when": "up",
-  "as_of": "10 Dec close (16:00 ET / 02:30 IST 11 Dec)",
-  "note": "Closing level per The Canadian Press market report (updated 16:26 ET); change is versus the 9 December close. AP's closing-bell report gave matching falls (S&P 500 −2.9%, Dow −3.1%, Nasdaq −3%).",
-  "source": "BNN Bloomberg (The Canadian Press)",
-  "source_url": "https://www.bnnbloomberg.ca/markets/2026/12/10/sptsx-composite-down-nearly-600-points-us-stock-markets-also-sink",
-  "quote_at": "2026-12-10T21:00:00+00:00"
+  "as_of": "11 Dec, 03:06 IST (session quote)",
+  "note": "Regular-session index reading. Change is versus the previous close.",
+  "source": "Yahoo Finance",
+  "source_url": "https://finance.yahoo.com/quote/%5EIXIC/",
+  "quote_at": "2026-12-10T21:36:03+00:00"
  },
  {
   "id": "dji",
@@ -49,11 +49,11 @@
   "change": -1586.58,
   "change_pct": -3.13,
   "good_when": "up",
-  "as_of": "10 Dec close (16:00 ET / 02:30 IST 11 Dec)",
-  "note": "Closing level per The Canadian Press market report (updated 16:26 ET); change is versus the 9 December close. AP's closing-bell report gave matching falls (S&P 500 −2.9%, Dow −3.1%, Nasdaq −3%).",
-  "source": "BNN Bloomberg (The Canadian Press)",
-  "source_url": "https://www.bnnbloomberg.ca/markets/2026/12/10/sptsx-composite-down-nearly-600-points-us-stock-markets-also-sink",
-  "quote_at": "2026-12-10T21:00:00+00:00"
+  "as_of": "11 Dec, 03:01 IST (session quote)",
+  "note": "Regular-session index reading. Change is versus the previous close.",
+  "source": "Yahoo Finance",
+  "source_url": "https://finance.yahoo.com/quote/%5EDJI/",
+  "quote_at": "2026-12-10T21:31:14+00:00"
  },
  {
   "id": "ftse",
