@@ -100,14 +100,14 @@
   "id": "kospi",
   "group": "Asia (Fri morning)",
   "name": "Kospi",
-  "level": 5116.1,
-  "change": -234.99,
-  "change_pct": -4.39,
+  "level": 5112.43,
+  "change": -238.66,
+  "change_pct": -4.46,
   "good_when": "up",
-  "as_of": "11 Dec, ~11:40 KST / ~08:10 IST (intraday, Friday session)",
-  "note": "The Edge's Asia wrap (delayed feed, 02:30–02:45 GMT) put the Kospi at 5,116.10, 4.39% below Thursday's close of 5,351.09 (point change computed here). It was 3.81% lower at 5,147.31 at 09:19 Seoul time (MLQ), when the Korea Exchange triggered a sell-side sidecar.",
-  "source": "The Edge (Asia market wrap)",
-  "source_url": "https://edgeconsultancykw.com/asia-market-wrap-11-december-2026/"
+  "as_of": "11 Dec, 13:40 KST / 10:10 IST (intraday, Friday afternoon)",
+  "note": "The Library (summarising AJU Press) put the Kospi 4.45% lower at 5,112.43 at 13:40 Seoul time, with foreign investors net sellers of more than 2 trillion won; Thursday's close was 5,351.09 (point and percentage change computed here against it). The Korea Exchange had triggered a sell-side sidecar in the morning. Seoul closes at 15:30 KST (12:00 IST).",
+  "source": "The Library (AJU Press summary)",
+  "source_url": "https://thelibraryestate.com/south-korea-markets-mid-afternoon-update-kospi-holds-near-a-4-45-mid-afternoon-loss-as-foreign-selling-tops-2-trillion-won-dec-11-2026/"
  },
  {
   "id": "nikkei",
