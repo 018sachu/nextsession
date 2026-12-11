@@ -117,23 +117,23 @@
   "change": -1925.92,
   "change_pct": -3.22,
   "good_when": "up",
-  "as_of": "11 Dec, Tokyo morning session (reading published 03:14 GMT / 08:44 IST)",
-  "note": "The Edge's Asia wrap put the Nikkei 225 at 57,888.12 in Tokyo's morning session, 3.22% below Thursday's close of 59,814.04 (point change computed here); it opened 1.67% lower at 58,816.42 (MLQ).",
-  "source": "The Edge (Asia market wrap)",
-  "source_url": "https://edgeconsultancykw.com/asia-market-wrap-11-december-2026/"
+  "as_of": "11 Dec, 11:30 JST / 08:00 IST (Tokyo morning-session close)",
+  "note": "Xinhua reported the Nikkei 225 ended the morning session at 57,888.12, down 1,925.92 points (3.22%) from Thursday's close; the Topix was 2.50% lower at 3,797.34. Tokyo's afternoon session runs to 15:30 JST (12:00 IST).",
+  "source": "Xinhua",
+  "source_url": "https://english.news.cn/20261211/19ed04ac845f438eb5b1cea3074a1310/c.html"
  },
  {
   "id": "hsi",
   "group": "Asia (Fri morning)",
   "name": "Hang Seng",
-  "level": 22060.32,
-  "change": -364.11,
-  "change_pct": -1.62,
+  "level": 22190.0,
+  "change": -234.0,
+  "change_pct": -1.04,
   "good_when": "up",
-  "as_of": "11 Dec, ~10:30–10:45 HKT / ~08:00–08:15 IST (intraday, Friday morning)",
-  "note": "The Edge's Asia wrap (delayed feed, 02:30–02:45 GMT) put the Hang Seng at 22,060.32, 1.62% below Thursday's close of 22,424.43 (point change computed here). DimSum Daily had it near 21,943 at about 10:08 local time, after a 380-point lower open.",
-  "source": "The Edge (Asia market wrap)",
-  "source_url": "https://edgeconsultancykw.com/asia-market-wrap-11-december-2026/"
+  "as_of": "11 Dec, 12:00 HKT / 09:30 IST (Hong Kong midday close)",
+  "note": "Bastille Post (via Longbridge) put the Hang Seng at 22,190 at the midday break, 234 points (1.04%) below Thursday's close of 22,424, after a morning low of 21,892 (−2.37%). The Hang Seng Tech index was 0.27% lower at 3,539.",
+  "source": "Longbridge (Bastille Post, HK midday close)",
+  "source_url": "https://longbridge.com/en/news/308426627"
  },
  {
   "id": "shcomp",
@@ -165,14 +165,14 @@
   "id": "usdinr",
   "group": "Commodities & FX",
   "name": "USD/INR",
-  "level": 92.75,
-  "change": 0.17,
-  "change_pct": 0.18,
+  "level": 92.76,
+  "change": 0.01,
+  "change_pct": 0.01,
   "good_when": "down",
-  "as_of": "10 Dec, onshore close (provisional, ~16:30 IST)",
-  "note": "PTI reported the rupee settled 17 paise weaker at 92.75 (provisional) on Thursday against 92.58, trading between 92.42 and 92.81. A Reuters-based IUX report on Friday morning expected a near-flat open in the 92.72–92.78 range; no opening print had been reported by 09:05 IST.",
-  "source": "The Hindu (PTI)",
-  "source_url": "https://www.thehindu.com/business/Industry/rupee-falls-17-paise-to-close-at-9275-against-us-dollar/article71799336.ece"
+  "as_of": "11 Dec, 09:01 IST (onshore open)",
+  "note": "Business Standard's live blog reported the rupee opened at 92.76 to the dollar, against Thursday's provisional close of 92.75 (PTI); a CNBC-TV18-based report had a 92.75 open against 92.77. Change is versus the 92.75 provisional close.",
+  "source": "Business Standard (live blog)",
+  "source_url": "https://www.business-standard.com/markets/news/stock-market-live-december-11-nse-bse-sensex-today-nifty50-gift-nifty-rupee-today-126121100095_1.html"
  },
  {
   "id": "fii",
@@ -182,7 +182,7 @@
   "change": null,
   "change_pct": null,
   "good_when": "up",
-  "as_of": "10 Dec cash session (NSE provisional, via CNBC-TV18)",
+  "as_of": "10 Dec cash session (NSE provisional, via CNBC-TV18); 11 Dec figures after ~17:00 IST",
   "note": "Foreign institutions bought ₹19,896.43 crore and sold ₹14,910.87 crore, a second straight session of net buying after ₹3,412.23 crore on 9 December.",
   "source": "CNBC-TV18 (exchange provisional data)",
   "source_url": "https://www.tradingview.com/news/cnbctv:dee11d677094b:0/"
@@ -195,7 +195,7 @@
   "change": null,
   "change_pct": null,
   "good_when": "up",
-  "as_of": "10 Dec cash session (NSE provisional, via CNBC-TV18)",
+  "as_of": "10 Dec cash session (NSE provisional, via CNBC-TV18); 11 Dec figures after ~17:00 IST",
   "note": "Domestic institutions bought ₹18,962.28 crore and sold ₹15,017.89 crore, after net selling of ₹654.44 crore on 9 December.",
   "source": "CNBC-TV18 (exchange provisional data)",
   "source_url": "https://www.tradingview.com/news/cnbctv:dee11d677094b:0/"

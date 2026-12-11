@@ -1,24 +1,24 @@
 [
  {
-  "id": "t-close",
+  "id": "t-intraday",
   "section": "top",
-  "rank": 3,
+  "rank": 1,
   "priority": "High",
-  "headline": "Nifty ends 0.94% lower at 25,719 as all major sectors slip",
-  "what": "The Nifty 50 closed at 25,719.45 on Thursday, down 243.90 points or 0.94%, and the Sensex ended 672.68 points (0.80%) lower at 83,839.77, ending a run of gains. Reliance Industries was the largest Nifty loser, down 3.48% at ₹1,278.80, followed by JSW Steel (−3.21%), HCLTech (−3.00%), Infosys (−1.98%) and Hindalco (−1.92%). Nifty IT fell 1.85%, Media 1.91% and Metal 1.62%; Bharat Electronics (+1.85%), Mahindra & Mahindra (+1.19%) and Maruti Suzuki (+1.18%) led the few gainers. Declining shares outnumbered advancers 2,297 to 1,306 on the NSE, and India VIX rose 0.84% to 14.57.",
-  "who": "Index heavyweight Reliance, IT exporters, metal producers and broader-market stocks",
-  "why": "Friday’s session starts from a broad-based decline in which 37 of the 50 Nifty stocks fell, after the US Fed’s rate rise weighed on IT shares.",
-  "watch": "Wall Street’s close after its 2%-plus fall, GIFT Nifty before the open, and whether Reliance’s run of losses extends.",
-  "symbols": "NIFTY, NIFTY IT, RELIANCE",
-  "source": "Upstox market wrap; Angel One top gainers and losers",
-  "source_url": "https://upstox.com/news/market-news/stocks/market-wrap-dec-10-sensex-declines-673-pts-nifty-50-ends-at-25-719-as-it-metal-stocks-drag-ril-dips-3/article-204829/",
-  "event_time": "Thu 10 Dec, 15:30 IST close",
-  "updated": "Thu 10 Dec 2026, 17:00 IST"
+  "headline": "Nifty at 25,723 and Sensex at 83,938 by 10:00 IST after a weaker open",
+  "what": "Indian shares recovered their opening losses in the first 45 minutes of Friday's session. Business Standard reported the Nifty 50 opened at 25,590.35, about 129 points (0.50%) lower, and the Sensex at 83,547.40, down 291.6 points (0.34%). By 10:00 IST the Nifty was 6.65 points (0.03%) higher at 25,723.20 and the Sensex up 97.76 points (0.12%) at 83,937.53, against Thursday's closes of 25,719.45 and 83,839.77. Infosys, Titan and Hindalco were among the biggest Nifty losers; Nifty IT, Metal and Consumer Durables were the weakest sectors, while Pharma and Healthcare rose. The Nifty Midcap 100 and Smallcap 100 were each down about 0.7–0.8%. The rupee opened at 92.76 to the dollar.",
+  "who": "Nifty and Sensex constituents, IT and metal stocks, mid- and small-caps",
+  "why": "The benchmarks have so far held near Thursday's close even though Korea, Japan and Taiwan are down 3–5% after Wall Street's roughly 3% fall, while broader-market and IT stocks are weaker.",
+  "watch": "Whether the indices hold near Thursday's close, Nifty IT after Infosys's fall, Europe's open around 13:30 IST, and NSE's provisional FII/DII data after about 17:00 IST.",
+  "symbols": "NIFTY, SENSEX, NIFTY IT",
+  "source": "Business Standard (live blog, 10:01 IST update)",
+  "source_url": "https://www.business-standard.com/markets/news/stock-market-live-december-11-nse-bse-sensex-today-nifty50-gift-nifty-rupee-today-126121100095_1.html",
+  "event_time": "Fri 11 Dec, 09:15–10:00 IST",
+  "updated": "Fri 11 Dec 2026, 10:20 IST"
  },
  {
   "id": "t-fed-cpi",
   "section": "top",
-  "rank": 1,
+  "rank": 2,
   "priority": "High",
   "headline": "Wall Street closes about 3% lower as inflation and Fed worries bite",
   "what": "US stocks ended Thursday with their steepest fall in this week's data. The S&P 500 closed down 211.50 points (2.91%) at 7,046.57, the Nasdaq Composite lost 729.04 points (3.03%) to 23,334.34 and the Dow dropped 1,586.58 points (3.13%) to 49,148.59, according to The Canadian Press. AP said about 94% of S&P 500 stocks fell and the index ended 9.9% below its record. November consumer prices rose 3.7% from a year earlier, a day after the Federal Reserve raised its target range to 4.00–4.25% and signalled more increases in 2027; AI-linked stocks also slid. The VIX was near 25.4 in the final minutes, up about 23%, while Brent settled 0.5% higher at $90.18.",
@@ -32,20 +32,36 @@
   "updated": "Fri 11 Dec 2026, 03:15 IST"
  },
  {
+  "id": "t-asia-open-fri",
+  "section": "top",
+  "rank": 3,
+  "priority": "High",
+  "headline": "Asia stays lower: Nikkei down 3.2% at midday, Kospi 4.4% lower",
+  "what": "Losses held across Asia through Friday morning. Tokyo's Nikkei 225 ended its morning session down 1,925.92 points (3.22%) at 57,888.12, with the Topix 2.50% lower (Xinhua). Hong Kong's Hang Seng was 1.04% lower at 22,190 at the midday break, having been down as much as 2.37% (Bastille Post via Longbridge). Earlier delayed-feed readings for about 08:00–08:15 IST had Seoul's Kospi 4.39% lower at 5,116.10 and the Shanghai Composite down 1.21% at 3,608.51, while Taiwan's Taiex fell more than 5% (The Edge). The Korea Exchange had paused program selling for five minutes under its sidecar rule.",
+  "who": "Asian equities, foreign investors in emerging markets, Indian IT, metal and financial stocks",
+  "why": "Korea, Japan, Hong Kong and mainland China are all trading lower after Wall Street's roughly 3% fall, showing how the sell-off is carrying through Asian hours before India opens.",
+  "watch": "Tokyo's afternoon session and Hong Kong's afternoon trade, which overlap Indian market hours.",
+  "symbols": "",
+  "source": "Xinhua; Longbridge (Bastille Post); The Edge (Asia market wrap)",
+  "source_url": "https://english.news.cn/20261211/19ed04ac845f438eb5b1cea3074a1310/c.html",
+  "event_time": "Fri 11 Dec, 05:30–09:30 IST",
+  "updated": "Fri 11 Dec 2026, 10:20 IST"
+ },
+ {
   "id": "t-sail-ofs",
   "section": "top",
   "rank": 4,
   "priority": "High",
   "headline": "SAIL OFS opens to retail after 6.7x demand; stock enters F&O ban",
-  "what": "The government's offer for sale in SAIL at a ₹148 floor was subscribed 6.74 times in Thursday's non-retail window, and the government exercised the 14.4 crore-share greenshoe, taking the offer to 28.9 crore shares, about 7% of the company. Retail investors can bid for 2.89 crore shares on Friday from 09:15 to 15:30 IST. Kotak Neo also lists SAIL among five stocks in NSE's F&O ban for Friday, so only position-reducing derivatives trades are permitted.",
+  "what": "The government's offer for sale in SAIL at a ₹148 floor was subscribed 6.74 times in Thursday's non-retail window (bids for 87.71 crore shares against 13.01 crore offered), and the government exercised the full greenshoe, taking the offer to 28.91 crore shares, about 7% of the company. Retail investors can bid for about 2.89 crore shares on Friday from 09:15 to 15:30 IST, with 5 lakh shares set aside for eligible employees. SAIL is also among five stocks in NSE's F&O ban for Friday, so only position-reducing derivatives trades are permitted.",
   "who": "SAIL shareholders and the listed steel sector",
   "why": "The doubled offer size and the F&O ban both bear on SAIL's trading on Friday, alongside the weak cue for metal stocks.",
   "watch": "Retail subscription through the day and the final allotment details.",
   "symbols": "SAIL",
-  "source": "Kotak Neo (stocks to watch); Upstox",
-  "source_url": "https://www.kotakneo.com/news/market-news/stocks-to-watch-today-december-11-sail-adani-green-energy-au-small-finance-bank-dcb-bank-nlc-india-and-more/",
+  "source": "Business Today; Kotak Neo (stocks to watch)",
+  "source_url": "https://www.businesstoday.in/markets/trending-stocks/story/sail-ofs-opens-for-retail-investors-today-should-you-subscribe-check-views-risks-572503-2026-12-11",
   "event_time": "Fri 11 Dec, 09:15–15:30 IST",
-  "updated": "Fri 11 Dec 2026, 09:05 IST"
+  "updated": "Fri 11 Dec 2026, 10:20 IST"
  },
  {
   "id": "t-flows",
@@ -64,22 +80,6 @@
   "updated": "Thu 10 Dec 2026, 23:15 IST"
  },
  {
-  "id": "t-broadcom-results",
-  "section": "background",
-  "rank": 2,
-  "priority": "High",
-  "headline": "Broadcom quarterly revenue rises 97% to $35.4 billion",
-  "what": "Broadcom reported fiscal fourth-quarter revenue of US$35.4 billion, up 97% year on year. AI semiconductor revenue reached US$22.3 billion, up 245%. The company forecast about US$38.7 billion in total revenue for the first quarter of fiscal 2027.",
-  "who": "Semiconductor companies and global technology stocks",
-  "why": "Broadcom’s results and revenue outlook give investors a benchmark for AI infrastructure spending.",
-  "watch": "How US chip stocks trade after the CPI release, and Indian IT shares after Thursday’s 1.85% fall in the Nifty IT index.",
-  "symbols": "",
-  "source": "Broadcom earnings release filed with the SEC",
-  "source_url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-11012026x8kxex99.htm",
-  "event_time": "Thu 10 Dec, SEC filing at 02:47 IST",
-  "updated": "Thu 10 Dec 2026, 17:00 IST"
- },
- {
   "id": "b-mphasis-block",
   "section": "background",
   "rank": 1,
@@ -93,6 +93,22 @@
   "source": "Upstox",
   "source_url": "https://upstox.com/news/market-news/stocks/mphasis-sees-5-545-crore-block-deal-blackstone-likely-seller-meesho-also-witnesses-large-trade/article-204783/",
   "event_time": "Thu 10 Dec, morning block window",
+  "updated": "Thu 10 Dec 2026, 17:00 IST"
+ },
+ {
+  "id": "t-broadcom-results",
+  "section": "background",
+  "rank": 2,
+  "priority": "High",
+  "headline": "Broadcom quarterly revenue rises 97% to $35.4 billion",
+  "what": "Broadcom reported fiscal fourth-quarter revenue of US$35.4 billion, up 97% year on year. AI semiconductor revenue reached US$22.3 billion, up 245%. The company forecast about US$38.7 billion in total revenue for the first quarter of fiscal 2027.",
+  "who": "Semiconductor companies and global technology stocks",
+  "why": "Broadcom’s results and revenue outlook give investors a benchmark for AI infrastructure spending.",
+  "watch": "How US chip stocks trade after the CPI release, and Indian IT shares after Thursday’s 1.85% fall in the Nifty IT index.",
+  "symbols": "",
+  "source": "Broadcom earnings release filed with the SEC",
+  "source_url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-11012026x8kxex99.htm",
+  "event_time": "Thu 10 Dec, SEC filing at 02:47 IST",
   "updated": "Thu 10 Dec 2026, 17:00 IST"
  },
  {
@@ -110,37 +126,5 @@
   "source_url": "https://www.businesstoday.in/markets/stocks/story/these-seven-stocks-in-fo-segment-too-from-dec-30-check-market-reaction-572289-2026-12-10",
   "event_time": "Thu 10 Dec",
   "updated": "Thu 10 Dec 2026, 18:20 IST"
- },
- {
-  "id": "t-nvidia-10q",
-  "section": "background",
-  "rank": 4,
-  "priority": "Medium",
-  "headline": "Nvidia files delayed 10-Q and details control weaknesses",
-  "what": "The SEC accepted Nvidia’s delayed quarterly report at 03:11 IST. Nvidia said the identified weaknesses in financial reporting controls did not cause a misstatement in the latest quarter or prior consolidated financial statements. The filing also disclosed that a U.S. grand jury subpoena sought information about Megaspeed and related parties.",
-  "who": "Nvidia, semiconductor stocks and Asian technology suppliers",
-  "why": "The filing brings the delayed quarterly disclosure current while the company continues work on its controls and responds to government inquiries.",
-  "watch": "Jensen Huang’s scheduled appearance before the US House Intelligence Committee and any further disclosures.",
-  "symbols": "",
-  "source": "Nvidia Form 10-Q filed with the SEC",
-  "source_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm",
-  "event_time": "Thu 10 Dec, SEC accepted at 03:11 IST",
-  "updated": "Thu 10 Dec 2026, 17:00 IST"
- },
- {
-  "id": "t-asia-open-fri",
-  "section": "top",
-  "rank": 2,
-  "priority": "High",
-  "headline": "Asia slides further: Kospi down 4.4%, Nikkei 3.2% lower",
-  "what": "Losses in Asia deepened through Friday morning. The Edge's delayed-feed readings for 02:30–02:45 GMT (about 08:00–08:15 IST) had Seoul's Kospi 4.39% lower at 5,116.10, the Nikkei 225 down 3.22% at 57,888.12, the Hang Seng 1.62% lower at 22,060.32 and the Shanghai Composite down 1.21% at 3,608.51, while Taiwan's Taiex fell more than 5%. Earlier, the Korea Exchange paused program selling for five minutes under its sidecar rule. NewsDrum put GIFT Nifty at 25,667.50 at 08:00 IST, about 52 points below Thursday's Nifty cash close.",
-  "who": "Asian equities, foreign investors in emerging markets, Indian IT, metal and financial stocks",
-  "why": "Korea, Japan, Hong Kong and mainland China are all trading lower after Wall Street's roughly 3% fall, showing how the sell-off is carrying through Asian hours before India opens.",
-  "watch": "The rupee's open, the 09:15 IST equity open and the SAIL OFS retail window.",
-  "symbols": "",
-  "source": "The Edge (Asia market wrap); NewsDrum; MLQ.ai; Korea Times (Yonhap)",
-  "source_url": "https://edgeconsultancykw.com/asia-market-wrap-11-december-2026/",
-  "event_time": "Fri 11 Dec, 05:30–08:45 IST",
-  "updated": "Fri 11 Dec 2026, 09:05 IST"
  }
 ]

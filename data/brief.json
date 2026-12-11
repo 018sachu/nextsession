@@ -3,12 +3,12 @@
   "session": "Fri 11 Dec 2026",
   "session_date": "2026-12-11",
   "run": "Pre-open refresh",
-  "prepared_at": "Fri 11 Dec 2026, 09:05 IST",
-  "next_refresh": "Next refresh at about 10:00 IST, during market hours",
-  "calendar_note": "Friday 11 December is an NSE trading day. Kotak Neo lists five stocks in NSE's F&O ban for 11 December: Ambuja Cements, APL Apollo Tubes, Kaynes Technology, Manappuram Finance and SAIL (newly added). Only position-reducing trades are permitted in banned derivatives. Market numbers on this page are Thursday's NSE close; intraday levels will be added on the next run.",
+  "prepared_at": "Fri 11 Dec 2026, 10:20 IST",
+  "next_refresh": "Next refresh at about 11:00 IST, during market hours",
+  "calendar_note": "Friday 11 December is an NSE trading day. Kotak Neo lists five stocks in NSE's F&O ban for 11 December: Ambuja Cements, APL Apollo Tubes, Kaynes Technology, Manappuram Finance and SAIL. Only position-reducing trades are permitted in banned derivatives. Intraday Nifty and Sensex levels (10:00 IST, Business Standard) are in the top story; the market tables, options and futures data on this page are Thursday's NSE close, because live Kite data is not used for this site.",
   "calendar_source": "NSE trading holidays 2026 (circular FAOP71777)",
   "calendar_url": "https://nsearchives.nseindia.com/content/circulars/FAOP71777.pdf",
-  "headline": "Asia's slide deepens; GIFT Nifty near 25,670 before the open",
-  "stock_news_updated_at": "Fri 11 Dec 2026, 09:05 IST"
+  "headline": "Nifty at 25,723, Sensex 83,938 by 10:00 as Asia slides",
+  "stock_news_updated_at": "Fri 11 Dec 2026, 10:20 IST"
  }
 ]
