@@ -133,7 +133,7 @@
   "change": -197.02,
   "change_pct": -0.88,
   "good_when": "up",
-  "as_of": "11 Dec, 13:38 IST (session quote)",
+  "as_of": "11 Dec, 13:40 IST (close)",
   "note": "Regular-session index reading. Change is versus the previous close.",
   "source": "Yahoo Finance",
   "source_url": "https://finance.yahoo.com/quote/%5EHSI/",
@@ -187,7 +187,7 @@
   "change": null,
   "change_pct": null,
   "good_when": "up",
-  "as_of": "10 Dec cash session, the latest published (NSE provisional, via CNBC-TV18); 11 Dec figures not found by 19:00 IST",
+  "as_of": "10 Dec cash session, the latest published (NSE provisional, via CNBC-TV18); 11 Dec figures not found by 19:15 IST",
   "note": "Foreign institutions bought ₹19,896.43 crore and sold ₹14,910.87 crore, a second straight session of net buying after ₹3,412.23 crore on 9 December.",
   "source": "CNBC-TV18 (exchange provisional data)",
   "source_url": "https://www.tradingview.com/news/cnbctv:dee11d677094b:0/"
@@ -200,7 +200,7 @@
   "change": null,
   "change_pct": null,
   "good_when": "up",
-  "as_of": "10 Dec cash session, the latest published (NSE provisional, via CNBC-TV18); 11 Dec figures not found by 19:00 IST",
+  "as_of": "10 Dec cash session, the latest published (NSE provisional, via CNBC-TV18); 11 Dec figures not found by 19:15 IST",
   "note": "Domestic institutions bought ₹18,962.28 crore and sold ₹15,017.89 crore, after net selling of ₹654.44 crore on 9 December.",
   "source": "CNBC-TV18 (exchange provisional data)",
   "source_url": "https://www.tradingview.com/news/cnbctv:dee11d677094b:0/"
@@ -213,9 +213,9 @@
   "change": null,
   "change_pct": null,
   "good_when": "none",
-  "as_of": "10 Dec 2026 close (NSE F&O bhavcopy)",
-  "note": "Max pain for the Tue 15 Dec 2026 (weekly) Nifty expiry, calculated from exchange open interest. Put-call ratio 0.65 for strikes 24,200–27,300.",
+  "as_of": "11 Dec 2026 close (NSE F&O bhavcopy)",
+  "note": "Max pain for the Tue 15 Dec 2026 (weekly) Nifty expiry, calculated from exchange open interest. Put-call ratio 1.08 for strikes 24,400–27,500.",
   "source": "NSE F&O bhavcopy",
-  "source_url": "https://nsearchives.nseindia.com/content/fo/BhavCopy_NSE_FO_0_0_0_20261210_F_0000.csv.zip"
+  "source_url": "https://nsearchives.nseindia.com/content/fo/BhavCopy_NSE_FO_0_0_0_20261211_F_0000.csv.zip"
  }
 ]
