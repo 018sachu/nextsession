@@ -8,12 +8,12 @@
   "what": "Indian shares have pared most of their early losses and are trading in a narrow range. The Nifty 50 opened at 25,590.35 and hit a morning low of 25,549.90, while the Sensex fell as low as 83,317.45 (PTI). Business Standard's live blog put the Sensex at 83,690.14 (−149.63, −0.18%) and the Nifty 50 at 25,671.90 (−47.55, −0.18%) at 11:00 IST, and at 12:00 IST the Sensex was at 83,752.44, down 87.33 points (0.10%), and the Nifty 50 at 25,690.45, down 29 points (0.11%) from Thursday's close of 25,719.45. Infosys, Titan and Hindalco were the biggest Nifty losers; Nifty IT, Metal and Consumer Durables were the weakest sectors and Pharma and Healthcare the strongest. Earlier, DSIJ's 10:45 IST update had the Nifty at 25,641.10 and the Sensex at 83,598.19, with metals and PSU banks leading the decline.",
   "who": "Nifty and Sensex constituents, IT, metal and consumer durables stocks, pharma and healthcare stocks",
   "why": "After Wall Street's roughly 3% fall and 3–5% declines in Korea and Japan, the indices have swung between losses and small gains, with selling concentrated in IT and metals and some support from defensives such as pharma.",
-  "watch": "Whether the Nifty holds above its 25,549.90 morning low, Europe's open around 13:30 IST, the SAIL retail OFS closing at 15:30 IST, and NSE's provisional FII/DII data after about 17:00 IST.",
+  "watch": "Whether the Nifty holds above its 25,549.90 morning low, Hong Kong's close and Europe's open around 13:30 IST, the SAIL retail OFS closing at 15:30 IST, and NSE's provisional FII/DII data after about 17:00 IST.",
   "symbols": "NIFTY, SENSEX, NIFTY IT, NIFTY METAL, NIFTY PHARMA",
   "source": "Business Standard (live blog, 12:00 IST update)",
   "source_url": "https://www.business-standard.com/markets/news/stock-market-live-december-11-nse-bse-sensex-today-nifty50-gift-nifty-rupee-today-126121100095_1.html",
   "event_time": "Fri 11 Dec, 09:15–12:00 IST",
-  "updated": "Fri 11 Dec 2026, 12:20 IST"
+  "updated": "Fri 11 Dec 2026, 13:20 IST"
  },
  {
   "id": "t-fed-cpi",
@@ -36,16 +36,16 @@
   "section": "top",
   "rank": 3,
   "priority": "High",
-  "headline": "Asia stays lower: Kospi down 4.5% in the afternoon, Nikkei 3.2% at midday",
-  "what": "Losses held across Asia through Friday morning. Tokyo's Nikkei 225 ended its morning session down 1,925.92 points (3.22%) at 57,888.12, with the Topix 2.50% lower (Xinhua). Hong Kong's Hang Seng was 1.04% lower at 22,190 at the midday break, having been down as much as 2.37% (Bastille Post via Longbridge). Seoul's Kospi was still 4.45% lower at 5,112.43 at 13:40 KST (10:10 IST), with foreign investors net sellers of more than 2 trillion won (The Library, citing AJU Press). An earlier delayed-feed reading for about 08:00–08:15 IST had the Shanghai Composite down 1.21% at 3,608.51, while Taiwan's Taiex fell more than 5% (The Edge). The Korea Exchange had paused program selling for five minutes under its sidecar rule.",
+  "headline": "Kospi closes 5.4% lower and Nikkei 3.8% down as Asia ends the week weak",
+  "what": "Tokyo and Seoul finished Friday with heavy losses. Seoul's Kospi closed 286.77 points (5.36%) lower at 5,064.32 after a sell-side sidecar early in the session, with foreign investors net sellers of more than 2 trillion won by the afternoon (Seoul Economic Daily; The Library). Japan's Nikkei 225 closed at 57,564.61, about 3.8% below Thursday's 59,814.04, with chip and materials names leading the fall (The Library; Investing.com put the drop at 3.81%). Hong Kong's Hang Seng was 1.04% lower at 22,190 at the midday break (Bastille Post via Longbridge), and the Shanghai Composite was down 0.98% at 3,616.93 in the afternoon (The Library). Taiwan's Taiex had fallen more than 5% earlier (The Edge).",
   "who": "Asian equities, foreign investors in emerging markets, Indian IT, metal and financial stocks",
-  "why": "Korea, Japan, Hong Kong and mainland China are all trading lower after Wall Street's roughly 3% fall, showing how the sell-off is carrying through Asian hours before India opens.",
-  "watch": "Tokyo's afternoon session and Hong Kong's afternoon trade, which overlap Indian market hours.",
+  "why": "The sharpest declines are in the chip-heavy Korean and Japanese markets, following Wall Street's roughly 3% fall on inflation and AI-financing worries; this backdrop is weighing on Indian IT and metal stocks.",
+  "watch": "Hong Kong's close at 13:30 IST and Europe's open around 13:30 IST.",
   "symbols": "",
-  "source": "Xinhua; Longbridge (Bastille Post); The Library (AJU Press); The Edge (Asia market wrap)",
-  "source_url": "https://english.news.cn/20261211/19ed04ac845f438eb5b1cea3074a1310/c.html",
-  "event_time": "Fri 11 Dec, 05:30–10:10 IST",
-  "updated": "Fri 11 Dec 2026, 12:20 IST"
+  "source": "Seoul Economic Daily; The Library; Longbridge (Bastille Post)",
+  "source_url": "https://en.sedaily.com/market/2026/12/11/kospi-ends-down-28677-points-or-536-percent-at-506432",
+  "event_time": "Fri 11 Dec, 05:30–12:30 IST",
+  "updated": "Fri 11 Dec 2026, 13:20 IST"
  },
  {
   "id": "t-sail-ofs",
