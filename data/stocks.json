@@ -4,14 +4,14 @@
   "name": "Steel Authority of India",
   "tags": [
    "Offer for sale",
-   "Near F&O ban"
+   "In F&O ban"
   ],
   "impact": "High",
-  "headline": "SAIL offer for sale opens to retail bidders on Friday",
-  "detail": "The government is selling 3.5% of SAIL, with an option for another 3.5%, at a ₹148 floor, an 8.78% discount to the 9 December close. Non-retail bidding ran on 10 December; IPOGuru’s bid-book snapshot at 12:46 IST showed about 0.91 times the base size. The stock fell as much as 5.81% to ₹152.81 on Thursday. Retail and employee bids open on 11 December from 09:15 to 15:30 IST. Tapetide’s position-limit table showed SAIL’s futures open interest at 119.3% of its market-wide limit on 10 December data, up from 83.0%; Quantsapp had it at 82.95% on 9 December. NSE’s ban list for 11 December had not been confirmed in the sources checked by 20:25 IST.",
-  "watch": "Final non-retail subscription, the oversubscription option decision, retail demand on 11 December, and whether NSE’s 11 December ban file includes SAIL.",
-  "source": "Upstox; Tapetide (MWPL)",
-  "source_url": "https://upstox.com/news/market-news/stocks/sail-shares-in-focus-as-govt-kicks-off-7-ofs-at-8-78-discount-when-can-retail-investors-bid/article-204777/",
+  "headline": "SAIL OFS subscribed 6.74x; greenshoe exercised; stock in F&O ban",
+  "detail": "The government's OFS at a ₹148 floor drew bids 6.74 times the non-retail portion on 10 December, and the 14.4 crore-share greenshoe was exercised, taking the total to 28.9 crore shares (about 7%). Retail investors get 2.89 crore shares on 11 December, 09:15–15:30 IST. Kotak Neo lists SAIL in NSE's F&O ban for 11 December after Tapetide showed its open interest at 119.3% of the market-wide limit on 10 December data; only position-reducing derivatives trades are permitted.",
+  "watch": "Retail subscription on 11 December and when open interest falls back below 80% of the limit.",
+  "source": "Kotak Neo (stocks to watch)",
+  "source_url": "https://www.kotakneo.com/news/market-news/stocks-to-watch-today-december-11-sail-adani-green-energy-au-small-finance-bank-dcb-bank-nlc-india-and-more/",
   "last": 158.74,
   "prev": 162.25,
   "pct": -2.16
@@ -88,11 +88,11 @@
    "In F&O ban"
   ],
   "impact": "High",
-  "headline": "NSE continues the F&O ban for 10 December",
-  "detail": "APL Apollo Tubes remains on NSE’s 10 December list Only position-reducing derivatives trades are permitted during the ban. Strota’s reading of the 9 December combined open-interest data put market-wide position limit usage at 83.8%. NSE logged the detailed statement for Tata Steel’s offer for up to 26% of APL Apollo at ₹2,301.40 a share at 13:19 IST on 8 December.",
-  "watch": "NSE’s ban file for 11 December, published after the 10 December close.",
-  "source": "NSE dated F&O ban file; MWPL from Strota (9 Dec)",
-  "source_url": "https://archives.nseindia.com/content/fo/fo_secban.csv",
+  "headline": "Kotak Neo lists the stock in NSE's 11 December F&O ban",
+  "detail": "APL Apollo Tubes is among five stocks (with Ambuja Cements, APL Apollo Tubes, Kaynes Technology, Manappuram Finance and SAIL) that Kotak Neo lists in NSE's F&O ban for Friday 11 December. Only position-reducing derivatives trades are permitted until open interest falls below 80% of the market-wide limit.",
+  "watch": "NSE's ban file for 14 December, published after Friday's close.",
+  "source": "Kotak Neo (stocks to watch)",
+  "source_url": "https://www.kotakneo.com/news/market-news/stocks-to-watch-today-december-11-sail-adani-green-energy-au-small-finance-bank-dcb-bank-nlc-india-and-more/",
   "last": 1613.0,
   "prev": 1615.2,
   "pct": -0.14
@@ -121,11 +121,11 @@
    "In F&O ban"
   ],
   "impact": "Medium",
-  "headline": "NSE continues the F&O ban for 10 December",
-  "detail": "Ambuja Cements remains on NSE’s 10 December list Only position-reducing derivatives trades are permitted during the ban. Strota’s reading of the 9 December combined open-interest data put market-wide position limit usage at 93.2%.",
-  "watch": "NSE’s ban file for 11 December, published after the 10 December close.",
-  "source": "NSE dated F&O ban file; MWPL from Strota (9 Dec)",
-  "source_url": "https://archives.nseindia.com/content/fo/fo_secban.csv",
+  "headline": "Kotak Neo lists the stock in NSE's 11 December F&O ban",
+  "detail": "Ambuja Cements is among five stocks (with Ambuja Cements, APL Apollo Tubes, Kaynes Technology, Manappuram Finance and SAIL) that Kotak Neo lists in NSE's F&O ban for Friday 11 December. Only position-reducing derivatives trades are permitted until open interest falls below 80% of the market-wide limit.",
+  "watch": "NSE's ban file for 14 December, published after Friday's close.",
+  "source": "Kotak Neo (stocks to watch)",
+  "source_url": "https://www.kotakneo.com/news/market-news/stocks-to-watch-today-december-11-sail-adani-green-energy-au-small-finance-bank-dcb-bank-nlc-india-and-more/",
   "last": 363.8,
   "prev": 366.9,
   "pct": -0.84
@@ -137,11 +137,11 @@
    "In F&O ban"
   ],
   "impact": "Medium",
-  "headline": "NSE continues the F&O ban for 10 December",
-  "detail": "Kaynes Technology remains on NSE’s 10 December list Only position-reducing derivatives trades are permitted during the ban. Strota’s reading of the 9 December combined open-interest data put market-wide position limit usage at 100.9%.",
-  "watch": "NSE’s ban file for 11 December, published after the 10 December close.",
-  "source": "NSE dated F&O ban file; MWPL from Strota (9 Dec)",
-  "source_url": "https://archives.nseindia.com/content/fo/fo_secban.csv",
+  "headline": "Kotak Neo lists the stock in NSE's 11 December F&O ban",
+  "detail": "Kaynes Technology is among five stocks (with Ambuja Cements, APL Apollo Tubes, Kaynes Technology, Manappuram Finance and SAIL) that Kotak Neo lists in NSE's F&O ban for Friday 11 December. Only position-reducing derivatives trades are permitted until open interest falls below 80% of the market-wide limit.",
+  "watch": "NSE's ban file for 14 December, published after Friday's close.",
+  "source": "Kotak Neo (stocks to watch)",
+  "source_url": "https://www.kotakneo.com/news/market-news/stocks-to-watch-today-december-11-sail-adani-green-energy-au-small-finance-bank-dcb-bank-nlc-india-and-more/",
   "last": 2720.0,
   "prev": 2715.0,
   "pct": 0.18
@@ -153,11 +153,11 @@
    "In F&O ban"
   ],
   "impact": "Medium",
-  "headline": "NSE adds Manappuram Finance to the 10 December F&O ban",
-  "detail": "Manappuram Finance joins NSE’s 10 December list after being outside the 9 December ban Only position-reducing derivatives trades are permitted during the ban. Strota’s reading of the 9 December combined open-interest data put market-wide position limit usage at 95.7%.",
-  "watch": "NSE’s ban file for 11 December, published after the 10 December close.",
-  "source": "NSE dated F&O ban file; MWPL from Strota (9 Dec)",
-  "source_url": "https://archives.nseindia.com/content/fo/fo_secban.csv",
+  "headline": "Kotak Neo lists the stock in NSE's 11 December F&O ban",
+  "detail": "Manappuram Finance is among five stocks (with Ambuja Cements, APL Apollo Tubes, Kaynes Technology, Manappuram Finance and SAIL) that Kotak Neo lists in NSE's F&O ban for Friday 11 December. Only position-reducing derivatives trades are permitted until open interest falls below 80% of the market-wide limit.",
+  "watch": "NSE's ban file for 14 December, published after Friday's close.",
+  "source": "Kotak Neo (stocks to watch)",
+  "source_url": "https://www.kotakneo.com/news/market-news/stocks-to-watch-today-december-11-sail-adani-green-energy-au-small-finance-bank-dcb-bank-nlc-india-and-more/",
   "last": 265.5,
   "prev": 271.3,
   "pct": -2.14
@@ -242,5 +242,37 @@
   "last": 1315.0,
   "prev": 1358.6,
   "pct": -3.21
+ },
+ {
+  "symbol": "AUBANK",
+  "name": "AU Small Finance Bank",
+  "tags": [
+   "Fund raising"
+  ],
+  "impact": "Medium",
+  "headline": "AU Small Finance Bank closes ₹6,000 crore QIP at ₹960 a share",
+  "detail": "The bank closed its qualified institutional placement at ₹960 per share, raising ₹6,000 crore after bids of more than ₹19,000 crore against a ₹4,000 crore base issue; the ₹2,000 crore greenshoe was fully used.",
+  "watch": "How the shares trade against the ₹960 issue price.",
+  "source": "Kotak Neo (stocks to watch)",
+  "source_url": "https://www.kotakneo.com/news/market-news/stocks-to-watch-today-december-11-sail-adani-green-energy-au-small-finance-bank-dcb-bank-nlc-india-and-more/",
+  "last": null,
+  "prev": null,
+  "pct": null
+ },
+ {
+  "symbol": "ADANIGREEN",
+  "name": "Adani Green Energy",
+  "tags": [
+   "Order win"
+  ],
+  "impact": "Background",
+  "headline": "Adani Green signs 410 MW of 25-year power purchase agreements",
+  "detail": "Adani Green signed 25-year PPAs with Powerpulse Trading Solutions for 410 MW of solar and wind capacity, at tariffs of ₹2.70 per kWh for solar and ₹3.80 per kWh for wind.",
+  "watch": "Any further detail on commissioning timelines.",
+  "source": "Kotak Neo (stocks to watch)",
+  "source_url": "https://www.kotakneo.com/news/market-news/stocks-to-watch-today-december-11-sail-adani-green-energy-au-small-finance-bank-dcb-bank-nlc-india-and-more/",
+  "last": null,
+  "prev": null,
+  "pct": null
  }
 ]

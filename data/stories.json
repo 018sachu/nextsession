@@ -36,16 +36,16 @@
   "section": "top",
   "rank": 4,
   "priority": "High",
-  "headline": "SAIL offer for sale opens to retail bidders on Friday",
-  "what": "The government’s offer for sale of 3.5% of SAIL, with an option for another 3.5%, opened to non-retail investors on Thursday at a floor price of ₹148, an 8.78% discount to Wednesday’s ₹162.25 close. An exchange bid book seen by IPOGuru at 12:46 IST showed non-retail bids for about 11.85 crore shares, about 0.91 times the base offer. The stock fell as much as 5.81% to ₹152.81 on Thursday. Retail investors, eligible employees and carried-forward non-retail bids can bid on Friday from 09:15 to 15:30 IST.",
+  "headline": "SAIL OFS opens to retail after 6.7x demand; stock enters F&O ban",
+  "what": "The government's offer for sale in SAIL at a ₹148 floor was subscribed 6.74 times in Thursday's non-retail window, and the government exercised the 14.4 crore-share greenshoe, taking the offer to 28.9 crore shares, about 7% of the company. Retail investors can bid for 2.89 crore shares on Friday from 09:15 to 15:30 IST. Kotak Neo also lists SAIL among five stocks in NSE's F&O ban for Friday, so only position-reducing derivatives trades are permitted.",
   "who": "SAIL shareholders and the listed steel sector",
-  "why": "The proposed government stake sale creates a two-day supply event for SAIL shares.",
-  "watch": "The final non-retail demand, whether the oversubscription option is exercised, and retail bids on Friday.",
+  "why": "The doubled offer size and the F&O ban both bear on SAIL's trading on Friday, alongside the weak cue for metal stocks.",
+  "watch": "Retail subscription through the day and the final allotment details.",
   "symbols": "SAIL",
-  "source": "Upstox; Ministry of Steel NSE filing; IPOGuru bid book",
-  "source_url": "https://upstox.com/news/market-news/stocks/sail-shares-in-focus-as-govt-kicks-off-7-ofs-at-8-78-discount-when-can-retail-investors-bid/article-204777/",
+  "source": "Kotak Neo (stocks to watch); Upstox",
+  "source_url": "https://www.kotakneo.com/news/market-news/stocks-to-watch-today-december-11-sail-adani-green-energy-au-small-finance-bank-dcb-bank-nlc-india-and-more/",
   "event_time": "Fri 11 Dec, 09:15–15:30 IST",
-  "updated": "Thu 10 Dec 2026, 17:00 IST"
+  "updated": "Fri 11 Dec 2026, 09:05 IST"
  },
  {
   "id": "t-flows",
@@ -132,15 +132,15 @@
   "section": "top",
   "rank": 2,
   "priority": "High",
-  "headline": "Asia extends losses: Hang Seng down 2.1%, Shanghai 1.1% lower",
-  "what": "Asian markets stayed under pressure on Friday morning. Hong Kong's Hang Seng was about 480 points (2.1%) lower at 21,943 at around 10:08 local time (07:38 IST), per DimSum Daily, after opening 380 points down; the Shanghai Composite was 1.08% lower at 3,613.27 at 09:32 Beijing time (07:02 IST), per Longbridge. Earlier, Seoul's Kospi fell 3.81% to 5,147.31 by 09:19 local time and the Nikkei 225 2.72% to 58,188.42 by 09:04 (MLQ), and the Korea Exchange paused program selling for five minutes under its sidecar rule (Korea Times). DSIJ put GIFT Nifty near 25,650 at 07:01 IST, with Brent at $89.35 (−0.21%).",
+  "headline": "Asia slides further: Kospi down 4.4%, Nikkei 3.2% lower",
+  "what": "Losses in Asia deepened through Friday morning. The Edge's delayed-feed readings for 02:30–02:45 GMT (about 08:00–08:15 IST) had Seoul's Kospi 4.39% lower at 5,116.10, the Nikkei 225 down 3.22% at 57,888.12, the Hang Seng 1.62% lower at 22,060.32 and the Shanghai Composite down 1.21% at 3,608.51, while Taiwan's Taiex fell more than 5%. Earlier, the Korea Exchange paused program selling for five minutes under its sidecar rule. NewsDrum put GIFT Nifty at 25,667.50 at 08:00 IST, about 52 points below Thursday's Nifty cash close.",
   "who": "Asian equities, foreign investors in emerging markets, Indian IT, metal and financial stocks",
   "why": "Korea, Japan, Hong Kong and mainland China are all trading lower after Wall Street's roughly 3% fall, showing how the sell-off is carrying through Asian hours before India opens.",
-  "watch": "GIFT Nifty and the rupee's 09:00 IST open, then the 09:15 IST equity open and the SAIL OFS retail window.",
+  "watch": "The rupee's open, the 09:15 IST equity open and the SAIL OFS retail window.",
   "symbols": "",
-  "source": "DimSum Daily; Longbridge (Zhitong); MLQ.ai; Korea Times (Yonhap); DSIJ",
-  "source_url": "https://www.dimsumdaily.hk/hang-seng-index-slides-500-points-after-opening-as-tech-financial-and-gold-stocks-face-pressure/",
-  "event_time": "Fri 11 Dec, 05:30–07:40 IST",
-  "updated": "Fri 11 Dec 2026, 08:20 IST"
+  "source": "The Edge (Asia market wrap); NewsDrum; MLQ.ai; Korea Times (Yonhap)",
+  "source_url": "https://edgeconsultancykw.com/asia-market-wrap-11-december-2026/",
+  "event_time": "Fri 11 Dec, 05:30–08:45 IST",
+  "updated": "Fri 11 Dec 2026, 09:05 IST"
  }
 ]
