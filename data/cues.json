@@ -152,14 +152,14 @@
   "id": "brent",
   "group": "Commodities & FX",
   "name": "Brent crude futures",
-  "level": 85.86,
-  "change": -4.32,
-  "change_pct": -4.79,
+  "level": 85.34,
+  "change": -4.84,
+  "change_pct": -5.37,
   "good_when": "down",
-  "as_of": "11 Dec, afternoon (Reuters via Business Recorder, published 15:41 IST)",
-  "note": "Reuters reported Brent nearly 5% lower at $85.86 a barrel on Friday, its lowest since August; change is computed here against Thursday's $90.18 settlement (AP). Earlier, Business Today had $86.84 at about 13:40 IST and Upstox cited an intraday low near $85.55. Oil fell after the US House narrowly passed a war-powers resolution on Iran and Israel's parliament approved a new government.",
-  "source": "Business Recorder (Reuters)",
-  "source_url": "https://www.brecorder.com/news/40453174/indian-rupee-gains-on-week-as-oil-prices-drop-ai-worries-draw-foreign-flows"
+  "as_of": "11 Dec, ~17:10 IST (Trading Economics quote dated 11 Dec)",
+  "note": "Trading Economics showed Brent 5.4% lower at about $85.34 a barrel late on Friday, after Reuters had it near $85.86 in the afternoon, its lowest since August. Oil fell after the US House narrowly passed a war-powers resolution on Iran and Israel's parliament approved a new government.",
+  "source": "Trading Economics (market table)",
+  "source_url": "https://tradingeconomics.com/commodity/crude-oil"
  },
  {
   "id": "usdinr",
