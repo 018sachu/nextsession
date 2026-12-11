@@ -45,9 +45,9 @@
   "watch": "Further detail on quick-commerce cost cuts and any response from Eternal (Blinkit).",
   "source": "Business Standard",
   "source_url": "https://www.business-standard.com/markets/news/buzzing-stock-swiggy-share-extends-rally-zooms-12-on-huge-volume-stock-up-24-in-three-days-126121100410_1.html",
-  "last": null,
-  "prev": null,
-  "pct": null
+  "last": 192.8,
+  "prev": 182.31,
+  "pct": 5.75
  },
  {
   "symbol": "PIIND",
@@ -61,9 +61,9 @@
   "watch": "Other brokerages' views and any management commentary on product pricing.",
   "source": "Meyka (citing ET, Zee Business, CNBC-TV18)",
   "source_url": "https://meyka.com/blog/pi-industries-share-price-bofa-downgrade/",
-  "last": null,
-  "prev": null,
-  "pct": null
+  "last": 1591.0,
+  "prev": 1603.2,
+  "pct": -0.76
  },
  {
   "symbol": "INFY",
@@ -77,9 +77,9 @@
   "watch": "Company comments on cost impact; other IT names (Wipro, HCL Tech, Mphasis) moved lower too.",
   "source": "Kotak Neo",
   "source_url": "https://www.kotakneo.com/news/stocks/infosys-share-price-falls-over-1-5-as-new-us-h-1b-visa-wage-rules-weigh-on-it-stocks/",
-  "last": null,
-  "prev": null,
-  "pct": null
+  "last": 1228.0,
+  "prev": 1252.8,
+  "pct": -1.98
  },
  {
   "symbol": "LUPIN",
@@ -94,9 +94,9 @@
   "watch": "An exchange filing with the accounting treatment and any remaining litigation.",
   "source": "Trendlyne market live blog, 11 Dec",
   "source_url": "https://trendlyne.com/posts/5980736/market-trades-higher-reliance-signs-a-rs-16370-crore-settlement-with-ongc",
-  "last": null,
-  "prev": null,
-  "pct": null
+  "last": 2097.9,
+  "prev": 2124.0,
+  "pct": -1.23
  },
  {
   "symbol": "EICHERMOT",
@@ -110,9 +110,9 @@
   "watch": "Timeline for the capacity addition and funding mix.",
   "source": "Trendlyne market live blog, 11 Dec",
   "source_url": "https://trendlyne.com/posts/5980736/market-trades-higher-reliance-signs-a-rs-16370-crore-settlement-with-ongc",
-  "last": null,
-  "prev": null,
-  "pct": null
+  "last": 8252.0,
+  "prev": 8229.0,
+  "pct": 0.28
  },
  {
   "symbol": "BANKBARODA",
@@ -126,9 +126,9 @@
   "watch": "Whether other lenders follow with rate increases.",
   "source": "Trendlyne market live blog, 11 Dec",
   "source_url": "https://trendlyne.com/posts/5980736/market-trades-higher-reliance-signs-a-rs-16370-crore-settlement-with-ongc",
-  "last": null,
-  "prev": null,
-  "pct": null
+  "last": 294.8,
+  "prev": 294.5,
+  "pct": 0.1
  },
  {
   "symbol": "BEL",
