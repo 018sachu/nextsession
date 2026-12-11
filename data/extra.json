@@ -731,14 +731,14 @@
    "id": "dxy",
    "group": "Global macro",
    "name": "US dollar index",
-   "level": 105.62,
-   "change": -0.053,
-   "change_pct": -0.05,
+   "level": 105.33,
+   "change": null,
+   "change_pct": null,
    "good_when": "down",
-   "as_of": "11 Dec, ~07:40 IST (DSIJ pre-market update; no exact quote time)",
-   "note": "DSIJ put the dollar index at 105.62, down 0.05%, in Asian trade (point change derived from the percentage). On Thursday Trading Economics showed it up 1.01% at 105.706.",
-   "source": "DSIJ (pre-market update)",
-   "source_url": "https://insights.dsij.in/dsijarticledetail/pre-market-update-gift-nifty-signals-gap-down-as-us-inflation-revives-fed-rate-concerns-60934"
+   "as_of": "11 Dec, ~10:30 IST (PTI via Business Standard, published 10:34 IST)",
+   "note": "PTI said the dollar index was flat at 105.33; it gave no previous-close figure, so no change is shown. On Thursday Trading Economics showed it up 1.01% at 105.706.",
+   "source": "Business Standard (PTI)",
+   "source_url": "https://www.business-standard.com/finance/news/rupee-rises-8-paise-to-92-65-against-us-dollar-on-oil-prices-fpi-inflows-126121100230_1.html"
   },
   {
    "id": "gold",
