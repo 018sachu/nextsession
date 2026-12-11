@@ -1,7 +1,9 @@
 # Fills NextSession's market data (indices, charts, VIX, options, futures, movers, stock prices) from NSE's
 # public end-of-day files, rebuilds index.html and pushes. Replaces the Kite connector, whose login expired daily.
 #
-# Polls NSE and global indices hourly and keeps the two targeted NSE evening checks.
+# Polls NSE, GIFT Nifty and global indices every 15 minutes and keeps the two targeted NSE evening checks.
+# GitHub drops many scheduled runs when it is busy (an hourly schedule fired about 4 times a day), so the
+# frequent schedule, on minutes away from the top of the hour, is what keeps the cues current.
 # A push to main also triggers a refresh. Pushes made by this job don't trigger it again (GitHub doesn't for GITHUB_TOKEN).
 name: market data
 
@@ -9,7 +11,7 @@ on:
   push:
     branches: [main]
   schedule:
-    - cron: "55 * * * *" # hourly at :25 IST
+    - cron: "7,22,37,52 * * * *" # every 15 min (:37, :52, :07, :22 IST)
     - cron: "17 13 * * 1-5" # 18:47 IST, after NSE's bhavcopies are out
     - cron: "17 15 * * 1-5" # 20:47 IST, in case they were late
   workflow_dispatch:

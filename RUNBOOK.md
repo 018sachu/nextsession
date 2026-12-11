@@ -98,6 +98,9 @@ Economic Times, Upstox, Angel One).
   new month) and `flows_src.mtd_fii / mtd_dii`.
 - **GIFT Nifty** (row `gift`): last price, change vs previous close and
   as-of time. Keep the note about the contract's usual premium over spot.
+- The `market data` workflow (`global_cues.py`, every 15 minutes) refreshes `gift` from NSE IX
+  and `spx`, `ixic`, `dji`, `ftse`, `dax`, `cac`, `kospi`, `nikkei`, `hsi`, `shcomp` from Yahoo
+  Finance, and keeps whichever quote is newest. Fill these by hand only if their `as_of` is stale.
 - **US close** (`spx`, `ixic`, `dji`), **Asia** (`kospi`, `nikkei`, `hsi`,
   `shcomp`; always fill `level` as well as `change_pct` (AP's daily markets
   story and Yonhap/Reuters give closing levels), never leave it null if a
