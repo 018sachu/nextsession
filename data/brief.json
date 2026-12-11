@@ -3,12 +3,12 @@
   "session": "Fri 11 Dec 2026",
   "session_date": "2026-12-11",
   "run": "Pre-open refresh",
-  "prepared_at": "Fri 11 Dec 2026, 07:15 IST",
-  "next_refresh": "Next pre-open refresh at about 08:00 IST",
-  "calendar_note": "Friday 11 December is an NSE trading day. NSE’s 10 December F&O ban covered Ambuja Cements, APL Apollo Tubes, Kaynes Technology and Manappuram Finance; the list for 11 December is published after the close and had not been confirmed in sources checked by 07:15 IST; Tapetide’s 10 December data put SAIL above the 95% trigger. Only position-reducing trades are permitted in banned derivatives.",
+  "prepared_at": "Fri 11 Dec 2026, 08:20 IST",
+  "next_refresh": "Next refresh at about 09:00 IST",
+  "calendar_note": "Friday 11 December is an NSE trading day. NSE’s 10 December F&O ban covered Ambuja Cements, APL Apollo Tubes, Kaynes Technology and Manappuram Finance. Tapetide’s page, dated 10 December MWPL, still lists those four in ban and shows SAIL at 119.3% of its limit but labelled near-ban; NSE’s official list for 11 December had not been confirmed in sources checked by 08:20 IST. Only position-reducing trades are permitted in banned derivatives.",
   "calendar_source": "NSE trading holidays 2026 (circular FAOP71777)",
   "calendar_url": "https://nsearchives.nseindia.com/content/circulars/FAOP71777.pdf",
-  "headline": "Asia slides after Wall Street's 3% fall; Hang Seng down 1.9%",
+  "headline": "Asia extends Wall Street rout; GIFT Nifty near 25,650",
   "stock_news_updated_at": "Thu 10 Dec 2026, 22:10 IST"
  }
 ]

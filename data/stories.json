@@ -132,15 +132,15 @@
   "section": "top",
   "rank": 2,
   "priority": "High",
-  "headline": "Asian markets slide after the US rout; Hang Seng opens near 1.9% lower",
-  "what": "Asian markets fell sharply on Friday. Per MLQ, Seoul's Kospi was 3.81% lower at 5,147.31 at 09:19 local time (05:49 IST) and Tokyo's Nikkei 225 was 2.72% lower at 58,188.42 at 09:04 (05:34 IST); TradingKey later put the two down 4.19% and 3.25%. Hong Kong's Hang Seng was at 21,997.10 shortly after its 07:00 IST open, 427 points (1.91%) below Thursday's close, per HKEJ Stock360. investingLive reported that the Korea Exchange triggered a sell-side sidecar, pausing program selling for five minutes, and that Brent was near $89.50 and the US 10-year yield near 4.89% in early Asian trade.",
-  "who": "Asian equities, foreign investors in emerging markets, Indian IT and metal stocks",
-  "why": "Korea, Japan and Hong Kong are the first large markets to trade after Wall Street's roughly 3% fall, so their moves show how the sell-off is carrying into Asian hours before India opens.",
-  "watch": "Shanghai's first readings, US futures, GIFT Nifty and the rupee's 09:00 IST open before the 09:15 IST equity open.",
+  "headline": "Asia extends losses: Hang Seng down 2.1%, Shanghai 1.1% lower",
+  "what": "Asian markets stayed under pressure on Friday morning. Hong Kong's Hang Seng was about 480 points (2.1%) lower at 21,943 at around 10:08 local time (07:38 IST), per DimSum Daily, after opening 380 points down; the Shanghai Composite was 1.08% lower at 3,613.27 at 09:32 Beijing time (07:02 IST), per Longbridge. Earlier, Seoul's Kospi fell 3.81% to 5,147.31 by 09:19 local time and the Nikkei 225 2.72% to 58,188.42 by 09:04 (MLQ), and the Korea Exchange paused program selling for five minutes under its sidecar rule (Korea Times). DSIJ put GIFT Nifty near 25,650 at 07:01 IST, with Brent at $89.35 (−0.21%).",
+  "who": "Asian equities, foreign investors in emerging markets, Indian IT, metal and financial stocks",
+  "why": "Korea, Japan, Hong Kong and mainland China are all trading lower after Wall Street's roughly 3% fall, showing how the sell-off is carrying through Asian hours before India opens.",
+  "watch": "GIFT Nifty and the rupee's 09:00 IST open, then the 09:15 IST equity open and the SAIL OFS retail window.",
   "symbols": "",
-  "source": "MLQ.ai; HKEJ Stock360; investingLive",
-  "source_url": "https://mlq.ai/news/kospi-sinks-nearly-4-and-nikkei-27-as-wall-streets-rout-hits-asia/",
-  "event_time": "Fri 11 Dec, 05:30–07:05 IST",
-  "updated": "Fri 11 Dec 2026, 07:15 IST"
+  "source": "DimSum Daily; Longbridge (Zhitong); MLQ.ai; Korea Times (Yonhap); DSIJ",
+  "source_url": "https://www.dimsumdaily.hk/hang-seng-index-slides-500-points-after-opening-as-tech-financial-and-gold-stocks-face-pressure/",
+  "event_time": "Fri 11 Dec, 05:30–07:40 IST",
+  "updated": "Fri 11 Dec 2026, 08:20 IST"
  }
 ]
