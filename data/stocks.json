@@ -255,9 +255,9 @@
   "watch": "How the shares trade against the ₹960 issue price.",
   "source": "Kotak Neo (stocks to watch)",
   "source_url": "https://www.kotakneo.com/news/market-news/stocks-to-watch-today-december-11-sail-adani-green-energy-au-small-finance-bank-dcb-bank-nlc-india-and-more/",
-  "last": null,
-  "prev": null,
-  "pct": null
+  "last": 951.0,
+  "prev": 968.0,
+  "pct": -1.76
  },
  {
   "symbol": "ADANIGREEN",
@@ -271,8 +271,8 @@
   "watch": "Any further detail on commissioning timelines.",
   "source": "Kotak Neo (stocks to watch)",
   "source_url": "https://www.kotakneo.com/news/market-news/stocks-to-watch-today-december-11-sail-adani-green-energy-au-small-finance-bank-dcb-bank-nlc-india-and-more/",
-  "last": null,
-  "prev": null,
-  "pct": null
+  "last": 1185.0,
+  "prev": 1186.0,
+  "pct": -0.08
  }
 ]
