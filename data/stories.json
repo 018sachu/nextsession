@@ -132,15 +132,15 @@
   "section": "top",
   "rank": 2,
   "priority": "High",
-  "headline": "Kospi and Nikkei slide at Friday's open after the US rout",
-  "what": "Asian markets that opened first on Friday fell sharply. Per MLQ, Seoul's Kospi was 3.81% lower at 5,147.31 at 09:19 local time (05:49 IST) and Tokyo's Nikkei 225 was 2.72% lower at 58,188.42 at 09:04 (05:34 IST); Australia's ASX 200 was down 1.69%. investingLive reported that the Korea Exchange triggered a sell-side sidecar, pausing program selling for five minutes, that S&P 500 futures were about 0.2% lower and Nasdaq 100 futures about 0.6% lower, Brent near $89.50, the US 10-year yield near 4.89% and gold about 0.5% lower near $3,665.",
+  "headline": "Asian markets slide after the US rout; Hang Seng opens near 1.9% lower",
+  "what": "Asian markets fell sharply on Friday. Per MLQ, Seoul's Kospi was 3.81% lower at 5,147.31 at 09:19 local time (05:49 IST) and Tokyo's Nikkei 225 was 2.72% lower at 58,188.42 at 09:04 (05:34 IST); TradingKey later put the two down 4.19% and 3.25%. Hong Kong's Hang Seng was at 21,997.10 shortly after its 07:00 IST open, 427 points (1.91%) below Thursday's close, per HKEJ Stock360. investingLive reported that the Korea Exchange triggered a sell-side sidecar, pausing program selling for five minutes, and that Brent was near $89.50 and the US 10-year yield near 4.89% in early Asian trade.",
   "who": "Asian equities, foreign investors in emerging markets, Indian IT and metal stocks",
-  "why": "Korea and Japan are the first large markets to trade after Wall Street's roughly 3% fall, so their moves show how the sell-off is carrying into Asian hours before India opens.",
-  "watch": "Hong Kong and Shanghai from 07:00 IST, US futures, and GIFT Nifty before the 09:15 IST open.",
+  "why": "Korea, Japan and Hong Kong are the first large markets to trade after Wall Street's roughly 3% fall, so their moves show how the sell-off is carrying into Asian hours before India opens.",
+  "watch": "Shanghai's first readings, US futures, GIFT Nifty and the rupee's 09:00 IST open before the 09:15 IST equity open.",
   "symbols": "",
-  "source": "MLQ.ai; investingLive",
+  "source": "MLQ.ai; HKEJ Stock360; investingLive",
   "source_url": "https://mlq.ai/news/kospi-sinks-nearly-4-and-nikkei-27-as-wall-streets-rout-hits-asia/",
-  "event_time": "Fri 11 Dec, 05:30–05:50 IST",
-  "updated": "Fri 11 Dec 2026, 06:20 IST"
+  "event_time": "Fri 11 Dec, 05:30–07:05 IST",
+  "updated": "Fri 11 Dec 2026, 07:15 IST"
  }
 ]
