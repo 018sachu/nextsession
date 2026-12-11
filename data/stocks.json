@@ -1,5 +1,22 @@
 [
  {
+  "symbol": "RELIANCE",
+  "name": "Reliance Industries",
+  "tags": [
+   "Legal settlement",
+   "Index heavyweight"
+  ],
+  "impact": "High",
+  "headline": "Reliance to pay ₹16,371 crore to settle KG-D6 gas claim",
+  "detail": "Reliance said on 11 December it will pay the government ₹16,371 crore in two equal instalments of about ₹8,185.5 crore (December 2026 and April 2027) to settle the KG-D6 gas migration dispute, covering its 66.67% share, without admitting liability. The government's original 2016 claim was about $1.55 billion, later revised. BP is negotiating its share separately. The stock had fallen 3.48% on 10 December.",
+  "watch": "Accounting of the payment in December-quarter results and brokerage reactions.",
+  "source": "Millennium Post",
+  "source_url": "https://www.millenniumpost.in/business/reliance-to-pay-centre-16371-crore-to-settle-decade-long-kg-basin-gas-dispute-686554",
+  "last": 1278.8,
+  "prev": 1324.9,
+  "pct": -3.48
+ },
+ {
   "symbol": "SAIL",
   "name": "Steel Authority of India",
   "tags": [
@@ -7,9 +24,9 @@
    "In F&O ban"
   ],
   "impact": "High",
-  "headline": "SAIL OFS subscribed 6.74x; greenshoe exercised; stock in F&O ban",
-  "detail": "The government's OFS at a ₹148 floor drew bids 6.74 times the non-retail portion on 10 December, and the 14.4 crore-share greenshoe was exercised, taking the total to 28.9 crore shares (about 7%). Retail investors get 2.89 crore shares on 11 December, 09:15–15:30 IST. Kotak Neo lists SAIL in NSE's F&O ban for 11 December after Tapetide showed its open interest at 119.3% of the market-wide limit on 10 December data; only position-reducing derivatives trades are permitted.",
-  "watch": "Retail subscription on 11 December and when open interest falls back below 80% of the limit.",
+  "headline": "SAIL OFS retail day done; stock on 11 December ban list",
+  "detail": "The government's offer for sale at a ₹148 floor drew non-retail bids 6.74 times the base size on 10 December, and retail bidding ran on 11 December. Kotak Neo listed SAIL in NSE's F&O ban for 11 December at 115.78% of its market-wide position limit; only position-reducing derivatives trades are allowed.",
+  "watch": "The final OFS allotment and NSE's ban list for 14 December.",
   "source": "Kotak Neo (stocks to watch)",
   "source_url": "https://www.kotakneo.com/news/market-news/stocks-to-watch-today-december-11-sail-adani-green-energy-au-small-finance-bank-dcb-bank-nlc-india-and-more/",
   "last": 158.74,
@@ -17,199 +34,101 @@
   "pct": -2.16
  },
  {
-  "symbol": "MPHASIS",
-  "name": "Mphasis",
+  "symbol": "SWIGGY",
+  "name": "Swiggy",
   "tags": [
-   "Block deal"
+   "Business update"
   ],
   "impact": "High",
-  "headline": "Mphasis sees ₹5,545 crore block trade",
-  "detail": "NSE’s initial data showed 226.30 lakh Mphasis shares worth ₹5,544.64 crore changing hands in a block on 10 December, after a term sheet showed a Blackstone affiliate offering up to 1.74 crore shares at a ₹2,390 floor. Upstox reported the issue size had been raised; the seller and buyers had not been confirmed in exchange data at the time.",
-  "watch": "Block and bulk deal disclosures naming the parties, and the remaining stake under lock-in.",
-  "source": "Upstox",
-  "source_url": "https://upstox.com/news/market-news/stocks/mphasis-sees-5-545-crore-block-deal-blackstone-likely-seller-meesho-also-witnesses-large-trade/article-204783/",
-  "last": 2459.0,
-  "prev": 2523.9,
-  "pct": -2.57
+  "headline": "Swiggy up 24% in three days after Instamart cutbacks",
+  "detail": "Swiggy rose as much as 12.3% to ₹216.49 on 11 December on heavy volume, taking its three-day gain to about 24%. Analysts linked the move to its decision to shut Instamart quick-commerce operations in 10 smaller cities; ICICI Securities estimated savings of ₹150–200 crore a quarter by Q4 FY27. The stock is still about 45% lower in 2026.",
+  "watch": "Further detail on quick-commerce cost cuts and any response from Eternal (Blinkit).",
+  "source": "Business Standard",
+  "source_url": "https://www.business-standard.com/markets/news/buzzing-stock-swiggy-share-extends-rally-zooms-12-on-huge-volume-stock-up-24-in-three-days-126121100410_1.html",
+  "last": null,
+  "prev": null,
+  "pct": null
  },
  {
-  "symbol": "HAL",
-  "name": "Hindustan Aeronautics",
+  "symbol": "PIIND",
+  "name": "PI Industries",
   "tags": [
-   "Order win"
-  ],
-  "impact": "Medium",
-  "headline": "HAL reported to win ₹650 crore Coast Guard contract",
-  "detail": "Univest reported that Hindustan Aeronautics received a contract worth about ₹650 crore from the Indian Coast Guard, and showed the stock at ₹5,538, up 1.84%, at about 10:55 IST. Business Standard said the Nifty India Defence index was up 2.5% at 11:31 IST.",
-  "watch": "An exchange filing with the contract scope and delivery timeline.",
-  "source": "Univest market blog, 10 Dec",
-  "source_url": "https://univest.in/blogs/stock-market-today-10-december-2026-nifty-sensex-after-fed-hike-asia-relief-rally",
-  "last": 5475.0,
-  "prev": 5438.0,
-  "pct": 0.68
- },
- {
-  "symbol": "COALINDIA",
-  "name": "Coal India",
-  "tags": [
-   "Project award"
+   "Brokerage"
   ],
   "impact": "High",
-  "headline": "Coal India wins 975 MW Rajasthan solar and storage award",
-  "detail": "Coal India received a letter of award for 975 MW of solar generation with 2,540 MWh of battery storage at Pugal Solar Park in Rajasthan. The company put the estimated project cost at ₹8,000 crore and the execution period at 24 months from signing the power purchase agreement.",
-  "watch": "Signing of the power purchase agreement and the construction timetable.",
-  "source": "Coal India NSE filing, 9 Dec 20:18 IST",
-  "source_url": "https://archives.nseindia.com/corporate/COALINDIA_09122026201844_awardf.pdf?file=1",
-  "last": 385.9,
-  "prev": 389.2,
-  "pct": -0.85
+  "headline": "PI Industries falls about 12% after BofA downgrade",
+  "detail": "BofA Securities cut PI Industries to Underperform from Buy and its target to ₹1,520 from ₹2,400, citing pricing pressure on its key herbicide product, generic competition and a weak agrochemical recovery. The stock was down about 13% at ₹1,385 at 14:17 IST on 11 December, from ₹1,590. September-quarter net profit had fallen 70% year on year.",
+  "watch": "Other brokerages' views and any management commentary on product pricing.",
+  "source": "Meyka (citing ET, Zee Business, CNBC-TV18)",
+  "source_url": "https://meyka.com/blog/pi-industries-share-price-bofa-downgrade/",
+  "last": null,
+  "prev": null,
+  "pct": null
  },
  {
-  "symbol": "AUROPHARMA",
-  "name": "Aurobindo Pharma",
+  "symbol": "INFY",
+  "name": "Infosys",
   "tags": [
-   "US FDA"
+   "Regulatory"
   ],
   "impact": "Medium",
-  "headline": "APL Healthcare’s FDA inspection ends with zero observations",
-  "detail": "Aurobindo disclosed at 10:26 IST on 10 December that the US FDA completed a pre-approval inspection at Unit IV of wholly owned APL Healthcare in Andhra Pradesh on 8–9 December and recorded zero observations.",
-  "watch": "Any subsequent FDA decision on the application tied to the inspection.",
-  "source": "Aurobindo Pharma filing to NSE, 10 Dec at 10:26 IST",
-  "source_url": "https://archives.nseindia.com/corporate/AUROPHARMA_10122026102615_LtrToSEsAPLHCUnitIVUSFDAInspection10122026.pdf",
-  "last": 1865.3,
-  "prev": 1900.0,
-  "pct": -1.83
+  "headline": "Infosys slips as US raises H-1B wage floors",
+  "detail": "The US Labor Department's final rule of 10 December raises prevailing wage levels for H-1B filings from 9 February 2027; the estimated entry-level average rises 33.4% to $97,746. Infosys fell 1.59% to ₹1,208.50 by 15:04 IST on 11 December, its second day of losses.",
+  "watch": "Company comments on cost impact; other IT names (Wipro, HCL Tech, Mphasis) moved lower too.",
+  "source": "Kotak Neo",
+  "source_url": "https://www.kotakneo.com/news/stocks/infosys-share-price-falls-over-1-5-as-new-us-h-1b-visa-wage-rules-weigh-on-it-stocks/",
+  "last": null,
+  "prev": null,
+  "pct": null
  },
  {
-  "symbol": "APLAPOLLO",
-  "name": "APL Apollo Tubes",
+  "symbol": "LUPIN",
+  "name": "Lupin",
   "tags": [
-   "Deal",
-   "In F&O ban"
-  ],
-  "impact": "High",
-  "headline": "Kotak Neo lists the stock in NSE's 11 December F&O ban",
-  "detail": "APL Apollo Tubes is among five stocks (with Ambuja Cements, APL Apollo Tubes, Kaynes Technology, Manappuram Finance and SAIL) that Kotak Neo lists in NSE's F&O ban for Friday 11 December. Only position-reducing derivatives trades are permitted until open interest falls below 80% of the market-wide limit.",
-  "watch": "NSE's ban file for 14 December, published after Friday's close.",
-  "source": "Kotak Neo (stocks to watch)",
-  "source_url": "https://www.kotakneo.com/news/market-news/stocks-to-watch-today-december-11-sail-adani-green-energy-au-small-finance-bank-dcb-bank-nlc-india-and-more/",
-  "last": 1613.0,
-  "prev": 1615.2,
-  "pct": -0.14
- },
- {
-  "symbol": "FORTIS",
-  "name": "Fortis Healthcare",
-  "tags": [
-   "Deal",
-   "Fund raising"
-  ],
-  "impact": "High",
-  "headline": "Fortis approves Gleneagles India deal and ₹2,000 crore equity issue",
-  "detail": "On 7 December, Fortis approved a share swap for a 99.2% stake in Gleneagles Healthcare India, valued at ₹2,333 crore on an enterprise-value basis. Fortis also approved a separate ₹2,000 crore preferential issue at ₹839 a share to IHH subsidiary Northern TK Venture.",
-  "watch": "Shareholder voting opens 8 December at 09:00 IST and closes 6 January 2027 at 17:00 IST. Watch for the vote results and regulatory approvals.",
-  "source": "Fortis exchange disclosures and postal ballot notice",
-  "source_url": "https://www.fortishealthcare.com/investor/general%20meeting%20and%20postal%20ballots/postal%20ballot%20notice%20dec%2007%202026#page=3",
-  "last": 877.0,
-  "prev": 879.25,
-  "pct": -0.26
- },
- {
-  "symbol": "AMBUJACEM",
-  "name": "Ambuja Cements",
-  "tags": [
-   "In F&O ban"
+   "Legal settlement",
+   "US"
   ],
   "impact": "Medium",
-  "headline": "Kotak Neo lists the stock in NSE's 11 December F&O ban",
-  "detail": "Ambuja Cements is among five stocks (with Ambuja Cements, APL Apollo Tubes, Kaynes Technology, Manappuram Finance and SAIL) that Kotak Neo lists in NSE's F&O ban for Friday 11 December. Only position-reducing derivatives trades are permitted until open interest falls below 80% of the market-wide limit.",
-  "watch": "NSE's ban file for 14 December, published after Friday's close.",
-  "source": "Kotak Neo (stocks to watch)",
-  "source_url": "https://www.kotakneo.com/news/market-news/stocks-to-watch-today-december-11-sail-adani-green-energy-au-small-finance-bank-dcb-bank-nlc-india-and-more/",
-  "last": 363.8,
-  "prev": 366.9,
-  "pct": -0.84
+  "headline": "Lupin agrees $30 million settlement with US states",
+  "detail": "Trendlyne reported that Lupin agreed to pay $30 million to settle claims by US state attorneys general over alleged anticompetitive conduct in generic drugs.",
+  "watch": "An exchange filing with the accounting treatment and any remaining litigation.",
+  "source": "Trendlyne market live blog, 11 Dec",
+  "source_url": "https://trendlyne.com/posts/5980736/market-trades-higher-reliance-signs-a-rs-16370-crore-settlement-with-ongc",
+  "last": null,
+  "prev": null,
+  "pct": null
  },
  {
-  "symbol": "KAYNES",
-  "name": "Kaynes Technology",
+  "symbol": "EICHERMOT",
+  "name": "Eicher Motors",
   "tags": [
-   "In F&O ban"
+   "Capex"
   ],
   "impact": "Medium",
-  "headline": "Kotak Neo lists the stock in NSE's 11 December F&O ban",
-  "detail": "Kaynes Technology is among five stocks (with Ambuja Cements, APL Apollo Tubes, Kaynes Technology, Manappuram Finance and SAIL) that Kotak Neo lists in NSE's F&O ban for Friday 11 December. Only position-reducing derivatives trades are permitted until open interest falls below 80% of the market-wide limit.",
-  "watch": "NSE's ban file for 14 December, published after Friday's close.",
-  "source": "Kotak Neo (stocks to watch)",
-  "source_url": "https://www.kotakneo.com/news/market-news/stocks-to-watch-today-december-11-sail-adani-green-energy-au-small-finance-bank-dcb-bank-nlc-india-and-more/",
-  "last": 2720.0,
-  "prev": 2715.0,
-  "pct": 0.18
+  "headline": "VECV plans ₹1,000–1,200 crore yearly capex",
+  "detail": "Trendlyne reported that Eicher's commercial vehicle venture VECV plans annual capital spending of ₹1,000–1,200 crore and to raise capacity from 1.7 lakh to about 2.3 lakh vehicles.",
+  "watch": "Timeline for the capacity addition and funding mix.",
+  "source": "Trendlyne market live blog, 11 Dec",
+  "source_url": "https://trendlyne.com/posts/5980736/market-trades-higher-reliance-signs-a-rs-16370-crore-settlement-with-ongc",
+  "last": null,
+  "prev": null,
+  "pct": null
  },
  {
-  "symbol": "MANAPPURAM",
-  "name": "Manappuram Finance",
+  "symbol": "BANKBARODA",
+  "name": "Bank of Baroda",
   "tags": [
-   "In F&O ban"
+   "Rates"
   ],
   "impact": "Medium",
-  "headline": "Kotak Neo lists the stock in NSE's 11 December F&O ban",
-  "detail": "Manappuram Finance is among five stocks (with Ambuja Cements, APL Apollo Tubes, Kaynes Technology, Manappuram Finance and SAIL) that Kotak Neo lists in NSE's F&O ban for Friday 11 December. Only position-reducing derivatives trades are permitted until open interest falls below 80% of the market-wide limit.",
-  "watch": "NSE's ban file for 14 December, published after Friday's close.",
-  "source": "Kotak Neo (stocks to watch)",
-  "source_url": "https://www.kotakneo.com/news/market-news/stocks-to-watch-today-december-11-sail-adani-green-energy-au-small-finance-bank-dcb-bank-nlc-india-and-more/",
-  "last": 265.5,
-  "prev": 271.3,
-  "pct": -2.14
- },
- {
-  "symbol": "BANDHANBNK",
-  "name": "Bandhan Bank",
-  "tags": [
-   "Near F&O ban"
-  ],
-  "impact": "Medium",
-  "headline": "Bandhan Bank’s position-limit usage at 91.7%",
-  "detail": "Strota put futures-equivalent open interest at 91.7% of Bandhan Bank’s market-wide position limit at the 9 December close. NSE’s 10 December ban file excludes Bandhan Bank.",
-  "watch": "Next close’s position-limit reading and dated NSE ban list.",
-  "source": "Strota (9 Dec MWPL); NSE dated F&O ban file",
-  "source_url": "https://strota.in/fno-ban-list",
-  "last": 156.71,
-  "prev": 160.25,
-  "pct": -2.21
- },
- {
-  "symbol": "LICHSGFIN",
-  "name": "LIC Housing Finance",
-  "tags": [
-   "Near F&O ban"
-  ],
-  "impact": "Medium",
-  "headline": "LIC Housing Finance’s position-limit usage at 91.6%",
-  "detail": "Strota put futures-equivalent open interest at 91.6% of LIC Housing Finance’s market-wide position limit at the 9 December close. NSE’s 10 December ban file excludes LIC Housing Finance.",
-  "watch": "Next close’s position-limit reading and dated NSE ban list.",
-  "source": "Strota (9 Dec MWPL); NSE dated F&O ban file",
-  "source_url": "https://strota.in/fno-ban-list",
-  "last": 575.5,
-  "prev": 590.3,
-  "pct": -2.51
- },
- {
-  "symbol": "RELIANCE",
-  "name": "Reliance Industries",
-  "tags": [
-   "Brokerage",
-   "Index heavyweight"
-  ],
-  "impact": "Medium",
-  "headline": "Reliance falls 3.48% to lead Nifty losers",
-  "detail": "Reliance closed 3.48% lower at ₹1,278.80 on 10 December, the biggest loser in the Nifty 50, in a fourth straight session of declines according to Upstox. Business Standard linked the December slide to Citi’s downgrade to Neutral (target ₹1,500), while Jefferies and BNP Paribas kept positive ratings.",
-  "watch": "Whether selling persists and any further brokerage revisions; it is the largest weight in the Nifty.",
-  "source": "Upstox market wrap",
-  "source_url": "https://upstox.com/news/market-news/stocks/market-wrap-dec-10-sensex-declines-673-pts-nifty-50-ends-at-25-719-as-it-metal-stocks-drag-ril-dips-3/article-204829/",
-  "last": 1278.8,
-  "prev": 1324.9,
-  "pct": -3.48
+  "headline": "Bank of Baroda raises lending rates by 10 basis points",
+  "detail": "Bank of Baroda raised its marginal cost of funds-based lending rates by 10 basis points to 7.95–8.95%, effective 12 December, according to Trendlyne.",
+  "watch": "Whether other lenders follow with rate increases.",
+  "source": "Trendlyne market live blog, 11 Dec",
+  "source_url": "https://trendlyne.com/posts/5980736/market-trades-higher-reliance-signs-a-rs-16370-crore-settlement-with-ongc",
+  "last": null,
+  "prev": null,
+  "pct": null
  },
  {
   "symbol": "BEL",
@@ -228,51 +147,100 @@
   "pct": 1.85
  },
  {
-  "symbol": "JSWSTEEL",
-  "name": "JSW Steel",
+  "symbol": "FORTIS",
+  "name": "Fortis Healthcare",
   "tags": [
-   "Index mover"
-  ],
-  "impact": "Background",
-  "headline": "JSW Steel falls 3.21% as metals slide",
-  "detail": "JSW Steel was the second-largest Nifty loser on 10 December, down 3.21% at ₹1,315, as the Nifty Metal index fell 1.62% and SAIL’s offer for sale weighed on steel shares.",
-  "watch": "Steel peers during SAIL’s retail offer window on 11 December.",
-  "source": "Angel One top gainers and losers",
-  "source_url": "https://www.angelone.in/news/market-updates/top-gainers-and-losers-on-december-10-2026-bel-and-m-m-gain-while-reliance-drops-over-3",
-  "last": 1315.0,
-  "prev": 1358.6,
-  "pct": -3.21
- },
- {
-  "symbol": "AUBANK",
-  "name": "AU Small Finance Bank",
-  "tags": [
+   "Deal",
    "Fund raising"
   ],
   "impact": "Medium",
-  "headline": "AU Small Finance Bank closes ₹6,000 crore QIP at ₹960 a share",
-  "detail": "The bank closed its qualified institutional placement at ₹960 per share, raising ₹6,000 crore after bids of more than ₹19,000 crore against a ₹4,000 crore base issue; the ₹2,000 crore greenshoe was fully used.",
-  "watch": "How the shares trade against the ₹960 issue price.",
-  "source": "Kotak Neo (stocks to watch)",
-  "source_url": "https://www.kotakneo.com/news/market-news/stocks-to-watch-today-december-11-sail-adani-green-energy-au-small-finance-bank-dcb-bank-nlc-india-and-more/",
-  "last": 951.0,
-  "prev": 968.0,
-  "pct": -1.76
+  "headline": "Fortis approves Gleneagles India deal and ₹2,000 crore equity issue",
+  "detail": "On 7 December, Fortis approved a share swap for a 99.2% stake in Gleneagles Healthcare India, valued at ₹2,333 crore on an enterprise-value basis. Fortis also approved a separate ₹2,000 crore preferential issue at ₹839 a share to IHH subsidiary Northern TK Venture.",
+  "watch": "Shareholder voting opens 8 December at 09:00 IST and closes 6 January 2027 at 17:00 IST. Watch for the vote results and regulatory approvals.",
+  "source": "Fortis exchange disclosures and postal ballot notice",
+  "source_url": "https://www.fortishealthcare.com/investor/general%20meeting%20and%20postal%20ballots/postal%20ballot%20notice%20dec%2007%202026#page=3",
+  "last": 877.0,
+  "prev": 879.25,
+  "pct": -0.26
  },
  {
-  "symbol": "ADANIGREEN",
-  "name": "Adani Green Energy",
+  "symbol": "AMBUJACEM",
+  "name": "Ambuja Cements",
   "tags": [
-   "Order win"
+   "In F&O ban"
   ],
-  "impact": "Background",
-  "headline": "Adani Green signs 410 MW of 25-year power purchase agreements",
-  "detail": "Adani Green signed 25-year PPAs with Powerpulse Trading Solutions for 410 MW of solar and wind capacity, at tariffs of ₹2.70 per kWh for solar and ₹3.80 per kWh for wind.",
-  "watch": "Any further detail on commissioning timelines.",
-  "source": "Kotak Neo (stocks to watch)",
-  "source_url": "https://www.kotakneo.com/news/market-news/stocks-to-watch-today-december-11-sail-adani-green-energy-au-small-finance-bank-dcb-bank-nlc-india-and-more/",
-  "last": 1185.0,
-  "prev": 1186.0,
-  "pct": -0.08
+  "impact": "Medium",
+  "headline": "Ambuja Cements on 11 December F&O ban list",
+  "detail": "Ambuja Cements is on the F&O ban list Kotak Neo published for Friday 11 December, at 89.74% of its market-wide position limit. NSE's list for Monday 14 December had not been published at the time of writing. Only position-reducing derivatives trades are allowed while a stock is in the ban, and it exits only when open interest falls below 80%.",
+  "watch": "NSE's ban file for 14 December, published after Friday's close.",
+  "source": "Kotak Neo F&O ban list",
+  "source_url": "https://www.kotakneo.com/futures-and-options/nse-fno-ban-list/",
+  "last": 363.8,
+  "prev": 366.9,
+  "pct": -0.84
+ },
+ {
+  "symbol": "KAYNES",
+  "name": "Kaynes Technology",
+  "tags": [
+   "In F&O ban"
+  ],
+  "impact": "Medium",
+  "headline": "Kaynes Technology on 11 December F&O ban list",
+  "detail": "Kaynes Technology is on the F&O ban list Kotak Neo published for Friday 11 December, at 111.82% of its market-wide position limit. NSE's list for Monday 14 December had not been published at the time of writing. Only position-reducing derivatives trades are allowed while a stock is in the ban, and it exits only when open interest falls below 80%.",
+  "watch": "NSE's ban file for 14 December, published after Friday's close.",
+  "source": "Kotak Neo F&O ban list",
+  "source_url": "https://www.kotakneo.com/futures-and-options/nse-fno-ban-list/",
+  "last": 2720.0,
+  "prev": 2715.0,
+  "pct": 0.18
+ },
+ {
+  "symbol": "MANAPPURAM",
+  "name": "Manappuram Finance",
+  "tags": [
+   "In F&O ban"
+  ],
+  "impact": "Medium",
+  "headline": "Manappuram Finance on 11 December F&O ban list",
+  "detail": "Manappuram Finance is on the F&O ban list Kotak Neo published for Friday 11 December, at 91.62% of its market-wide position limit. NSE's list for Monday 14 December had not been published at the time of writing. Only position-reducing derivatives trades are allowed while a stock is in the ban, and it exits only when open interest falls below 80%.",
+  "watch": "NSE's ban file for 14 December, published after Friday's close.",
+  "source": "Kotak Neo F&O ban list",
+  "source_url": "https://www.kotakneo.com/futures-and-options/nse-fno-ban-list/",
+  "last": 265.5,
+  "prev": 271.3,
+  "pct": -2.14
+ },
+ {
+  "symbol": "APLAPOLLO",
+  "name": "APL Apollo Tubes",
+  "tags": [
+   "In F&O ban"
+  ],
+  "impact": "Medium",
+  "headline": "APL Apollo flagged as a possible exit from the F&O ban",
+  "detail": "Kotak Neo's 11 December list showed APL Apollo Tubes at 81.11% of its market-wide position limit and marked it as a possible exit; a stock leaves the ban only below 80%. Other sites showed different figures for the stock.",
+  "watch": "NSE's ban list for 14 December.",
+  "source": "Kotak Neo F&O ban list",
+  "source_url": "https://www.kotakneo.com/futures-and-options/nse-fno-ban-list/",
+  "last": 1613.0,
+  "prev": 1615.2,
+  "pct": -0.14
+ },
+ {
+  "symbol": "LICHSGFIN",
+  "name": "LIC Housing Finance",
+  "tags": [
+   "Near F&O ban"
+  ],
+  "impact": "Medium",
+  "headline": "LIC Housing Finance at 90.6% of position limit",
+  "detail": "Kotak Neo listed LIC Housing Finance as a possible F&O ban entrant on 11 December, at 90.62% of its market-wide position limit (91.86% previously). Bandhan Bank was at 88.12%.",
+  "watch": "NSE's ban list for 14 December.",
+  "source": "Kotak Neo F&O ban list",
+  "source_url": "https://www.kotakneo.com/futures-and-options/nse-fno-ban-list/",
+  "last": 575.5,
+  "prev": 590.3,
+  "pct": -2.51
  }
 ]

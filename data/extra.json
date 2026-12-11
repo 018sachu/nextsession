@@ -723,7 +723,7 @@
    "change_pct": -0.06,
    "good_when": "none",
    "as_of": "11 Dec, ~07:40 IST (DSIJ pre-market update; no exact quote time)",
-   "note": "DSIJ put the US 10-year Treasury yield at 4.909%, down 0.003 percentage point. investingLive had about 4.89% in early Asian trade; Trading Economics had 4.936% in its 10 Dec close-of-day table.",
+   "note": "DSIJ put the US 10-year Treasury yield at 4.909%, down 0.003 percentage point, in its morning update. Later on Friday IUX24 said the 10-year yield had fallen 4 basis points to a two-week low but gave no level, so the last quoted level is shown.",
    "source": "DSIJ (pre-market update)",
    "source_url": "https://insights.dsij.in/dsijarticledetail/pre-market-update-gift-nifty-signals-gap-down-as-us-inflation-revives-fed-rate-concerns-60934"
   },
@@ -736,7 +736,7 @@
    "change_pct": null,
    "good_when": "down",
    "as_of": "11 Dec, ~10:30 IST (PTI via Business Standard, published 10:34 IST)",
-   "note": "PTI said the dollar index was flat at 105.33; it gave no previous-close figure, so no change is shown. On Thursday Trading Economics showed it up 1.01% at 105.706.",
+   "note": "PTI said the dollar index was flat at 105.33 at about 10:30 IST and gave no previous-close figure, so no change is shown. In the afternoon Reuters said the index was 0.5% lower but near a 21-month high, without giving a level.",
    "source": "Business Standard (PTI)",
    "source_url": "https://www.business-standard.com/finance/news/rupee-rises-8-paise-to-92-65-against-us-dollar-on-oil-prices-fpi-inflows-126121100230_1.html"
   },
@@ -744,14 +744,14 @@
    "id": "gold",
    "group": "Global macro",
    "name": "Gold spot ($/oz)",
-   "level": 3673.36,
+   "level": 3722.36,
    "change": null,
-   "change_pct": -0.26,
+   "change_pct": 1.1,
    "good_when": "none",
-   "as_of": "11 Dec, ~07:40 IST (DSIJ pre-market update; no exact quote time)",
-   "note": "DSIJ put gold at $3,673.36 an ounce, down 0.26%, and silver at $43.03 (−0.18%). investingLive had reported spot gold near $3,665 (−0.5%) at about 05:43 IST. Gold fell about 3.4% on Thursday (Trading Economics).",
-   "source": "DSIJ (pre-market update)",
-   "source_url": "https://insights.dsij.in/dsijarticledetail/pre-market-update-gift-nifty-signals-gap-down-as-us-inflation-revives-fed-rate-concerns-60934"
+   "as_of": "11 Dec, Friday morning European trade (IUX24, published 15:42 IST)",
+   "note": "IUX24 reported spot gold 1.1% higher at $3,722.36 an ounce after an intraday low of $3,640.99, its weakest since 4 December, as oil and Treasury yields eased; it was still down nearly 2% on the week. No point change is shown because the source gave only the percentage.",
+   "source": "IUX24",
+   "source_url": "https://www.iux24.com/news/gold-rises-1-percent-on-softer-oil-and-treasury-yields-20261211/"
   },
   {
    "id": "usvix",

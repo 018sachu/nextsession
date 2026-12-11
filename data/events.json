@@ -1,71 +1,5 @@
 [
  {
-  "id": "e-sail-ofs-retail",
-  "date": "2026-12-11",
-  "day": "Fri 11 Dec",
-  "time_ist": "09:15–15:30",
-  "event": "SAIL offer for sale opens to retail and eligible employee bidders",
-  "affects": "SAIL and steel stocks",
-  "priority": "High",
-  "source": "Ministry of Steel NSE filing",
-  "source_url": "https://archives.nseindia.com/corporate/kavasare_09122026211359_OFS_Notice.pdf?file=1"
- },
- {
-  "id": "e12",
-  "date": "2026-12-11",
-  "day": "Fri 11 Dec",
-  "time_ist": "Deadline",
-  "event": "SEBI: comments close on scrapping the FPI additional disclosure framework",
-  "affects": "FPI flows",
-  "priority": "Medium",
-  "source": "Corplaw Updates",
-  "source_url": "https://www.corplawupdates.in/updates/sebi-consultation-paper-additional-disclosure-framework-fpis"
- },
- {
-  "id": "e22",
-  "date": "2026-12-11",
-  "day": "Fri 11 Dec",
-  "time_ist": "Deadline",
-  "event": "Reported RBI deadline for Tata Sons' listing plan",
-  "affects": "Tata group stocks",
-  "priority": "Medium",
-  "source": "ANI",
-  "source_url": "https://www.aninews.in/news/business/tata-sons-board-clears-ipo-roadmap-despite-noel-tatas-dissent-ahead-of-december-11-rbi-deadline20261130190003/"
- },
- {
-  "id": "e33",
-  "date": "2026-12-11",
-  "day": "Fri 11 Dec",
-  "time_ist": "Market hours",
-  "event": "Integris Medtech lists (tentative)",
-  "affects": "IPO market sentiment",
-  "priority": "Background",
-  "source": "Dhan IPO calendar",
-  "source_url": "https://dhan.co/blog/ipo/upcoming-ipos-in-dec-26-mainboards-and-smes/"
- },
- {
-  "id": "e-prism",
-  "date": "2026-12-11",
-  "day": "Fri 11 Dec",
-  "time_ist": "Subscription opens",
-  "event": "PRISM (OYO parent) opens ₹3,350 crore IPO at ₹12–13 per share. Anchor bidding is 10 Dec and public subscription closes 15 Dec.",
-  "affects": "Indian primary market",
-  "priority": "Medium",
-  "source": "Moneycontrol",
-  "source_url": "https://www.moneycontrol.com/news/business/ipo/oyo-parent-prism-sets-price-band-at-rs-12-13-for-rs-3-350-crore-ipo-seeks-valuation-of-around-rs-23-000-crore-14097289.html"
- },
- {
-  "id": "e-atomberg",
-  "date": "2026-12-11",
-  "day": "Fri 11 Dec",
-  "time_ist": "Subscription opens",
-  "event": "Atomberg Technologies IPO opens. The public offer closes 15 December.",
-  "affects": "Primary market, consumer durables",
-  "priority": "Background",
-  "source": "Atomberg abridged prospectus filed with SEBI",
-  "source_url": "https://www.sebi.gov.in/sebi_data/commondocs/dec-2026/Atomberg%20Technologies%20Limited-p_p.pdf"
- },
- {
   "id": "e-wpi",
   "date": "2026-12-14",
   "day": "Mon 14 Dec",
@@ -121,6 +55,28 @@
   "source_url": "https://www.bls.gov/schedule/news_release/ppi.htm"
  },
  {
+  "id": "e-ipo-close-15",
+  "date": "2026-12-15",
+  "day": "Tue 15 Dec",
+  "time_ist": "Subscription closes",
+  "event": "PRISM (OYO parent) ₹3,350 crore IPO and Atomberg Technologies IPO close",
+  "affects": "Indian primary market",
+  "priority": "Medium",
+  "source": "Moneycontrol",
+  "source_url": "https://www.moneycontrol.com/news/business/ipo/oyo-parent-prism-sets-price-band-at-rs-12-13-for-rs-3-350-crore-ipo-seeks-valuation-of-around-rs-23-000-crore-14097289.html"
+ },
+ {
+  "id": "e-china-data",
+  "date": "2026-12-15",
+  "day": "Tue 15 Dec",
+  "time_ist": "07:30",
+  "event": "China November industrial production and retail sales",
+  "affects": "Metal stocks, Asian markets",
+  "priority": "Medium",
+  "source": "LiteFinance weekly calendar",
+  "source_url": "https://www.litefinance.org/blog/analysts-opinions/weekly-economic-calendar-for-14122026-20122026/"
+ },
+ {
   "id": "e-us-retail-dec16",
   "date": "2026-12-16",
   "day": "Wed 16 Dec",
@@ -141,5 +97,82 @@
   "priority": "Background",
   "source": "Corplaw Updates",
   "source_url": "https://www.corplawupdates.in/updates/sebi-consultation-early-pay-out-fpos-2026"
+ },
+ {
+  "id": "e-svatantra",
+  "date": "2026-12-16",
+  "day": "Wed 16 Dec",
+  "time_ist": "Subscription opens",
+  "event": "Svatantra Microfin ₹2,116 crore IPO opens at ₹104–110 (closes 18 Dec); Sillverton Industries ₹425 crore IPO opens",
+  "affects": "Primary market, NBFCs",
+  "priority": "Medium",
+  "source": "Upstox",
+  "source_url": "https://upstox.com/news/market-news/ipo/upcoming-ip-os-dec-14-week-svatantra-microfin-appl-containers-sillverton-6-other-issues-to-open-16-listings-scheduled/article-204905/"
+ },
+ {
+  "id": "e-flash-pmi",
+  "date": "2026-12-16",
+  "day": "Wed 16 Dec",
+  "time_ist": "14:00–20:15",
+  "event": "December flash PMIs for Germany, the euro zone, the UK and the US",
+  "affects": "Global equities, dollar",
+  "priority": "Medium",
+  "source": "LiteFinance weekly calendar",
+  "source_url": "https://www.litefinance.org/blog/analysts-opinions/weekly-economic-calendar-for-14122026-20122026/"
+ },
+ {
+  "id": "e-boe",
+  "date": "2026-12-17",
+  "day": "Thu 17 Dec",
+  "time_ist": "17:30",
+  "event": "Bank of England rate decision",
+  "affects": "Global yields, sterling",
+  "priority": "Medium",
+  "source": "Admiral Markets central bank calendar",
+  "source_url": "https://admiralmarkets.com/analytics/traders-blog/central-bank-decisions-december-2026-dates-times"
+ },
+ {
+  "id": "e-ecb",
+  "date": "2026-12-17",
+  "day": "Thu 17 Dec",
+  "time_ist": "18:45",
+  "event": "European Central Bank rate decision (press conference 19:15 IST)",
+  "affects": "Global yields, euro, FPI flows",
+  "priority": "Medium",
+  "source": "Admiral Markets central bank calendar",
+  "source_url": "https://admiralmarkets.com/analytics/traders-blog/central-bank-decisions-december-2026-dates-times"
+ },
+ {
+  "id": "e-appl",
+  "date": "2026-12-17",
+  "day": "Thu 17 Dec",
+  "time_ist": "Subscription opens",
+  "event": "Appl Containers ₹307 crore IPO opens at ₹774–819 (closes 21 Dec)",
+  "affects": "Primary market",
+  "priority": "Background",
+  "source": "Upstox",
+  "source_url": "https://upstox.com/news/market-news/ipo/upcoming-ip-os-dec-14-week-svatantra-microfin-appl-containers-sillverton-6-other-issues-to-open-16-listings-scheduled/article-204905/"
+ },
+ {
+  "id": "e-boj",
+  "date": "2026-12-18",
+  "day": "Fri 18 Dec",
+  "time_ist": "Time to be confirmed",
+  "event": "Bank of Japan rate decision",
+  "affects": "Yen, Asian markets, global yields",
+  "priority": "High",
+  "source": "Admiral Markets central bank calendar",
+  "source_url": "https://admiralmarkets.com/analytics/traders-blog/central-bank-decisions-december-2026-dates-times"
+ },
+ {
+  "id": "e-anjali",
+  "date": "2026-12-18",
+  "day": "Fri 18 Dec",
+  "time_ist": "Subscription opens",
+  "event": "Anjali Labtech ₹1,225 crore IPO opens (closes 22 Dec)",
+  "affects": "Primary market",
+  "priority": "Background",
+  "source": "Upstox",
+  "source_url": "https://upstox.com/news/market-news/ipo/upcoming-ip-os-dec-14-week-svatantra-microfin-appl-containers-sillverton-6-other-issues-to-open-16-listings-scheduled/article-204905/"
  }
 ]

@@ -1,5 +1,33 @@
 [
  {
+  "id": "r-error-acct-10dec",
+  "date": "2026-12-10",
+  "type": "Consultation paper",
+  "title": "Review of penalties for broker error-account trades",
+  "summary": "SEBI proposed revising the financial disincentives on trades that stock brokers shift to their error accounts, and invited comments until 31 December 2026.",
+  "affects": "Stock brokers, clearing members",
+  "effective": "Comments by 31 Dec 2026",
+  "impact": "Medium",
+  "source": "TaxGuru",
+  "source_url": "https://taxguru.in/sebi/sebi-proposes-review-financial-disincentives-error-account-transactions.html",
+  "alt_source": "Corplaw Updates",
+  "alt_url": "https://www.corplawupdates.in/category/sebi"
+ },
+ {
+  "id": "r-esg-10dec",
+  "date": "2026-12-10",
+  "type": "Consultation paper",
+  "title": "Standalone rules proposed for ESG rating providers",
+  "summary": "SEBI proposed separate regulations and a simpler framework for ESG rating providers, with comments due by 24 January 2027.",
+  "affects": "ESG rating providers, listed companies",
+  "effective": "Comments by 24 Jan 2027",
+  "impact": "Background",
+  "source": "TaxGuru",
+  "source_url": "https://taxguru.in/sebi/sebi-proposes-standalone-esg-rating-providers-regulations-simplified-regulatory-framework.html",
+  "alt_source": "Corplaw Updates",
+  "alt_url": "https://www.corplawupdates.in/category/sebi"
+ },
+ {
   "id": "r-mb-9dec",
   "date": "2026-12-09",
   "type": "Circular",
@@ -68,18 +96,6 @@
   "source_url": "https://www.corplawupdates.in/updates/sebi-technology-governance-framework-mii-subsidiaries-2026"
  },
  {
-  "id": "r-pr77",
-  "date": "2026-11-27",
-  "type": "Press release",
-  "title": "SEBI clarifies its MII governance proposals",
-  "summary": "SEBI said its governance consultation does not propose banning exchanges or clearing corporations that offer a single product, that IFSC-based infrastructure institutions may offer several products, and that public-interest directors need not be common across group entities. Comments remain due by 11 Dec 2026.",
-  "affects": "Listed market infrastructure: BSE, MCX, CDSL",
-  "effective": "Clarification on a proposal (comments by 11 Dec)",
-  "impact": "Background",
-  "source": "Corplaw Updates",
-  "source_url": "https://www.corplawupdates.in/updates/sebi-pr-77-2026-mii-governance-clarification-ifsc-pids"
- },
- {
   "id": "r1",
   "date": "2026-11-27",
   "type": "Circular",
@@ -92,18 +108,6 @@
   "source_url": "https://taxguru.in/sebi/sebi-fpis-physically-settled-commodity-derivatives-june-2027.html",
   "alt_source": "CAclubindia (full circular text)",
   "alt_url": "https://www.caclubindia.com/notice_circulars/sebi-circular-no-ho-47-16-13-17-2026-mrd-pod1-i-26650-2026-fpis-allowed-in-physically-settled-non-agri-commodity-derivatives-11729.asp"
- },
- {
-  "id": "r7",
-  "date": "2026-11-25",
-  "type": "Circular",
-  "title": "KYC details centralised at KYC registration agencies",
-  "summary": "Common client information is to be held centrally at KRAs, so investors shouldn't need to resubmit the same details to each intermediary.",
-  "affects": "Brokers, KRAs (CDSL Ventures, CAMS), new account openings",
-  "effective": "24 Dec 2026",
-  "impact": "Background",
-  "source": "Corplaw Updates",
-  "source_url": "https://www.corplawupdates.in/updates/sebi-kra-client-onboarding-simplification-circular-2026"
  },
  {
   "id": "r2",
