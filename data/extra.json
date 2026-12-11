@@ -718,14 +718,14 @@
    "id": "us10y",
    "group": "Global macro",
    "name": "US 10-year yield (%)",
-   "level": 4.936,
-   "change": -0.02,
-   "change_pct": -0.4,
+   "level": 4.89,
+   "change": null,
+   "change_pct": null,
    "good_when": "none",
-   "as_of": "10 Dec close-of-day table (Trading Economics, read 02:15 IST 11 Dec)",
-   "note": "Trading Economics showed the 10-year yield at 4.936%, about 2 basis points lower on the day; FinScans put it at 4.911% at ~00:22 IST. The yield touched about 4.99% after the CPI release. AP's closing-bell report said the yield dropped back to 4.92% after the 4.99% high.",
-   "source": "Trading Economics",
-   "source_url": "https://tradingeconomics.com/united-states/government-bond-yield"
+   "as_of": "11 Dec, ~09:13 KST / 05:43 IST (Asia trade, approximate)",
+   "note": "investingLive said the 10-year yield eased to about 4.89% in early Asian trade, without a change figure. Trading Economics had 4.936% in its 10 Dec close-of-day table; AP put the close near 4.92%.",
+   "source": "investingLive",
+   "source_url": "https://investinglive.com/stocks/korea-triggers-kospi-sidecar-as-stocks-dive-4-nikkei-sinks-3-at-asia-open/"
   },
   {
    "id": "dxy",
@@ -744,14 +744,14 @@
    "id": "gold",
    "group": "Global macro",
    "name": "Gold spot ($/oz)",
-   "level": 3701.25,
-   "change": -130.85,
-   "change_pct": -3.41,
+   "level": 3665,
+   "change": null,
+   "change_pct": -0.5,
    "good_when": "none",
-   "as_of": "10 Dec (Trading Economics table, read 02:15 IST 11 Dec)",
-   "note": "Spot gold per Trading Economics, down 3.41% on the day; FinScans reported a fall of more than 3.4% to about $3,719 at ~00:22 IST after the Fed's hike and signals of more.",
-   "source": "Trading Economics; FinScans",
-   "source_url": "https://finscans.com/news/2026/12/10/gold-slumps-340-to-3719-as-fed-signals-further-rate-hikes"
+   "as_of": "11 Dec, ~09:13 KST / 05:43 IST (Asia trade, approximate)",
+   "note": "investingLive reported spot gold slipping about 0.5% to around $3,665 an ounce in early Asian trade, after a fall of about 3.4% on Thursday (Trading Economics).",
+   "source": "investingLive",
+   "source_url": "https://investinglive.com/stocks/korea-triggers-kospi-sidecar-as-stocks-dive-4-nikkei-sinks-3-at-asia-open/"
   },
   {
    "id": "usvix",
