@@ -403,13 +403,18 @@
    "date": "2026-12-10",
    "fii": 4985.56,
    "dii": 3944.39
+  },
+  {
+   "date": "2026-12-11",
+   "fii": -444.45,
+   "dii": 1272.32
   }
  ],
  "flows_src": {
-  "name": "December totals through 10 Dec (NSE provisional; 10 Dec via CNBC-TV18; historical through 8 Dec via Tapetide)",
+  "name": "December totals through 11 Dec (NSE provisional; 10–11 Dec via CNBC-TV18; historical through 8 Dec via Tapetide)",
   "url": "https://www.nseindia.com/api/fiidiiTradeReact",
-  "mtd_fii": -808.87,
-  "mtd_dii": 24424.17
+  "mtd_fii": -1253.32,
+  "mtd_dii": 25696.49
  },
  "movers": [
   {
@@ -731,12 +736,12 @@
    "id": "dxy",
    "group": "Global macro",
    "name": "US dollar index",
-   "level": 105.418,
-   "change": -0.2524,
-   "change_pct": -0.24,
+   "level": 105.527,
+   "change": null,
+   "change_pct": null,
    "good_when": "down",
-   "as_of": "11 Dec, ~21:10 IST (Trading Economics quote dated 11 Dec; no time shown)",
-   "note": "The dollar index was about 0.2% lower at 105.42 on Trading Economics on Friday night IST, still near a 21-month high after the Fed's rate rise this week.",
+   "as_of": "11 Dec, ~23:10 IST (Trading Economics quote dated 11 Dec; no time shown)",
+   "note": "Trading Economics quote late on Friday IST; the page's change and percentage change disagreed in sign, so no change is shown.",
    "source": "Trading Economics (market table)",
    "source_url": "https://tradingeconomics.com/commodity/brent-crude-oil"
   },
@@ -744,12 +749,12 @@
    "id": "gold",
    "group": "Global macro",
    "name": "Gold spot ($/oz)",
-   "level": 3693.82,
-   "change": 10.25,
-   "change_pct": 0.28,
+   "level": 3713.05,
+   "change": 29.48,
+   "change_pct": 0.8,
    "good_when": "none",
-   "as_of": "11 Dec, ~21:10 IST (Trading Economics quote dated 11 Dec; no time shown)",
-   "note": "Spot gold was about 0.3% higher at $3,694 an ounce on Trading Economics on Friday night IST, giving back part of the day's earlier gain.",
+   "as_of": "11 Dec, ~23:10 IST (Trading Economics quote dated 11 Dec; no time shown)",
+   "note": "Trading Economics spot gold quote late on Friday IST, about 0.8% above the previous close.",
    "source": "Trading Economics (market table)",
    "source_url": "https://tradingeconomics.com/commodity/brent-crude-oil"
   },
