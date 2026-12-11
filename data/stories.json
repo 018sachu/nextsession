@@ -5,7 +5,7 @@
   "rank": 1,
   "priority": "High",
   "headline": "Nifty closes 0.8% higher at 25,922 after early fall",
-  "what": "After opening lower on global weakness, Indian shares recovered through the day. Upstox reported the Nifty 50 closing at 25,921.80, up 202.35 points (0.79%), and the Sensex at 84,605.19, up 765.42 points (0.91%). Univest had shown the Nifty touching 25,549.90 and the Sensex 83,317.45 early in the session. Banks, autos and realty drew buying in the afternoon, and Tata Motors Passenger Vehicles was the top gainer.",
+  "what": "After opening lower on global weakness, Indian shares recovered through the day. NSE's closing data show the Nifty 50 at 25,921.80, up 0.79% from 25,719.45, and Bank Nifty at 64,552.90, up 1.07%; Upstox reported the Sensex at 84,605.19, up 765.42 points (0.91%). Univest had shown the Nifty touching 25,549.90 early in the session. Banks, autos and realty drew buying in the afternoon, and Tata Motors Passenger Vehicles was the top gainer. India VIX rose 2.27% to 14.85.",
   "who": "Nifty and Sensex constituents, bank, auto and realty stocks",
   "why": "The rebound came despite heavy losses on Wall Street and in North Asia, which leaves India out of step with global markets going into Monday; a sharp fall in crude was the main support cited.",
   "watch": "Monday's opening against Friday's US session, NSE's provisional FII/DII data for Friday, and the Nifty weekly expiry on Tuesday.",
@@ -13,7 +13,7 @@
   "source": "Upstox market wrap (15:50 IST)",
   "source_url": "https://upstox.com/news/market-news/stocks/sensex-ends-765-pts-higher-nifty-50-closes-at-25-921-amid-5-pullback-in-crude-oil-prices-tata-motors-pv-top-gainer/article-204918/",
   "event_time": "Fri 11 Dec, 09:15–15:30 IST",
-  "updated": "Fri 11 Dec 2026, 16:08 IST"
+  "updated": "Fri 11 Dec 2026, 19:05 IST"
  },
  {
   "id": "t-oil",
@@ -116,15 +116,15 @@
   "section": "background",
   "rank": 3,
   "priority": "Medium",
-  "headline": "FIIs net buyers for two sessions; Friday's data due this evening",
+  "headline": "FIIs net buyers for two sessions; Friday's data still awaited",
   "what": "NSE provisional data showed foreign institutions net buying ₹4,985.56 crore on 10 December and ₹3,412.23 crore on 9 December; domestic institutions bought ₹3,944.39 crore on 10 December. Reuters said overseas investors have net bought over $18 billion of Indian shares in November and December so far.",
   "who": "Large caps, the rupee",
   "why": "Foreign buying has supported the market and the rupee during the global sell-off.",
-  "watch": "Friday's provisional FII/DII figures, usually after about 17:00 IST.",
+  "watch": "Friday's provisional FII/DII figures, not yet found in sources checked by 19:00 IST.",
   "symbols": "",
   "source": "CNBC-TV18 (exchange provisional data)",
   "source_url": "https://www.tradingview.com/news/cnbctv:dee11d677094b:0/",
   "event_time": "Wed 9 – Thu 10 Dec",
-  "updated": "Fri 11 Dec 2026, 16:08 IST"
+  "updated": "Fri 11 Dec 2026, 19:05 IST"
  }
 ]
