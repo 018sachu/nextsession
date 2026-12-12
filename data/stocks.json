@@ -34,20 +34,21 @@
   "pct": -1.16
  },
  {
-  "symbol": "SWIGGY",
-  "name": "Swiggy",
+  "symbol": "HDFCLIFE",
+  "name": "HDFC Life Insurance",
   "tags": [
-   "Business update"
+   "Regulatory",
+   "Stake purchase approval"
   ],
-  "impact": "High",
-  "headline": "Swiggy up 24% in three days after Instamart cutbacks",
-  "detail": "Swiggy rose as much as 12.3% to ₹216.49 on 11 December on heavy volume, taking its three-day gain to about 24%. Analysts linked the move to its decision to shut Instamart quick-commerce operations in 10 smaller cities; ICICI Securities estimated savings of ₹150–200 crore a quarter by Q4 FY27. The stock is still about 45% lower in 2026.",
-  "watch": "Further detail on quick-commerce cost cuts and any response from Eternal (Blinkit).",
-  "source": "Business Standard",
-  "source_url": "https://www.business-standard.com/markets/news/buzzing-stock-swiggy-share-extends-rally-zooms-12-on-huge-volume-stock-up-24-in-three-days-126121100410_1.html",
-  "last": 217.23,
-  "prev": 192.8,
-  "pct": 12.67
+  "impact": "Medium",
+  "headline": "IRDAI clears ICICI Prudential MF to buy up to 9.95% of HDFC Life",
+  "detail": "HDFC Life disclosed at 11:46 IST on 12 December that IRDAI had cleared ICICI Prudential Mutual Fund to acquire up to 9.95% of its paid-up equity capital through its schemes. The approval is valid for six months from IRDAI’s 11 December letter. The filing reports the regulatory approval and gives no details of any completed purchase.",
+  "watch": "Subsequent exchange disclosures on ownership or purchases under the approval.",
+  "source": "HDFC Life NSE filing, 12 Dec at 11:46 IST",
+  "source_url": "https://archives.nseindia.com/corporate/HDFCLIFE2_12122026114453_SE_Intimation.pdf",
+  "last": null,
+  "prev": null,
+  "pct": null
  },
  {
   "symbol": "AUROPHARMA",
