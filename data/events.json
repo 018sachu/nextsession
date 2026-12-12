@@ -77,6 +77,28 @@
   "source_url": "https://www.litefinance.org/blog/analysts-opinions/weekly-economic-calendar-for-14122026-20122026/"
  },
  {
+  "id": "e-india-nov-trade",
+  "date": "2026-12-15",
+  "day": "Tue 15 Dec",
+  "time_ist": "Time to be confirmed",
+  "event": "India November merchandise and services trade estimates expected",
+  "affects": "Rupee and export-sensitive sectors",
+  "priority": "Medium",
+  "source": "Department of Commerce release calendar",
+  "source_url": "https://tradestat.commerce.gov.in/indiatrade/assets/Release_Calendar_of_India%E2%80%99s_Merchandise_Foreign_Trade_Statistics.pdf#page=1"
+ },
+ {
+  "id": "e-india-nov-plfs",
+  "date": "2026-12-15",
+  "day": "Tue 15 Dec",
+  "time_ist": "Time to be confirmed",
+  "event": "India November Periodic Labour Force Survey bulletin",
+  "affects": "India employment and domestic-demand outlook",
+  "priority": "Background",
+  "source": "MoSPI advance release calendar",
+  "source_url": "https://www.mospi.gov.in/uploads/documents/releaseCalender/1793948871564-ARC%202026-27%20updated%20till%20October%202026.pdf#page=7"
+ },
+ {
   "id": "e-us-retail-dec16",
   "date": "2026-12-16",
   "day": "Wed 16 Dec",
