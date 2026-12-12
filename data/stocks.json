@@ -160,9 +160,9 @@
   "watch": "The next assessment of impacted production and recovery timing.",
   "source": "Maruti Suzuki NSE filing, 12 Dec at 22:05 IST",
   "source_url": "https://archives.nseindia.com/corporate/MARUTIASHISH_12122026215643_StxIntimation_Fireincident_MSILSupplier_12Dec2026.pdf",
-  "last": null,
-  "prev": null,
-  "pct": null
+  "last": 13750.0,
+  "prev": 13659.0,
+  "pct": 0.67
  },
  {
   "symbol": "AMBUJACEM",
