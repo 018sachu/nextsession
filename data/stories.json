@@ -112,20 +112,20 @@
   "updated": "Fri 11 Dec 2026, 16:08 IST"
  },
  {
-  "id": "b-flows",
+  "id": "b-affle-perion",
   "section": "background",
   "rank": 3,
   "priority": "Medium",
-  "headline": "FIIs turn net sellers of ₹444 crore on Friday; DIIs buy",
-  "what": "Provisional exchange data showed foreign institutions sold a net ₹444.45 crore of Indian shares on 11 December, after net buying of ₹3,412 crore and ₹4,986 crore in the two previous sessions. Domestic institutions bought a net ₹1,272.32 crore.",
-  "who": "Foreign and domestic institutional investors; large-cap index stocks.",
-  "why": "Foreign flows have swung sharply this month, from a ₹10,230 crore outflow on 8 December to two days of buying. December's provisional foreign total is now about ₹1,253 crore of net selling, against roughly ₹25,696 crore of domestic buying.",
-  "watch": "Monday's provisional flow figures after the close, alongside CPI data and the rupee.",
-  "symbols": "",
-  "source": "CNBC-TV18 (exchange provisional data)",
-  "source_url": "https://www.tradingview.com/news/cnbctv:b49fe2f34094b:0/",
-  "event_time": "Wed 9 – Thu 10 Dec",
-  "updated": "Fri 11 Dec 2026, 23:15 IST"
+  "headline": "Perion receives competing proposal during Affle acquisition process",
+  "what": "In a 12 December NSE filing, Affle said Perion received a competing proposal before its solicitation period expired. Perion’s board had kept its recommendation on Affle’s existing all-cash agreement, valued at about $420 million. Affle said a termination fee of about $14.7 million would apply if Perion ends the agreement to accept a superior proposal from that bidder.",
+  "who": "Affle 3i, Perion Network and listed advertising-technology peers",
+  "why": "A competing proposal introduces uncertainty about the terms or completion of the pending cross-border acquisition.",
+  "watch": "Any changes to Perion’s board recommendation and further disclosures by both companies.",
+  "symbols": "AFFLE",
+  "source": "Affle NSE filing, 12 Dec at 18:19 IST",
+  "source_url": "https://archives.nseindia.com/corporate/AFFLE_12122026181740_Intimation_Update_on_Perion_acquisition.pdf",
+  "event_time": "Sat 12 Dec, NSE filing at 18:19 IST",
+  "updated": "Sat 12 Dec 2026, 18:58 IST"
  },
  {
   "id": "t-sun-organon",
