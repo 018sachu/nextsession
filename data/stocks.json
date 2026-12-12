@@ -148,21 +148,20 @@
   "pct": 0.41
  },
  {
-  "symbol": "FORTIS",
-  "name": "Fortis Healthcare",
+  "symbol": "PRESTIGE",
+  "name": "Prestige Estates Projects",
   "tags": [
-   "Deal",
-   "Fund raising"
+   "Project launch"
   ],
   "impact": "Medium",
-  "headline": "Fortis approves Gleneagles India deal and ₹2,000 crore equity issue",
-  "detail": "On 7 December, Fortis approved a share swap for a 99.2% stake in Gleneagles Healthcare India, valued at ₹2,333 crore on an enterprise-value basis. Fortis also approved a separate ₹2,000 crore preferential issue at ₹839 a share to IHH subsidiary Northern TK Venture.",
-  "watch": "Shareholder voting opens 8 December at 09:00 IST and closes 6 January 2027 at 17:00 IST. Watch for the vote results and regulatory approvals.",
-  "source": "Fortis exchange disclosures and postal ballot notice",
-  "source_url": "https://www.fortishealthcare.com/investor/general%20meeting%20and%20postal%20ballots/postal%20ballot%20notice%20dec%2007%202026#page=3",
-  "last": 868.6,
-  "prev": 877.0,
-  "pct": -0.96
+  "headline": "Prestige launches Falcon City’s first phase in Thane",
+  "detail": "In a filing at 10:43 IST on 12 December, Prestige announced the first phase of a ₹6,000 crore residential development in Thane. It estimates gross development value of more than ₹2,500 crore for the first phase, which will have 1,229 homes in four towers.",
+  "watch": "Bookings and sales disclosures for the first phase.",
+  "source": "Prestige Estates filing to NSE, 12 Dec at 10:43 IST",
+  "source_url": "https://archives.nseindia.com/corporate/PRESTIGE_12122026104043_IntimationPrestigeFalconCity111226.pdf",
+  "last": null,
+  "prev": null,
+  "pct": null
  },
  {
   "symbol": "AMBUJACEM",

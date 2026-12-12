@@ -53,7 +53,7 @@
   "rank": 4,
   "priority": "High",
   "headline": "Asian markets fell Friday as US stocks finished mixed",
-  "what": "On Friday the Kospi closed 5.36% lower at 5,064.32, the Nikkei 225 fell 3.76% to 57,564.61, the Hang Seng lost 0.88% and the Shanghai Composite fell 0.65%. Later, the S&P 500 rose 0.28% and the Nasdaq Composite gained 1.09%, while the Dow lost 0.31%.",
+  "what": "On Friday the Kospi closed 5.36% lower at 5,064.32, the Nikkei 225 fell 3.76% to 57,564.61, the Hang Seng lost 0.88% and the Shanghai Composite fell 0.65%. Later, the S&P 500 rose 0.28% and the Nasdaq Composite gained 1.09%, while the Dow lost 0.31%. Cboe’s VIX fell from 26.23 on Thursday to 23.25 at Friday’s close.",
   "who": "Global risk appetite, IT and metal stocks, FPI flows",
   "why": "India’s Friday rebound diverged from Asian markets, and US equity benchmarks subsequently moved in different directions.",
   "watch": "Asian markets and GIFT Nifty when trading resumes on Monday.",
@@ -61,7 +61,7 @@
   "source": "Yahoo Finance and Seoul Economic Daily",
   "source_url": "https://finance.yahoo.com/quote/%5EGSPC/",
   "event_time": "Thu 10 – Fri 11 Dec",
-  "updated": "Sat 12 Dec 2026, 10:05 IST"
+  "updated": "Sat 12 Dec 2026, 11:02 IST"
  },
  {
   "id": "t-cpi",

@@ -762,14 +762,14 @@
    "id": "usvix",
    "group": "Global macro",
    "name": "US VIX",
-   "level": 25.87,
-   "change": 5.14,
-   "change_pct": 24.79,
+   "level": 23.25,
+   "change": -2.98,
+   "change_pct": -11.36,
    "good_when": "down",
-   "as_of": "10 Dec close (Thursday US session)",
-   "note": "The VIX closed Thursday at 25.87, up from 20.73, as the Dow fell 3.1%. Another report put Thursday's close at 26.23, so treat the level as approximate. Friday's US session was still open at this update.",
-   "source": "HDFC Sky (US closing report)",
-   "source_url": "https://hdfcsky.com/news/dow-jones-plunges-1586-points-as-hawkish-fed-and-ai-financing-fears-grip-us-closing-session-dec-11-2026"
+   "as_of": "11 Dec US close",
+   "note": "Cboe’s daily history shows the VIX closed Friday at 23.25, down 2.98 points from 26.23 on Thursday.",
+   "source": "Cboe daily index history",
+   "source_url": "https://www.cboe.com/tradable_products/vix/vix_historical_data/"
   }
  ]
 }
