@@ -133,20 +133,20 @@
   "pct": 0.51
  },
  {
-  "symbol": "BEL",
-  "name": "Bharat Electronics",
+  "symbol": "NAVINFLUOR",
+  "name": "Navin Fluorine International",
   "tags": [
-   "Order win"
+   "Proposed stock split"
   ],
   "impact": "Medium",
-  "headline": "BEL reports ₹755 crore of new orders and an RVNL pact",
-  "detail": "Bharat Electronics disclosed on 10 December orders worth ₹755 crore since its 13 November update and an MoU with RVNL covering railway and metro electronics, propulsion, train control software and cybersecurity. It was the top Nifty gainer on Thursday, up 1.85% at ₹419.30.",
-  "watch": "Order details and any value or timeline for the RVNL tie-up.",
-  "source": "EquityPandit",
-  "source_url": "https://www.equitypandit.com/bel-adds-%E2%82%B9755-crore-in-defence-orders-signs-rail-technology-pact-with-rvnl/",
-  "last": 421.0,
-  "prev": 419.3,
-  "pct": 0.41
+  "headline": "Navin Fluorine seeks shareholder approval for two-for-one split",
+  "detail": "The board approved a proposal on 11 December to split each ₹2 face-value equity share into two ₹1 shares. A 12 December NSE filing at 15:52 IST gave notice of the shareholder postal ballot. The company will announce the record date after shareholder approval.",
+  "watch": "The postal-ballot result, record-date announcement and any exchange notice on derivatives adjustments.",
+  "source": "Navin Fluorine NSE postal-ballot disclosure, 12 Dec at 15:52 IST",
+  "source_url": "https://archives.nseindia.com/corporate/NAVINFLUOR_12122026155204_NFIL_Intimation-NewsAd_Postal_Ballot.pdf",
+  "last": null,
+  "prev": null,
+  "pct": null
  },
  {
   "symbol": "PRESTIGE",
