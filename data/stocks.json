@@ -159,9 +159,9 @@
   "watch": "Bookings and sales disclosures for the first phase.",
   "source": "Prestige Estates filing to NSE, 12 Dec at 10:43 IST",
   "source_url": "https://archives.nseindia.com/corporate/PRESTIGE_12122026104043_IntimationPrestigeFalconCity111226.pdf",
-  "last": null,
-  "prev": null,
-  "pct": null
+  "last": 1759.0,
+  "prev": 1760.0,
+  "pct": -0.06
  },
  {
   "symbol": "AMBUJACEM",
