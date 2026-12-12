@@ -77,9 +77,9 @@ tr.grp td{font-weight:600;font-size:13px;padding-top:18px;border-bottom:0}
 .fill{position:absolute;top:0;height:100%;border-radius:2px}
 .bar .p{text-align:right;font-variant-numeric:tabular-nums}
 .ev{list-style:none;margin:0;padding:0}
-.ev li{display:grid;grid-template-columns:6.5em 6.5em minmax(0,1fr);gap:12px;padding:12px 0;border-top:1px solid var(--rule)}
+.ev li{display:grid;grid-template-columns:6.5em 9.5em minmax(0,1fr);gap:12px;padding:12px 0;border-top:1px solid var(--rule)}
 .ev li.next .e{font-weight:600}
-.ev .d,.ev .t{color:var(--mute);font-variant-numeric:tabular-nums;white-space:nowrap}
+.ev .d{color:var(--mute);font-variant-numeric:tabular-nums;white-space:nowrap}.ev .t{color:var(--mute);font-variant-numeric:tabular-nums;white-space:normal;overflow-wrap:anywhere;min-width:0}
 .ev small{display:block;color:var(--mute);font-weight:400;font-size:13px}
 @media(max-width:560px){.ev li{grid-template-columns:5.6em minmax(0,1fr)}.ev .t{grid-column:1}.ev .e{grid-column:2;grid-row:1/span 2}}
 .alt{background:var(--panel)}

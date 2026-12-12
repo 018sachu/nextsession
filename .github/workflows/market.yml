@@ -44,8 +44,9 @@ jobs:
             git fetch -q origin main && git reset -q --hard origin/main   # start from the latest briefing
             python3 market_data.py
             python3 global_cues.py
+            python3 brief_meta.py
             python3 build.py
-            git add data/cues.json data/market.json data/extra.json data/stocks.json fo_symbols.txt index.html _headers
+            git add data/brief.json data/cues.json data/market.json data/extra.json data/stocks.json fo_symbols.txt index.html _headers
             if git diff --cached --quiet; then echo "market data unchanged"; exit 0; fi
             git commit -q -m "Market data: $(python3 -c "import json;print(json.load(open('data/market.json'))['snapshot'])")"
             if git push -q origin HEAD:main; then echo "published"; exit 0; fi

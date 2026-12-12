@@ -11,7 +11,8 @@ live on both in about a minute; there is nothing extra to deploy. The page is `i
 then commit `data/` and `index.html` together.** Change `template.html` only
 when the owner asks for a design or layout change.
 
-There are two runs, every 3 hours, every day:
+Runs are hourly, 24/7, weekends and holidays included (the schedule itself is set
+in the scheduler, not in this repo; `brief_meta.py` restamps the page hourly regardless):
 
 - **Pre-open refresh** — 01:00, 04:00, 07:00, 10:00 and 13:00 IST: the brief for that day's session
   (the 10:00 and 13:00 runs refresh it during market hours).
@@ -56,9 +57,8 @@ All times are IST (Asia/Kolkata, UTC+05:30).
    holidays. Check the NSE holiday list for the current year (search
    "NSE trading holidays <year>" and prefer nseindia.com circulars). Known
    2026 holiday still ahead as of Nov 2026: Fri 25 Dec 2026 (Christmas).
-3. If today is not a trading day **and** this is the pre-open run, stop
-   without changes. The evening brief on the last trading day already
-   targets the next session.
+3. If today is not a trading day, don't stop: still run, targeting the next
+   trading day, and check for new news, events and SEBI items.
 4. For the evening run on a trading day, the target session is the next
    trading day after today. For the pre-open run, it is today.
 
