@@ -61,9 +61,9 @@
   "watch": "The European Commission’s marketing authorisation decision.",
   "source": "Aurobindo NSE filing, 11 Dec at 21:52 IST",
   "source_url": "https://archives.nseindia.com/corporate/AUROPHARMA_11122026215117_LtrToSEsPressReleaseCurateq11122026.pdf",
-  "last": null,
-  "prev": null,
-  "pct": null
+  "last": 1901.2,
+  "prev": 1865.3,
+  "pct": 1.92
  },
  {
   "symbol": "INFY",
@@ -110,9 +110,9 @@
   "watch": "Integration, acquisition financing and consolidated reporting.",
   "source": "Sun Pharma NSE filing, 11 Dec at 19:17 IST",
   "source_url": "https://archives.nseindia.com/corporate/SUNSEC_11122026191730_Sun_Organon_Completion_SE_Intimation.pdf",
-  "last": null,
-  "prev": null,
-  "pct": null
+  "last": 1927.0,
+  "prev": 1918.0,
+  "pct": 0.47
  },
  {
   "symbol": "BANDHANBNK",
@@ -127,9 +127,9 @@
   "watch": "Credit leadership succession and position-limit usage relative to the 95% entry threshold.",
   "source": "Bandhan Bank NSE filing, 11 Dec at 18:38 IST",
   "source_url": "https://archives.nseindia.com/corporate/BANDHANBNK_11122026183338_SE_Disclosure_Change_in_SMP_resignation_11122026_sd.pdf",
-  "last": null,
-  "prev": null,
-  "pct": null
+  "last": 157.51,
+  "prev": 156.71,
+  "pct": 0.51
  },
  {
   "symbol": "BEL",
