@@ -83,21 +83,21 @@
   "pct": -1.95
  },
  {
-  "symbol": "LUPIN",
-  "name": "Lupin",
+  "symbol": "ICICIGI",
+  "name": "ICICI Lombard General Insurance",
   "tags": [
-   "Legal settlement",
-   "US"
+   "Regulatory",
+   "Stake purchase approval"
   ],
   "impact": "Medium",
-  "headline": "Lupin agrees $30 million settlement with US states",
-  "detail": "Trendlyne reported that Lupin agreed to pay $30 million to settle claims by US state attorneys general over alleged anticompetitive conduct in generic drugs.",
-  "watch": "An exchange filing with the accounting treatment and any remaining litigation.",
-  "source": "Trendlyne market live blog, 11 Dec",
-  "source_url": "https://trendlyne.com/posts/5980736/market-trades-higher-reliance-signs-a-rs-16370-crore-settlement-with-ongc",
-  "last": 2080.0,
-  "prev": 2097.9,
-  "pct": -0.85
+  "headline": "IRDAI clears ICICI Prudential MF to hold up to 9.95% of ICICI Lombard",
+  "detail": "ICICI Lombard disclosed at 17:19 IST on 12 December that IRDAI approved ICICI Prudential Mutual Fund acquiring up to 9.95% of its paid-up equity through its schemes. The cap includes the fund’s existing investment. The approval is valid for six months from the 11 December letter. The filing gives no details of a completed purchase.",
+  "watch": "Subsequent ownership and purchase disclosures under the approval.",
+  "source": "ICICI Lombard NSE filing, 12 Dec at 17:19 IST",
+  "source_url": "https://archives.nseindia.com/corporate/ICICIGI_12122026171655_SE_Intimation_IRDAI_Approval_for_ICICI_Pru_MF.pdf",
+  "last": null,
+  "prev": null,
+  "pct": null
  },
  {
   "symbol": "SUNPHARMA",
