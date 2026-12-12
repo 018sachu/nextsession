@@ -133,20 +133,20 @@
   "pct": 0.51
  },
  {
-  "symbol": "NAVINFLUOR",
-  "name": "Navin Fluorine International",
+  "symbol": "GLENMARK",
+  "name": "Glenmark Pharmaceuticals",
   "tags": [
-   "Proposed stock split"
+   "Clinical trial"
   ],
   "impact": "Medium",
-  "headline": "Navin Fluorine seeks shareholder approval for two-for-one split",
-  "detail": "The board approved a proposal on 11 December to split each ₹2 face-value equity share into two ₹1 shares. A 12 December NSE filing at 15:52 IST gave notice of the shareholder postal ballot. The company will announce the record date after shareholder approval.",
-  "watch": "The postal-ballot result, record-date announcement and any exchange notice on derivatives adjustments.",
-  "source": "Navin Fluorine NSE postal-ballot disclosure, 12 Dec at 15:52 IST",
-  "source_url": "https://archives.nseindia.com/corporate/NAVINFLUOR_12122026155204_NFIL_Intimation-NewsAd_Postal_Ballot.pdf",
-  "last": 11406.0,
-  "prev": 11450.0,
-  "pct": -0.38
+  "headline": "Glenmark files updated Phase 1 myeloma trial data",
+  "detail": "In an NSE filing at 04:03 IST on 13 December, Glenmark announced updated Phase 1 TRIgnite-1 data for ISB 2001, also called ABBV-2001, at the American Society of Hematology annual meeting. The trial evaluates an investigational treatment in heavily pretreated patients with relapsed or refractory multiple myeloma.",
+  "watch": "Further trial disclosures and confirmation of the Phase 3 timetable.",
+  "source": "Glenmark NSE announcement, 13 Dec at 04:03 IST",
+  "source_url": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
+  "last": null,
+  "prev": null,
+  "pct": null
  },
  {
   "symbol": "MARUTI",
