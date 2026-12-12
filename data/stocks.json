@@ -144,9 +144,9 @@
   "watch": "The postal-ballot result, record-date announcement and any exchange notice on derivatives adjustments.",
   "source": "Navin Fluorine NSE postal-ballot disclosure, 12 Dec at 15:52 IST",
   "source_url": "https://archives.nseindia.com/corporate/NAVINFLUOR_12122026155204_NFIL_Intimation-NewsAd_Postal_Ballot.pdf",
-  "last": null,
-  "prev": null,
-  "pct": null
+  "last": 11406.0,
+  "prev": 11450.0,
+  "pct": -0.38
  },
  {
   "symbol": "PRESTIGE",
