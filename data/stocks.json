@@ -149,20 +149,20 @@
   "pct": -0.38
  },
  {
-  "symbol": "PRESTIGE",
-  "name": "Prestige Estates Projects",
+  "symbol": "MARUTI",
+  "name": "Maruti Suzuki India",
   "tags": [
-   "Project launch"
+   "Production disruption"
   ],
-  "impact": "Medium",
-  "headline": "Prestige launches Falcon City’s first phase in Thane",
-  "detail": "In a filing at 10:43 IST on 12 December, Prestige announced the first phase of a ₹6,000 crore residential development in Thane. It estimates gross development value of more than ₹2,500 crore for the first phase, which will have 1,229 homes in four towers.",
-  "watch": "Bookings and sales disclosures for the first phase.",
-  "source": "Prestige Estates filing to NSE, 12 Dec at 10:43 IST",
-  "source_url": "https://archives.nseindia.com/corporate/PRESTIGE_12122026104043_IntimationPrestigeFalconCity111226.pdf",
-  "last": 1759.0,
-  "prev": 1760.0,
-  "pct": -0.06
+  "impact": "High",
+  "headline": "Maruti warns supplier fire may affect Haryana production",
+  "detail": "Maruti Suzuki disclosed that a fire at one of its suppliers on 12 December disrupted component supplies. It said production at its Haryana facilities was likely to be affected and was assessing the extent. Its Gujarat facility was unaffected.",
+  "watch": "The next assessment of impacted production and recovery timing.",
+  "source": "Maruti Suzuki NSE filing, 12 Dec at 22:05 IST",
+  "source_url": "https://archives.nseindia.com/corporate/MARUTIASHISH_12122026215643_StxIntimation_Fireincident_MSILSupplier_12Dec2026.pdf",
+  "last": null,
+  "prev": null,
+  "pct": null
  },
  {
   "symbol": "AMBUJACEM",
