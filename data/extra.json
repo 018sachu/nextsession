@@ -749,14 +749,14 @@
    "id": "gold",
    "group": "Global macro",
    "name": "Gold spot ($/oz)",
-   "level": 3713.05,
-   "change": 29.48,
-   "change_pct": 0.8,
+   "level": 3731.42,
+   "change": 48.5,
+   "change_pct": 1.32,
    "good_when": "none",
-   "as_of": "11 Dec, ~23:10 IST (Trading Economics quote dated 11 Dec; no time shown)",
-   "note": "Trading Economics spot gold quote late on Friday IST, about 0.8% above the previous close.",
-   "source": "Trading Economics (market table)",
-   "source_url": "https://tradingeconomics.com/commodity/brent-crude-oil"
+   "as_of": "12 Dec, 03:29 IST (11 Dec spot quote)",
+   "note": "Investing.com quoted spot gold at $3,731.42 per troy ounce, up $48.50 against its displayed previous close.",
+   "source": "Investing.com",
+   "source_url": "https://www.investing.com/currencies/xau-usd"
   },
   {
    "id": "usvix",

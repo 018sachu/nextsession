@@ -20,8 +20,8 @@
   "section": "top",
   "rank": 2,
   "priority": "High",
-  "headline": "Brent slides to about $85 on Iran vote; rupee ends at 92.42",
-  "what": "Reuters reported Brent down nearly 5% at $85.86 a barrel on Friday, its lowest since August, and Trading Economics had it about 5.8% lower near $85.00 by Friday evening IST, after the US House passed a war-powers resolution 213–208 to pull US forces from hostilities with Iran unless Congress authorises them (Garowe Online), and Israel's parliament approved a minority government led by Gadi Eisenkot. The rupee closed at 92.42 per dollar, 0.4% firmer on the day and 0.6% on the week.",
+  "headline": "Brent falls more than 6%; rupee ends at 92.42",
+  "what": "Investing.com quoted Brent futures at $84.54, down 6.25% against its displayed previous close, at 03:28 IST on Saturday. Oil fell after the US House passed an Iran war-powers resolution. Reuters reported that the rupee closed Friday at 92.42 per dollar, up 0.4% on the day and 0.6% on the week.",
   "who": "Oil marketers, paints, aviation and other crude-sensitive sectors; the rupee and bond yields",
   "why": "India imports most of its crude, so lower oil eases pressure on inflation, the current account and the currency; the resolution still has to pass the Senate.",
   "watch": "Senate action on the resolution, oil's move when markets reopen on Monday, and the rupee's opening.",
@@ -29,7 +29,7 @@
   "source": "Business Recorder (Reuters)",
   "source_url": "https://www.brecorder.com/news/40453174/indian-rupee-gains-on-week-as-oil-prices-drop-ai-worries-draw-foreign-flows",
   "event_time": "Fri 11 Dec",
-  "updated": "Fri 11 Dec 2026, 20:10 IST"
+  "updated": "Sat 12 Dec 2026, 10:05 IST"
  },
  {
   "id": "t-reliance",
@@ -49,19 +49,19 @@
  },
  {
   "id": "t-global",
-  "section": "top",
+  "section": "background",
   "rank": 4,
   "priority": "High",
-  "headline": "Global sell-off: Wall Street −3%, Kospi −5.4%, Nikkei −3.8%",
-  "what": "US indices fell about 3% on Thursday after hotter inflation and a Fed rate rise revived rate fears. On Friday the Kospi closed 5.36% lower at 5,064.32, the Nikkei 225 fell 3.76% to 57,564.61, the Hang Seng lost 0.88% and the Shanghai Composite 0.65%. European indices were also lower on Friday afternoon (see the Markets table).",
+  "headline": "Asian markets fell Friday as US stocks finished mixed",
+  "what": "On Friday the Kospi closed 5.36% lower at 5,064.32, the Nikkei 225 fell 3.76% to 57,564.61, the Hang Seng lost 0.88% and the Shanghai Composite fell 0.65%. Later, the S&P 500 rose 0.28% and the Nasdaq Composite gained 1.09%, while the Dow lost 0.31%.",
   "who": "Global risk appetite, IT and metal stocks, FPI flows",
-  "why": "India's Friday recovery diverged from the rest of Asia; Friday's US session sets the tone for Monday's open.",
-  "watch": "Friday's US close (on the Markets table) and GIFT Nifty before Monday's open.",
+  "why": "India’s Friday rebound diverged from Asian markets, and US equity benchmarks subsequently moved in different directions.",
+  "watch": "Asian markets and GIFT Nifty when trading resumes on Monday.",
   "symbols": "NIFTY IT, NIFTY METAL",
-  "source": "Seoul Economic Daily (Kospi close)",
-  "source_url": "https://en.sedaily.com/market/2026/12/11/kospi-ends-down-28677-points-or-536-percent-at-506432",
+  "source": "Yahoo Finance and Seoul Economic Daily",
+  "source_url": "https://finance.yahoo.com/quote/%5EGSPC/",
   "event_time": "Thu 10 – Fri 11 Dec",
-  "updated": "Fri 11 Dec 2026, 16:08 IST"
+  "updated": "Sat 12 Dec 2026, 10:05 IST"
  },
  {
   "id": "t-cpi",
@@ -126,5 +126,21 @@
   "source_url": "https://www.tradingview.com/news/cnbctv:b49fe2f34094b:0/",
   "event_time": "Wed 9 – Thu 10 Dec",
   "updated": "Fri 11 Dec 2026, 23:15 IST"
+ },
+ {
+  "id": "t-sun-organon",
+  "section": "top",
+  "rank": 4,
+  "priority": "High",
+  "headline": "Sun Pharma completes Organon acquisition at $14 per share",
+  "what": "Sun Pharma confirmed the closing on 11 December. The all-cash transaction acquired all outstanding Organon shares at $14 each, making Organon a wholly owned subsidiary.",
+  "who": "Sun Pharma, pharmaceutical peers and index investors",
+  "why": "The acquisition adds Organon’s women’s health, established brands and biosimilars businesses to Sun Pharma.",
+  "watch": "How Sun Pharma reports the financing, integration and combined business results.",
+  "symbols": "SUNPHARMA",
+  "source": "Sun Pharma filing to NSE, 11 Dec at 19:17 IST",
+  "source_url": "https://archives.nseindia.com/corporate/SUNSEC_11122026191730_Sun_Organon_Completion_SE_Intimation.pdf",
+  "event_time": "Fri 11 Dec, NSE filing at 19:17 IST",
+  "updated": "Sat 12 Dec 2026, 10:05 IST"
  }
 ]

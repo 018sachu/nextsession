@@ -157,27 +157,28 @@
   "id": "brent",
   "group": "Commodities & FX",
   "name": "Brent crude futures",
-  "level": 84.96,
-  "change": -5.217,
-  "change_pct": -5.79,
+  "level": 84.54,
+  "change": -5.64,
+  "change_pct": -6.25,
   "good_when": "down",
-  "as_of": "11 Dec, ~23:10 IST (Trading Economics quote dated 11 Dec; no time shown)",
-  "note": "Trading Economics showed Brent about 5.8% lower near $84.96 a barrel late on Friday IST, against a previous close near $90.18, after the US House narrowly passed a war-powers resolution on Iran. The site put the weekly fall at around 7%.",
-  "source": "Trading Economics (Brent page)",
-  "source_url": "https://tradingeconomics.com/commodity/brent-crude-oil"
+  "as_of": "12 Dec, 03:28 IST (11 Dec Brent futures quote)",
+  "note": "Investing.com quoted Brent futures at $84.54 a barrel against its displayed previous close of $90.18, following a sell-off on Friday.",
+  "source": "Investing.com",
+  "source_url": "https://www.investing.com/commodities/brent-oil",
+  "quote_at": "2026-12-11T21:58:59+00:00"
  },
  {
   "id": "usdinr",
   "group": "Commodities & FX",
   "name": "USD/INR",
-  "level": 92.57,
+  "level": 92.42,
   "change": null,
-  "change_pct": null,
+  "change_pct": -0.4,
   "good_when": "down",
-  "as_of": "11 Dec, ~23:10 IST (Trading Economics quote dated 11 Dec; no time shown)",
-  "note": "Trading Economics offshore quote after the Indian close; the page's change and percentage change disagreed in sign, so no change is shown. Reuters said the onshore rupee closed at 92.42 per dollar on Friday, 0.4% stronger on the day.",
-  "source": "Trading Economics (market table)",
-  "source_url": "https://tradingeconomics.com/commodity/brent-crude-oil"
+  "as_of": "11 Dec onshore close",
+  "note": "Reuters reported that the Indian rupee closed at 92.42 per US dollar, 0.4% stronger on the day and 0.6% stronger on the week.",
+  "source": "Reuters via Business Recorder",
+  "source_url": "https://www.brecorder.com/news/40453174/indian-rupee-gains-on-week-as-oil-prices-drop-ai-worries-draw-foreign-flows"
  },
  {
   "id": "fii",
@@ -187,10 +188,10 @@
   "change": null,
   "change_pct": null,
   "good_when": "up",
-  "as_of": "11 Dec cash session (NSE provisional, via CNBC-TV18)",
+  "as_of": "11 Dec cash session (NSE provisional)",
   "note": "Foreign institutions bought ₹13,120.61 crore and sold ₹13,565.06 crore, turning net sellers after two sessions of net buying (₹4,985.56 crore on 10 December).",
-  "source": "CNBC-TV18 (exchange provisional data)",
-  "source_url": "https://www.tradingview.com/news/cnbctv:b49fe2f34094b:0/"
+  "source": "NSE provisional cash-market activity",
+  "source_url": "https://www.nseindia.com/api/fiidiiTradeReact"
  },
  {
   "id": "dii",
@@ -200,10 +201,10 @@
   "change": null,
   "change_pct": null,
   "good_when": "up",
-  "as_of": "11 Dec cash session (NSE provisional, via CNBC-TV18)",
+  "as_of": "11 Dec cash session (NSE provisional)",
   "note": "Domestic institutions bought ₹15,314.10 crore and sold ₹14,041.78 crore, a second session of net buying after ₹3,944.39 crore on 10 December.",
-  "source": "CNBC-TV18 (exchange provisional data)",
-  "source_url": "https://www.tradingview.com/news/cnbctv:b49fe2f34094b:0/"
+  "source": "NSE provisional cash-market activity",
+  "source_url": "https://www.nseindia.com/api/fiidiiTradeReact"
  },
  {
   "id": "maxpain",

@@ -24,11 +24,11 @@
    "In F&O ban"
   ],
   "impact": "High",
-  "headline": "SAIL OFS retail day done; stock on 11 December ban list",
-  "detail": "The government's offer for sale at a ₹148 floor drew non-retail bids 6.74 times the base size on 10 December, and retail bidding ran on 11 December. Kotak Neo listed SAIL in NSE's F&O ban for 11 December at 115.78% of its market-wide position limit; only position-reducing derivatives trades are allowed.",
-  "watch": "The final OFS allotment and NSE's ban list for 14 December.",
-  "source": "Kotak Neo (stocks to watch)",
-  "source_url": "https://www.kotakneo.com/news/market-news/stocks-to-watch-today-december-11-sail-adani-green-energy-au-small-finance-bank-dcb-bank-nlc-india-and-more/",
+  "headline": "SAIL remains in F&O ban after stake sale",
+  "detail": "NSE lists Steel Authority of India in the F&O ban for Monday 14 December. Trades in its derivatives may only reduce existing positions. The government’s offer for sale at a ₹148 floor ran for non-retail bidders on 10 December and for retail bidders on 11 December.",
+  "watch": "Final offer-for-sale allotment and the next NSE ban file.",
+  "source": "NSE F&O ban file, 14 Dec",
+  "source_url": "https://archives.nseindia.com/content/fo/fo_secban.csv",
   "last": 156.9,
   "prev": 158.74,
   "pct": -1.16
@@ -50,20 +50,20 @@
   "pct": 12.67
  },
  {
-  "symbol": "PIIND",
-  "name": "PI Industries",
+  "symbol": "AUROPHARMA",
+  "name": "Aurobindo Pharma",
   "tags": [
-   "Brokerage"
+   "EU regulatory opinion"
   ],
-  "impact": "High",
-  "headline": "PI Industries falls about 12% after BofA downgrade",
-  "detail": "BofA Securities cut PI Industries to Underperform from Buy and its target to ₹1,520 from ₹2,400, citing pricing pressure on its key herbicide product, generic competition and a weak agrochemical recovery. The stock was down about 13% at ₹1,385 at 14:17 IST on 11 December, from ₹1,590. September-quarter net profit had fallen 70% year on year.",
-  "watch": "Other brokerages' views and any management commentary on product pricing.",
-  "source": "Meyka (citing ET, Zee Business, CNBC-TV18)",
-  "source_url": "https://meyka.com/blog/pi-industries-share-price-bofa-downgrade/",
-  "last": 1348.1,
-  "prev": 1591.0,
-  "pct": -15.27
+  "impact": "Medium",
+  "headline": "CuraTeQ’s Bevqolva wins positive EMA committee opinion",
+  "detail": "Aurobindo disclosed at 21:52 IST on 11 December that the EU medicines agency’s human medicines committee recommended authorisation of CuraTeQ’s bevacizumab biosimilar Bevqolva. The committee adopted its opinion on 10 December.",
+  "watch": "The European Commission’s marketing authorisation decision.",
+  "source": "Aurobindo NSE filing, 11 Dec at 21:52 IST",
+  "source_url": "https://archives.nseindia.com/corporate/AUROPHARMA_11122026215117_LtrToSEsPressReleaseCurateq11122026.pdf",
+  "last": null,
+  "prev": null,
+  "pct": null
  },
  {
   "symbol": "INFY",
@@ -99,36 +99,37 @@
   "pct": -0.85
  },
  {
-  "symbol": "EICHERMOT",
-  "name": "Eicher Motors",
+  "symbol": "SUNPHARMA",
+  "name": "Sun Pharmaceutical Industries",
   "tags": [
-   "Capex"
+   "Acquisition"
   ],
-  "impact": "Medium",
-  "headline": "VECV plans ₹1,000–1,200 crore yearly capex",
-  "detail": "Trendlyne reported that Eicher's commercial vehicle venture VECV plans annual capital spending of ₹1,000–1,200 crore and to raise capacity from 1.7 lakh to about 2.3 lakh vehicles.",
-  "watch": "Timeline for the capacity addition and funding mix.",
-  "source": "Trendlyne market live blog, 11 Dec",
-  "source_url": "https://trendlyne.com/posts/5980736/market-trades-higher-reliance-signs-a-rs-16370-crore-settlement-with-ongc",
-  "last": 8301.0,
-  "prev": 8252.0,
-  "pct": 0.59
+  "impact": "High",
+  "headline": "Sun Pharma completes Organon acquisition",
+  "detail": "Sun Pharma disclosed at 19:17 IST on 11 December that it completed its acquisition of Organon at $14 per share in cash. Organon is now a wholly owned subsidiary.",
+  "watch": "Integration, acquisition financing and consolidated reporting.",
+  "source": "Sun Pharma NSE filing, 11 Dec at 19:17 IST",
+  "source_url": "https://archives.nseindia.com/corporate/SUNSEC_11122026191730_Sun_Organon_Completion_SE_Intimation.pdf",
+  "last": null,
+  "prev": null,
+  "pct": null
  },
  {
-  "symbol": "BANKBARODA",
-  "name": "Bank of Baroda",
+  "symbol": "BANDHANBNK",
+  "name": "Bandhan Bank",
   "tags": [
-   "Rates"
+   "Near F&O ban",
+   "Management change"
   ],
   "impact": "Medium",
-  "headline": "Bank of Baroda raises lending rates by 10 basis points",
-  "detail": "Bank of Baroda raised its marginal cost of funds-based lending rates by 10 basis points to 7.95–8.95%, effective 12 December, according to Trendlyne.",
-  "watch": "Whether other lenders follow with rate increases.",
-  "source": "Trendlyne market live blog, 11 Dec",
-  "source_url": "https://trendlyne.com/posts/5980736/market-trades-higher-reliance-signs-a-rs-16370-crore-settlement-with-ongc",
-  "last": 300.75,
-  "prev": 294.8,
-  "pct": 2.02
+  "headline": "Bandhan Bank credit head resigns as MWPL usage reaches 92.2%",
+  "detail": "Bandhan Bank disclosed that its head of commercial and retail credit, Ravindra Gadiyar, resigned and is due to leave on 10 March 2027. Strota reported 92.2% of the market-wide position limit used at the 11 December close. NSE’s 14 December ban file does not list Bandhan Bank.",
+  "watch": "Credit leadership succession and position-limit usage relative to the 95% entry threshold.",
+  "source": "Bandhan Bank NSE filing, 11 Dec at 18:38 IST",
+  "source_url": "https://archives.nseindia.com/corporate/BANDHANBNK_11122026183338_SE_Disclosure_Change_in_SMP_resignation_11122026_sd.pdf",
+  "last": null,
+  "prev": null,
+  "pct": null
  },
  {
   "symbol": "BEL",
@@ -170,11 +171,11 @@
    "In F&O ban"
   ],
   "impact": "Medium",
-  "headline": "Ambuja Cements on 11 December F&O ban list",
-  "detail": "Ambuja Cements is on the F&O ban list Kotak Neo published for Friday 11 December, at 89.74% of its market-wide position limit. NSE's list for Monday 14 December had not been published at the time of writing. Only position-reducing derivatives trades are allowed while a stock is in the ban, and it exits only when open interest falls below 80%.",
-  "watch": "NSE's ban file for 14 December, published after Friday's close.",
-  "source": "Kotak Neo F&O ban list",
-  "source_url": "https://www.kotakneo.com/futures-and-options/nse-fno-ban-list/",
+  "headline": "Ambuja Cements remains in the 14 December F&O ban",
+  "detail": "NSE lists Ambuja Cements in the F&O ban for Monday 14 December. Trades in its derivatives may only reduce existing positions.",
+  "watch": "The next NSE ban file and the 80% exit threshold.",
+  "source": "NSE F&O ban file, 14 Dec",
+  "source_url": "https://archives.nseindia.com/content/fo/fo_secban.csv",
   "last": 366.15,
   "prev": 363.8,
   "pct": 0.65
@@ -186,11 +187,11 @@
    "In F&O ban"
   ],
   "impact": "Medium",
-  "headline": "Kaynes Technology on 11 December F&O ban list",
-  "detail": "Kaynes Technology is on the F&O ban list Kotak Neo published for Friday 11 December, at 111.82% of its market-wide position limit. NSE's list for Monday 14 December had not been published at the time of writing. Only position-reducing derivatives trades are allowed while a stock is in the ban, and it exits only when open interest falls below 80%.",
-  "watch": "NSE's ban file for 14 December, published after Friday's close.",
-  "source": "Kotak Neo F&O ban list",
-  "source_url": "https://www.kotakneo.com/futures-and-options/nse-fno-ban-list/",
+  "headline": "Kaynes Technology remains in the 14 December F&O ban",
+  "detail": "NSE lists Kaynes Technology in the F&O ban for Monday 14 December. Trades in its derivatives may only reduce existing positions.",
+  "watch": "The next NSE ban file and the 80% exit threshold.",
+  "source": "NSE F&O ban file, 14 Dec",
+  "source_url": "https://archives.nseindia.com/content/fo/fo_secban.csv",
   "last": 2696.6,
   "prev": 2720.0,
   "pct": -0.86
@@ -202,11 +203,11 @@
    "In F&O ban"
   ],
   "impact": "Medium",
-  "headline": "Manappuram Finance on 11 December F&O ban list",
-  "detail": "Manappuram Finance is on the F&O ban list Kotak Neo published for Friday 11 December, at 91.62% of its market-wide position limit. NSE's list for Monday 14 December had not been published at the time of writing. Only position-reducing derivatives trades are allowed while a stock is in the ban, and it exits only when open interest falls below 80%.",
-  "watch": "NSE's ban file for 14 December, published after Friday's close.",
-  "source": "Kotak Neo F&O ban list",
-  "source_url": "https://www.kotakneo.com/futures-and-options/nse-fno-ban-list/",
+  "headline": "Manappuram Finance remains in the 14 December F&O ban",
+  "detail": "NSE lists Manappuram Finance in the F&O ban for Monday 14 December. Trades in its derivatives may only reduce existing positions.",
+  "watch": "The next NSE ban file and the 80% exit threshold.",
+  "source": "NSE F&O ban file, 14 Dec",
+  "source_url": "https://archives.nseindia.com/content/fo/fo_secban.csv",
   "last": 265.2,
   "prev": 265.5,
   "pct": -0.11
@@ -218,11 +219,11 @@
    "In F&O ban"
   ],
   "impact": "Medium",
-  "headline": "APL Apollo flagged as a possible exit from the F&O ban",
-  "detail": "Kotak Neo's 11 December list showed APL Apollo Tubes at 81.11% of its market-wide position limit and marked it as a possible exit; a stock leaves the ban only below 80%. Other sites showed different figures for the stock.",
-  "watch": "NSE's ban list for 14 December.",
-  "source": "Kotak Neo F&O ban list",
-  "source_url": "https://www.kotakneo.com/futures-and-options/nse-fno-ban-list/",
+  "headline": "APL Apollo Tubes remains in the 14 December F&O ban",
+  "detail": "NSE lists APL Apollo Tubes in the F&O ban for Monday 14 December. Trades in its derivatives may only reduce existing positions.",
+  "watch": "The next NSE ban file and the 80% exit threshold.",
+  "source": "NSE F&O ban file, 14 Dec",
+  "source_url": "https://archives.nseindia.com/content/fo/fo_secban.csv",
   "last": 1597.1,
   "prev": 1613.0,
   "pct": -0.99
@@ -234,11 +235,11 @@
    "Near F&O ban"
   ],
   "impact": "Medium",
-  "headline": "LIC Housing Finance at 90.6% of position limit",
-  "detail": "Kotak Neo listed LIC Housing Finance as a possible F&O ban entrant on 11 December, at 90.62% of its market-wide position limit (91.86% previously). Bandhan Bank was at 88.12%.",
-  "watch": "NSE's ban list for 14 December.",
-  "source": "Kotak Neo F&O ban list",
-  "source_url": "https://www.kotakneo.com/futures-and-options/nse-fno-ban-list/",
+  "headline": "LIC Housing Finance at 93.0% of position limit",
+  "detail": "Strota reported that LIC Housing Finance used 93.0% of its market-wide position limit at the 11 December close. NSE’s 14 December file does not list it in the ban.",
+  "watch": "Position-limit usage relative to the 95% entry threshold.",
+  "source": "Strota, 11 Dec close",
+  "source_url": "https://strota.in/fno-ban-list",
   "last": 574.0,
   "prev": 575.5,
   "pct": -0.26
