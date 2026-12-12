@@ -3,12 +3,12 @@
   "id": "e-wpi",
   "date": "2026-12-14",
   "day": "Mon 14 Dec",
-  "time_ist": "Scheduled",
+  "time_ist": "12:00 expected",
   "event": "India November WPI and producer price indices",
   "affects": "Indian yields, INR",
   "priority": "Medium",
-  "source": "Press Information Bureau",
-  "source_url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2336762&lang=1&reg=3"
+  "source": "DPIIT release date via Press Information Bureau",
+  "source_url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2336762&lang=1&reg=1"
  },
  {
   "id": "e-edelweiss-ncd",
@@ -25,12 +25,12 @@
   "id": "e-india-nov-cpi",
   "date": "2026-12-14",
   "day": "Mon 14 Dec",
-  "time_ist": "Scheduled",
+  "time_ist": "16:00",
   "event": "India November retail inflation (CPI)",
   "affects": "Rupee, yields, rate-sensitive stocks",
   "priority": "High",
-  "source": "MoSPI via Press Information Bureau",
-  "source_url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2335416&lang=1&reg=1"
+  "source": "MoSPI release date and regular publication time",
+  "source_url": "https://www.mospi.gov.in/uploads/latestreleasesfiles/1794480048335-Press%20Release%20of%20CPI%20for%20October%202026%20.pdf#page=4"
  },
  {
   "id": "e-nifty-dec15",

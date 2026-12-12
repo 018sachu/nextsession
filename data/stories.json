@@ -69,15 +69,15 @@
   "rank": 5,
   "priority": "High",
   "headline": "India's November CPI due Monday; Nifty expiry Tuesday",
-  "what": "MoSPI is scheduled to release November retail inflation on Monday 14 December, alongside the November wholesale price index. The Nifty weekly options contract expires on Tuesday 15 December.",
+  "what": "On Monday 14 December, India’s November wholesale and producer price indices are expected at noon. MoSPI has confirmed Monday for November retail inflation, with its standard 16:00 IST release time falling after the NSE cash close. Nifty weekly options expire on Tuesday 15 December.",
   "who": "Banks and rate-sensitive stocks, bond yields, the rupee, Nifty options traders",
   "why": "The inflation print feeds into expectations for RBI policy and bond yields; Nifty open interest is heavy at the 26,000 call and 25,000 put strikes.",
-  "watch": "The CPI print on Monday and option open interest into Tuesday's expiry.",
+  "watch": "The noon wholesale price release, the 16:00 IST CPI print and option open interest into Tuesday’s expiry.",
   "symbols": "NIFTY, BANKNIFTY",
-  "source": "MoSPI via Press Information Bureau",
-  "source_url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2335416&lang=1&reg=1",
-  "event_time": "Mon 14 Dec",
-  "updated": "Fri 11 Dec 2026, 16:08 IST"
+  "source": "MoSPI CPI release date and regular publication time",
+  "source_url": "https://www.mospi.gov.in/uploads/latestreleasesfiles/1794480048335-Press%20Release%20of%20CPI%20for%20October%202026%20.pdf#page=4",
+  "event_time": "Mon 14 Dec, 16:00 IST (CPI)",
+  "updated": "Sat 12 Dec 2026, 13:00 IST"
  },
  {
   "id": "b-h1b",
