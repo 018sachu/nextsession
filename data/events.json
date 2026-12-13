@@ -143,6 +143,17 @@
   "source_url": "https://upstox.com/news/market-news/ipo/upcoming-ip-os-dec-14-week-svatantra-microfin-appl-containers-sillverton-6-other-issues-to-open-16-listings-scheduled/article-204905/"
  },
  {
+  "id": "e-india-flash-pmi",
+  "date": "2026-12-16",
+  "day": "Wed 16 Dec",
+  "time_ist": "Time to be confirmed",
+  "event": "India December flash manufacturing and services PMIs",
+  "affects": "Indian equities, rupee and yields",
+  "priority": "Medium",
+  "source": "S&P Global December PMI briefing",
+  "source_url": "https://www.spglobal.com/content/dam/spglobal/mi/en/documents/news-insights/research/2026/12/6334661_6334658_0.1.pdf#page=4"
+ },
+ {
   "id": "e-flash-pmi",
   "date": "2026-12-16",
   "day": "Wed 16 Dec",
