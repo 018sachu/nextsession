@@ -156,16 +156,16 @@
  {
   "id": "brent",
   "group": "Commodities & FX",
-  "name": "Brent crude futures",
-  "level": 84.54,
-  "change": -5.64,
-  "change_pct": -6.25,
+  "name": "Brent crude futures (Feb 2027)",
+  "level": 85.02,
+  "change": 0.25,
+  "change_pct": 0.29,
   "good_when": "down",
-  "as_of": "12 Dec, 03:28 IST (11 Dec Brent futures quote)",
-  "note": "Investing.com quoted Brent futures at $84.54 a barrel against its displayed previous close of $90.18, following a sell-off on Friday.",
-  "source": "Investing.com",
-  "source_url": "https://www.investing.com/commodities/brent-oil",
-  "quote_at": "2026-12-11T21:58:59+00:00"
+  "as_of": "14 Dec, 04:50:30 IST (futures trade)",
+  "note": "NYMEX February Brent financial futures, in USD per barrel. Change is versus the same contract’s previous close of $84.77.",
+  "source": "Yahoo Finance",
+  "source_url": "https://finance.yahoo.com/quote/BZG27.NYM/",
+  "quote_at": "2026-12-14T04:50:30+05:30"
  },
  {
   "id": "usdinr",

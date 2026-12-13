@@ -770,6 +770,48 @@
    "note": "Cboe’s daily history shows the VIX closed Friday at 23.25, down 2.98 points from 26.23 on Thursday.",
    "source": "Cboe daily index history",
    "source_url": "https://www.cboe.com/tradable_products/vix/vix_historical_data/"
+  },
+  {
+   "id": "es-dec",
+   "group": "US equity futures",
+   "name": "S&P 500 futures (Dec)",
+   "good_when": "up",
+   "note": "CME E-mini S&P 500, December 2026. Change is versus the contract’s previous close.",
+   "level": 7099.75,
+   "change": 31.0,
+   "change_pct": 0.44,
+   "as_of": "14 Dec, 04:55:14 IST (futures trade)",
+   "quote_at": "2026-12-14T04:55:14+05:30",
+   "source": "Yahoo Finance",
+   "source_url": "https://finance.yahoo.com/quote/ESZ26.CME/"
+  },
+  {
+   "id": "nq-dec",
+   "group": "US equity futures",
+   "name": "Nasdaq-100 futures (Dec)",
+   "good_when": "up",
+   "note": "CME E-mini Nasdaq-100, December 2026. Change is versus the contract’s previous close.",
+   "level": 26417.75,
+   "change": 95.25,
+   "change_pct": 0.36,
+   "as_of": "14 Dec, 04:55:12 IST (futures trade)",
+   "quote_at": "2026-12-14T04:55:12+05:30",
+   "source": "Yahoo Finance",
+   "source_url": "https://finance.yahoo.com/quote/NQZ26.CME/"
+  },
+  {
+   "id": "ym-dec",
+   "group": "US equity futures",
+   "name": "Dow futures (Dec)",
+   "good_when": "up",
+   "note": "CBOT E-mini Dow, December 2026. Change is versus the contract’s previous close.",
+   "level": 49214.0,
+   "change": 182.0,
+   "change_pct": 0.37,
+   "as_of": "14 Dec, 04:54:02 IST (futures trade)",
+   "quote_at": "2026-12-14T04:54:02+05:30",
+   "source": "Yahoo Finance",
+   "source_url": "https://finance.yahoo.com/quote/YMZ26.CBT/"
   }
  ]
 }
