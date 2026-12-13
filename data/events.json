@@ -207,5 +207,27 @@
   "priority": "Background",
   "source": "Upstox",
   "source_url": "https://upstox.com/news/market-news/ipo/upcoming-ip-os-dec-14-week-svatantra-microfin-appl-containers-sillverton-6-other-issues-to-open-16-listings-scheduled/article-204905/"
+ },
+ {
+  "id": "e-rbi-dec-minutes",
+  "date": "2026-12-18",
+  "day": "Fri 18 Dec",
+  "time_ist": "Time to be confirmed",
+  "event": "RBI policy minutes for the 2–4 December meeting",
+  "affects": "Indian yields, rupee and rate-sensitive stocks",
+  "priority": "Medium",
+  "source": "RBI Monetary Policy Committee resolution, 4 Dec",
+  "source_url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64116"
+ },
+ {
+  "id": "e-ftse-india-dec-rebalance",
+  "date": "2026-12-18",
+  "day": "Fri 18 Dec",
+  "time_ist": "After market close",
+  "event": "FTSE India Equity Index Series rebalance (effective Monday 21 Dec)",
+  "affects": "Index-tracking flows and affected constituents",
+  "priority": "Medium",
+  "source": "FTSE Russell quarterly review, 11 Dec",
+  "source_url": "https://research.ftserussell.com/products/index-notices/home/getnotice/?id=2622906"
  }
 ]
