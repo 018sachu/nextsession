@@ -78,9 +78,9 @@
   "watch": "December passenger traffic at Delhi and Hyderabad and whether the month-on-month recovery continues.",
   "source": "GMR Airports NSE filing, 13 Dec at 19:09 IST",
   "source_url": "https://archives.nseindia.com/corporate/GMRINFRA_13122026190418_13122026-monthlytrafficdataNov.pdf",
-  "last": null,
-  "prev": null,
-  "pct": null
+  "last": 96.32,
+  "prev": 97.43,
+  "pct": -1.14
  },
  {
   "symbol": "PNB",
@@ -94,9 +94,9 @@
   "watch": "Any revised investor-meeting or issuance timetable.",
   "source": "Punjab National Bank NSE filing, 13 Dec at 19:12 IST",
   "source_url": "https://archives.nseindia.com/corporate/pnb2_13122026191206_Intimation_cancellationDeal_Road_Show_13122026_DS.pdf",
-  "last": null,
-  "prev": null,
-  "pct": null
+  "last": 150.95,
+  "prev": 151.18,
+  "pct": -0.15
  },
  {
   "symbol": "SUNPHARMA",
