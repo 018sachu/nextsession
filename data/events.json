@@ -33,6 +33,17 @@
   "source_url": "https://www.mospi.gov.in/uploads/latestreleasesfiles/1794480048335-Press%20Release%20of%20CPI%20for%20October%202026%20.pdf#page=4"
  },
  {
+  "id": "e-opec-dec14",
+  "date": "2026-12-14",
+  "day": "Mon 14 Dec",
+  "time_ist": "Time to be confirmed",
+  "event": "OPEC monthly oil market report",
+  "affects": "Brent, oil producers, refiners and the rupee",
+  "priority": "Medium",
+  "source": "International Energy Forum release calendar",
+  "source_url": "https://www.ief.org/_resources/files/news/comparative-analysis-of-monthly-reports-on-the-oil-market/november-2026/ief-comparative-analysis-11-2026.pdf#page=10"
+ },
+ {
   "id": "e-g20-miami-dec14",
   "date": "2026-12-14",
   "day": "Mon 14 Dec",
@@ -187,6 +198,17 @@
   "source_url": "https://archives.nseindia.com/corporate/RUCHI_13122026220927_Letter_to_SE.pdf"
  },
  {
+  "id": "e-india-eu-fta-dec16",
+  "date": "2026-12-16",
+  "day": "Wed 16 Dec",
+  "time_ist": "Time to be confirmed",
+  "event": "EU–India trade agreement scheduled for signature in Brussels",
+  "affects": "Exporters, autos and industrial goods. The EU approval process continues after signature.",
+  "priority": "High",
+  "source": "Council of the European Union, 9 Dec",
+  "source_url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/09/eu-india-council-greenlights-signature-of-historic-free-trade-agreement/"
+ },
+ {
   "id": "e-accenture-dec17",
   "date": "2026-12-17",
   "day": "Thu 17 Dec",
@@ -262,6 +284,17 @@
   "priority": "Medium",
   "source": "RBI Monetary Policy Committee resolution, 4 Dec",
   "source_url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64116"
+ },
+ {
+  "id": "e-bse-sensex-dec-rebalance",
+  "date": "2026-12-18",
+  "day": "Fri 18 Dec",
+  "time_ist": "Into the close",
+  "event": "Sensex rebalance watch ahead of the 21 Dec open",
+  "affects": "Index-tracking flows. Shriram Finance enters the Sensex and Trent exits on 21 Dec.",
+  "priority": "Medium",
+  "source": "BSE Index Services, 20 Nov",
+  "source_url": "https://www.bseindices.com/Downloads/MediaRelease/Reconstitutionofindices20112026_20262011.pdf#page=1"
  },
  {
   "id": "e-ftse-india-dec-rebalance",
