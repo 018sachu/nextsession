@@ -67,37 +67,36 @@
   "pct": 1.92
  },
  {
-  "symbol": "INFY",
-  "name": "Infosys",
+  "symbol": "GMRAIRPORT",
+  "name": "GMR Airports",
   "tags": [
-   "Regulatory"
+   "Traffic update"
   ],
   "impact": "Medium",
-  "headline": "Infosys slips as US raises H-1B wage floors",
-  "detail": "The US Labor Department's final rule of 10 December raises prevailing wage levels for H-1B filings from 9 February 2027; the estimated entry-level average rises 33.4% to $97,746. Infosys fell 1.59% to ₹1,208.50 by 15:04 IST on 11 December, its second day of losses.",
-  "watch": "Company comments on cost impact; other IT names (Wipro, HCL Tech, Mphasis) moved lower too.",
-  "source": "Kotak Neo",
-  "source_url": "https://www.kotakneo.com/news/stocks/infosys-share-price-falls-over-1-5-as-new-us-h-1b-visa-wage-rules-weigh-on-it-stocks/",
-  "last": 1204.0,
-  "prev": 1228.0,
-  "pct": -1.95
+  "headline": "GMR Airports’ November passenger traffic falls 4.9% year on year",
+  "detail": "GMR reported 10.53 million November passengers excluding Cebu, down 4.9% year on year and up 3.5% from October. Delhi fell 7.6% year on year and Hyderabad fell 13.3%. The company cited a record November 2025 comparison base.",
+  "watch": "December passenger traffic at Delhi and Hyderabad and whether the month-on-month recovery continues.",
+  "source": "GMR Airports NSE filing, 13 Dec at 19:09 IST",
+  "source_url": "https://archives.nseindia.com/corporate/GMRINFRA_13122026190418_13122026-monthlytrafficdataNov.pdf",
+  "last": null,
+  "prev": null,
+  "pct": null
  },
  {
-  "symbol": "ICICIGI",
-  "name": "ICICI Lombard General Insurance",
+  "symbol": "PNB",
+  "name": "Punjab National Bank",
   "tags": [
-   "Regulatory",
-   "Stake purchase approval"
+   "Fundraising"
   ],
   "impact": "Medium",
-  "headline": "IRDAI clears ICICI Prudential MF to hold up to 9.95% of ICICI Lombard",
-  "detail": "ICICI Lombard disclosed at 17:19 IST on 12 December that IRDAI approved ICICI Prudential Mutual Fund acquiring up to 9.95% of its paid-up equity through its schemes. The cap includes the fund’s existing investment. The approval is valid for six months from the 11 December letter. The filing gives no details of a completed purchase.",
-  "watch": "Subsequent ownership and purchase disclosures under the approval.",
-  "source": "ICICI Lombard NSE filing, 12 Dec at 17:19 IST",
-  "source_url": "https://archives.nseindia.com/corporate/ICICIGI_12122026171655_SE_Intimation_IRDAI_Approval_for_ICICI_Pru_MF.pdf",
-  "last": 1680.0,
-  "prev": 1670.0,
-  "pct": 0.6
+  "headline": "PNB cancels Monday investor meeting tied to US$1.5 billion note programme",
+  "detail": "Punjab National Bank cancelled its 14 December institutional investor and analyst meeting related to fundraising through its Euro Medium Term Note programme. The bank had also cancelled the meetings scheduled for 10 and 11 December.",
+  "watch": "Any revised investor-meeting or issuance timetable.",
+  "source": "Punjab National Bank NSE filing, 13 Dec at 19:12 IST",
+  "source_url": "https://archives.nseindia.com/corporate/pnb2_13122026191206_Intimation_cancellationDeal_Road_Show_13122026_DS.pdf",
+  "last": null,
+  "prev": null,
+  "pct": null
  },
  {
   "symbol": "SUNPHARMA",
