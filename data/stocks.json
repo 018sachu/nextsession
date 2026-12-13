@@ -51,20 +51,20 @@
   "pct": 1.91
  },
  {
-  "symbol": "AUROPHARMA",
-  "name": "Aurobindo Pharma",
+  "symbol": "PATANJALI",
+  "name": "Patanjali Foods",
   "tags": [
-   "EU regulatory opinion"
+   "Buyback proposal"
   ],
   "impact": "Medium",
-  "headline": "CuraTeQ’s Bevqolva wins positive EMA committee opinion",
-  "detail": "Aurobindo disclosed at 21:52 IST on 11 December that the EU medicines agency’s human medicines committee recommended authorisation of CuraTeQ’s bevacizumab biosimilar Bevqolva. The committee adopted its opinion on 10 December.",
-  "watch": "The European Commission’s marketing authorisation decision.",
-  "source": "Aurobindo NSE filing, 11 Dec at 21:52 IST",
-  "source_url": "https://archives.nseindia.com/corporate/AUROPHARMA_11122026215117_LtrToSEsPressReleaseCurateq11122026.pdf",
-  "last": 1901.2,
-  "prev": 1865.3,
-  "pct": 1.92
+  "headline": "Patanjali Foods board to consider a buyback on 16 December",
+  "detail": "Patanjali Foods told NSE on 13 December that its board will consider buying back fully paid-up equity shares on 16 December. The filing gives no size, price or method.",
+  "watch": "The board decision and any terms filed with the exchanges.",
+  "source": "Patanjali Foods NSE filing, 13 Dec at 22:09 IST",
+  "source_url": "https://archives.nseindia.com/corporate/RUCHI_13122026220927_Letter_to_SE.pdf",
+  "last": null,
+  "prev": null,
+  "pct": null
  },
  {
   "symbol": "GMRAIRPORT",

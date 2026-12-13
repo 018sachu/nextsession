@@ -44,6 +44,17 @@
   "source_url": "https://www.hindustantimes.com/india-news/trade-deal-is-going-fine-trump-confirms-meeting-with-pm-modi-at-miami-g20-summit-101797099893453.html"
  },
  {
+  "id": "e-oracle-dec15",
+  "date": "2026-12-15",
+  "day": "Tue 15 Dec",
+  "time_ist": "After 02:30",
+  "event": "Oracle quarterly earnings after the US close on 14 Dec",
+  "affects": "Global tech and Indian IT sentiment",
+  "priority": "Medium",
+  "source": "Oracle Investor Relations",
+  "source_url": "https://investor.oracle.com/investor-news/news-details/2026/Oracle-Sets-the-Date-for-its-Second-Quarter-Fiscal-Year-2027-Earnings-Announcement/default.aspx"
+ },
+ {
   "id": "e-nifty-dec15",
   "date": "2026-12-15",
   "day": "Tue 15 Dec",
@@ -163,6 +174,28 @@
   "priority": "Medium",
   "source": "LiteFinance weekly calendar",
   "source_url": "https://www.litefinance.org/blog/analysts-opinions/weekly-economic-calendar-for-14122026-20122026/"
+ },
+ {
+  "id": "e-patanjali-dec16",
+  "date": "2026-12-16",
+  "day": "Wed 16 Dec",
+  "time_ist": "Time to be confirmed",
+  "event": "Patanjali Foods board considers an equity share buyback",
+  "affects": "Patanjali Foods",
+  "priority": "Medium",
+  "source": "Patanjali Foods NSE filing, 13 Dec at 22:09 IST",
+  "source_url": "https://archives.nseindia.com/corporate/RUCHI_13122026220927_Letter_to_SE.pdf"
+ },
+ {
+  "id": "e-accenture-dec17",
+  "date": "2026-12-17",
+  "day": "Thu 17 Dec",
+  "time_ist": "17:30 call",
+  "event": "Accenture quarterly earnings, with the release before the call",
+  "affects": "Indian IT services and global tech sentiment",
+  "priority": "Medium",
+  "source": "Accenture newsroom",
+  "source_url": "https://newsroom.accenture.com/news/2026/accenture-to-announce-first-quarter-fiscal-2027-results"
  },
  {
   "id": "e-boe",
