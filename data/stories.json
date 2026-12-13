@@ -48,20 +48,20 @@
   "updated": "Fri 11 Dec 2026, 16:08 IST"
  },
  {
-  "id": "b-max-estates-delhi",
-  "section": "background",
+  "id": "t-canada-india-cepa",
+  "section": "top",
   "rank": 4,
-  "priority": "Medium",
-  "headline": "Max Estates completes ₹420.23 crore Delhi land share swap",
-  "what": "Max Estates disclosed on 12 December that it completed the acquisition of nine companies that together hold about 84.7 acres in Sector 3, Najafgarh, Delhi. It paid through a share swap, issuing 70,33,162 shares at ₹597.50 each, and now owns all nine companies.",
-  "who": "Max Estates and listed developers with projects in the Delhi region",
-  "why": "The deal adds a sizeable Delhi development site to Max Estates and expands its outstanding share count.",
-  "watch": "Project plans, approvals and development timelines for the site.",
-  "symbols": "MAXESTATES",
-  "source": "Max Estates NSE filing, 12 Dec at 19:43 IST",
-  "source_url": "https://archives.nseindia.com/corporate/MEL_12122026194302_20261212AcquisitionLOCs.pdf",
-  "event_time": "Sat 12 Dec, NSE filing at 19:43 IST",
-  "updated": "Sat 12 Dec 2026, 20:06 IST"
+  "priority": "High",
+  "headline": "India and Canada conclude trade agreement negotiations",
+  "what": "India and Canada announced that they had completed talks on a Comprehensive Economic Partnership Agreement after seven negotiating rounds. The governments aim to sign in 2027 and have set a goal of C$70 billion in bilateral trade by 2030.",
+  "who": "Textile, leather, jewellery and seafood exporters, plus agriculture, energy and critical-minerals businesses",
+  "why": "The agreement sets out broader market access for goods and services and a framework for investment. Tariff changes depend on the agreement entering into force.",
+  "watch": "Publication of the tariff schedules and product-level terms, followed by signing and an effective date.",
+  "symbols": "",
+  "source": "India–Canada joint statement via PIB, 13 Dec at 03:29 IST",
+  "source_url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2348952&lang=2&reg=48",
+  "event_time": "Sun 13 Dec, joint statement at 03:29 IST",
+  "updated": "Sun 13 Dec 2026, 07:05 IST"
  },
  {
   "id": "t-cpi",
@@ -128,8 +128,8 @@
   "updated": "Sat 12 Dec 2026, 18:58 IST"
  },
  {
-  "id": "t-sun-organon",
-  "section": "top",
+  "id": "b-sun-organon",
+  "section": "background",
   "rank": 4,
   "priority": "High",
   "headline": "Sun Pharma completes Organon acquisition at $14 per share",
