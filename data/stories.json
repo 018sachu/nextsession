@@ -82,7 +82,7 @@
  {
   "id": "b-asian-energy-oilmax",
   "section": "background",
-  "rank": 2,
+  "rank": 3,
   "priority": "Medium",
   "headline": "Asian Energy gets final regulatory clearance for Oilmax merger",
   "what": "Asian Energy Services said the Ministry of Petroleum and Natural Gas issued its no-objection letter on 13 December for the merger by absorption of Oilmax Energy. The company said it was the final regulatory approval required after the Mumbai NCLT sanctioned the scheme.",
@@ -98,7 +98,7 @@
  {
   "id": "b-black-box-hyperscale-order",
   "section": "background",
-  "rank": 3,
+  "rank": 4,
   "priority": "Medium",
   "headline": "Black Box discloses a U.S. data-centre award worth over $500 million",
   "what": "Black Box said a global hyperscaler awarded it fibre connectivity and network work for a U.S. data centre. The award includes over $300 million in new work and converts about $200 million of interim authorizations already in its backlog into a firm order. The company expects delivery over 24–36 months.",
@@ -114,7 +114,7 @@
  {
   "id": "b-sun-organon",
   "section": "background",
-  "rank": 4,
+  "rank": 5,
   "priority": "High",
   "headline": "Sun Pharma completes Organon acquisition at $14 per share",
   "what": "Sun Pharma confirmed the closing on 11 December. The all-cash transaction acquired all outstanding Organon shares at $14 each, making Organon a wholly owned subsidiary.",
@@ -130,7 +130,7 @@
  {
   "id": "b-usfut",
   "section": "background",
-  "rank": 1,
+  "rank": 2,
   "priority": "Medium",
   "headline": "US stock futures open the week higher after two losing weeks",
   "what": "When US index futures reopened on Sunday evening, S&P 500 futures were up about 0.5% and Dow futures about 156 points (0.3%) at 6:06 p.m. ET (04:36 IST Monday), according to CNBC figures cited by MLQ.ai. The S&P 500 lost 3.2% and the Dow 3.5% last week.",
@@ -142,5 +142,21 @@
   "source_url": "https://mlq.ai/news/us-stock-futures-rise-after-wall-streets-second-straight-weekly-loss",
   "event_time": "Sun 13 Dec, 6:06 p.m. ET (Mon 14 Dec, 04:36 IST)",
   "updated": "Mon 14 Dec 2026, 05:15 IST"
+ },
+ {
+  "id": "b-asia-open",
+  "section": "background",
+  "rank": 1,
+  "priority": "Medium",
+  "headline": "Kospi and Nikkei rebound at Monday's open; Tankan improves",
+  "what": "South Korea's Kospi opened 1.95% higher at 5,163.16 and stood at 5,171.88 (+2.12%) at 09:10 Seoul time, after Friday's 5.36% fall, led by chipmakers. Japan's Nikkei 225 was up 1.54% shortly after the open, per CNBC. The Bank of Japan's December Tankan showed the large-manufacturer sentiment index rising 3 points to +27.",
+  "who": "Asian risk sentiment; Indian IT, metals and other globally linked sectors",
+  "why": "Friday's steep falls in Seoul and Tokyo followed the US tech sell-off; Monday's opening moves are the first regional read before India's open.",
+  "watch": "Hong Kong and Shanghai openings around 07:00 IST, foreign selling in Seoul and GIFT Nifty before 09:15 IST.",
+  "symbols": "",
+  "source": "Bloomingbit; MLQ.ai citing CNBC",
+  "source_url": "https://en.bloomingbit.io/feed/news/126502",
+  "event_time": "Mon 14 Dec, 05:30–05:40 IST",
+  "updated": "Mon 14 Dec 2026, 06:20 IST"
  }
 ]
