@@ -5,15 +5,15 @@
   "rank": 1,
   "priority": "High",
   "headline": "Tanker hit off Oman as US disputes Iran’s Hormuz mine claims",
-  "what": "Iran’s Revolutionary Guards said on Sunday that five tankers hit mines in the Strait of Hormuz; U.S. Central Command called the claim false and said the main lanes remain clear. Separately, the UK Maritime Trade Operations agency said a tanker leaving the strait was struck by an unidentified projectile about 11 nautical miles northeast of Limah, Oman, at 00:05 GMT Monday (05:35 IST), starting a fire on board, with no casualties reported. February Brent futures traded at $85.54 at 08:51 IST, up 0.91% from Friday’s $84.77 close (Yahoo Finance), and WTI was near $77 in Asian trade. Reuters reported Friday’s rupee close at 92.42 per dollar.",
+  "what": "Iran’s Revolutionary Guards said on Sunday that five tankers hit mines in the Strait of Hormuz; U.S. Central Command called the claim false and said the main lanes remain clear. Separately, the UK Maritime Trade Operations agency said a tanker leaving the strait was struck by an unidentified projectile about 11 nautical miles northeast of Limah, Oman, at 00:05 GMT Monday (05:35 IST), starting a fire on board, with no casualties reported. February Brent futures traded at $85.66 at 09:48 IST, up 1.05% from Friday’s $84.77 close (Yahoo Finance), and WTI was near $77 in Asian trade. Reuters reported Friday’s rupee close at 92.42 per dollar. Reuters reported at 09:12 IST that Iran’s Revolutionary Guards said they had targeted a site in Kuwait. Kuwait’s army said its air defences were responding to drone threats.",
   "who": "Oil marketers, paints, aviation and other crude-sensitive sectors; the rupee and bond yields",
   "why": "The incidents follow a sharp drop in crude on Friday, and Hormuz shipments remain below prewar levels. Crude prices matter for India’s import bill, inflation and the rupee.",
   "watch": "Further UKMTO or operator reports on the vessel, and the next Brent, GIFT Nifty and rupee readings.",
   "symbols": "BPCL, IOC, HINDPETRO, ONGC, USDINR",
-  "source": "UKMTO vessel warning; Reuters on the Iranian claims and U.S. response",
-  "source_url": "https://www.ukmto.org/-/media/ukmto/products/20261214-ukmto_warning_241-26.pdf?rev=59fb4ef1f2674df3a9704c8bc49fe68e#page=1",
+  "source": "Reuters on Kuwait; UKMTO on the Oman tanker",
+  "source_url": "https://www.reuters.com/world/middle-east/irans-irgc-says-it-targeted-us-drone-communication-centre-kuwait-2026-12-14/",
   "event_time": "Sun 13 Dec (Iranian claims); Mon 14 Dec, 01:11 IST (U.S. response); 05:35 IST (tanker strike)",
-  "updated": "Mon 14 Dec 2026, 09:08 IST"
+  "updated": "Mon 14 Dec 2026, 10:01 IST"
  },
  {
   "id": "t-us-india-trade-close",
@@ -69,7 +69,7 @@
   "rank": 5,
   "priority": "High",
   "headline": "India's November CPI due Monday; Nifty expiry Tuesday",
-  "what": "On Monday 14 December, India’s November wholesale and producer price indices are expected at noon. MoSPI has confirmed Monday for November retail inflation, with its standard 16:00 IST release time falling after the NSE cash close. Nifty weekly options expire on Tuesday 15 December. The median forecasts in Reuters’ 9 December poll were 6.30% year over year for CPI (October 6.09%) and 11.95% for WPI (October 12.29%).",
+  "what": "On Monday 14 December, India’s November wholesale and producer price indices are expected at noon. MoSPI has confirmed Monday for November retail inflation, with its standard 16:00 IST release time falling after the NSE cash close. Nifty weekly options expire on Tuesday 15 December. The median forecasts in Reuters’ 9 December poll were 6.30% year over year for CPI (October 6.09%) and 11.95% for WPI (October 12.29%). At 09:59 IST, NSE showed Nifty at 25,910.55 (-0.04%) after opening at 25,989.15. Bank Nifty was at 64,349.20 (-0.32%) and Nifty PSU Bank at 9,652.40 (-1.99%) (cash session).",
   "who": "Banks and rate-sensitive stocks, bond yields, the rupee, Nifty options traders",
   "why": "The inflation print feeds into expectations for RBI policy and bond yields; Nifty open interest is heavy at the 26,000 call and 25,000 put strikes.",
   "watch": "The noon wholesale price release, the 16:00 IST CPI print and option open interest into Tuesday’s expiry.",
@@ -77,7 +77,7 @@
   "source": "Reuters economist poll; MoSPI publication date",
   "source_url": "https://www.reuters.com/world/india/indias-inflation-likely-rose-november-elevated-food-prices-2026-12-09/",
   "event_time": "Mon 14 Dec, 16:00 IST (CPI)",
-  "updated": "Mon 14 Dec 2026, 09:08 IST"
+  "updated": "Mon 14 Dec 2026, 10:01 IST"
  },
  {
   "id": "b-asia-open",

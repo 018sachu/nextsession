@@ -264,6 +264,17 @@
   "source_url": "https://www.banking.senate.gov/hearings/oversight-of-u-s-export-controls/"
  },
  {
+  "id": "e-carlsberg-dec17",
+  "date": "2026-12-17",
+  "day": "Thu 17 Dec",
+  "time_ist": "Subscription opens",
+  "event": "Carlsberg India IPO opens at ₹404–425 (closes 21 Dec)",
+  "affects": "Primary market and listed brewers. Anchor bidding is on 16 Dec. The ₹3,673 crore offer at the upper end is entirely a sale by the parent.",
+  "priority": "Medium",
+  "source": "Carlsberg India red herring prospectus; price band and size reported by Reuters",
+  "source_url": "https://carlsbergindia.com/media/fnhp1h4a/rhp-filing-version-ii-signed.pdf#page=1"
+ },
+ {
   "id": "e-micron-dec18",
   "date": "2026-12-18",
   "day": "Fri 18 Dec",
