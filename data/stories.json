@@ -5,7 +5,7 @@
   "rank": 1,
   "priority": "High",
   "headline": "November wholesale inflation eases to 11.92%; CPI due at 16:00",
-  "what": "India’s provisional wholesale inflation eased to 11.92% year over year in November from 12.29% in October, slightly below the 11.95% Reuters poll median. Fuel and power inflation slowed to 31.22% from 32.84%. The statistics ministry is due to release November CPI at 16:00 IST. Reuters’ median forecast is 6.30% year over year, versus 6.09% in October. Nifty weekly options expire on Tuesday 15 December. At 13:55 IST, NSE showed Nifty at 25,863.85 (-0.22%), Bank Nifty at 64,143.45 (-0.63%) and Nifty PSU Bank at 9,543.55 (-3.10%) (cash session).",
+  "what": "India’s provisional wholesale inflation eased to 11.92% year over year in November from 12.29% in October, slightly below the 11.95% Reuters poll median. Fuel and power inflation slowed to 31.22% from 32.84%. The statistics ministry is due to release November CPI at 16:00 IST. Reuters’ median forecast is 6.30% year over year, versus 6.09% in October. Nifty weekly options expire on Tuesday 15 December. Latest intraday readings found this run: at 13:55 IST NSE showed the Nifty 50 at 25,863.85 (-0.22%), Bank Nifty at 64,143.45 (-0.63%) and Nifty PSU Bank at 9,543.55 (-3.10%); DSIJ put the BSE Sensex at 84,144.49 (-0.54%) at about 12:18 IST. No later quote with a time stamp was available by 15:08 IST.",
   "who": "Banks and rate-sensitive stocks, bond yields, the rupee, Nifty options traders",
   "why": "The inflation print feeds into expectations for RBI policy and bond yields; Nifty open interest is heavy at the 26,000 call and 25,000 put strikes.",
   "watch": "The 16:00 IST CPI release and positioning into Tuesday’s Nifty expiry.",
@@ -13,12 +13,28 @@
   "source": "DPIIT via PIB; Reuters economist poll and NSE market indices",
   "source_url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2349238&lang=1&reg=48",
   "event_time": "Mon 14 Dec, 12:00 IST (WPI); 16:00 IST (CPI due)",
-  "updated": "Mon 14 Dec 2026, 13:58 IST"
+  "updated": "Mon 14 Dec 2026, 15:08 IST"
+ },
+ {
+  "id": "t-psu-pension",
+  "section": "top",
+  "rank": 2,
+  "priority": "High",
+  "headline": "PSU banks slide after Supreme Court orders pension revision",
+  "what": "In MC Singla v. Union of India, a bench of Justices Vikram Nath and Sandeep Mehta ruled on Friday 11 December that banks which were Indian Banks' Association members when the 29 October 1993 bipartite settlement was signed must update retirees' pensions on the lines of RBI pensioners. Banks have three months to do the exercise, and revised pension and arrears run from 1 March 2019. Counsel for the pensioners put the extra yearly cost at about ₹3,524 crore, before arrears; the banks have not given a figure. On Monday the Nifty PSU Bank index was the weakest sector, down about 3% by early afternoon, with Union Bank and PNB down more than 4% and every index member lower, per Business Standard and Free Press Journal.",
+  "who": "SBI, PNB, Union Bank, Bank of Baroda, Canara Bank, Bank of India, Bank of Maharashtra and other PSU lenders; Bank Nifty",
+  "why": "A recurring pension cost plus about eight years of arrears would come out of PSU bank earnings and capital, and SBI has a large weight in Bank Nifty and Nifty.",
+  "watch": "Any bank disclosures or management comments on the likely cost, IBA or government responses, and how PSU banks close today.",
+  "symbols": "SBIN, PNB, UNIONBANK, BANKBARODA, CANBK, BANKINDIA",
+  "source": "Business Standard (12:00 IST); Bar & Bench on the judgment; Free Press Journal",
+  "source_url": "https://www.business-standard.com/markets/news/nifty-psu-bank-index-slides-over-2-pnb-down-4-what-s-behind-the-fall-126121400366_1.html",
+  "event_time": "Fri 11 Dec (judgment); Mon 14 Dec (market reaction)",
+  "updated": "Mon 14 Dec 2026, 15:08 IST"
  },
  {
   "id": "t-oil",
   "section": "top",
-  "rank": 2,
+  "rank": 3,
   "priority": "High",
   "headline": "Tanker hit off Oman as US disputes Iran’s Hormuz mine claims",
   "what": "At about 12:18 IST, DSIJ reported the Nifty 50 at 25,814.85 (down 106.95 points, -0.41%) and the BSE Sensex at 84,144.49 (down 460.70 points, -0.54%), against Friday's closes of 25,921.80 and 84,605.19; NSE had shown the Nifty at 25,822.20 at 12:06 IST after a 25,989.15 open. PSU lenders including SBI, Union Bank of India, PNB and Canara Bank were among the weakest names, while pharma and media stocks held up, per DSIJ and Business Standard. In Asia, the Nikkei 225 closed 1.94% higher at 58,683.56 and the Kospi 1.32% higher at 5,131.25. Iran’s Revolutionary Guards said on Sunday that five tankers hit mines in the Strait of Hormuz; U.S. Central Command called the claim false and said the main lanes remain clear. Separately, the UK Maritime Trade Operations agency said a tanker leaving the strait was struck by an unidentified projectile about 11 nautical miles northeast of Limah, Oman, at 00:05 GMT Monday (05:35 IST), starting a fire on board, with no casualties reported. February Brent futures traded at $85.43 at 13:46 IST, up 0.78% from Friday’s $84.77 close (Yahoo Finance), and WTI was near $77 in Asian trade. Reuters reported Friday’s rupee close at 92.42 per dollar. Reuters reported at 09:12 IST that Iran’s Revolutionary Guards said they had targeted a site in Kuwait. Kuwait’s army said its air defences were responding to drone threats.",
@@ -29,12 +45,12 @@
   "source": "DSIJ (12:18 IST Nifty and Sensex); NSE (12:06 IST Nifty); Reuters on Kuwait; UKMTO on the Oman tanker; HK MoneyClub for Asian closes",
   "source_url": "https://insights.dsij.in/dsijarticledetail/sensex-falls-460-points-nifty-50-slips-below-25850-psu-bank-stocks-under-pressure-60970",
   "event_time": "Sun 13 Dec (Iranian claims); Mon 14 Dec, 01:11 IST (U.S. response); 05:35 IST (tanker strike)",
-  "updated": "Mon 14 Dec 2026, 13:58 IST"
+  "updated": "Mon 14 Dec 2026, 15:08 IST"
  },
  {
   "id": "t-us-india-trade-close",
   "section": "top",
-  "rank": 3,
+  "rank": 4,
   "priority": "High",
   "headline": "Trump says the US is close to a trade deal with India",
   "what": "Speaking to reporters at Miami airport on Sunday evening (US time), President Trump said Washington was \"getting very close with India\" on a trade agreement, without giving a timeline. Prime Minister Modi arrived in Miami the same day for the G20 Leaders' Summit, and a US official had earlier said a 'substantial completion' announcement was possible during the summit.",
@@ -50,7 +66,7 @@
  {
   "id": "t-maruti-supplier-fire",
   "section": "top",
-  "rank": 4,
+  "rank": 5,
   "priority": "High",
   "headline": "Maruti warns supplier fire may affect Haryana production",
   "what": "Maruti Suzuki disclosed that a fire at one of its suppliers on 12 December disrupted component supplies. It said production at its Haryana facilities was likely to be affected and was assessing the extent. Its Gujarat facility was unaffected.",
@@ -62,22 +78,6 @@
   "source_url": "https://archives.nseindia.com/corporate/MARUTIASHISH_12122026215643_StxIntimation_Fireincident_MSILSupplier_12Dec2026.pdf",
   "event_time": "Sat 12 Dec, NSE filing at 22:05 IST",
   "updated": "Sat 12 Dec 2026, 23:06 IST"
- },
- {
-  "id": "t-reliance",
-  "section": "top",
-  "rank": 5,
-  "priority": "High",
-  "headline": "Reliance to pay ₹16,371 crore to settle KG-D6 gas dispute",
-  "what": "Reliance Industries said it will pay the government ₹16,371 crore in two equal instalments, due December 2026 and April 2027, to settle the decade-old claim that it produced gas that had migrated from neighbouring ONGC blocks. The mediated deal carries no admission of liability; the Supreme Court disposed of Reliance's appeal in terms of the settlement on Friday. BP, which holds the remaining third of the block, is negotiating separately.",
-  "who": "Reliance Industries, the Nifty's largest weight; ONGC and BP",
-  "why": "It removes a long-running legal overhang, but the payment is a sizeable cash outflow; Reliance had fallen for four sessions to Thursday.",
-  "watch": "How the payment is accounted for in Reliance's December-quarter results and any brokerage revisions.",
-  "symbols": "RELIANCE, ONGC",
-  "source": "Millennium Post",
-  "source_url": "https://www.millenniumpost.in/business/reliance-to-pay-centre-16371-crore-to-settle-decade-long-kg-basin-gas-dispute-686554",
-  "event_time": "Fri 11 Dec, 14:09 IST",
-  "updated": "Fri 11 Dec 2026, 16:08 IST"
  },
  {
   "id": "b-asia-open",
@@ -96,25 +96,9 @@
   "updated": "Mon 14 Dec 2026, 07:10 IST"
  },
  {
-  "id": "b-raw-sugar-import",
-  "section": "background",
-  "rank": 2,
-  "priority": "Medium",
-  "headline": "India adds a duty-free route for raw sugar imports",
-  "what": "The Directorate General of Foreign Trade opened a registration-certificate route for duty-free raw sugar imports through 31 July 2027. Importers must hold a valid certificate before filing the bill of entry, and the route is subject to the relevant Department of Revenue notification. The existing one-million-tonne tariff-rate quota continues through 31 March 2027.",
-  "who": "Sugar mills, refiners and bulk sugar users",
-  "why": "The new route can add to domestic supply and affect sugar prices and mill margins.",
-  "watch": "Registration volumes, landed costs and domestic sugar prices.",
-  "symbols": "BALRAMCHIN, EIDPARRY, TRIVENI",
-  "source": "DGFT notification 54/2026-27, 12 Dec",
-  "source_url": "https://a2ztaxcorp.net/wp-content/uploads/2026/12/Notification-No-54-1.pdf",
-  "event_time": "Sat 12 Dec (DGFT notification)",
-  "updated": "Mon 14 Dec 2026, 08:03 IST"
- },
- {
   "id": "t-canada-india-cepa",
   "section": "background",
-  "rank": 3,
+  "rank": 2,
   "priority": "Medium",
   "headline": "India and Canada conclude trade agreement negotiations",
   "what": "India and Canada announced that they had completed talks on a Comprehensive Economic Partnership Agreement after seven negotiating rounds. The governments aim to sign in 2027 and have set a goal of C$70 billion in bilateral trade by 2030.",
@@ -130,7 +114,7 @@
  {
   "id": "b-black-box-hyperscale-order",
   "section": "background",
-  "rank": 4,
+  "rank": 3,
   "priority": "Medium",
   "headline": "Black Box discloses a U.S. data-centre award worth over $500 million",
   "what": "Black Box said a global hyperscaler awarded it fibre connectivity and network work for a U.S. data centre. The award includes over $300 million in new work and converts about $200 million of interim authorizations already in its backlog into a firm order. The company expects delivery over 24–36 months.",
@@ -144,19 +128,19 @@
   "updated": "Mon 14 Dec 2026, 02:59 IST"
  },
  {
-  "id": "b-sun-organon",
+  "id": "t-reliance",
   "section": "background",
-  "rank": 5,
+  "rank": 4,
   "priority": "High",
-  "headline": "Sun Pharma completes Organon acquisition at $14 per share",
-  "what": "Sun Pharma confirmed the closing on 11 December. The all-cash transaction acquired all outstanding Organon shares at $14 each, making Organon a wholly owned subsidiary.",
-  "who": "Sun Pharma, pharmaceutical peers and index investors",
-  "why": "The acquisition adds Organon’s women’s health, established brands and biosimilars businesses to Sun Pharma.",
-  "watch": "How Sun Pharma reports the financing, integration and combined business results.",
-  "symbols": "SUNPHARMA",
-  "source": "Sun Pharma filing to NSE, 11 Dec at 19:17 IST",
-  "source_url": "https://archives.nseindia.com/corporate/SUNSEC_11122026191730_Sun_Organon_Completion_SE_Intimation.pdf",
-  "event_time": "Fri 11 Dec, NSE filing at 19:17 IST",
-  "updated": "Sat 12 Dec 2026, 10:05 IST"
+  "headline": "Reliance to pay ₹16,371 crore to settle KG-D6 gas dispute",
+  "what": "Reliance Industries said it will pay the government ₹16,371 crore in two equal instalments, due December 2026 and April 2027, to settle the decade-old claim that it produced gas that had migrated from neighbouring ONGC blocks. The mediated deal carries no admission of liability; the Supreme Court disposed of Reliance's appeal in terms of the settlement on Friday. BP, which holds the remaining third of the block, is negotiating separately.",
+  "who": "Reliance Industries, the Nifty's largest weight; ONGC and BP",
+  "why": "It removes a long-running legal overhang, but the payment is a sizeable cash outflow; Reliance had fallen for four sessions to Thursday.",
+  "watch": "How the payment is accounted for in Reliance's December-quarter results and any brokerage revisions.",
+  "symbols": "RELIANCE, ONGC",
+  "source": "Millennium Post",
+  "source_url": "https://www.millenniumpost.in/business/reliance-to-pay-centre-16371-crore-to-settle-decade-long-kg-basin-gas-dispute-686554",
+  "event_time": "Fri 11 Dec, 14:09 IST",
+  "updated": "Fri 11 Dec 2026, 16:08 IST"
  }
 ]
