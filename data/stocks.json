@@ -50,6 +50,22 @@
   "pct": 0.86
  },
  {
+  "symbol": "DELHIVERY",
+  "name": "Delhivery",
+  "tags": [
+   "Business transfer"
+  ],
+  "impact": "Medium",
+  "headline": "Delhivery approves last-mile business transfer to its subsidiary",
+  "detail": "The board approved transferring the last-mile delivery business as a going concern to wholly owned Delhivery InCity Services for a lump-sum cash payment based on an independent valuation. Delhivery said ultimate control and economic ownership stay within the group. The filing gave no transfer price.",
+  "watch": "Completion of the transfer and any disclosure of the valuation or operating impact.",
+  "source": "Delhivery filing to NSE, 14 Dec at 17:45 IST",
+  "source_url": "https://nsearchives.nseindia.in/corporate/DELHIVERYLTD_14122026174537_OutcomeOfBM14122026_sd.pdf",
+  "last": null,
+  "prev": null,
+  "pct": null
+ },
+ {
   "symbol": "SAIL",
   "name": "Steel Authority of India",
   "tags": [
@@ -65,22 +81,6 @@
   "last": 155.95,
   "prev": 156.9,
   "pct": -0.61
- },
- {
-  "symbol": "RADICO",
-  "name": "Radico Khaitan",
-  "tags": [
-   "Volume update"
-  ],
-  "impact": "Medium",
-  "headline": "Radico’s Magic Moments vodka passes 8.6 million cases in FY27",
-  "detail": "Radico said its Magic Moments brand sold more than 8.6 million cases in the first nine months of FY27, exceeding its full-year FY26 volume. Sales volumes grew more than 47% year over year from April through November 2026.",
-  "watch": "December-quarter volume and revenue disclosures.",
-  "source": "Radico Khaitan filing to NSE, 14 Dec at 08:36 IST",
-  "source_url": "https://archives.nseindia.com/corporate/RADICO_14122026083327_PressRelease141226.pdf",
-  "last": 4605.0,
-  "prev": 4650.4,
-  "pct": -0.98
  },
  {
   "symbol": "BANDHANBNK",

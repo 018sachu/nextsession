@@ -5,15 +5,15 @@
   "rank": 1,
   "priority": "High",
   "headline": "November CPI rises to 6.17%, below the Reuters forecast",
-  "what": "India’s provisional November retail inflation rose to 6.17% year over year from 6.09% in October. The reading was below the 6.30% Reuters poll median and above the RBI’s 6% upper tolerance limit. Food inflation increased to 9.04% from 8.94%. Separately, the provisional wholesale inflation rate eased to 11.92% from 12.29%. At 15:40 IST on Monday, NSE showed Nifty at 25,931.50 (+0.04%), Bank Nifty at 64,391.65 (-0.25%) and Nifty PSU Bank at 9,593.90 (-2.59%).",
+  "what": "India’s provisional November retail inflation rose to 6.17% year over year from 6.09% in October. The reading was below the 6.30% Reuters poll median and above the RBI’s 6% upper tolerance limit. Food inflation increased to 9.04% from 8.94%. Separately, the provisional wholesale inflation rate eased to 11.92% from 12.29%. NSE’s Monday closing file put Nifty at 25,931.50 (+0.04%), Bank Nifty at 64,391.65 (-0.25%) and Nifty PSU Bank at 9,593.90 (-2.59%).",
   "who": "Banks and rate-sensitive stocks, bond yields, the rupee, Nifty options traders",
   "why": "Inflation informs rate expectations and trading in bonds, the rupee and rate-sensitive stocks.",
   "watch": "Rupee and bond yields after the inflation release and Tuesday’s Nifty expiry.",
   "symbols": "NIFTY, BANKNIFTY",
-  "source": "Ministry of Statistics and Programme Implementation; Reuters poll and NSE indices",
+  "source": "MoSPI; Reuters poll; NSE closing-index file for 14 December",
   "source_url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2349348&lang=1&reg=3",
   "event_time": "Mon 14 Dec, 12:00 IST (WPI); 16:00 IST (CPI)",
-  "updated": "Mon 14 Dec 2026, 16:03 IST"
+  "updated": "Mon 14 Dec 2026, 18:04 IST"
  },
  {
   "id": "t-psu-pension",
@@ -37,7 +37,7 @@
   "rank": 3,
   "priority": "High",
   "headline": "QatarEnergy cuts Petronet’s 2027 LNG deliveries by one-third",
-  "what": "Petronet LNG said QatarEnergy’s delivery plan for contract year 2027 cuts annual volumes by one-third after damage to its production facilities. Petronet said the force majeure continues and the financial impact remains unquantified. UK Maritime Trade Operations reported a tanker was struck by an unidentified projectile near Oman early Monday. Kuwait’s army later said it had responded to drone threats. February Brent futures were at $85.88 at 16:48 IST on Monday, up 1.31% from Friday’s close.",
+  "what": "Petronet LNG said QatarEnergy’s delivery plan for contract year 2027 cuts annual volumes by one-third after damage to its production facilities. Petronet said the force majeure continues and the financial impact remains unquantified. UK Maritime Trade Operations reported a tanker was struck by an unidentified projectile near Oman early Monday. Kuwait’s army later said it had responded to drone threats. February Brent futures were at $85.56 at 17:50 IST on Monday, up 0.93% from Friday’s close.",
   "who": "Petronet LNG, its customers GAIL, Indian Oil and BPCL, and other firms exposed to energy prices",
   "why": "The LNG reduction affects contracted supplies to India. Separate shipping risks and higher Brent also matter for the import bill and the rupee.",
   "watch": "Replacement LNG supply, available regasification capacity and any Petronet estimate of the financial impact.",
@@ -45,7 +45,7 @@
   "source": "Petronet LNG filing to NSE; UKMTO vessel warning and Yahoo Finance Brent quote",
   "source_url": "https://nsearchives.nseindia.in/corporate/PETRONET_14122026160639_Dec2026forcemajeuresi.pdf",
   "event_time": "Mon 14 Dec, 16:06 IST (NSE filing); 05:35 IST (Oman tanker incident)",
-  "updated": "Mon 14 Dec 2026, 17:01 IST"
+  "updated": "Mon 14 Dec 2026, 18:04 IST"
  },
  {
   "id": "t-dec15-expiry",
