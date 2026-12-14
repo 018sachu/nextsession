@@ -99,22 +99,6 @@
   "pct": -0.63
  },
  {
-  "symbol": "PATANJALI",
-  "name": "Patanjali Foods",
-  "tags": [
-   "Buyback proposal"
-  ],
-  "impact": "Medium",
-  "headline": "Patanjali Foods board to consider a buyback on 16 December",
-  "detail": "Patanjali Foods told NSE on 13 December that its board will consider buying back fully paid-up equity shares on 16 December. The filing gives no size, price or method.",
-  "watch": "The board decision and any terms filed with the exchanges.",
-  "source": "Patanjali Foods NSE filing, 13 Dec at 22:09 IST",
-  "source_url": "https://archives.nseindia.com/corporate/RUCHI_13122026220927_Letter_to_SE.pdf",
-  "last": 333.5,
-  "prev": 394.55,
-  "pct": -15.47
- },
- {
   "symbol": "BANDHANBNK",
   "name": "Bandhan Bank",
   "tags": [
@@ -162,6 +146,22 @@
   "last": 1942.0,
   "prev": 1959.5,
   "pct": -0.89
+ },
+ {
+  "symbol": "COALINDIA",
+  "name": "Coal India",
+  "tags": [
+   "Battery storage"
+  ],
+  "impact": "Medium",
+  "headline": "Coal India awards Telangana battery-storage contract to Pace Digitek",
+  "detail": "Pace Digitek told NSE it received a ₹1,073.74 crore letter of acceptance from Coal India, including GST, for a 187.5 MW / 750 MWh battery storage project at Choutuppal, Telangana. The award includes 15 years of operation and maintenance. Pace said it expects commercial operation within 11 months of the award.",
+  "watch": "The project’s construction and commissioning milestones.",
+  "source": "Pace Digitek filing to NSE, 14 Dec at 11:47 IST",
+  "source_url": "https://nsearchives.nseindia.in/corporate/PACE_14122026114723_Order_Intimation-Coal_India.pdf",
+  "last": null,
+  "prev": null,
+  "pct": null
  },
  {
   "symbol": "AMBUJACEM",
