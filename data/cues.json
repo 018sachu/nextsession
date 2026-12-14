@@ -99,7 +99,7 @@
  },
  {
   "id": "kospi",
-  "group": "Asia (Mon morning)",
+  "group": "Asia (Mon close)",
   "name": "Kospi",
   "level": 5131.24,
   "change": 66.92,
@@ -113,7 +113,7 @@
  },
  {
   "id": "nikkei",
-  "group": "Asia (Mon morning)",
+  "group": "Asia (Mon close)",
   "name": "Nikkei 225",
   "level": 58683.56,
   "change": 1118.95,
@@ -127,13 +127,13 @@
  },
  {
   "id": "hsi",
-  "group": "Asia (Mon morning)",
+  "group": "Asia (Mon close)",
   "name": "Hang Seng",
   "level": 22332.37,
   "change": 104.96,
   "change_pct": 0.47,
   "good_when": "up",
-  "as_of": "14 Dec, 13:38 IST (session quote)",
+  "as_of": "14 Dec, 13:38 IST (close; HK market shut 13:30 IST)",
   "note": "Regular-session index reading. Change is versus the previous close.",
   "source": "Yahoo Finance",
   "source_url": "https://finance.yahoo.com/quote/%5EHSI/",
@@ -141,7 +141,7 @@
  },
  {
   "id": "shcomp",
-  "group": "Asia (Mon morning)",
+  "group": "Asia (Mon close)",
   "name": "Shanghai Composite",
   "level": 3632.59,
   "change": 3.49,
