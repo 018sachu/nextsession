@@ -1,22 +1,5 @@
 [
  {
-  "symbol": "RELIANCE",
-  "name": "Reliance Industries",
-  "tags": [
-   "Legal settlement",
-   "Index heavyweight"
-  ],
-  "impact": "High",
-  "headline": "Reliance to pay ₹16,371 crore to settle KG-D6 gas claim",
-  "detail": "Reliance said on 11 December it will pay the government ₹16,371 crore in two equal instalments of about ₹8,185.5 crore (December 2026 and April 2027) to settle the KG-D6 gas migration dispute, covering its 66.67% share, without admitting liability. The government's original 2016 claim was about $1.55 billion, later revised. BP is negotiating its share separately. The stock had fallen 3.48% on 10 December.",
-  "watch": "Accounting of the payment in December-quarter results and brokerage reactions.",
-  "source": "Millennium Post",
-  "source_url": "https://www.millenniumpost.in/business/reliance-to-pay-centre-16371-crore-to-settle-decade-long-kg-basin-gas-dispute-686554",
-  "last": 1283.7,
-  "prev": 1284.7,
-  "pct": -0.08
- },
- {
   "symbol": "PNB",
   "name": "Punjab National Bank",
   "tags": [
@@ -67,6 +50,55 @@
   "pct": 0.86
  },
  {
+  "symbol": "LT",
+  "name": "Larsen & Toubro",
+  "tags": [
+   "Stake purchase",
+   "AI infrastructure"
+  ],
+  "impact": "Medium",
+  "headline": "Nvidia invests ₹218.60 crore for 14.04% of L&T’s LTN Compute",
+  "detail": "L&T disclosed the allotment of shares to Nvidia in its AI infrastructure and data-centre unit, LTN Compute. L&T’s wholly owned Vyoma.AI subscribed ₹1,238.50 crore for additional shares and holds 85.96%.",
+  "watch": "Company disclosures on facilities, capacity and commissioning milestones.",
+  "source": "L&T NSE filing, 14 Dec at 20:08 IST",
+  "source_url": "https://nsearchives.nseindia.in/corporate/AB_14122026200800_SEIntimation_Saleofdisposal_LTNCPL.pdf",
+  "last": null,
+  "prev": null,
+  "pct": null
+ },
+ {
+  "symbol": "KOTAKBANK",
+  "name": "Kotak Mahindra Bank",
+  "tags": [
+   "Operational update"
+  ],
+  "impact": "Medium",
+  "headline": "Kotak Mahindra Bank says digital services are restored",
+  "detail": "Kotak said it temporarily suspended some services after detecting suspicious activity in parts of its cloud infrastructure. Net banking, mobile banking and UPI were restored. The bank said its assessment so far had found no customer-data compromise or financial loss.",
+  "watch": "Any further exchange disclosure on the investigation and service availability.",
+  "source": "Kotak Mahindra Bank NSE filing, 14 Dec at 20:28 IST",
+  "source_url": "https://nsearchives.nseindia.in/corporate/KMBLOMKAR_14122026202711_KMBLSecurityInstance14122026.pdf",
+  "last": null,
+  "prev": null,
+  "pct": null
+ },
+ {
+  "symbol": "ADANIGREEN",
+  "name": "Adani Green Energy",
+  "tags": [
+   "Credit rating"
+  ],
+  "impact": "Medium",
+  "headline": "Crisil reaffirms Adani Green’s AA rating and raises the outlook to Positive",
+  "detail": "Adani Green disclosed that Crisil changed its long-term issuer outlook from Stable to Positive and reaffirmed the AA rating.",
+  "watch": "Any follow-up rating rationale or disclosure about financing.",
+  "source": "Adani Green NSE filing, 14 Dec at 20:58 IST",
+  "source_url": "https://nsearchives.nseindia.in/corporate/ADANIGREEN_14122026205819_Letters.pdf",
+  "last": null,
+  "prev": null,
+  "pct": null
+ },
+ {
   "symbol": "ITC",
   "name": "ITC",
   "tags": [
@@ -82,22 +114,6 @@
   "last": 300.6,
   "prev": 305.5,
   "pct": -1.6
- },
- {
-  "symbol": "DELHIVERY",
-  "name": "Delhivery",
-  "tags": [
-   "Business transfer"
-  ],
-  "impact": "Medium",
-  "headline": "Delhivery approves last-mile business transfer to its subsidiary",
-  "detail": "The board approved transferring the last-mile delivery business as a going concern to wholly owned Delhivery InCity Services for a lump-sum cash payment based on an independent valuation. Delhivery said ultimate control and economic ownership stay within the group. The filing gave no transfer price.",
-  "watch": "Completion of the transfer and any disclosure of the valuation or operating impact.",
-  "source": "Delhivery filing to NSE, 14 Dec at 17:45 IST",
-  "source_url": "https://nsearchives.nseindia.in/corporate/DELHIVERYLTD_14122026174537_OutcomeOfBM14122026_sd.pdf",
-  "last": 468.25,
-  "prev": 467.0,
-  "pct": 0.27
  },
  {
   "symbol": "SAIL",
@@ -148,23 +164,6 @@
   "last": 13655.0,
   "prev": 13750.0,
   "pct": -0.69
- },
- {
-  "symbol": "COALINDIA",
-  "name": "Coal India",
-  "tags": [
-   "Mine incident",
-   "Battery storage"
-  ],
-  "impact": "Medium",
-  "headline": "Coal India says Chinakuri mine rescue is continuing",
-  "detail": "Coal India said the main ventilation fan had been restored at the auctioned Chinakuri No. 3 mine near Asansol after Sunday’s explosion. Its preliminary estimate put about 50 workers underground. Rescue teams were still working to restore ventilation and reach them. Separately, Pace Digitek filed at 11:47 IST that Coal India awarded it a ₹1,073.74 crore battery-storage contract, including GST, for 187.5 MW / 750 MWh in Telangana with 15 years of operations and maintenance.",
-  "watch": "Rescue updates and the Telangana project’s construction milestones.",
-  "source": "Coal India filing to NSE, 14 Dec at 13:03 IST",
-  "source_url": "https://nsearchives.nseindia.in/corporate/COALINDIA_14122026130306_Press_releasef.pdf",
-  "last": 387.75,
-  "prev": 389.55,
-  "pct": -0.46
  },
  {
   "symbol": "AMBUJACEM",
