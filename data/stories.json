@@ -4,16 +4,16 @@
   "section": "top",
   "rank": 1,
   "priority": "High",
-  "headline": "Modi and Trump are scheduled to meet before Tuesday’s NSE open",
-  "what": "The White House confirmed that Modi and Trump are scheduled to meet in Miami at 02:00 IST on Tuesday, IANS reported. A US official told ANI a signing was likely. Reuters reported at 21:36 IST that it could not independently confirm a signing plan and that India’s commerce secretary said pending US Section 301 investigations made an interim signing unlikely.",
+  "headline": "Trump says he will sign a trade deal with India at the G20",
+  "what": "Trump said at the end of the G20 plenary in Miami that he would sign a trade deal with India, Reuters reported at 01:12 IST on Tuesday. The bilateral with Modi was scheduled for 02:00 IST. As of this update, a completed signing and the agreement text were still unconfirmed.",
   "who": "Indian exporters, US-facing pharmaceutical and technology companies, and the rupee.",
-  "why": "A meeting can produce an update on negotiations before the NSE open. Exporters need confirmed tariff terms and an implementation date to assess the impact.",
-  "watch": "Official statements or agreement text after the meeting, including whether tariff terms have been agreed and when they could take effect.",
+  "why": "Tariff terms, sector coverage and implementation dates would determine how the agreement affects Indian exporters.",
+  "watch": "Official readouts from India and the US and any published agreement text.",
   "symbols": "NIFTY, USDINR",
-  "source": "Reuters, 14 Dec at 21:36 IST; IANS citing the White House for the meeting time",
-  "source_url": "https://www.reuters.com/world/india/india-us-likely-sign-trade-deal-monday-afternoon-ani-reports-2026-12-14/",
-  "event_time": "Tue 15 Dec, 02:00 IST (scheduled)",
-  "updated": "Mon 14 Dec 2026, 22:04 IST"
+  "source": "Reuters, 15 Dec at 01:12 IST; IANS citing the White House for the meeting time",
+  "source_url": "https://www.reuters.com/world/india/trump-says-he-will-sign-trade-deal-with-india-g20-2026-12-14/",
+  "event_time": "Tue 15 Dec, 01:12 IST (Reuters report); 02:00 IST (scheduled bilateral)",
+  "updated": "Tue 15 Dec 2026, 02:01 IST"
  },
  {
   "id": "t-cpi",
@@ -53,15 +53,15 @@
   "rank": 4,
   "priority": "High",
   "headline": "QatarEnergy cuts Petronet’s 2027 LNG deliveries by one-third",
-  "what": "Petronet LNG said QatarEnergy’s delivery plan for contract year 2027 cuts annual volumes by one-third after damage to its production facilities. Petronet said the force majeure continues and the financial impact remains unquantified. UK Maritime Trade Operations reported a tanker was struck by an unidentified projectile near Oman early Monday. Kuwait’s army later said it had responded to drone threats. Front-month Brent futures were at $84.98 at 22:46:59 IST, +0.25% versus the previous close.",
+  "what": "Petronet LNG said QatarEnergy’s delivery plan for contract year 2027 cuts annual volumes by one-third after damage to its production facilities. Petronet said the force majeure continues and the financial impact remains unquantified. UK Maritime Trade Operations reported a tanker was struck by an unidentified projectile near Oman early Monday. Kuwait’s army later said it had responded to drone threats. Associated Press reported that Brent settled at $84.78 on Monday, up one cent.",
   "who": "Petronet LNG, its customers GAIL, Indian Oil and BPCL, and other firms exposed to energy prices",
   "why": "The LNG reduction affects contracted supplies to India. Separate shipping risks and higher Brent also matter for the import bill and the rupee.",
   "watch": "Replacement LNG supply, available regasification capacity and any Petronet estimate of the financial impact.",
   "symbols": "PETRONET, GAIL, IOC, BPCL, USDINR",
-  "source": "Petronet LNG filing to NSE; UKMTO vessel warning and Yahoo Finance Brent quote",
+  "source": "Petronet LNG NSE filing; UKMTO vessel warning; Associated Press Brent settlement",
   "source_url": "https://nsearchives.nseindia.in/corporate/PETRONET_14122026160639_Dec2026forcemajeuresi.pdf",
   "event_time": "Mon 14 Dec, 16:06 IST (NSE filing); 05:35 IST (Oman tanker incident)",
-  "updated": "Mon 14 Dec 2026, 22:58 IST"
+  "updated": "Tue 15 Dec 2026, 02:01 IST"
  },
  {
   "id": "t-ultratech-capex",
