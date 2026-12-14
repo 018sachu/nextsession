@@ -28,9 +28,9 @@
   "watch": "PNB and other banks’ disclosures on potential provisions, funding and timing.",
   "source": "Supreme Court judgment, 2026 INSC 1345",
   "source_url": "https://api.sci.gov.in/supremecourt/2016/4295/4295_2016_2_1501_77172_Judgement_11-Dec-2026.pdf#page=52",
-  "last": null,
-  "prev": null,
-  "pct": null
+  "last": 150.95,
+  "prev": 151.18,
+  "pct": -0.15
  },
  {
   "symbol": "VEDL",
