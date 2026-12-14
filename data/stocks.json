@@ -61,9 +61,9 @@
   "watch": "Completion of the transfer and any disclosure of the valuation or operating impact.",
   "source": "Delhivery filing to NSE, 14 Dec at 17:45 IST",
   "source_url": "https://nsearchives.nseindia.in/corporate/DELHIVERYLTD_14122026174537_OutcomeOfBM14122026_sd.pdf",
-  "last": null,
-  "prev": null,
-  "pct": null
+  "last": 468.25,
+  "prev": 467.0,
+  "pct": 0.27
  },
  {
   "symbol": "SAIL",
