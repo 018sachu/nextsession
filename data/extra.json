@@ -736,14 +736,14 @@
    "id": "dxy",
    "group": "Global macro",
    "name": "US dollar index",
-   "level": 105.527,
+   "level": 105.49,
    "change": null,
    "change_pct": null,
    "good_when": "down",
-   "as_of": "11 Dec, ~23:10 IST (Trading Economics quote dated 11 Dec; no time shown)",
-   "note": "Trading Economics quote late on Friday IST; the page's change and percentage change disagreed in sign, so no change is shown.",
-   "source": "Trading Economics (market table)",
-   "source_url": "https://tradingeconomics.com/commodity/brent-crude-oil"
+   "as_of": "14 Dec, early Asian trade (~07:00 IST, Reuters report)",
+   "note": "Reuters said the dollar index held near a 21-month high on Monday ahead of several central-bank decisions this week. The report gave no comparison basis, so no change is shown.",
+   "source": "Reuters via Investing.com",
+   "source_url": "https://www.investing.com/news/economy-news/dollar-firms-as-traders-await-slew-of-key-central-bank-decisions-5084174"
   },
   {
    "id": "gold",
