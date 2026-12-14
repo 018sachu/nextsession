@@ -723,14 +723,14 @@
    "id": "us10y",
    "group": "Global macro",
    "name": "US 10-year yield (%)",
-   "level": 4.903,
-   "change": 0.023,
-   "change_pct": 0.47,
+   "level": 4.887,
+   "change": -0.013,
+   "change_pct": -0.27,
    "good_when": "none",
-   "as_of": "14 Dec, ~06:12 IST (Reuters early-Asia report)",
-   "note": "Reuters put the US 10-year Treasury yield at 4.903% in early Asian trading on Monday. Change is against Friday's close of 4.88% as reported by ABC News; change % is the move in the yield itself.",
-   "source": "Reuters via Yahoo Finance",
-   "source_url": "https://finance.yahoo.com/markets/world-indices/articles/asia-stocks-bounce-eyes-central-004224633.html"
+   "as_of": "14 Dec 2026 (Trading Economics daily reading)",
+   "note": "Trading Economics put the US 10-year Treasury yield at 4.887% on Monday 14 December, against 4.90% in the previous session; change % is the move in the yield itself.",
+   "source": "Trading Economics",
+   "source_url": "https://tradingeconomics.com/united-states/government-bond-yield"
   },
   {
    "id": "dxy",
