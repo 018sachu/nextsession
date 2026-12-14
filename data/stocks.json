@@ -159,9 +159,9 @@
   "watch": "Final model-level price changes and January sales volumes.",
   "source": "Hyundai Motor India filing to NSE, 14 Dec at 10:07 IST",
   "source_url": "https://nsearchives.nseindia.in/corporate/HMILNSE_14122026100710_PriceIncreasePR.pdf",
-  "last": null,
-  "prev": null,
-  "pct": null
+  "last": 1942.0,
+  "prev": 1959.5,
+  "pct": -0.89
  },
  {
   "symbol": "AMBUJACEM",
