@@ -3,12 +3,12 @@
   "id": "e-wpi",
   "date": "2026-12-14",
   "day": "Mon 14 Dec",
-  "time_ist": "12:00 expected",
-  "event": "India November WPI and producer price indices",
+  "time_ist": "12:00 released",
+  "event": "India November wholesale inflation eases to 11.92%",
   "affects": "Indian yields, INR",
   "priority": "Medium",
-  "source": "DPIIT release date via Press Information Bureau",
-  "source_url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2336762&lang=1&reg=1"
+  "source": "DPIIT release via Press Information Bureau",
+  "source_url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2349238&lang=1&reg=48"
  },
  {
   "id": "e-edelweiss-ncd",
