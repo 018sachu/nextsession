@@ -36,16 +36,16 @@
   "section": "top",
   "rank": 3,
   "priority": "High",
-  "headline": "Wall Street closes lower before Oracle’s cloud revenue jump",
-  "what": "The S&P 500 closed at 6,984.58 (-1.15%), the Nasdaq Composite at 23,308.75 (-1.18%) and the Dow at 48,499.55 (-1.01%) on Monday. After the close, Oracle reported fiscal Q2 revenue of $22.1 billion, up 38% from a year earlier. Cloud infrastructure revenue rose 146% to $10.0 billion. Adjusted EPS was $2.04, and quarterly free cash flow was negative $24.4 billion.",
+  "headline": "Oracle’s initial after-hours rally fades after earnings beat",
+  "what": "The S&P 500 fell 1.15%, the Nasdaq Composite 1.18% and the Dow 1.01% in Monday’s regular session. Oracle then reported fiscal Q2 revenue of $22.1 billion, up 38% from a year earlier, and adjusted EPS of $2.04. Both exceeded the FactSet consensus cited by MarketWatch. Cloud infrastructure revenue rose 146% to $10.0 billion. Quarterly free cash flow was negative $24.4 billion. Oracle reaffirmed full-year capex guidance of $90–95 billion. MarketWatch reported an initial after-hours gain of about 5%; the shares later traded at $99.30, up 0.71% from the $98.60 regular-session close, at 04:06:15 IST in Yahoo Finance’s extended-hours feed.",
   "who": "Indian IT services, global technology and AI infrastructure companies.",
   "why": "The broad US decline sets the overnight equity backdrop. Oracle’s results show strong cloud infrastructure growth alongside substantial cash spending.",
-  "watch": "Oracle’s earnings call at 03:30 IST and the subsequent reaction in global technology shares.",
+  "watch": "US technology shares and Indian IT trading after Oracle’s report, alongside the later US producer-price release.",
   "symbols": "NIFTY, NIFTY IT",
-  "source": "Associated Press closing report; Oracle SEC Form 8-K Exhibit 99.1",
+  "source": "Oracle SEC filing; AP closing report; MarketWatch at 03:00 IST; Yahoo Finance extended-hours feed",
   "source_url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526495937/orcl-ex99_1.htm",
-  "event_time": "Tue 15 Dec, 02:30 IST (US close); 02:45 IST (SEC filing accepted)",
-  "updated": "Tue 15 Dec 2026, 03:07 IST"
+  "event_time": "Tue 15 Dec, 02:30 IST (US close); 02:45 IST (SEC filing accepted); 04:06:15 IST (after-hours quote)",
+  "updated": "Tue 15 Dec 2026, 04:07 IST"
  },
  {
   "id": "t-psu-pension",

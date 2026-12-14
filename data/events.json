@@ -1,16 +1,5 @@
 [
  {
-  "id": "e-oracle-dec15",
-  "date": "2026-12-15",
-  "day": "Tue 15 Dec",
-  "time_ist": "03:30",
-  "event": "Oracle fiscal Q2 earnings call",
-  "affects": "Global technology and Indian IT. Oracle filed its results before the call.",
-  "priority": "Medium",
-  "source": "Oracle Investor Relations",
-  "source_url": "https://investor.oracle.com/events-and-presentations/event-details/2026/Q2-FY27-Earnings/default.aspx"
- },
- {
   "id": "e-nifty-dec15",
   "date": "2026-12-15",
   "day": "Tue 15 Dec",
