@@ -17,6 +17,22 @@
   "pct": 0.46
  },
  {
+  "symbol": "PNB",
+  "name": "Punjab National Bank",
+  "tags": [
+   "Pension ruling"
+  ],
+  "impact": "High",
+  "headline": "PSU lenders face pension revision after Supreme Court ruling",
+  "detail": "The Supreme Court directed eligible banks covered by the 1993 settlement to apply the pension revision formula and calculate arrears from 1 March 2019. The court gave the banks three months to complete the exercise.",
+  "watch": "PNB and other banks’ disclosures on potential provisions, funding and timing.",
+  "source": "Supreme Court judgment, 2026 INSC 1345",
+  "source_url": "https://api.sci.gov.in/supremecourt/2016/4295/4295_2016_2_1501_77172_Judgement_11-Dec-2026.pdf#page=52",
+  "last": null,
+  "prev": null,
+  "pct": null
+ },
+ {
   "symbol": "VEDL",
   "name": "Vedanta",
   "tags": [
@@ -33,33 +49,17 @@
   "pct": -1.38
  },
  {
-  "symbol": "BHEL",
-  "name": "Bharat Heavy Electricals",
-  "tags": [
-   "Legal ruling"
-  ],
-  "impact": "Background",
-  "headline": "Jindal India Power challenges ₹384.83 crore arbitral award in BHEL’s favour",
-  "detail": "Jindal India Power has gone to the Bombay High Court against an arbitral award of ₹384.83 crore granted to BHEL, which had also rejected all of Jindal India Power’s counterclaims. BHEL said it will contest the petition and seek to enforce the award, and that it has nothing to pay in the matter.",
-  "watch": "Court listing dates and any enforcement steps.",
-  "source": "News24 stocks-to-watch roundup, 14 Dec (company disclosures)",
-  "source_url": "https://hindi.news24online.com/business/stocks-to-watch-today-14-december-2026-bhel-vedanta-wipro-sky-gold-concord-biotech-encube-ethicals/1871148",
-  "last": 433.75,
-  "prev": 429.3,
-  "pct": 1.04
- },
- {
   "symbol": "SAIL",
   "name": "Steel Authority of India",
   "tags": [
    "Offer for sale",
-   "In F&O ban"
+   "14 Dec F&O ban"
   ],
   "impact": "High",
-  "headline": "SAIL remains in F&O ban after stake sale",
-  "detail": "NSE lists Steel Authority of India in the F&O ban for Monday 14 December. Trades in its derivatives may only reduce existing positions. The government’s offer for sale at a ₹148 floor ran for non-retail bidders on 10 December and for retail bidders on 11 December.",
-  "watch": "Final offer-for-sale allotment and the next NSE ban file.",
-  "source": "NSE F&O ban file, 14 Dec",
+  "headline": "Steel Authority of India was in NSE’s 14 December F&O ban",
+  "detail": "NSE listed Steel Authority of India in the F&O ban for Monday 14 December. Trades in its derivatives could only reduce existing positions on that trade date. The government’s offer for sale at a ₹148 floor ran for non-retail bidders on 10 December and for retail bidders on 11 December.",
+  "watch": "NSE’s official list for the 15 December trade date.",
+  "source": "NSE ban file for the 14 December trade date",
   "source_url": "https://archives.nseindia.com/content/fo/fo_secban.csv",
   "last": 156.9,
   "prev": 158.74,
@@ -167,13 +167,13 @@
   "symbol": "AMBUJACEM",
   "name": "Ambuja Cements",
   "tags": [
-   "In F&O ban"
+   "14 Dec F&O ban"
   ],
   "impact": "Medium",
-  "headline": "Ambuja Cements remains in the 14 December F&O ban",
-  "detail": "NSE lists Ambuja Cements in the F&O ban for Monday 14 December. Trades in its derivatives may only reduce existing positions.",
-  "watch": "The next NSE ban file and the 80% exit threshold.",
-  "source": "NSE F&O ban file, 14 Dec",
+  "headline": "Ambuja Cements was in NSE’s 14 December F&O ban",
+  "detail": "NSE listed Ambuja Cements in the F&O ban for Monday 14 December. Trades in its derivatives could only reduce existing positions on that trade date.",
+  "watch": "NSE’s official list for the 15 December trade date.",
+  "source": "NSE ban file for the 14 December trade date",
   "source_url": "https://archives.nseindia.com/content/fo/fo_secban.csv",
   "last": 366.15,
   "prev": 363.8,
@@ -183,13 +183,13 @@
   "symbol": "KAYNES",
   "name": "Kaynes Technology",
   "tags": [
-   "In F&O ban"
+   "14 Dec F&O ban"
   ],
   "impact": "Medium",
-  "headline": "Kaynes Technology remains in the 14 December F&O ban",
-  "detail": "NSE lists Kaynes Technology in the F&O ban for Monday 14 December. Trades in its derivatives may only reduce existing positions.",
-  "watch": "The next NSE ban file and the 80% exit threshold.",
-  "source": "NSE F&O ban file, 14 Dec",
+  "headline": "Kaynes Technology was in NSE’s 14 December F&O ban",
+  "detail": "NSE listed Kaynes Technology in the F&O ban for Monday 14 December. Trades in its derivatives could only reduce existing positions on that trade date.",
+  "watch": "NSE’s official list for the 15 December trade date.",
+  "source": "NSE ban file for the 14 December trade date",
   "source_url": "https://archives.nseindia.com/content/fo/fo_secban.csv",
   "last": 2696.6,
   "prev": 2720.0,
@@ -199,13 +199,13 @@
   "symbol": "MANAPPURAM",
   "name": "Manappuram Finance",
   "tags": [
-   "In F&O ban"
+   "14 Dec F&O ban"
   ],
   "impact": "Medium",
-  "headline": "Manappuram Finance remains in the 14 December F&O ban",
-  "detail": "NSE lists Manappuram Finance in the F&O ban for Monday 14 December. Trades in its derivatives may only reduce existing positions.",
-  "watch": "The next NSE ban file and the 80% exit threshold.",
-  "source": "NSE F&O ban file, 14 Dec",
+  "headline": "Manappuram Finance was in NSE’s 14 December F&O ban",
+  "detail": "NSE listed Manappuram Finance in the F&O ban for Monday 14 December. Trades in its derivatives could only reduce existing positions on that trade date.",
+  "watch": "NSE’s official list for the 15 December trade date.",
+  "source": "NSE ban file for the 14 December trade date",
   "source_url": "https://archives.nseindia.com/content/fo/fo_secban.csv",
   "last": 265.2,
   "prev": 265.5,
@@ -215,13 +215,13 @@
   "symbol": "APLAPOLLO",
   "name": "APL Apollo Tubes",
   "tags": [
-   "In F&O ban"
+   "14 Dec F&O ban"
   ],
   "impact": "Medium",
-  "headline": "APL Apollo Tubes remains in the 14 December F&O ban",
-  "detail": "NSE lists APL Apollo Tubes in the F&O ban for Monday 14 December. Trades in its derivatives may only reduce existing positions.",
-  "watch": "The next NSE ban file and the 80% exit threshold.",
-  "source": "NSE F&O ban file, 14 Dec",
+  "headline": "APL Apollo Tubes was in NSE’s 14 December F&O ban",
+  "detail": "NSE listed APL Apollo Tubes in the F&O ban for Monday 14 December. Trades in its derivatives could only reduce existing positions on that trade date.",
+  "watch": "NSE’s official list for the 15 December trade date.",
+  "source": "NSE ban file for the 14 December trade date",
   "source_url": "https://archives.nseindia.com/content/fo/fo_secban.csv",
   "last": 1597.1,
   "prev": 1613.0,

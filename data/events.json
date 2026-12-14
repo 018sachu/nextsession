@@ -1,60 +1,5 @@
 [
  {
-  "id": "e-wpi",
-  "date": "2026-12-14",
-  "day": "Mon 14 Dec",
-  "time_ist": "12:00 released",
-  "event": "India November wholesale inflation eases to 11.92%",
-  "affects": "Indian yields, INR",
-  "priority": "Medium",
-  "source": "DPIIT release via Press Information Bureau",
-  "source_url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2349238&lang=1&reg=48"
- },
- {
-  "id": "e-edelweiss-ncd",
-  "date": "2026-12-14",
-  "day": "Mon 14 Dec",
-  "time_ist": "Subscription opens",
-  "event": "Edelweiss Financial public issue of up to ₹300 crore in secured NCDs opens",
-  "affects": "Edelweiss Financial Services and listed debt",
-  "priority": "Medium",
-  "source": "Edelweiss Financial NSE filing",
-  "source_url": "https://archives.nseindia.com/corporate/EDELWEISS_09122026231123_Pragati_22_-_Exchange_Intimation.pdf?file=1"
- },
- {
-  "id": "e-india-nov-cpi",
-  "date": "2026-12-14",
-  "day": "Mon 14 Dec",
-  "time_ist": "16:00",
-  "event": "India November retail inflation (CPI)",
-  "affects": "Rupee, yields, rate-sensitive stocks",
-  "priority": "High",
-  "source": "MoSPI release date and regular publication time",
-  "source_url": "https://www.mospi.gov.in/uploads/latestreleasesfiles/1794480048335-Press%20Release%20of%20CPI%20for%20October%202026%20.pdf#page=4"
- },
- {
-  "id": "e-opec-dec14",
-  "date": "2026-12-14",
-  "day": "Mon 14 Dec",
-  "time_ist": "Time to be confirmed",
-  "event": "OPEC monthly oil market report",
-  "affects": "Brent, oil producers, refiners and the rupee",
-  "priority": "Medium",
-  "source": "International Energy Forum release calendar",
-  "source_url": "https://www.ief.org/_resources/files/news/comparative-analysis-of-monthly-reports-on-the-oil-market/november-2026/ief-comparative-analysis-11-2026.pdf#page=10"
- },
- {
-  "id": "e-g20-miami-dec14",
-  "date": "2026-12-14",
-  "day": "Mon 14 Dec",
-  "time_ist": "14–15 Dec",
-  "event": "G20 in Miami: Trump says he will meet Modi on the sidelines",
-  "affects": "India–US trade talks, Indian exporters and the rupee. Trump said negotiators were close to a deal. The bilateral meeting time and any agreement remain unconfirmed.",
-  "priority": "Medium",
-  "source": "Bloomberg, 14 Dec at 05:34 IST",
-  "source_url": "https://news.bloomberglaw.com/international-trade/trump-says-us-india-nearing-trade-agreement-ahead-of-g20"
- },
- {
   "id": "e-oracle-dec15",
   "date": "2026-12-15",
   "day": "Tue 15 Dec",
@@ -339,5 +284,16 @@
   "priority": "Medium",
   "source": "FTSE Russell quarterly review, 11 Dec",
   "source_url": "https://research.ftserussell.com/products/index-notices/home/getnotice/?id=2622906"
+ },
+ {
+  "id": "e-sensex-dec21-effective",
+  "date": "2026-12-21",
+  "day": "Mon 21 Dec",
+  "time_ist": "At the open",
+  "event": "Sensex and FTSE India index changes take effect",
+  "affects": "Index-tracking flows. Shriram Finance joins the Sensex and Trent leaves.",
+  "priority": "Medium",
+  "source": "BSE Index Services reconstitution notice",
+  "source_url": "https://www.bseindices.com/Downloads/MediaRelease/Reconstitutionofindices20112026_20262011.pdf#page=1"
  }
 ]
