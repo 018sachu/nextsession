@@ -3,15 +3,15 @@
   "id": "gift",
   "group": "India pre-open",
   "name": "GIFT Nifty (Dec futures)",
-  "level": 25900.5,
-  "change": -33.0,
-  "change_pct": -0.13,
+  "level": 25946,
+  "change": 12.5,
+  "change_pct": 0.05,
   "good_when": "up",
-  "as_of": "14 Dec, 16:08 IST (NSE IX last trade)",
-  "note": "Last traded price of the GIFT Nifty Dec 2026 futures contract on NSE IX; change is versus the contract's previous close of 25,933.50. GIFT futures typically trade at a premium to the Nifty cash index.",
+  "as_of": "14 Dec, 16:57:52 IST (NSE IX last trade)",
+  "note": "Last trade in the December 2026 contract. Change is versus the NSE IX comparison close of 25,933.50. GIFT futures can trade at a premium to the Nifty cash index.",
   "source": "NSE IX",
   "source_url": "https://www.nseix.com/derivative-watch",
-  "quote_at": "2026-12-14T16:08:40+05:30"
+  "quote_at": "2026-12-14T16:57:52+05:30"
  },
  {
   "id": "spx",
@@ -157,15 +157,15 @@
   "id": "brent",
   "group": "Commodities & FX",
   "name": "Brent crude futures (Feb 2027)",
-  "level": 86.12,
-  "change": 1.35,
-  "change_pct": 1.59,
+  "level": 85.88,
+  "change": 1.11,
+  "change_pct": 1.31,
   "good_when": "down",
-  "as_of": "14 Dec, 15:50:24 IST (futures trade)",
+  "as_of": "14 Dec, 16:48:07 IST (futures trade)",
   "note": "NYMEX February Brent financial futures, in USD per barrel. Change is versus the same contract’s previous close of $84.77.",
   "source": "Yahoo Finance",
   "source_url": "https://finance.yahoo.com/quote/BZG27.NYM/",
-  "quote_at": "2026-12-14T15:50:24+05:30"
+  "quote_at": "2026-12-14T16:48:07+05:30"
  },
  {
   "id": "usdinr",
