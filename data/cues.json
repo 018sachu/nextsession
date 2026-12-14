@@ -214,9 +214,9 @@
   "change": null,
   "change_pct": null,
   "good_when": "none",
-  "as_of": "11 Dec 2026 close (NSE F&O bhavcopy)",
-  "note": "Max pain for the Tue 15 Dec 2026 (weekly) Nifty expiry, calculated from exchange open interest. Put-call ratio 1.08 for strikes 24,400–27,500.",
+  "as_of": "14 Dec 2026 close (NSE F&O bhavcopy)",
+  "note": "Max pain for the Tue 15 Dec 2026 (weekly) Nifty expiry, calculated from exchange open interest. Put-call ratio 0.71 for strikes 24,400–27,500.",
   "source": "NSE F&O bhavcopy",
-  "source_url": "https://nsearchives.nseindia.com/content/fo/BhavCopy_NSE_FO_0_0_0_20261211_F_0000.csv.zip"
+  "source_url": "https://nsearchives.nseindia.com/content/fo/BhavCopy_NSE_FO_0_0_0_20261214_F_0000.csv.zip"
  }
 ]

@@ -87,14 +87,14 @@
   "name": "Steel Authority of India",
   "tags": [
    "Offer for sale",
-   "14 Dec F&O ban"
+   "15 Dec F&O ban"
   ],
   "impact": "High",
-  "headline": "Steel Authority of India was in NSE’s 14 December F&O ban",
-  "detail": "NSE listed Steel Authority of India in the F&O ban for Monday 14 December. Trades in its derivatives could only reduce existing positions on that trade date. The government’s offer for sale at a ₹148 floor ran for non-retail bidders on 10 December and for retail bidders on 11 December.",
-  "watch": "NSE’s official list for the 15 December trade date.",
-  "source": "NSE ban file for the 14 December trade date",
-  "source_url": "https://archives.nseindia.com/content/fo/fo_secban.csv",
+  "headline": "Steel Authority of India remains in NSE’s 15 December F&O ban",
+  "detail": "NSE listed Steel Authority of India in the F&O ban for Tuesday 15 December. On 15 December, trades in its derivatives may only reduce existing positions. The government’s offer for sale at a ₹148 floor ran for non-retail bidders on 10 December and for retail bidders on 11 December.",
+  "watch": "NSE’s next trade-date ban file for any change in the restriction.",
+  "source": "NSE ban file for the 15 December trade date",
+  "source_url": "https://nsearchives.nseindia.in/content/fo/fo_secban.csv",
   "last": 155.95,
   "prev": 156.9,
   "pct": -0.61
@@ -108,7 +108,7 @@
   ],
   "impact": "Medium",
   "headline": "Bandhan Bank credit head resigns as MWPL usage reaches 92.2%",
-  "detail": "Bandhan Bank disclosed that its head of commercial and retail credit, Ravindra Gadiyar, resigned and is due to leave on 10 March 2027. Strota reported 92.2% of the market-wide position limit used at the 11 December close. NSE’s 14 December ban file does not list Bandhan Bank.",
+  "detail": "Bandhan Bank disclosed that its head of commercial and retail credit, Ravindra Gadiyar, resigned and is due to leave on 10 March 2027. Strota reported 92.2% of the market-wide position limit used at the 11 December close. NSE’s 15 December ban file does not list Bandhan Bank.",
   "watch": "Credit leadership succession and position-limit usage relative to the 95% entry threshold.",
   "source": "Bandhan Bank NSE filing, 11 Dec at 18:38 IST",
   "source_url": "https://archives.nseindia.com/corporate/BANDHANBNK_11122026183338_SE_Disclosure_Change_in_SMP_resignation_11122026_sd.pdf",
@@ -169,14 +169,14 @@
   "symbol": "AMBUJACEM",
   "name": "Ambuja Cements",
   "tags": [
-   "14 Dec F&O ban"
+   "15 Dec F&O ban"
   ],
   "impact": "Medium",
-  "headline": "Ambuja Cements was in NSE’s 14 December F&O ban",
-  "detail": "NSE listed Ambuja Cements in the F&O ban for Monday 14 December. Trades in its derivatives could only reduce existing positions on that trade date.",
-  "watch": "NSE’s official list for the 15 December trade date.",
-  "source": "NSE ban file for the 14 December trade date",
-  "source_url": "https://archives.nseindia.com/content/fo/fo_secban.csv",
+  "headline": "Ambuja Cements remains in NSE’s 15 December F&O ban",
+  "detail": "NSE listed Ambuja Cements in the F&O ban for Tuesday 15 December. On 15 December, trades in its derivatives may only reduce existing positions.",
+  "watch": "NSE’s next trade-date ban file for any change in the restriction.",
+  "source": "NSE ban file for the 15 December trade date",
+  "source_url": "https://nsearchives.nseindia.in/content/fo/fo_secban.csv",
   "last": 364.9,
   "prev": 366.15,
   "pct": -0.34
@@ -185,14 +185,14 @@
   "symbol": "KAYNES",
   "name": "Kaynes Technology",
   "tags": [
-   "14 Dec F&O ban"
+   "15 Dec F&O ban"
   ],
   "impact": "Medium",
-  "headline": "Kaynes Technology was in NSE’s 14 December F&O ban",
-  "detail": "NSE listed Kaynes Technology in the F&O ban for Monday 14 December. Trades in its derivatives could only reduce existing positions on that trade date.",
-  "watch": "NSE’s official list for the 15 December trade date.",
-  "source": "NSE ban file for the 14 December trade date",
-  "source_url": "https://archives.nseindia.com/content/fo/fo_secban.csv",
+  "headline": "Kaynes Technology remains in NSE’s 15 December F&O ban",
+  "detail": "NSE listed Kaynes Technology in the F&O ban for Tuesday 15 December. On 15 December, trades in its derivatives may only reduce existing positions.",
+  "watch": "NSE’s next trade-date ban file for any change in the restriction.",
+  "source": "NSE ban file for the 15 December trade date",
+  "source_url": "https://nsearchives.nseindia.in/content/fo/fo_secban.csv",
   "last": 2658.0,
   "prev": 2696.6,
   "pct": -1.43
@@ -201,14 +201,14 @@
   "symbol": "MANAPPURAM",
   "name": "Manappuram Finance",
   "tags": [
-   "14 Dec F&O ban"
+   "15 Dec F&O ban"
   ],
   "impact": "Medium",
-  "headline": "Manappuram Finance was in NSE’s 14 December F&O ban",
-  "detail": "NSE listed Manappuram Finance in the F&O ban for Monday 14 December. Trades in its derivatives could only reduce existing positions on that trade date.",
-  "watch": "NSE’s official list for the 15 December trade date.",
-  "source": "NSE ban file for the 14 December trade date",
-  "source_url": "https://archives.nseindia.com/content/fo/fo_secban.csv",
+  "headline": "Manappuram Finance remains in NSE’s 15 December F&O ban",
+  "detail": "NSE listed Manappuram Finance in the F&O ban for Tuesday 15 December. On 15 December, trades in its derivatives may only reduce existing positions.",
+  "watch": "NSE’s next trade-date ban file for any change in the restriction.",
+  "source": "NSE ban file for the 15 December trade date",
+  "source_url": "https://nsearchives.nseindia.in/content/fo/fo_secban.csv",
   "last": 260.0,
   "prev": 265.2,
   "pct": -1.96
@@ -217,14 +217,14 @@
   "symbol": "APLAPOLLO",
   "name": "APL Apollo Tubes",
   "tags": [
-   "14 Dec F&O ban"
+   "15 Dec F&O ban"
   ],
   "impact": "Medium",
-  "headline": "APL Apollo Tubes was in NSE’s 14 December F&O ban",
-  "detail": "NSE listed APL Apollo Tubes in the F&O ban for Monday 14 December. Trades in its derivatives could only reduce existing positions on that trade date.",
-  "watch": "NSE’s official list for the 15 December trade date.",
-  "source": "NSE ban file for the 14 December trade date",
-  "source_url": "https://archives.nseindia.com/content/fo/fo_secban.csv",
+  "headline": "APL Apollo Tubes remains in NSE’s 15 December F&O ban",
+  "detail": "NSE listed APL Apollo Tubes in the F&O ban for Tuesday 15 December. On 15 December, trades in its derivatives may only reduce existing positions.",
+  "watch": "NSE’s next trade-date ban file for any change in the restriction.",
+  "source": "NSE ban file for the 15 December trade date",
+  "source_url": "https://nsearchives.nseindia.in/content/fo/fo_secban.csv",
   "last": 1605.9,
   "prev": 1597.1,
   "pct": 0.55
@@ -237,7 +237,7 @@
   ],
   "impact": "Medium",
   "headline": "LIC Housing Finance at 93.0% of position limit",
-  "detail": "Strota reported that LIC Housing Finance used 93.0% of its market-wide position limit at the 11 December close. NSE’s 14 December file does not list it in the ban.",
+  "detail": "Strota reported that LIC Housing Finance used 93.0% of its market-wide position limit at the 11 December close. NSE’s 15 December file does not list it in the ban.",
   "watch": "Position-limit usage relative to the 95% entry threshold.",
   "source": "Strota, 11 Dec close",
   "source_url": "https://strota.in/fno-ban-list",
