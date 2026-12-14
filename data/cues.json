@@ -21,10 +21,10 @@
   "change": -81.59,
   "change_pct": -1.15,
   "good_when": "up",
-  "as_of": "15 Dec, 02:30 IST (14 Dec US close)",
-  "note": "Monday US regular-session close. Change is versus Friday’s close.",
-  "source": "Associated Press; Yahoo Finance close feed",
-  "source_url": "https://apnews.com/article/e3bcc15def76e6735c90f45b11f08d9e",
+  "as_of": "15 Dec, 02:50 IST (close)",
+  "note": "Regular-session index reading. Change is versus the previous close.",
+  "source": "Yahoo Finance",
+  "source_url": "https://finance.yahoo.com/quote/%5EGSPC/",
   "quote_at": "2026-12-14T21:20:01+00:00"
  },
  {
@@ -35,11 +35,11 @@
   "change": -279.21,
   "change_pct": -1.18,
   "good_when": "up",
-  "as_of": "15 Dec, 02:30 IST (14 Dec US close)",
-  "note": "Monday US regular-session close. Change is versus Friday’s close.",
-  "source": "Associated Press; Yahoo Finance close feed",
-  "source_url": "https://apnews.com/article/e3bcc15def76e6735c90f45b11f08d9e",
-  "quote_at": "2026-12-14T21:35:34+00:00"
+  "as_of": "15 Dec, 03:09 IST (close)",
+  "note": "Regular-session index reading. Change is versus the previous close.",
+  "source": "Yahoo Finance",
+  "source_url": "https://finance.yahoo.com/quote/%5EIXIC/",
+  "quote_at": "2026-12-14T21:39:47+00:00"
  },
  {
   "id": "dji",
@@ -49,10 +49,10 @@
   "change": -494.33,
   "change_pct": -1.01,
   "good_when": "up",
-  "as_of": "15 Dec, 02:30 IST (14 Dec US close)",
-  "note": "Monday US regular-session close. Change is versus Friday’s close.",
-  "source": "Associated Press; Yahoo Finance close feed",
-  "source_url": "https://apnews.com/article/e3bcc15def76e6735c90f45b11f08d9e",
+  "as_of": "15 Dec, 02:50 IST (close)",
+  "note": "Regular-session index reading. Change is versus the previous close.",
+  "source": "Yahoo Finance",
+  "source_url": "https://finance.yahoo.com/quote/%5EDJI/",
   "quote_at": "2026-12-14T21:20:01+00:00"
  },
  {
