@@ -94,9 +94,9 @@
   "watch": "December-quarter volume and revenue disclosures.",
   "source": "Radico Khaitan filing to NSE, 14 Dec at 08:36 IST",
   "source_url": "https://archives.nseindia.com/corporate/RADICO_14122026083327_PressRelease141226.pdf",
-  "last": null,
-  "prev": null,
-  "pct": null
+  "last": 4650.4,
+  "prev": 4680.0,
+  "pct": -0.63
  },
  {
   "symbol": "PATANJALI",
