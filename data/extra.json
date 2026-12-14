@@ -723,14 +723,14 @@
    "id": "us10y",
    "group": "Global macro",
    "name": "US 10-year yield (%)",
-   "level": 4.86,
-   "change": -0.052,
-   "change_pct": -1.06,
+   "level": 4.903,
+   "change": 0.023,
+   "change_pct": 0.47,
    "good_when": "none",
-   "as_of": "11 Dec, ~21:10 IST (Trading Economics quote dated 11 Dec; no time shown)",
-   "note": "Trading Economics put the US government bond yield (10-year) at 4.86% on Friday night IST, about 5 basis points below the previous close near 4.91%, as oil prices fell. Change % is the move in the yield itself.",
-   "source": "Trading Economics (market table)",
-   "source_url": "https://tradingeconomics.com/commodity/brent-crude-oil"
+   "as_of": "14 Dec, ~06:12 IST (Reuters early-Asia report)",
+   "note": "Reuters put the US 10-year Treasury yield at 4.903% in early Asian trading on Monday. Change is against Friday's close of 4.88% as reported by ABC News; change % is the move in the yield itself.",
+   "source": "Reuters via Yahoo Finance",
+   "source_url": "https://finance.yahoo.com/markets/world-indices/articles/asia-stocks-bounce-eyes-central-004224633.html"
   },
   {
    "id": "dxy",
@@ -749,14 +749,14 @@
    "id": "gold",
    "group": "Global macro",
    "name": "Gold spot ($/oz)",
-   "level": 3731.42,
-   "change": 48.5,
-   "change_pct": 1.32,
+   "level": 3744,
+   "change": null,
+   "change_pct": 0.4,
    "good_when": "none",
-   "as_of": "12 Dec, 03:29 IST (11 Dec spot quote)",
-   "note": "Investing.com quoted spot gold at $3,731.42 per troy ounce, up $48.50 against its displayed previous close.",
-   "source": "Investing.com",
-   "source_url": "https://www.investing.com/currencies/xau-usd"
+   "as_of": "14 Dec, ~06:12 IST (Reuters early-Asia report)",
+   "note": "Reuters put gold at about $3,744 an ounce, up 0.4%, in early Asian trading on Monday. Reuters gave no previous-close figure, so the point change is left blank.",
+   "source": "Reuters via Yahoo Finance",
+   "source_url": "https://finance.yahoo.com/markets/world-indices/articles/asia-stocks-bounce-eyes-central-004224633.html"
   },
   {
    "id": "usvix",

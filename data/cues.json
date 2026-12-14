@@ -134,7 +134,7 @@
   "change_pct": -0.88,
   "good_when": "up",
   "as_of": "Fri 11 Dec, 13:38 IST (session quote)",
-  "note": "Friday's reading; Hong Kong and Shanghai open around 07:00 IST Monday. Change is versus the previous close.",
+  "note": "Friday's close: Hong Kong and Shanghai cash trading opens at 07:00 IST and no published Monday opening level was found at 07:10 IST; the automatic quote job replaces this within about 15 minutes. Change is versus the previous close.",
   "source": "Yahoo Finance",
   "source_url": "https://finance.yahoo.com/quote/%5EHSI/",
   "quote_at": "2026-12-11T08:08:58+00:00"
@@ -148,7 +148,7 @@
   "change_pct": -0.65,
   "good_when": "up",
   "as_of": "Fri 11 Dec, 12:30 IST (close)",
-  "note": "Friday's reading; Hong Kong and Shanghai open around 07:00 IST Monday. Change is versus the previous close.",
+  "note": "Friday's close: Hong Kong and Shanghai cash trading opens at 07:00 IST and no published Monday opening level was found at 07:10 IST; the automatic quote job replaces this within about 15 minutes. Change is versus the previous close.",
   "source": "Yahoo Finance",
   "source_url": "https://finance.yahoo.com/quote/000001.SS/",
   "quote_at": "2026-12-11T07:00:29+00:00"
