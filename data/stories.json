@@ -48,9 +48,25 @@
   "updated": "Mon 14 Dec 2026, 18:04 IST"
  },
  {
-  "id": "t-dec15-expiry",
+  "id": "t-ultratech-capex",
   "section": "top",
   "rank": 4,
+  "priority": "High",
+  "headline": "UltraTech approves ₹13,779 crore cement capacity expansion",
+  "what": "The board approved 30 million tonnes a year of additional grey cement capacity. Four new sites account for 12.6 million tonnes and nine existing sites will add 17.4 million tonnes. UltraTech plans phased commissioning from FY29 to FY31 and expects to use internal accruals and debt.",
+  "who": "UltraTech Cement and listed cement producers",
+  "why": "The plan adds to UltraTech’s existing expansion programme. The company projects global capacity of 272.9 million tonnes a year after both programmes are complete.",
+  "watch": "Project commissioning milestones, financing mix and cement capacity utilisation.",
+  "symbols": "ULTRACEMCO",
+  "source": "UltraTech Cement NSE filing, 14 Dec at 18:39 IST",
+  "source_url": "https://nsearchives.nseindia.in/corporate/ULTRACEMCO1_14122026183902_Capacity_expansion.pdf",
+  "event_time": "Mon 14 Dec, 18:39 IST (NSE filing)",
+  "updated": "Mon 14 Dec 2026, 19:06 IST"
+ },
+ {
+  "id": "t-dec15-expiry",
+  "section": "top",
+  "rank": 5,
   "priority": "High",
   "headline": "Tuesday brings Nifty weekly expiry and India trade data",
   "what": "Nifty’s weekly options expire on Tuesday 15 December. India’s November merchandise and services trade estimates and labour-force bulletin are scheduled the same day. The US November producer-price release follows at 19:00 IST.",
@@ -65,8 +81,8 @@
  },
  {
   "id": "t-us-india-trade-close",
-  "section": "top",
-  "rank": 5,
+  "section": "background",
+  "rank": 1,
   "priority": "High",
   "headline": "Trump says the US is close to a trade deal with India",
   "what": "Speaking to reporters at Miami airport on Sunday evening (US time), President Trump said Washington was \"getting very close with India\" on a trade agreement, without giving a timeline. Prime Minister Modi arrived in Miami the same day for the G20 Leaders' Summit, and a US official had earlier said a 'substantial completion' announcement was possible during the summit.",
@@ -78,22 +94,6 @@
   "source_url": "https://www.thehansindia.com/news/international/trump-says-us-very-close-to-india-trade-deal-1151372",
   "event_time": "Sun 13 Dec, evening US Eastern time (Mon 14 Dec morning IST)",
   "updated": "Mon 14 Dec 2026, 09:10 IST"
- },
- {
-  "id": "t-maruti-supplier-fire",
-  "section": "background",
-  "rank": 1,
-  "priority": "High",
-  "headline": "Maruti warns supplier fire may affect Haryana production",
-  "what": "Maruti Suzuki disclosed that a fire at one of its suppliers on 12 December disrupted component supplies. It said production at its Haryana facilities was likely to be affected and was assessing the extent. Its Gujarat facility was unaffected.",
-  "who": "Maruti Suzuki, automotive component suppliers and Nifty Auto",
-  "why": "The supply disruption puts some production at Haryana plants at risk until components are available.",
-  "watch": "Maruti’s next disclosure on production impact and recovery timing.",
-  "symbols": "MARUTI, NIFTY AUTO",
-  "source": "Maruti Suzuki NSE filing, 12 Dec at 22:05 IST",
-  "source_url": "https://archives.nseindia.com/corporate/MARUTIASHISH_12122026215643_StxIntimation_Fireincident_MSILSupplier_12Dec2026.pdf",
-  "event_time": "Sat 12 Dec, NSE filing at 22:05 IST",
-  "updated": "Sat 12 Dec 2026, 23:06 IST"
  },
  {
   "id": "t-canada-india-cepa",
