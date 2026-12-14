@@ -159,9 +159,9 @@
   "watch": "Flight schedules and any disclosure of the disruption’s financial impact.",
   "source": "InterGlobe Aviation filing to NSE, 14 Dec at 13:36 IST; Ministry of Civil Aviation at 13:01 IST",
   "source_url": "https://nsearchives.nseindia.in/corporate/Indigo1_14122026133605_Press_Statement_14122026.pdf",
-  "last": null,
-  "prev": null,
-  "pct": null
+  "last": 5820.0,
+  "prev": 5664.0,
+  "pct": 2.75
  },
  {
   "symbol": "AMBUJACEM",
