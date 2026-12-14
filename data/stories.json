@@ -96,9 +96,25 @@
   "updated": "Mon 14 Dec 2026, 16:03 IST"
  },
  {
-  "id": "b-tata-neelachal-nclt",
+  "id": "b-ixigo-yatra-stake",
   "section": "background",
   "rank": 2,
+  "priority": "High",
+  "headline": "Ixigo agrees to buy control of Yatra and launches an open offer",
+  "what": "Le Travenues Technology, which operates Ixigo, agreed to buy up to 62.66% of Yatra Online from its promoters in two tranches. The first tranche covers 55.59% on a fully diluted basis and would give Ixigo control. Ixigo announced a cash open offer for up to 26% of expanded voting capital at ₹110 a share. The second tranche depends on open-offer take-up and the 75% ownership cap.",
+  "who": "Ixigo, Yatra Online and listed travel platforms.",
+  "why": "The agreement would combine two of India’s listed online travel businesses under common control.",
+  "watch": "Required approvals and the detailed open-offer timetable.",
+  "symbols": "IXIGO, YATRA",
+  "source": "Ixigo NSE filing at 23:25 IST and Yatra’s open-offer disclosure at 23:59 IST on 14 Dec",
+  "source_url": "https://nsearchives.nseindia.in/corporate/YATRA2022_14122026235946_Announcement.pdf",
+  "event_time": "Mon 14 Dec, 23:59 IST (NSE open-offer filing)",
+  "updated": "Tue 15 Dec 2026, 00:02 IST"
+ },
+ {
+  "id": "b-tata-neelachal-nclt",
+  "section": "background",
+  "rank": 3,
   "priority": "Medium",
   "headline": "Tribunal approves Tata Steel’s Neelachal Ispat merger",
   "what": "Tata Steel said the NCLT’s Cuttack bench pronounced its order on 14 December sanctioning the amalgamation of wholly owned Neelachal Ispat Nigam into Tata Steel. The filing gives no effective date.",
@@ -114,7 +130,7 @@
  {
   "id": "b-lt-nvidia-allotment",
   "section": "background",
-  "rank": 3,
+  "rank": 4,
   "priority": "Medium",
   "headline": "Nvidia invests ₹218.60 crore for 14.04% of L&T’s LTN Compute",
   "what": "L&T disclosed the allotment of shares to Nvidia in its AI infrastructure and data-centre unit, LTN Compute. L&T’s wholly owned Vyoma.AI subscribed ₹1,238.50 crore for additional shares and holds 85.96%.",
@@ -126,21 +142,5 @@
   "source_url": "https://nsearchives.nseindia.in/corporate/AB_14122026200800_SEIntimation_Saleofdisposal_LTNCPL.pdf",
   "event_time": "Mon 14 Dec, 20:08 IST (NSE filing)",
   "updated": "Mon 14 Dec 2026, 21:06 IST"
- },
- {
-  "id": "t-canada-india-cepa",
-  "section": "background",
-  "rank": 4,
-  "priority": "Medium",
-  "headline": "India and Canada conclude trade agreement negotiations",
-  "what": "India and Canada announced that they had completed talks on a Comprehensive Economic Partnership Agreement after seven negotiating rounds. The governments aim to sign in 2027 and have set a goal of C$70 billion in bilateral trade by 2030.",
-  "who": "Textile, leather, jewellery and seafood exporters, plus agriculture, energy and critical-minerals businesses",
-  "why": "The agreement sets out broader market access for goods and services and a framework for investment. Tariff changes depend on the agreement entering into force.",
-  "watch": "Publication of the tariff schedules and product-level terms, followed by signing and an effective date.",
-  "symbols": "",
-  "source": "India–Canada joint statement via PIB, 13 Dec at 03:29 IST",
-  "source_url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2348952&lang=2&reg=48",
-  "event_time": "Sun 13 Dec, joint statement at 03:29 IST",
-  "updated": "Sun 13 Dec 2026, 07:05 IST"
  }
 ]
