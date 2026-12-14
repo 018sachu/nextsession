@@ -18,8 +18,8 @@
   "event": "Nifty weekly expiry",
   "affects": "Nifty options",
   "priority": "High",
-  "source": "NSE circular FAOP77753",
-  "source_url": "https://nsearchives.nseindia.in/content/circulars/FAOP77753.pdf"
+  "source": "NSE index-derivatives expiry trading hours",
+  "source_url": "https://nsearchives.nseindia.com/web/mediaattachment/2026-11/FAQs_for_CM_and_FO_FOR_CAS_2.0_20261109152618.pdf#page=5"
  },
  {
   "id": "e-us-ppi",

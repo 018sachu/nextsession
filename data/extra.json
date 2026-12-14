@@ -408,13 +408,18 @@
    "date": "2026-12-11",
    "fii": -444.45,
    "dii": 1272.32
+  },
+  {
+   "date": "2026-12-14",
+   "fii": 1741.99,
+   "dii": 812.33
   }
  ],
  "flows_src": {
-  "name": "December totals through 11 Dec (NSE provisional; 10–11 Dec via CNBC-TV18; historical through 8 Dec via Tapetide)",
+  "name": "December totals through 14 Dec (NSE provisional; 10–11 Dec via CNBC-TV18; historical through 8 Dec via Tapetide)",
   "url": "https://www.nseindia.com/api/fiidiiTradeReact",
-  "mtd_fii": -1253.32,
-  "mtd_dii": 25696.49
+  "mtd_fii": 488.67,
+  "mtd_dii": 26508.82
  },
  "movers": [
   {
