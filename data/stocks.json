@@ -12,9 +12,9 @@
   "watch": "Accounting of the payment in December-quarter results and brokerage reactions.",
   "source": "Millennium Post",
   "source_url": "https://www.millenniumpost.in/business/reliance-to-pay-centre-16371-crore-to-settle-decade-long-kg-basin-gas-dispute-686554",
-  "last": 1284.7,
-  "prev": 1278.8,
-  "pct": 0.46
+  "last": 1283.7,
+  "prev": 1284.7,
+  "pct": -0.08
  },
  {
   "symbol": "PNB",
@@ -28,9 +28,9 @@
   "watch": "PNB and other banks’ disclosures on potential provisions, funding and timing.",
   "source": "Supreme Court judgment, 2026 INSC 1345",
   "source_url": "https://api.sci.gov.in/supremecourt/2016/4295/4295_2016_2_1501_77172_Judgement_11-Dec-2026.pdf#page=52",
-  "last": 150.95,
-  "prev": 151.18,
-  "pct": -0.15
+  "last": 144.89,
+  "prev": 150.95,
+  "pct": -4.01
  },
  {
   "symbol": "PETRONET",
@@ -45,9 +45,9 @@
   "watch": "QatarEnergy’s delivery updates, replacement cargoes and Petronet’s financial disclosures.",
   "source": "Petronet LNG filing to NSE, 14 Dec at 16:06 IST",
   "source_url": "https://nsearchives.nseindia.in/corporate/PETRONET_14122026160639_Dec2026forcemajeuresi.pdf",
-  "last": null,
-  "prev": null,
-  "pct": null
+  "last": 347.95,
+  "prev": 345.0,
+  "pct": 0.86
  },
  {
   "symbol": "SAIL",
@@ -62,9 +62,9 @@
   "watch": "NSE’s official list for the 15 December trade date.",
   "source": "NSE ban file for the 14 December trade date",
   "source_url": "https://archives.nseindia.com/content/fo/fo_secban.csv",
-  "last": 156.9,
-  "prev": 158.74,
-  "pct": -1.16
+  "last": 155.95,
+  "prev": 156.9,
+  "pct": -0.61
  },
  {
   "symbol": "RADICO",
@@ -78,9 +78,9 @@
   "watch": "December-quarter volume and revenue disclosures.",
   "source": "Radico Khaitan filing to NSE, 14 Dec at 08:36 IST",
   "source_url": "https://archives.nseindia.com/corporate/RADICO_14122026083327_PressRelease141226.pdf",
-  "last": 4650.4,
-  "prev": 4680.0,
-  "pct": -0.63
+  "last": 4605.0,
+  "prev": 4650.4,
+  "pct": -0.98
  },
  {
   "symbol": "BANDHANBNK",
@@ -95,9 +95,9 @@
   "watch": "Credit leadership succession and position-limit usage relative to the 95% entry threshold.",
   "source": "Bandhan Bank NSE filing, 11 Dec at 18:38 IST",
   "source_url": "https://archives.nseindia.com/corporate/BANDHANBNK_11122026183338_SE_Disclosure_Change_in_SMP_resignation_11122026_sd.pdf",
-  "last": 157.51,
-  "prev": 156.71,
-  "pct": 0.51
+  "last": 157.71,
+  "prev": 157.51,
+  "pct": 0.13
  },
  {
   "symbol": "MARUTI",
@@ -111,9 +111,9 @@
   "watch": "The next assessment of impacted production and recovery timing.",
   "source": "Maruti Suzuki NSE filing, 12 Dec at 22:05 IST",
   "source_url": "https://archives.nseindia.com/corporate/MARUTIASHISH_12122026215643_StxIntimation_Fireincident_MSILSupplier_12Dec2026.pdf",
-  "last": 13750.0,
-  "prev": 13659.0,
-  "pct": 0.67
+  "last": 13655.0,
+  "prev": 13750.0,
+  "pct": -0.69
  },
  {
   "symbol": "HYUNDAI",
@@ -127,9 +127,9 @@
   "watch": "Final model-level price changes and January sales volumes.",
   "source": "Hyundai Motor India filing to NSE, 14 Dec at 10:07 IST",
   "source_url": "https://nsearchives.nseindia.in/corporate/HMILNSE_14122026100710_PriceIncreasePR.pdf",
-  "last": 1942.0,
-  "prev": 1959.5,
-  "pct": -0.89
+  "last": 1964.2,
+  "prev": 1942.0,
+  "pct": 1.14
  },
  {
   "symbol": "COALINDIA",
@@ -144,9 +144,9 @@
   "watch": "Rescue updates and the Telangana project’s construction milestones.",
   "source": "Coal India filing to NSE, 14 Dec at 13:03 IST",
   "source_url": "https://nsearchives.nseindia.in/corporate/COALINDIA_14122026130306_Press_releasef.pdf",
-  "last": 389.55,
-  "prev": 385.9,
-  "pct": 0.95
+  "last": 387.75,
+  "prev": 389.55,
+  "pct": -0.46
  },
  {
   "symbol": "INDIGO",
@@ -160,9 +160,9 @@
   "watch": "Flight schedules and any disclosure of the disruption’s financial impact.",
   "source": "InterGlobe Aviation filing to NSE, 14 Dec at 13:36 IST; Ministry of Civil Aviation at 13:01 IST",
   "source_url": "https://nsearchives.nseindia.in/corporate/Indigo1_14122026133605_Press_Statement_14122026.pdf",
-  "last": 5820.0,
-  "prev": 5664.0,
-  "pct": 2.75
+  "last": 5742.0,
+  "prev": 5820.0,
+  "pct": -1.34
  },
  {
   "symbol": "AMBUJACEM",
@@ -176,9 +176,9 @@
   "watch": "NSE’s official list for the 15 December trade date.",
   "source": "NSE ban file for the 14 December trade date",
   "source_url": "https://archives.nseindia.com/content/fo/fo_secban.csv",
-  "last": 366.15,
-  "prev": 363.8,
-  "pct": 0.65
+  "last": 364.9,
+  "prev": 366.15,
+  "pct": -0.34
  },
  {
   "symbol": "KAYNES",
@@ -192,9 +192,9 @@
   "watch": "NSE’s official list for the 15 December trade date.",
   "source": "NSE ban file for the 14 December trade date",
   "source_url": "https://archives.nseindia.com/content/fo/fo_secban.csv",
-  "last": 2696.6,
-  "prev": 2720.0,
-  "pct": -0.86
+  "last": 2658.0,
+  "prev": 2696.6,
+  "pct": -1.43
  },
  {
   "symbol": "MANAPPURAM",
@@ -208,9 +208,9 @@
   "watch": "NSE’s official list for the 15 December trade date.",
   "source": "NSE ban file for the 14 December trade date",
   "source_url": "https://archives.nseindia.com/content/fo/fo_secban.csv",
-  "last": 265.2,
-  "prev": 265.5,
-  "pct": -0.11
+  "last": 260.0,
+  "prev": 265.2,
+  "pct": -1.96
  },
  {
   "symbol": "APLAPOLLO",
@@ -224,9 +224,9 @@
   "watch": "NSE’s official list for the 15 December trade date.",
   "source": "NSE ban file for the 14 December trade date",
   "source_url": "https://archives.nseindia.com/content/fo/fo_secban.csv",
-  "last": 1597.1,
-  "prev": 1613.0,
-  "pct": -0.99
+  "last": 1605.9,
+  "prev": 1597.1,
+  "pct": 0.55
  },
  {
   "symbol": "LICHSGFIN",
@@ -240,8 +240,8 @@
   "watch": "Position-limit usage relative to the 95% entry threshold.",
   "source": "Strota, 11 Dec close",
   "source_url": "https://strota.in/fno-ban-list",
-  "last": 574.0,
-  "prev": 575.5,
-  "pct": -0.26
+  "last": 568.05,
+  "prev": 574.0,
+  "pct": -1.04
  }
 ]

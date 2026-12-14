@@ -419,303 +419,303 @@
  "movers": [
   {
    "symbol": "ADANIENT",
-   "last": 2475.4,
-   "prev": 2512.7,
-   "pct": -1.48
+   "last": 2466.0,
+   "prev": 2475.4,
+   "pct": -0.38
   },
   {
    "symbol": "ADANIPORTS",
-   "last": 1872.6,
-   "prev": 1882.8,
+   "last": 1862.5,
+   "prev": 1872.6,
    "pct": -0.54
   },
   {
    "symbol": "APOLLOHOSP",
-   "last": 9360.0,
-   "prev": 9275.0,
-   "pct": 0.92
+   "last": 9440.0,
+   "prev": 9360.0,
+   "pct": 0.85
   },
   {
    "symbol": "ASIANPAINT",
-   "last": 2616.6,
-   "prev": 2572.7,
-   "pct": 1.71
-  },
-  {
-   "symbol": "AXISBANK",
-   "last": 1467.5,
-   "prev": 1424.0,
-   "pct": 3.05
-  },
-  {
-   "symbol": "BAJAJ-AUTO",
-   "last": 10450.0,
-   "prev": 10225.0,
-   "pct": 2.2
-  },
-  {
-   "symbol": "BAJAJFINSV",
-   "last": 1865.0,
-   "prev": 1835.5,
-   "pct": 1.61
-  },
-  {
-   "symbol": "BAJFINANCE",
-   "last": 1096.0,
-   "prev": 1073.4,
-   "pct": 2.11
-  },
-  {
-   "symbol": "BEL",
-   "last": 421.0,
-   "prev": 419.3,
-   "pct": 0.41
-  },
-  {
-   "symbol": "BHARTIARTL",
-   "last": 2024.0,
-   "prev": 2000.0,
-   "pct": 1.2
-  },
-  {
-   "symbol": "BSE",
-   "last": 4085.0,
-   "prev": 4039.0,
-   "pct": 1.14
-  },
-  {
-   "symbol": "CIPLA",
-   "last": 1496.0,
-   "prev": 1492.0,
-   "pct": 0.27
-  },
-  {
-   "symbol": "COALINDIA",
-   "last": 389.55,
-   "prev": 385.9,
-   "pct": 0.95
-  },
-  {
-   "symbol": "DRREDDY",
-   "last": 1367.8,
-   "prev": 1417.0,
-   "pct": -3.47
-  },
-  {
-   "symbol": "EICHERMOT",
-   "last": 8301.0,
-   "prev": 8252.0,
-   "pct": 0.59
-  },
-  {
-   "symbol": "ETERNAL",
-   "last": 408.0,
-   "prev": 406.65,
-   "pct": 0.33
-  },
-  {
-   "symbol": "GRASIM",
-   "last": 3156.3,
-   "prev": 3171.1,
-   "pct": -0.47
-  },
-  {
-   "symbol": "HCLTECH",
-   "last": 1536.1,
-   "prev": 1556.5,
-   "pct": -1.31
-  },
-  {
-   "symbol": "HDFCBANK",
-   "last": 867.65,
-   "prev": 854.0,
-   "pct": 1.6
-  },
-  {
-   "symbol": "HDFCLIFE",
-   "last": 591.85,
-   "prev": 580.75,
-   "pct": 1.91
-  },
-  {
-   "symbol": "HINDALCO",
-   "last": 905.45,
-   "prev": 910.4,
-   "pct": -0.54
-  },
-  {
-   "symbol": "HINDUNILVR",
-   "last": 2198.8,
-   "prev": 2220.0,
-   "pct": -0.95
-  },
-  {
-   "symbol": "ICICIBANK",
-   "last": 1674.0,
-   "prev": 1660.0,
-   "pct": 0.84
-  },
-  {
-   "symbol": "INDIGO",
-   "last": 5820.0,
-   "prev": 5664.0,
-   "pct": 2.75
-  },
-  {
-   "symbol": "INFY",
-   "last": 1204.0,
-   "prev": 1228.0,
-   "pct": -1.95
-  },
-  {
-   "symbol": "ITC",
-   "last": 305.5,
-   "prev": 301.1,
-   "pct": 1.46
-  },
-  {
-   "symbol": "JIOFIN",
-   "last": 213.1,
-   "prev": 212.65,
-   "pct": 0.21
-  },
-  {
-   "symbol": "JSWSTEEL",
-   "last": 1307.2,
-   "prev": 1315.0,
-   "pct": -0.59
-  },
-  {
-   "symbol": "KOTAKBANK",
-   "last": 520.5,
-   "prev": 510.0,
-   "pct": 2.06
-  },
-  {
-   "symbol": "LT",
-   "last": 4163.5,
-   "prev": 4113.0,
-   "pct": 1.23
-  },
-  {
-   "symbol": "M&M",
-   "last": 3480.0,
-   "prev": 3406.0,
-   "pct": 2.17
-  },
-  {
-   "symbol": "MARUTI",
-   "last": 13750.0,
-   "prev": 13659.0,
-   "pct": 0.67
-  },
-  {
-   "symbol": "MAXHEALTH",
-   "last": 1081.9,
-   "prev": 1064.0,
-   "pct": 1.68
-  },
-  {
-   "symbol": "NESTLEIND",
-   "last": 1287.7,
-   "prev": 1282.8,
-   "pct": 0.38
-  },
-  {
-   "symbol": "NTPC",
-   "last": 318.2,
-   "prev": 313.55,
-   "pct": 1.48
-  },
-  {
-   "symbol": "ONGC",
-   "last": 219.29,
-   "prev": 221.4,
-   "pct": -0.95
-  },
-  {
-   "symbol": "POWERGRID",
-   "last": 265.45,
-   "prev": 263.9,
-   "pct": 0.59
-  },
-  {
-   "symbol": "RELIANCE",
-   "last": 1284.7,
-   "prev": 1278.8,
+   "last": 2628.7,
+   "prev": 2616.6,
    "pct": 0.46
   },
   {
-   "symbol": "SBILIFE",
-   "last": 1787.0,
-   "prev": 1789.5,
-   "pct": -0.14
+   "symbol": "AXISBANK",
+   "last": 1462.9,
+   "prev": 1467.5,
+   "pct": -0.31
   },
   {
-   "symbol": "SBIN",
-   "last": 1141.0,
-   "prev": 1130.5,
-   "pct": 0.93
+   "symbol": "BAJAJ-AUTO",
+   "last": 10633.0,
+   "prev": 10450.0,
+   "pct": 1.75
   },
   {
-   "symbol": "SHRIRAMFIN",
-   "last": 905.85,
-   "prev": 900.0,
-   "pct": 0.65
+   "symbol": "BAJAJFINSV",
+   "last": 1890.9,
+   "prev": 1865.0,
+   "pct": 1.39
   },
   {
-   "symbol": "SUNPHARMA",
-   "last": 1927.0,
-   "prev": 1918.0,
-   "pct": 0.47
+   "symbol": "BAJFINANCE",
+   "last": 1103.5,
+   "prev": 1096.0,
+   "pct": 0.68
   },
   {
-   "symbol": "TATACONSUM",
-   "last": 1146.1,
-   "prev": 1132.0,
-   "pct": 1.25
-  },
-  {
-   "symbol": "TATASTEEL",
-   "last": 161.3,
-   "prev": 162.16,
-   "pct": -0.53
-  },
-  {
-   "symbol": "TCS",
-   "last": 2646.6,
-   "prev": 2670.1,
-   "pct": -0.88
-  },
-  {
-   "symbol": "TECHM",
-   "last": 955.5,
-   "prev": 947.8,
+   "symbol": "BEL",
+   "last": 424.4,
+   "prev": 421.0,
    "pct": 0.81
   },
   {
-   "symbol": "TITAN",
-   "last": 4811.8,
-   "prev": 4813.7,
-   "pct": -0.04
+   "symbol": "BHARTIARTL",
+   "last": 2016.3,
+   "prev": 2024.0,
+   "pct": -0.38
   },
   {
-   "symbol": "TMPV",
-   "last": 266.65,
-   "prev": 258.0,
-   "pct": 3.35
+   "symbol": "BSE",
+   "last": 4119.0,
+   "prev": 4085.0,
+   "pct": 0.83
   },
   {
-   "symbol": "TRENT",
-   "last": 3225.0,
-   "prev": 3245.7,
+   "symbol": "CIPLA",
+   "last": 1508.5,
+   "prev": 1496.0,
+   "pct": 0.84
+  },
+  {
+   "symbol": "COALINDIA",
+   "last": 387.75,
+   "prev": 389.55,
+   "pct": -0.46
+  },
+  {
+   "symbol": "DRREDDY",
+   "last": 1372.6,
+   "prev": 1367.8,
+   "pct": 0.35
+  },
+  {
+   "symbol": "EICHERMOT",
+   "last": 8328.0,
+   "prev": 8301.0,
+   "pct": 0.33
+  },
+  {
+   "symbol": "ETERNAL",
+   "last": 405.3,
+   "prev": 408.0,
+   "pct": -0.66
+  },
+  {
+   "symbol": "GRASIM",
+   "last": 3122.9,
+   "prev": 3156.3,
+   "pct": -1.06
+  },
+  {
+   "symbol": "HCLTECH",
+   "last": 1521.0,
+   "prev": 1536.1,
+   "pct": -0.98
+  },
+  {
+   "symbol": "HDFCBANK",
+   "last": 875.0,
+   "prev": 867.65,
+   "pct": 0.85
+  },
+  {
+   "symbol": "HDFCLIFE",
+   "last": 602.2,
+   "prev": 591.85,
+   "pct": 1.75
+  },
+  {
+   "symbol": "HINDALCO",
+   "last": 924.7,
+   "prev": 905.45,
+   "pct": 2.13
+  },
+  {
+   "symbol": "HINDUNILVR",
+   "last": 2184.8,
+   "prev": 2198.8,
    "pct": -0.64
   },
   {
+   "symbol": "ICICIBANK",
+   "last": 1678.4,
+   "prev": 1674.0,
+   "pct": 0.26
+  },
+  {
+   "symbol": "INDIGO",
+   "last": 5742.0,
+   "prev": 5820.0,
+   "pct": -1.34
+  },
+  {
+   "symbol": "INFY",
+   "last": 1189.2,
+   "prev": 1204.0,
+   "pct": -1.23
+  },
+  {
+   "symbol": "ITC",
+   "last": 300.6,
+   "prev": 305.5,
+   "pct": -1.6
+  },
+  {
+   "symbol": "JIOFIN",
+   "last": 212.49,
+   "prev": 213.1,
+   "pct": -0.29
+  },
+  {
+   "symbol": "JSWSTEEL",
+   "last": 1309.2,
+   "prev": 1307.2,
+   "pct": 0.15
+  },
+  {
+   "symbol": "KOTAKBANK",
+   "last": 522.4,
+   "prev": 520.5,
+   "pct": 0.37
+  },
+  {
+   "symbol": "LT",
+   "last": 4175.5,
+   "prev": 4163.5,
+   "pct": 0.29
+  },
+  {
+   "symbol": "M&M",
+   "last": 3525.0,
+   "prev": 3480.0,
+   "pct": 1.29
+  },
+  {
+   "symbol": "MARUTI",
+   "last": 13655.0,
+   "prev": 13750.0,
+   "pct": -0.69
+  },
+  {
+   "symbol": "MAXHEALTH",
+   "last": 1094.3,
+   "prev": 1081.9,
+   "pct": 1.15
+  },
+  {
+   "symbol": "NESTLEIND",
+   "last": 1287.3,
+   "prev": 1287.7,
+   "pct": -0.03
+  },
+  {
+   "symbol": "NTPC",
+   "last": 319.0,
+   "prev": 318.2,
+   "pct": 0.25
+  },
+  {
+   "symbol": "ONGC",
+   "last": 220.0,
+   "prev": 219.29,
+   "pct": 0.32
+  },
+  {
+   "symbol": "POWERGRID",
+   "last": 268.25,
+   "prev": 265.45,
+   "pct": 1.05
+  },
+  {
+   "symbol": "RELIANCE",
+   "last": 1283.7,
+   "prev": 1284.7,
+   "pct": -0.08
+  },
+  {
+   "symbol": "SBILIFE",
+   "last": 1774.0,
+   "prev": 1787.0,
+   "pct": -0.73
+  },
+  {
+   "symbol": "SBIN",
+   "last": 1127.1,
+   "prev": 1141.0,
+   "pct": -1.22
+  },
+  {
+   "symbol": "SHRIRAMFIN",
+   "last": 898.0,
+   "prev": 905.85,
+   "pct": -0.87
+  },
+  {
+   "symbol": "SUNPHARMA",
+   "last": 1991.0,
+   "prev": 1927.0,
+   "pct": 3.32
+  },
+  {
+   "symbol": "TATACONSUM",
+   "last": 1143.9,
+   "prev": 1146.1,
+   "pct": -0.19
+  },
+  {
+   "symbol": "TATASTEEL",
+   "last": 161.0,
+   "prev": 161.3,
+   "pct": -0.19
+  },
+  {
+   "symbol": "TCS",
+   "last": 2614.5,
+   "prev": 2646.6,
+   "pct": -1.21
+  },
+  {
+   "symbol": "TECHM",
+   "last": 949.0,
+   "prev": 955.5,
+   "pct": -0.68
+  },
+  {
+   "symbol": "TITAN",
+   "last": 4769.2,
+   "prev": 4811.8,
+   "pct": -0.89
+  },
+  {
+   "symbol": "TMPV",
+   "last": 262.8,
+   "prev": 266.65,
+   "pct": -1.44
+  },
+  {
+   "symbol": "TRENT",
+   "last": 3164.0,
+   "prev": 3225.0,
+   "pct": -1.89
+  },
+  {
    "symbol": "ULTRACEMCO",
-   "last": 12200.0,
-   "prev": 12215.0,
-   "pct": -0.12
+   "last": 12220.0,
+   "prev": 12200.0,
+   "pct": 0.16
   }
  ],
  "extra_cues": [
