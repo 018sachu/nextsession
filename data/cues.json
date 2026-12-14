@@ -101,15 +101,14 @@
   "id": "kospi",
   "group": "Asia (Mon morning)",
   "name": "Kospi",
-  "level": 5131.24,
-  "change": 66.92,
+  "level": 5131.25,
+  "change": 66.93,
   "change_pct": 1.32,
   "good_when": "up",
-  "as_of": "14 Dec, 12:02 IST (close)",
-  "note": "Regular-session index reading. Change is versus the previous close.",
-  "source": "Yahoo Finance",
-  "source_url": "https://finance.yahoo.com/quote/%5EKS11/",
-  "quote_at": "2026-12-14T06:32:20+00:00"
+  "as_of": "14 Dec, 15:30 KST / 12:00 IST (close)",
+  "note": "Monday closing level. Change is versus Friday's close.",
+  "source": "HK MoneyClub (TradingKey)",
+  "source_url": "https://www.hkmoneyclub.com/en/2026/12/14/japan-south-korea-stocks-close-higher-kospi-gains-1-32-nikkei-225-rises-nearly-2-softbank-jumps-nearly-6/"
  },
  {
   "id": "nikkei",
@@ -119,11 +118,10 @@
   "change": 1118.95,
   "change_pct": 1.94,
   "good_when": "up",
-  "as_of": "14 Dec, 12:15 IST (close)",
-  "note": "Regular-session index reading. Change is versus the previous close.",
-  "source": "Yahoo Finance",
-  "source_url": "https://finance.yahoo.com/quote/%5EN225/",
-  "quote_at": "2026-12-14T06:45:03+00:00"
+  "as_of": "14 Dec, 15:30 JST / 12:00 IST (close)",
+  "note": "Monday closing level. Change is versus Friday's close.",
+  "source": "HK MoneyClub (TradingKey)",
+  "source_url": "https://www.hkmoneyclub.com/en/2026/12/14/japan-south-korea-stocks-close-higher-kospi-gains-1-32-nikkei-225-rises-nearly-2-softbank-jumps-nearly-6/"
  },
  {
   "id": "hsi",
