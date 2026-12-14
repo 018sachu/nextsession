@@ -83,6 +83,22 @@
   "pct": 1.91
  },
  {
+  "symbol": "RADICO",
+  "name": "Radico Khaitan",
+  "tags": [
+   "Volume update"
+  ],
+  "impact": "Medium",
+  "headline": "Radico’s Magic Moments vodka passes 8.6 million cases in FY27",
+  "detail": "Radico said its Magic Moments brand sold more than 8.6 million cases in the first nine months of FY27, exceeding its full-year FY26 volume. Sales volumes grew more than 47% year over year from April through November 2026.",
+  "watch": "December-quarter volume and revenue disclosures.",
+  "source": "Radico Khaitan filing to NSE, 14 Dec at 08:36 IST",
+  "source_url": "https://archives.nseindia.com/corporate/RADICO_14122026083327_PressRelease141226.pdf",
+  "last": null,
+  "prev": null,
+  "pct": null
+ },
+ {
   "symbol": "PATANJALI",
   "name": "Patanjali Foods",
   "tags": [
@@ -97,54 +113,6 @@
   "last": 333.5,
   "prev": 394.55,
   "pct": -15.47
- },
- {
-  "symbol": "GMRAIRPORT",
-  "name": "GMR Airports",
-  "tags": [
-   "Traffic update"
-  ],
-  "impact": "Medium",
-  "headline": "GMR Airports’ November passenger traffic falls 4.9% year on year",
-  "detail": "GMR reported 10.53 million November passengers excluding Cebu, down 4.9% year on year and up 3.5% from October. Delhi fell 7.6% year on year and Hyderabad fell 13.3%. The company cited a record November 2025 comparison base.",
-  "watch": "December passenger traffic at Delhi and Hyderabad and whether the month-on-month recovery continues.",
-  "source": "GMR Airports NSE filing, 13 Dec at 19:09 IST",
-  "source_url": "https://archives.nseindia.com/corporate/GMRINFRA_13122026190418_13122026-monthlytrafficdataNov.pdf",
-  "last": 96.32,
-  "prev": 97.43,
-  "pct": -1.14
- },
- {
-  "symbol": "PNB",
-  "name": "Punjab National Bank",
-  "tags": [
-   "Fundraising"
-  ],
-  "impact": "Medium",
-  "headline": "PNB cancels Monday investor meeting tied to US$1.5 billion note programme",
-  "detail": "Punjab National Bank cancelled its 14 December institutional investor and analyst meeting related to fundraising through its Euro Medium Term Note programme. The bank had also cancelled the meetings scheduled for 10 and 11 December.",
-  "watch": "Any revised investor-meeting or issuance timetable.",
-  "source": "Punjab National Bank NSE filing, 13 Dec at 19:12 IST",
-  "source_url": "https://archives.nseindia.com/corporate/pnb2_13122026191206_Intimation_cancellationDeal_Road_Show_13122026_DS.pdf",
-  "last": 150.95,
-  "prev": 151.18,
-  "pct": -0.15
- },
- {
-  "symbol": "SUNPHARMA",
-  "name": "Sun Pharmaceutical Industries",
-  "tags": [
-   "Acquisition"
-  ],
-  "impact": "High",
-  "headline": "Sun Pharma completes Organon acquisition",
-  "detail": "Sun Pharma disclosed at 19:17 IST on 11 December that it completed its acquisition of Organon at $14 per share in cash. Organon is now a wholly owned subsidiary.",
-  "watch": "Integration, acquisition financing and consolidated reporting.",
-  "source": "Sun Pharma NSE filing, 11 Dec at 19:17 IST",
-  "source_url": "https://archives.nseindia.com/corporate/SUNSEC_11122026191730_Sun_Organon_Completion_SE_Intimation.pdf",
-  "last": 1927.0,
-  "prev": 1918.0,
-  "pct": 0.47
  },
  {
   "symbol": "BANDHANBNK",
