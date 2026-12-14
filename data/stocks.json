@@ -17,6 +17,38 @@
   "pct": 0.46
  },
  {
+  "symbol": "VEDL",
+  "name": "Vedanta",
+  "tags": [
+   "Legal ruling"
+  ],
+  "impact": "Medium",
+  "headline": "Delhi High Court sets aside arbitration award on Vedanta’s Rajasthan block",
+  "detail": "Acting on a Section 34 petition from the Union of India, the Delhi High Court set aside a partial arbitration award that had let Vedanta Oil and Gas recover exploration costs incurred after the exploration period under the Rajasthan production sharing contract. The government claimed no amount in the petition. Vedanta said it is assessing the financial impact and its legal options. Separately, the board of Vedanta Iron and Steel approved merging ESL Steel, Sesa Resources and Sesa Mining Corporation into it.",
+  "watch": "Any estimate of the financial impact and whether Vedanta appeals.",
+  "source": "News24 stocks-to-watch roundup, 14 Dec (company disclosures)",
+  "source_url": "https://hindi.news24online.com/business/stocks-to-watch-today-14-december-2026-bhel-vedanta-wipro-sky-gold-concord-biotech-encube-ethicals/1871148",
+  "last": null,
+  "prev": null,
+  "pct": null
+ },
+ {
+  "symbol": "BHEL",
+  "name": "Bharat Heavy Electricals",
+  "tags": [
+   "Legal ruling"
+  ],
+  "impact": "Background",
+  "headline": "Jindal India Power challenges ₹384.83 crore arbitral award in BHEL’s favour",
+  "detail": "Jindal India Power has gone to the Bombay High Court against an arbitral award of ₹384.83 crore granted to BHEL, which had also rejected all of Jindal India Power’s counterclaims. BHEL said it will contest the petition and seek to enforce the award, and that it has nothing to pay in the matter.",
+  "watch": "Court listing dates and any enforcement steps.",
+  "source": "News24 stocks-to-watch roundup, 14 Dec (company disclosures)",
+  "source_url": "https://hindi.news24online.com/business/stocks-to-watch-today-14-december-2026-bhel-vedanta-wipro-sky-gold-concord-biotech-encube-ethicals/1871148",
+  "last": null,
+  "prev": null,
+  "pct": null
+ },
+ {
   "symbol": "SAIL",
   "name": "Steel Authority of India",
   "tags": [
