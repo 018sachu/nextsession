@@ -3,15 +3,15 @@
   "id": "gift",
   "group": "India pre-open",
   "name": "GIFT Nifty (Dec futures)",
-  "level": 25916.5,
-  "change": -168.5,
+  "level": 25916.0,
+  "change": -169.0,
   "change_pct": -0.65,
   "good_when": "up",
-  "as_of": "14 Dec, 13:02:31 IST (NSE IX last trade)",
+  "as_of": "14 Dec, 13:06 IST (NSE IX last trade)",
   "note": "Last traded price of the GIFT Nifty Dec 2026 futures contract on NSE IX; change is versus the contract's previous close of 26,085.00. GIFT futures typically trade at a premium to the Nifty cash index.",
   "source": "NSE IX",
   "source_url": "https://www.nseix.com/derivative-watch",
-  "quote_at": "2026-12-14T13:02:31+05:30"
+  "quote_at": "2026-12-14T13:06:30+05:30"
  },
  {
   "id": "spx",
@@ -105,39 +105,39 @@
   "change": 66.92,
   "change_pct": 1.32,
   "good_when": "up",
-  "as_of": "14 Dec, 12:02:20 IST (session quote)",
+  "as_of": "14 Dec, 12:02 IST (close)",
   "note": "Regular-session index reading. Change is versus the previous close.",
   "source": "Yahoo Finance",
   "source_url": "https://finance.yahoo.com/quote/%5EKS11/",
-  "quote_at": "2026-12-14T12:02:20+05:30"
+  "quote_at": "2026-12-14T06:32:20+00:00"
  },
  {
   "id": "nikkei",
   "group": "Asia (Mon morning)",
   "name": "Nikkei 225",
-  "level": 58678.83,
-  "change": 1114.22,
+  "level": 58683.56,
+  "change": 1118.95,
   "change_pct": 1.94,
   "good_when": "up",
-  "as_of": "14 Dec, 11:57 IST (session quote)",
+  "as_of": "14 Dec, 12:15 IST (close)",
   "note": "Regular-session index reading. Change is versus the previous close.",
   "source": "Yahoo Finance",
   "source_url": "https://finance.yahoo.com/quote/%5EN225/",
-  "quote_at": "2026-12-14T06:27:10+00:00"
+  "quote_at": "2026-12-14T06:45:03+00:00"
  },
  {
   "id": "hsi",
   "group": "Asia (Mon morning)",
   "name": "Hang Seng",
-  "level": 22352.9,
-  "change": 125.49,
-  "change_pct": 0.56,
+  "level": 22344.03,
+  "change": 116.62,
+  "change_pct": 0.52,
   "good_when": "up",
-  "as_of": "14 Dec, 12:47:38 IST (session quote)",
+  "as_of": "14 Dec, 12:51 IST (session quote)",
   "note": "Regular-session index reading. Change is versus the previous close.",
   "source": "Yahoo Finance",
   "source_url": "https://finance.yahoo.com/quote/%5EHSI/",
-  "quote_at": "2026-12-14T12:47:38+05:30"
+  "quote_at": "2026-12-14T07:21:38+00:00"
  },
  {
   "id": "shcomp",
