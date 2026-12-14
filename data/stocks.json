@@ -132,22 +132,6 @@
   "pct": 0.51
  },
  {
-  "symbol": "GLENMARK",
-  "name": "Glenmark Pharmaceuticals",
-  "tags": [
-   "Clinical trial"
-  ],
-  "impact": "Medium",
-  "headline": "Glenmark reports Phase 1 myeloma data and outlines Phase 3 plans",
-  "detail": "Glenmark’s 13 December NSE filing reported a 96.3% overall response rate for investigational ISB 2001 (ABBV-2001) in 27 Phase 1 dose-expansion patients with no prior BCMA- or T-cell-directed therapy. The study enrolled 105 patients in total. Cytokine release syndrome occurred in 69.5% of patients and was mostly low grade.",
-  "watch": "Ichnos Glenmark Innovation and AbbVie expect to start Phase 3 in relapsed or refractory multiple myeloma after at least one prior line of treatment. Watch for a confirmed start date.",
-  "source": "Glenmark NSE filing, 13 Dec at 04:03 IST",
-  "source_url": "https://nsearchives.nseindia.in/corporate/GLENMARK_13122026040300_SEPressRelease13122026.pdf",
-  "last": 3019.6,
-  "prev": 2990.0,
-  "pct": 0.99
- },
- {
   "symbol": "MARUTI",
   "name": "Maruti Suzuki India",
   "tags": [
@@ -162,6 +146,22 @@
   "last": 13750.0,
   "prev": 13659.0,
   "pct": 0.67
+ },
+ {
+  "symbol": "HYUNDAI",
+  "name": "Hyundai Motor India",
+  "tags": [
+   "Vehicle pricing"
+  ],
+  "impact": "Medium",
+  "headline": "Hyundai Motor India to raise vehicle prices by up to ₹30,000",
+  "detail": "Hyundai Motor India informed NSE that it will raise prices by up to ₹30,000 from January 2027, with the amount varying by model and variant. The company cited higher input costs.",
+  "watch": "Final model-level price changes and January sales volumes.",
+  "source": "Hyundai Motor India filing to NSE, 14 Dec at 10:07 IST",
+  "source_url": "https://nsearchives.nseindia.in/corporate/HMILNSE_14122026100710_PriceIncreasePR.pdf",
+  "last": null,
+  "prev": null,
+  "pct": null
  },
  {
   "symbol": "AMBUJACEM",

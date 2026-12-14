@@ -157,15 +157,15 @@
   "id": "brent",
   "group": "Commodities & FX",
   "name": "Brent crude futures (Feb 2027)",
-  "level": 85.66,
-  "change": 0.89,
-  "change_pct": 1.05,
+  "level": 85.77,
+  "change": 1.0,
+  "change_pct": 1.18,
   "good_when": "down",
-  "as_of": "14 Dec, 09:48:41 IST (futures trade)",
+  "as_of": "14 Dec, 10:52:14 IST (futures trade)",
   "note": "NYMEX February Brent financial futures, in USD per barrel. Change is versus the same contract’s previous close of $84.77.",
   "source": "Yahoo Finance",
   "source_url": "https://finance.yahoo.com/quote/BZG27.NYM/",
-  "quote_at": "2026-12-14T09:48:41+05:30"
+  "quote_at": "2026-12-14T10:52:14+05:30"
  },
  {
   "id": "usdinr",
