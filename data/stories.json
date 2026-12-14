@@ -5,7 +5,7 @@
   "rank": 1,
   "priority": "High",
   "headline": "November wholesale inflation eases to 11.92%; CPI due at 16:00",
-  "what": "India’s provisional wholesale inflation eased to 11.92% year over year in November from 12.29% in October, slightly below the 11.95% Reuters poll median. Fuel and power inflation slowed to 31.22% from 32.84%. The statistics ministry is due to release November CPI at 16:00 IST. Reuters’ median forecast is 6.30% year over year, versus 6.09% in October. Nifty weekly options expire on Tuesday 15 December. At 13:01 IST, NSE showed Nifty at 25,853.75 (-0.26%), Bank Nifty at 64,082.80 (-0.73%) and Nifty PSU Bank at 9,546.25 (-3.07%) (cash session).",
+  "what": "India’s provisional wholesale inflation eased to 11.92% year over year in November from 12.29% in October, slightly below the 11.95% Reuters poll median. Fuel and power inflation slowed to 31.22% from 32.84%. The statistics ministry is due to release November CPI at 16:00 IST. Reuters’ median forecast is 6.30% year over year, versus 6.09% in October. Nifty weekly options expire on Tuesday 15 December. At 13:55 IST, NSE showed Nifty at 25,863.85 (-0.22%), Bank Nifty at 64,143.45 (-0.63%) and Nifty PSU Bank at 9,543.55 (-3.10%) (cash session).",
   "who": "Banks and rate-sensitive stocks, bond yields, the rupee, Nifty options traders",
   "why": "The inflation print feeds into expectations for RBI policy and bond yields; Nifty open interest is heavy at the 26,000 call and 25,000 put strikes.",
   "watch": "The 16:00 IST CPI release and positioning into Tuesday’s Nifty expiry.",
@@ -13,7 +13,7 @@
   "source": "DPIIT via PIB; Reuters economist poll and NSE market indices",
   "source_url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2349238&lang=1&reg=48",
   "event_time": "Mon 14 Dec, 12:00 IST (WPI); 16:00 IST (CPI due)",
-  "updated": "Mon 14 Dec 2026, 13:04 IST"
+  "updated": "Mon 14 Dec 2026, 13:58 IST"
  },
  {
   "id": "t-oil",
@@ -21,7 +21,7 @@
   "rank": 2,
   "priority": "High",
   "headline": "Tanker hit off Oman as US disputes Iran’s Hormuz mine claims",
-  "what": "At about 12:18 IST, DSIJ reported the Nifty 50 at 25,814.85 (down 106.95 points, -0.41%) and the BSE Sensex at 84,144.49 (down 460.70 points, -0.54%), against Friday's closes of 25,921.80 and 84,605.19; NSE had shown the Nifty at 25,822.20 at 12:06 IST after a 25,989.15 open. PSU lenders including SBI, Union Bank of India, PNB and Canara Bank were among the weakest names, while pharma and media stocks held up, per DSIJ and Business Standard. In Asia, the Nikkei 225 closed 1.94% higher at 58,683.56 and the Kospi 1.32% higher at 5,131.25. Iran’s Revolutionary Guards said on Sunday that five tankers hit mines in the Strait of Hormuz; U.S. Central Command called the claim false and said the main lanes remain clear. Separately, the UK Maritime Trade Operations agency said a tanker leaving the strait was struck by an unidentified projectile about 11 nautical miles northeast of Limah, Oman, at 00:05 GMT Monday (05:35 IST), starting a fire on board, with no casualties reported. February Brent futures traded at $85.32 at 12:50 IST, up 0.65% from Friday’s $84.77 close (Yahoo Finance), and WTI was near $77 in Asian trade. Reuters reported Friday’s rupee close at 92.42 per dollar. Reuters reported at 09:12 IST that Iran’s Revolutionary Guards said they had targeted a site in Kuwait. Kuwait’s army said its air defences were responding to drone threats.",
+  "what": "At about 12:18 IST, DSIJ reported the Nifty 50 at 25,814.85 (down 106.95 points, -0.41%) and the BSE Sensex at 84,144.49 (down 460.70 points, -0.54%), against Friday's closes of 25,921.80 and 84,605.19; NSE had shown the Nifty at 25,822.20 at 12:06 IST after a 25,989.15 open. PSU lenders including SBI, Union Bank of India, PNB and Canara Bank were among the weakest names, while pharma and media stocks held up, per DSIJ and Business Standard. In Asia, the Nikkei 225 closed 1.94% higher at 58,683.56 and the Kospi 1.32% higher at 5,131.25. Iran’s Revolutionary Guards said on Sunday that five tankers hit mines in the Strait of Hormuz; U.S. Central Command called the claim false and said the main lanes remain clear. Separately, the UK Maritime Trade Operations agency said a tanker leaving the strait was struck by an unidentified projectile about 11 nautical miles northeast of Limah, Oman, at 00:05 GMT Monday (05:35 IST), starting a fire on board, with no casualties reported. February Brent futures traded at $85.43 at 13:46 IST, up 0.78% from Friday’s $84.77 close (Yahoo Finance), and WTI was near $77 in Asian trade. Reuters reported Friday’s rupee close at 92.42 per dollar. Reuters reported at 09:12 IST that Iran’s Revolutionary Guards said they had targeted a site in Kuwait. Kuwait’s army said its air defences were responding to drone threats.",
   "who": "Oil marketers, paints, aviation and other crude-sensitive sectors; the rupee and bond yields",
   "why": "The incidents follow a sharp drop in crude on Friday, and Hormuz shipments remain below prewar levels. Crude prices matter for India’s import bill, inflation and the rupee.",
   "watch": "Further UKMTO or operator reports on the vessel, and the next Brent, GIFT Nifty and rupee readings.",
@@ -29,7 +29,7 @@
   "source": "DSIJ (12:18 IST Nifty and Sensex); NSE (12:06 IST Nifty); Reuters on Kuwait; UKMTO on the Oman tanker; HK MoneyClub for Asian closes",
   "source_url": "https://insights.dsij.in/dsijarticledetail/sensex-falls-460-points-nifty-50-slips-below-25850-psu-bank-stocks-under-pressure-60970",
   "event_time": "Sun 13 Dec (Iranian claims); Mon 14 Dec, 01:11 IST (U.S. response); 05:35 IST (tanker strike)",
-  "updated": "Mon 14 Dec 2026, 13:15 IST"
+  "updated": "Mon 14 Dec 2026, 13:58 IST"
  },
  {
   "id": "t-us-india-trade-close",

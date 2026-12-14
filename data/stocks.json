@@ -66,23 +66,6 @@
   "pct": -1.16
  },
  {
-  "symbol": "HDFCLIFE",
-  "name": "HDFC Life Insurance",
-  "tags": [
-   "Regulatory",
-   "Stake purchase approval"
-  ],
-  "impact": "Medium",
-  "headline": "IRDAI clears ICICI Prudential MF to buy up to 9.95% of HDFC Life",
-  "detail": "HDFC Life disclosed at 11:46 IST on 12 December that IRDAI had cleared ICICI Prudential Mutual Fund to acquire up to 9.95% of its paid-up equity capital through its schemes. The approval is valid for six months from IRDAI’s 11 December letter. The filing reports the regulatory approval and gives no details of any completed purchase.",
-  "watch": "Subsequent exchange disclosures on ownership or purchases under the approval.",
-  "source": "HDFC Life NSE filing, 12 Dec at 11:46 IST",
-  "source_url": "https://archives.nseindia.com/corporate/HDFCLIFE2_12122026114453_SE_Intimation.pdf",
-  "last": 591.85,
-  "prev": 580.75,
-  "pct": 1.91
- },
- {
   "symbol": "RADICO",
   "name": "Radico Khaitan",
   "tags": [
@@ -151,17 +134,34 @@
   "symbol": "COALINDIA",
   "name": "Coal India",
   "tags": [
+   "Mine incident",
    "Battery storage"
   ],
   "impact": "Medium",
-  "headline": "Coal India awards Telangana battery-storage contract to Pace Digitek",
-  "detail": "Pace Digitek told NSE it received a ₹1,073.74 crore letter of acceptance from Coal India, including GST, for a 187.5 MW / 750 MWh battery storage project at Choutuppal, Telangana. The award includes 15 years of operation and maintenance. Pace said it expects commercial operation within 11 months of the award.",
-  "watch": "The project’s construction and commissioning milestones.",
-  "source": "Pace Digitek filing to NSE, 14 Dec at 11:47 IST",
-  "source_url": "https://nsearchives.nseindia.in/corporate/PACE_14122026114723_Order_Intimation-Coal_India.pdf",
+  "headline": "Coal India says Chinakuri mine rescue is continuing",
+  "detail": "Coal India said the main ventilation fan had been restored at the auctioned Chinakuri No. 3 mine near Asansol after Sunday’s explosion. Its preliminary estimate put about 50 workers underground. Rescue teams were still working to restore ventilation and reach them. Separately, Pace Digitek filed at 11:47 IST that Coal India awarded it a ₹1,073.74 crore battery-storage contract, including GST, for 187.5 MW / 750 MWh in Telangana with 15 years of operations and maintenance.",
+  "watch": "Rescue updates and the Telangana project’s construction milestones.",
+  "source": "Coal India filing to NSE, 14 Dec at 13:03 IST",
+  "source_url": "https://nsearchives.nseindia.in/corporate/COALINDIA_14122026130306_Press_releasef.pdf",
   "last": 389.55,
   "prev": 385.9,
   "pct": 0.95
+ },
+ {
+  "symbol": "INDIGO",
+  "name": "InterGlobe Aviation",
+  "tags": [
+   "Operations update"
+  ],
+  "impact": "Medium",
+  "headline": "IndiGo restores systems after Microsoft services outage",
+  "detail": "InterGlobe Aviation told NSE its reservation and check-in systems were functioning normally again and operations were stabilising. The Ministry of Civil Aviation reported at 13:01 IST that 287 of 2,253 scheduled flights had been cancelled. IndiGo offered affected passengers rescheduling or a full refund.",
+  "watch": "Flight schedules and any disclosure of the disruption’s financial impact.",
+  "source": "InterGlobe Aviation filing to NSE, 14 Dec at 13:36 IST; Ministry of Civil Aviation at 13:01 IST",
+  "source_url": "https://nsearchives.nseindia.in/corporate/Indigo1_14122026133605_Press_Statement_14122026.pdf",
+  "last": null,
+  "prev": null,
+  "pct": null
  },
  {
   "symbol": "AMBUJACEM",
