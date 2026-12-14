@@ -133,8 +133,8 @@
   "change": 160.76,
   "change_pct": 0.72,
   "good_when": "up",
-  "as_of": "14 Dec, 06:51 IST (session quote)",
-  "note": "Regular-session index reading. Change is versus the previous close.",
+  "as_of": "14 Dec, 06:51:24 IST (before continuous trading)",
+  "note": "Yahoo Finance recorded this quote before the 07:00 IST start of continuous trading. Change is versus Friday’s close.",
   "source": "Yahoo Finance",
   "source_url": "https://finance.yahoo.com/quote/%5EHSI/",
   "quote_at": "2026-12-14T01:21:24+00:00"
@@ -157,15 +157,15 @@
   "id": "brent",
   "group": "Commodities & FX",
   "name": "Brent crude futures (Feb 2027)",
-  "level": 85.15,
-  "change": 0.38,
-  "change_pct": 0.45,
+  "level": 85.36,
+  "change": 0.59,
+  "change_pct": 0.7,
   "good_when": "down",
-  "as_of": "14 Dec, 05:53:47 IST (futures trade)",
+  "as_of": "14 Dec, 06:54:29 IST (futures trade)",
   "note": "NYMEX February Brent financial futures, in USD per barrel. Change is versus the same contract’s previous close of $84.77.",
   "source": "Yahoo Finance",
   "source_url": "https://finance.yahoo.com/quote/BZG27.NYM/",
-  "quote_at": "2026-12-14T05:53:47+05:30"
+  "quote_at": "2026-12-14T06:54:29+05:30"
  },
  {
   "id": "usdinr",

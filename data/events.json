@@ -253,6 +253,28 @@
   "source_url": "https://upstox.com/news/market-news/ipo/upcoming-ip-os-dec-14-week-svatantra-microfin-appl-containers-sillverton-6-other-issues-to-open-16-listings-scheduled/article-204905/"
  },
  {
+  "id": "e-us-export-controls-dec17",
+  "date": "2026-12-17",
+  "day": "Thu 17 Dec",
+  "time_ist": "US morning",
+  "event": "U.S. Senate hearing on export controls with Commerce Secretary Howard Lutnick",
+  "affects": "Semiconductors, AI supply chains and global technology shares",
+  "priority": "Medium",
+  "source": "U.S. Senate Banking Committee",
+  "source_url": "https://www.banking.senate.gov/hearings/oversight-of-u-s-export-controls/"
+ },
+ {
+  "id": "e-micron-dec18",
+  "date": "2026-12-18",
+  "day": "Fri 18 Dec",
+  "time_ist": "03:00 call",
+  "event": "Micron quarterly earnings call after the U.S. close on 17 Dec",
+  "affects": "Memory chips, AI infrastructure and global technology sentiment",
+  "priority": "Medium",
+  "source": "Micron Investor Relations",
+  "source_url": "https://investors.micron.com/events-and-presentations/event-details/2026/Microns-First-Quarter-2027-Financial-Call/default.aspx"
+ },
+ {
   "id": "e-boj",
   "date": "2026-12-18",
   "day": "Fri 18 Dec",
