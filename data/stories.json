@@ -5,15 +5,15 @@
   "rank": 1,
   "priority": "High",
   "headline": "Modi and Trump are scheduled to meet before Tuesday’s NSE open",
-  "what": "IANS reported at 20:01 IST on 14 December that the White House confirmed a Modi–Trump meeting in Miami at 15:30 Eastern time, or 02:00 IST on Tuesday. Earlier, ANI reported that a US official expected a trade agreement to be signed. An official agreement or joint text was still pending.",
+  "what": "The White House confirmed that Modi and Trump are scheduled to meet in Miami at 02:00 IST on Tuesday, IANS reported. A US official told ANI a signing was likely. Reuters reported at 21:36 IST that it could not independently confirm a signing plan and that India’s commerce secretary said pending US Section 301 investigations made an interim signing unlikely.",
   "who": "Indian exporters, US-facing pharmaceutical and technology companies, and the rupee.",
-  "why": "The meeting is scheduled before the NSE opens. Any official tariff terms or implementation dates would matter for US-facing exporters.",
-  "watch": "Official statements from India and the US after the meeting, including the scope and start dates of any tariff changes.",
+  "why": "A meeting can produce an update on negotiations before the NSE open. Exporters need confirmed tariff terms and an implementation date to assess the impact.",
+  "watch": "Official statements or agreement text after the meeting, including whether tariff terms have been agreed and when they could take effect.",
   "symbols": "NIFTY, USDINR",
-  "source": "IANS citing the White House; ANI on proposed signing",
-  "source_url": "https://ianslive.in/white-house-confirms-pm-modi-trump-meeting--20261214193903",
+  "source": "Reuters, 14 Dec at 21:36 IST; IANS citing the White House for the meeting time",
+  "source_url": "https://www.reuters.com/world/india/india-us-likely-sign-trade-deal-monday-afternoon-ani-reports-2026-12-14/",
   "event_time": "Tue 15 Dec, 02:00 IST (scheduled)",
-  "updated": "Mon 14 Dec 2026, 21:06 IST"
+  "updated": "Mon 14 Dec 2026, 22:04 IST"
  },
  {
   "id": "t-cpi",
@@ -96,9 +96,25 @@
   "updated": "Mon 14 Dec 2026, 16:03 IST"
  },
  {
-  "id": "b-lt-nvidia-allotment",
+  "id": "b-tata-neelachal-nclt",
   "section": "background",
   "rank": 2,
+  "priority": "Medium",
+  "headline": "Tribunal approves Tata Steel’s Neelachal Ispat merger",
+  "what": "Tata Steel said the NCLT’s Cuttack bench pronounced its order on 14 December sanctioning the amalgamation of wholly owned Neelachal Ispat Nigam into Tata Steel. The filing gives no effective date.",
+  "who": "Tata Steel and its wholly owned steelmaking subsidiary.",
+  "why": "The order removes a legal step in the previously announced internal merger.",
+  "watch": "The written order and Tata Steel’s disclosure of the scheme’s effective date.",
+  "symbols": "TATASTEEL",
+  "source": "Tata Steel NSE filing, 14 Dec at 21:28 IST",
+  "source_url": "https://nsearchives.nseindia.in/corporate/NIDHIFADNAVIS_14122026212642_BSENSE.pdf",
+  "event_time": "Mon 14 Dec, 21:28 IST (NSE filing)",
+  "updated": "Mon 14 Dec 2026, 22:04 IST"
+ },
+ {
+  "id": "b-lt-nvidia-allotment",
+  "section": "background",
+  "rank": 3,
   "priority": "Medium",
   "headline": "Nvidia invests ₹218.60 crore for 14.04% of L&T’s LTN Compute",
   "what": "L&T disclosed the allotment of shares to Nvidia in its AI infrastructure and data-centre unit, LTN Compute. L&T’s wholly owned Vyoma.AI subscribed ₹1,238.50 crore for additional shares and holds 85.96%.",
@@ -114,7 +130,7 @@
  {
   "id": "t-canada-india-cepa",
   "section": "background",
-  "rank": 3,
+  "rank": 4,
   "priority": "Medium",
   "headline": "India and Canada conclude trade agreement negotiations",
   "what": "India and Canada announced that they had completed talks on a Comprehensive Economic Partnership Agreement after seven negotiating rounds. The governments aim to sign in 2027 and have set a goal of C$70 billion in bilateral trade by 2030.",
@@ -126,21 +142,5 @@
   "source_url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2348952&lang=2&reg=48",
   "event_time": "Sun 13 Dec, joint statement at 03:29 IST",
   "updated": "Sun 13 Dec 2026, 07:05 IST"
- },
- {
-  "id": "t-reliance",
-  "section": "background",
-  "rank": 4,
-  "priority": "High",
-  "headline": "Reliance to pay ₹16,371 crore to settle KG-D6 gas dispute",
-  "what": "Reliance Industries said it will pay the government ₹16,371 crore in two equal instalments, due December 2026 and April 2027, to settle the decade-old claim that it produced gas that had migrated from neighbouring ONGC blocks. The mediated deal carries no admission of liability; the Supreme Court disposed of Reliance's appeal in terms of the settlement on Friday. BP, which holds the remaining third of the block, is negotiating separately.",
-  "who": "Reliance Industries, the Nifty's largest weight; ONGC and BP",
-  "why": "It removes a long-running legal overhang, but the payment is a sizeable cash outflow; Reliance had fallen for four sessions to Thursday.",
-  "watch": "How the payment is accounted for in Reliance's December-quarter results and any brokerage revisions.",
-  "symbols": "RELIANCE, ONGC",
-  "source": "Millennium Post",
-  "source_url": "https://www.millenniumpost.in/business/reliance-to-pay-centre-16371-crore-to-settle-decade-long-kg-basin-gas-dispute-686554",
-  "event_time": "Fri 11 Dec, 14:09 IST",
-  "updated": "Fri 11 Dec 2026, 16:08 IST"
  }
 ]

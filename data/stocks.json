@@ -67,6 +67,23 @@
   "pct": 0.29
  },
  {
+  "symbol": "TATASTEEL",
+  "name": "Tata Steel",
+  "tags": [
+   "Merger",
+   "Tribunal approval"
+  ],
+  "impact": "Medium",
+  "headline": "Tribunal approves Tata Steel’s Neelachal Ispat merger",
+  "detail": "Tata Steel said the NCLT’s Cuttack bench pronounced its order on 14 December sanctioning the amalgamation of wholly owned Neelachal Ispat Nigam into Tata Steel. The filing gives no effective date.",
+  "watch": "The written order and Tata Steel’s disclosure of the scheme’s effective date.",
+  "source": "Tata Steel NSE filing, 14 Dec at 21:28 IST",
+  "source_url": "https://nsearchives.nseindia.in/corporate/NIDHIFADNAVIS_14122026212642_BSENSE.pdf",
+  "last": null,
+  "prev": null,
+  "pct": null
+ },
+ {
   "symbol": "KOTAKBANK",
   "name": "Kotak Mahindra Bank",
   "tags": [
@@ -148,22 +165,6 @@
   "last": 157.71,
   "prev": 157.51,
   "pct": 0.13
- },
- {
-  "symbol": "MARUTI",
-  "name": "Maruti Suzuki India",
-  "tags": [
-   "Production disruption"
-  ],
-  "impact": "High",
-  "headline": "Maruti warns supplier fire may affect Haryana production",
-  "detail": "Maruti Suzuki disclosed that a fire at one of its suppliers on 12 December disrupted component supplies. It said production at its Haryana facilities was likely to be affected and was assessing the extent. Its Gujarat facility was unaffected.",
-  "watch": "The next assessment of impacted production and recovery timing.",
-  "source": "Maruti Suzuki NSE filing, 12 Dec at 22:05 IST",
-  "source_url": "https://archives.nseindia.com/corporate/MARUTIASHISH_12122026215643_StxIntimation_Fireincident_MSILSupplier_12Dec2026.pdf",
-  "last": 13655.0,
-  "prev": 13750.0,
-  "pct": -0.69
  },
  {
   "symbol": "AMBUJACEM",

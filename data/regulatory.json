@@ -1,5 +1,19 @@
 [
  {
+  "id": "r-demat-dormancy-14dec",
+  "date": "2026-12-14",
+  "type": "Consultation paper",
+  "title": "SEBI proposes common inactivity rules for demat and trading accounts",
+  "summary": "SEBI proposes a 24-month inactivity threshold for demat accounts to match trading accounts. Eligible dormant demat accounts could face a debit freeze after five years of inactivity, with prior notice and an exception if a linked trading account is active.",
+  "affects": "Investors, brokers, depositories and depository participants",
+  "effective": "Comments due 4 Jan 2027. Consultation open.",
+  "impact": "Background",
+  "source": "SEBI consultation paper",
+  "source_url": "https://www.sebi.gov.in/reports-and-statistics/reports/dec-2026/consultation-paper-on-enhanced-safeguards-for-dormant-demat-accounts-and-harmonisation-of-dormancy-criteria-for-demat-and-trading-accounts-_106280.html",
+  "alt_source": "Reuters",
+  "alt_url": "https://www.reuters.com/world/india/india-markets-regulator-proposes-tighter-safeguards-dormant-demat-accounts-2026-12-14/"
+ },
+ {
   "id": "r-error-acct-10dec",
   "date": "2026-12-10",
   "type": "Consultation paper",
@@ -82,18 +96,6 @@
   "source_url": "https://www.sebi.gov.in/legal/circulars/dec-2026/review-of-framework-related-to-exit-offer-in-case-of-change-in-sponsor-for-reits-_84390.html",
   "alt_source": "Corplaw Updates",
   "alt_url": "https://www.corplawupdates.in/updates/sebi-reit-circular-2026-exit-offer-sponsor-change"
- },
- {
-  "id": "r12",
-  "date": "2026-12-01",
-  "type": "Circular",
-  "title": "Technology governance framework extended to MII subsidiaries",
-  "summary": "SEBI extended its IT governance and cyber-security framework for exchanges, clearing corporations and depositories to their subsidiaries that do MII work, handle MII data or share MII systems. It applies from 1 April 2027.",
-  "affects": "Listed market infrastructure: BSE, MCX, CDSL and their subsidiaries",
-  "effective": "1 Apr 2027",
-  "impact": "Background",
-  "source": "Corplaw Updates",
-  "source_url": "https://www.corplawupdates.in/updates/sebi-technology-governance-framework-mii-subsidiaries-2026"
  },
  {
   "id": "r1",
