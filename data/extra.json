@@ -750,15 +750,15 @@
    "id": "gold",
    "group": "Global macro",
    "name": "Gold spot ($/oz)",
-   "level": 3703.04,
-   "change": null,
-   "change_pct": -0.7,
+   "level": 3680.69,
+   "change": -57.03,
+   "change_pct": -1.53,
    "good_when": "none",
-   "as_of": "14 Dec, ~09:15 IST (spot quote)",
-   "note": "Spot gold was down 0.7% at $3,703.04 an ounce on Monday morning as markets awaited U.S. data. The report gives no previous close, so the point change is left blank.",
-   "source": "Wisevoter (Reuters-based report)",
-   "source_url": "https://wisevoter.com/world/2026/12/14/spot-gold-falls-ahead-us-inflation-data",
-   "quote_at": "2026-12-14T09:15:00+05:30"
+   "as_of": "14 Dec, 16:30 IST (spot quote)",
+   "note": "Spot gold was $3,680.69 an ounce at 6:00 a.m. ET on Monday, down $57.03 from the previous close of $3,737.72, ahead of U.S. inflation data.",
+   "source": "Yahoo Finance (USA TODAY)",
+   "source_url": "https://finance.yahoo.com/markets/commodities/articles/gold-price-today-gold-falls-111000549.html",
+   "quote_at": "2026-12-14T16:30:00+05:30"
   },
   {
    "id": "usvix",
