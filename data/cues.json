@@ -21,11 +21,11 @@
   "change": -91.12,
   "change_pct": -1.3,
   "good_when": "up",
-  "as_of": "16 Dec, 02:30 IST (close)",
-  "note": "Closing level for Tuesday 15 December. Change is versus Monday’s close.",
-  "source": "AP via Yahoo Finance",
-  "source_url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-211621873.html",
-  "quote_at": "2026-12-15T21:00:00+00:00"
+  "as_of": "16 Dec, 03:04 IST (close)",
+  "note": "Regular-session index reading. Change is versus the previous close.",
+  "source": "Yahoo Finance",
+  "source_url": "https://finance.yahoo.com/quote/%5EGSPC/",
+  "quote_at": "2026-12-15T21:34:59+00:00"
  },
  {
   "id": "ixic",
@@ -35,11 +35,11 @@
   "change": -202.32,
   "change_pct": -0.87,
   "good_when": "up",
-  "as_of": "16 Dec, 02:30 IST (close)",
-  "note": "Closing level for Tuesday 15 December. Change is versus Monday’s close.",
-  "source": "AP via Yahoo Finance",
-  "source_url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-211621873.html",
-  "quote_at": "2026-12-15T21:00:00+00:00"
+  "as_of": "16 Dec, 03:12 IST (close)",
+  "note": "Regular-session index reading. Change is versus the previous close.",
+  "source": "Yahoo Finance",
+  "source_url": "https://finance.yahoo.com/quote/%5EIXIC/",
+  "quote_at": "2026-12-15T21:42:09+00:00"
  },
  {
   "id": "dji",
@@ -49,11 +49,11 @@
   "change": -786.04,
   "change_pct": -1.62,
   "good_when": "up",
-  "as_of": "16 Dec, 02:30 IST (close)",
-  "note": "Closing level for Tuesday 15 December. Change is versus Monday’s close.",
-  "source": "AP via Yahoo Finance",
-  "source_url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-211621873.html",
-  "quote_at": "2026-12-15T21:00:00+00:00"
+  "as_of": "16 Dec, 03:05 IST (close)",
+  "note": "Regular-session index reading. Change is versus the previous close.",
+  "source": "Yahoo Finance",
+  "source_url": "https://finance.yahoo.com/quote/%5EDJI/",
+  "quote_at": "2026-12-15T21:35:06+00:00"
  },
  {
   "id": "ftse",
