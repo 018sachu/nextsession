@@ -742,15 +742,14 @@
    "id": "dxy",
    "group": "Global macro",
    "name": "US dollar index",
-   "level": 105.921,
-   "change": 0.411,
-   "change_pct": 0.39,
+   "level": 105.95,
+   "change": null,
+   "change_pct": 0.04,
    "good_when": "down",
-   "as_of": "15 Dec, 02:55:32 IST (dollar index quote)",
-   "note": "ICE US Dollar Index via Yahoo Finance. Change is versus the previous close of 105.510.",
-   "source": "Yahoo Finance",
-   "source_url": "https://finance.yahoo.com/quote/DX-Y.NYB/",
-   "quote_at": "2026-12-15T02:55:32+05:30"
+   "as_of": "15 Dec, early Indian trade (PTI, published 09:57 IST)",
+   "note": "PTI gave the percentage change but not the reference level, so no point change is shown.",
+   "source": "PTI via The Sen Times",
+   "source_url": "https://thesentimes.com/rupee-rises-15-paise-to-92-02-against-us-dollar-in-early-trade/"
   },
   {
    "id": "gold",
