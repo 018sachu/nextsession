@@ -129,15 +129,15 @@
   "id": "hsi",
   "group": "Asia (Tue morning)",
   "name": "Hang Seng",
-  "level": 22161.59,
-  "change": -170.78,
-  "change_pct": -0.76,
+  "level": 22126.36,
+  "change": -206.01,
+  "change_pct": -0.92,
   "good_when": "up",
-  "as_of": "15 Dec, 12:57 IST (session quote)",
-  "note": "Regular-session index reading. Change is versus the previous close.",
-  "source": "Yahoo Finance",
-  "source_url": "https://finance.yahoo.com/quote/%5EHSI/",
-  "quote_at": "2026-12-15T07:27:50+00:00"
+  "as_of": "15 Dec (close; reported 16:12 Hong Kong, 13:42 IST)",
+  "note": "Closing level. Change is versus the previous close of 22,332.37.",
+  "source": "FX168",
+  "source_url": "https://www.fx168news.com/express/fastnews/1486149",
+  "quote_at": "2026-12-15T13:38:00+05:30"
  },
  {
   "id": "shcomp",
@@ -175,7 +175,7 @@
   "change_pct": -0.16,
   "good_when": "down",
   "as_of": "15 Dec, early trade (PTI, published 09:57 IST)",
-  "note": "PTI reported a 91.95 open and a 92.17 close on Monday. FXStreet put opening trade near 91.88, a nine-month high for the rupee. No later timestamped rate was found by 13:10 IST.",
+  "note": "PTI reported a 91.95 open and a 92.17 close on Monday. FXStreet put opening trade near 91.88, a nine-month high for the rupee. No later timestamped rate was found by 14:12 IST.",
   "source": "PTI via The Sen Times",
   "source_url": "https://thesentimes.com/rupee-rises-15-paise-to-92-02-against-us-dollar-in-early-trade/"
  },
