@@ -101,15 +101,15 @@
   "id": "kospi",
   "group": "Asia (Tue morning)",
   "name": "Kospi",
-  "level": 4963.52,
-  "change": -167.72,
-  "change_pct": -3.27,
+  "level": 4992.28,
+  "change": -138.96,
+  "change_pct": -2.71,
   "good_when": "up",
-  "as_of": "15 Dec, 10:53 IST (session quote)",
-  "note": "Regular-session index reading. Change is versus the previous close.",
-  "source": "Yahoo Finance",
-  "source_url": "https://finance.yahoo.com/quote/%5EKS11/",
-  "quote_at": "2026-12-15T05:23:00+00:00"
+  "as_of": "15 Dec, 15:25 KST / 11:55 IST (Business Upturn publication time)",
+  "note": "The report calls this the close but appeared five minutes before Seoul’s 12:00 IST close. Change is versus Monday’s 5,131.24. The index had touched 4,899.99 earlier.",
+  "source": "Business Upturn",
+  "source_url": "https://businessupturn.com/asia/east-asia/south-korea/kospi-declines-sharply-on-tuesday-ending-below-5-000-mark/",
+  "quote_at": "2026-12-15T06:25:00+00:00"
  },
  {
   "id": "nikkei",

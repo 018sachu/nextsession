@@ -755,15 +755,15 @@
    "id": "gold",
    "group": "Global macro",
    "name": "Gold spot ($/oz)",
-   "level": 3700,
+   "level": 3705,
    "change": null,
-   "change_pct": 0.9,
+   "change_pct": 1.1,
    "good_when": "none",
-   "as_of": "15 Dec, Asian trade (investingLive, published 10:12 IST)",
-   "note": "Spot price, rounded by the source, which reports a rise of about 0.9% without stating the reference price.",
-   "source": "investingLive",
-   "source_url": "https://investinglive.com/news/investinglive-asia-pacific-market-news-kospi-sinks-4-below-5-000/",
-   "quote_at": "2026-12-15T10:12:27+05:30"
+   "as_of": "15 Dec, Asian trade (FX Leaders, published 10:35 IST)",
+   "note": "Approximate spot price. The source reports a rise of about 1.1% without stating the reference price.",
+   "source": "FX Leaders",
+   "source_url": "https://www.fxleaders.com/news/2026/12/15/gold-price-forecast-xau-usd-defends-3642-trendline-ahead-of-us-ppi/",
+   "quote_at": "2026-12-15T10:35:08+05:30"
   },
   {
    "id": "usvix",

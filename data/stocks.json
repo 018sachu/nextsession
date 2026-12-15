@@ -57,13 +57,29 @@
   ],
   "impact": "High",
   "headline": "QatarEnergy cuts Petronet LNG’s 2027 contracted volumes by one-third",
-  "detail": "Petronet LNG said QatarEnergy’s delivery plan for contract year 2027 cuts annual volumes by one-third after damage to its production facilities. Petronet said the force majeure continues and the financial impact remains unquantified. Petronet is seeking restoration of the contracted volumes once Hormuz passage normalises and is offering additional regasification capacity to its customers. The shares were down 3.89% at ₹334.40 at 09:26 IST on Tuesday, Business Upturn reported.",
+  "detail": "Petronet LNG said QatarEnergy’s delivery plan for contract year 2027 cuts annual volumes by one-third after damage to its production facilities. Petronet said the force majeure continues and the financial impact remains unquantified. Petronet is seeking restoration of the contracted volumes once Hormuz passage normalises and is offering additional regasification capacity to its customers. The shares were down 4.1% at ₹333.65 in Trendlyne’s report of 10:49 IST on Tuesday.",
   "watch": "QatarEnergy’s delivery updates, replacement cargoes and Petronet’s financial disclosures.",
   "source": "Petronet LNG filing to NSE, 14 Dec at 16:06 IST",
   "source_url": "https://nsearchives.nseindia.in/corporate/PETRONET_14122026160639_Dec2026forcemajeuresi.pdf",
   "last": 347.95,
   "prev": 345.0,
   "pct": 0.86
+ },
+ {
+  "symbol": "HEROMOTOCO",
+  "name": "Hero MotoCorp",
+  "tags": [
+   "Regulatory"
+  ],
+  "impact": "Medium",
+  "headline": "Draft rule would make anti-lock brakes mandatory on two-wheelers",
+  "detail": "The road transport ministry’s draft would require anti-lock braking on L2-category two-wheelers made from 1 April 2028, and two helmets with each new vehicle instead of one. It allows 30 days for comments. Hero MotoCorp shares fell as much as 6.69% to ₹5,130 on the BSE on Monday 14 December before recovering part of the loss.",
+  "watch": "The final notification, its start date and any company estimate of the added cost.",
+  "source": "Angel One",
+  "source_url": "https://www.angelone.in/news/stocks/hero-motocorp-share-price-falls-over-4-percent-as-govt-proposes-mandatory-abs-two-helmets-with-every-two-wheeler",
+  "last": null,
+  "prev": null,
+  "pct": null
  },
  {
   "symbol": "MPHASIS",
@@ -90,30 +106,13 @@
   ],
   "impact": "Medium",
   "headline": "SBI reported to have issued Vodafone Idea’s loan sanction letter",
-  "detail": "Business Standard reported, citing sources, that State Bank of India has issued the sanction letter for its share of Vodafone Idea’s bank loan, and that other state-owned lenders are expected to follow. The report gave no loan amount.",
+  "detail": "Business Standard reported, citing sources, that State Bank of India has issued the sanction letter for its share of Vodafone Idea’s bank loan, and that other state-owned lenders are expected to follow. The report gave no loan amount. The shares were up 3% at ₹11.68 in Trendlyne’s report of 10:49 IST on Tuesday.",
   "watch": "An exchange filing confirming the sanction, its size and the conditions for drawing the loan.",
   "source": "Business Standard, 15 Dec",
   "source_url": "https://www.business-standard.com/amp/markets/news/stocks-to-watch-december-15-textile-stocks-vodafone-idea-petronet-lng-ultratech-126121500131_1.html",
   "last": 11.34,
   "prev": 11.73,
   "pct": -3.32
- },
- {
-  "symbol": "GMRAIRPORT",
-  "name": "GMR Airports",
-  "tags": [
-   "Block deal",
-   "Stake sale"
-  ],
-  "impact": "Medium",
-  "headline": "GQG sells about ₹1,095 crore of GMR Airports shares",
-  "detail": "Exchange bulk-deal data for 14 December show GQG Partners sold 11.78 crore GMR Airports shares at ₹93 each.",
-  "watch": "Any updated shareholding disclosure from GQG or the company.",
-  "source": "TheReader.AI summary of NDTV Profit, 15 Dec",
-  "source_url": "https://thereader.ai/news/market/stock-market-today-all-you-need-to-know-going-into-trade-on-dec-15-6b2092c3f4967e0e7c7ab7da",
-  "last": 92.93,
-  "prev": 96.32,
-  "pct": -3.52
  },
  {
   "symbol": "LT",
