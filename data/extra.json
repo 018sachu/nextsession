@@ -413,13 +413,18 @@
    "date": "2026-12-14",
    "fii": 1741.99,
    "dii": 812.33
+  },
+  {
+   "date": "2026-12-15",
+   "fii": 1068,
+   "dii": -2476
   }
  ],
  "flows_src": {
-  "name": "December totals through 14 Dec (NSE provisional; 10–11 Dec via CNBC-TV18; historical through 8 Dec via Tapetide)",
-  "url": "https://www.nseindia.com/api/fiidiiTradeReact",
-  "mtd_fii": 488.67,
-  "mtd_dii": 26508.82
+  "name": "December totals through 15 Dec (provisional; 15 Dec via Quantsapp, 14 Dec NSE, 10–11 Dec via CNBC-TV18; historical through 8 Dec via Tapetide)",
+  "url": "https://www.quantsapp.com/fii-dii",
+  "mtd_fii": 1556.67,
+  "mtd_dii": 24032.82
  },
  "movers": [
   {
@@ -728,56 +733,57 @@
    "id": "us10y",
    "group": "Global macro",
    "name": "US 10-year yield (%)",
-   "level": 4.87,
-   "change": 0.02,
+   "level": 4.875,
+   "change": null,
    "change_pct": null,
    "good_when": "none",
-   "as_of": "15 Dec (Trading Economics; no time given)",
-   "note": "Change is in percentage points versus the previous session, as reported by Trading Economics.",
-   "source": "Trading Economics",
-   "source_url": "https://tradingeconomics.com/united-states/government-bond-yield"
+   "as_of": "15 Dec, 19:20 IST (FXEmpire)",
+   "note": "Taken after the US producer price data, up from 4.867% around the release. No previous-close comparison was given, so no change is shown.",
+   "source": "FXEmpire",
+   "source_url": "https://www.fxempire.com/forecasts/article/gold-and-silver-ease-as-hotter-core-ppi-pushes-treasury-yields-higher-1652502",
+   "quote_at": "2026-12-15T19:20:00+05:30"
   },
   {
    "id": "dxy",
    "group": "Global macro",
    "name": "US dollar index",
-   "level": 105.93,
+   "level": 106.03,
    "change": null,
    "change_pct": null,
    "good_when": "down",
-   "as_of": "15 Dec, 16:24 IST (FXStreet)",
-   "note": "FXStreet said the index briefly passed 106.00, a 21-month high. It gave no reference level, so no change is shown.",
-   "source": "FXStreet",
-   "source_url": "https://www.fxstreet.com/news/gold-rebounds-toward-3-700-ahead-of-us-ppi-data-202612151054",
-   "quote_at": "2026-12-15T16:24:51+05:30"
+   "as_of": "15 Dec, shortly after 19:00 IST (FXEmpire)",
+   "note": "FXEmpire called the index nearly unchanged in the first minutes after the US producer price data. It gave no reference level, so no change is shown.",
+   "source": "FXEmpire",
+   "source_url": "https://www.fxempire.com/forecasts/article/gold-and-silver-ease-as-hotter-core-ppi-pushes-treasury-yields-higher-1652502",
+   "quote_at": "2026-12-15T19:05:00+05:30"
   },
   {
    "id": "gold",
    "group": "Global macro",
    "name": "Gold spot ($/oz)",
-   "level": 3704.33,
+   "level": 3686.73,
    "change": null,
    "change_pct": null,
    "good_when": "none",
-   "as_of": "15 Dec, 17:17 IST (CoinCodex)",
-   "note": "CoinCodex reported a 1.14% rise without a reference price, so no change is shown. FXStreet had gold near $3,704 at 16:24 IST.",
-   "source": "CoinCodex",
-   "source_url": "https://coincodex.com/article/96975/stock-market-today-dow-sp-500-nasdaq-100-futures-gain-as-markets-brace-for-november-ppi-data",
-   "quote_at": "2026-12-15T17:17:00+05:30"
+   "as_of": "15 Dec, 19:20 IST (FXEmpire)",
+   "note": "FXEmpire’s price table showed a 0.61% rise without a reference price, so no change is shown. Its article text had gold near $3,701 just after the US data.",
+   "source": "FXEmpire",
+   "source_url": "https://www.fxempire.com/forecasts/article/gold-and-silver-ease-as-hotter-core-ppi-pushes-treasury-yields-higher-1652502",
+   "quote_at": "2026-12-15T19:20:00+05:30"
   },
   {
    "id": "usvix",
    "group": "Global macro",
    "name": "US VIX",
-   "level": 23.58,
-   "change": -1.03,
-   "change_pct": -4.19,
+   "level": 23.6,
+   "change": -1.01,
+   "change_pct": -4.1,
    "good_when": "down",
-   "as_of": "15 Dec, 14:36 IST (PreMarket Daily)",
+   "as_of": "15 Dec, about 15:00 IST (Yahoo Finance)",
    "note": "Quote from before the US open. The change is versus Monday’s close of 24.61.",
-   "source": "PreMarket Daily",
-   "source_url": "https://premarketdaily.com/2026/12/15/oracle-cloud-surge-lifts-futures-as-ppi-test-looms-at-830/",
-   "quote_at": "2026-12-15T14:36:00+05:30"
+   "source": "Yahoo Finance",
+   "source_url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-15-dow-sp-500-nasdaq-093033322.html",
+   "quote_at": "2026-12-15T15:00:00+05:30"
   },
   {
    "id": "es-dec",
