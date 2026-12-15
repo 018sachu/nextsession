@@ -133,7 +133,7 @@
   "change": -206.01,
   "change_pct": -0.92,
   "good_when": "up",
-  "as_of": "15 Dec, 13:39 IST (session quote)",
+  "as_of": "15 Dec, 13:39 IST (close)",
   "note": "Regular-session index reading. Change is versus the previous close.",
   "source": "Yahoo Finance",
   "source_url": "https://finance.yahoo.com/quote/%5EHSI/",
@@ -188,7 +188,7 @@
   "change_pct": null,
   "good_when": "up",
   "as_of": "15 Dec cash session (provisional, via Quantsapp)",
-  "note": "Foreign institutions bought ₹16,773 crore and sold ₹15,704 crore. Quantsapp was the only source found with Tuesday’s figures; they were not checked against NSE’s own page.",
+  "note": "Foreign institutions bought ₹16,773 crore and sold ₹15,704 crore. NiftyTrader shows the same net figure. Neither was checked against NSE’s own page.",
   "source": "Quantsapp",
   "source_url": "https://www.quantsapp.com/fii-dii"
  },
@@ -201,7 +201,7 @@
   "change_pct": null,
   "good_when": "up",
   "as_of": "15 Dec cash session (provisional, via Quantsapp)",
-  "note": "Domestic institutions bought ₹11,558 crore and sold ₹14,034 crore. Quantsapp was the only source found with Tuesday’s figures; they were not checked against NSE’s own page.",
+  "note": "Domestic institutions bought ₹11,558 crore and sold ₹14,034 crore. NiftyTrader shows the same net figure. Neither was checked against NSE’s own page.",
   "source": "Quantsapp",
   "source_url": "https://www.quantsapp.com/fii-dii"
  },
