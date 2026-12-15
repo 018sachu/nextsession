@@ -99,7 +99,7 @@
  },
  {
   "id": "kospi",
-  "group": "Asia (Tue morning)",
+  "group": "Asia (Tue close)",
   "name": "Kospi",
   "level": 5010.04,
   "change": -121.2,
@@ -113,7 +113,7 @@
  },
  {
   "id": "nikkei",
-  "group": "Asia (Tue morning)",
+  "group": "Asia (Tue close)",
   "name": "Nikkei 225",
   "level": 58198.21,
   "change": -485.35,
@@ -127,13 +127,13 @@
  },
  {
   "id": "hsi",
-  "group": "Asia (Tue morning)",
+  "group": "Asia (Tue close)",
   "name": "Hang Seng",
   "level": 22126.36,
   "change": -206.01,
   "change_pct": -0.92,
   "good_when": "up",
-  "as_of": "15 Dec, 13:39 IST (session quote)",
+  "as_of": "15 Dec, 13:39 IST (close)",
   "note": "Regular-session index reading. Change is versus the previous close.",
   "source": "Yahoo Finance",
   "source_url": "https://finance.yahoo.com/quote/%5EHSI/",
@@ -141,7 +141,7 @@
  },
  {
   "id": "shcomp",
-  "group": "Asia (Tue morning)",
+  "group": "Asia (Tue close)",
   "name": "Shanghai Composite",
   "level": 3627.56,
   "change": -5.02,
@@ -157,14 +157,14 @@
   "id": "brent",
   "group": "Commodities & FX",
   "name": "Brent crude futures (Feb 2027)",
-  "level": 84.83,
-  "change": 0.05,
-  "change_pct": 0.06,
+  "level": 83.93,
+  "change": -0.85,
+  "change_pct": -1.0,
   "good_when": "down",
-  "as_of": "15 Dec, 13:18 IST (Reuters, 07:48 GMT)",
-  "note": "Reuters described the move as up 5 cents, or 0.1%. Change here is worked out from Monday’s settlement of $84.78 a barrel.",
-  "source": "Reuters via Euronext",
-  "source_url": "https://live.euronext.com/en/financial-news/oil-little-changed-surplus-concerns-even-saudi-arabia-cuts-output"
+  "as_of": "15 Dec, published 15:22 IST (TokenPost)",
+  "note": "TokenPost reported a 1% fall and gave no quote time. The point change is worked out from Monday’s settlement of $84.78 a barrel.",
+  "source": "TokenPost",
+  "source_url": "https://www.tokenpost.com/news/investing/75353"
  },
  {
   "id": "usdinr",
@@ -175,7 +175,7 @@
   "change_pct": -0.16,
   "good_when": "down",
   "as_of": "15 Dec, early trade (PTI, published 09:57 IST)",
-  "note": "PTI reported a 91.95 open and a 92.17 close on Monday. FXStreet put opening trade near 91.88, a nine-month high for the rupee. No later timestamped rate was found by 15:12 IST.",
+  "note": "Early-trade rate, not a close. PTI reported a 91.95 open and a 92.17 close on Monday. Tuesday’s closing rate had not been found by 16:12 IST.",
   "source": "PTI via The Sen Times",
   "source_url": "https://thesentimes.com/rupee-rises-15-paise-to-92-02-against-us-dollar-in-early-trade/"
  },
@@ -187,7 +187,7 @@
   "change": null,
   "change_pct": null,
   "good_when": "up",
-  "as_of": "14 Dec cash session (NSE provisional); next figures after ~17:00 IST",
+  "as_of": "14 Dec cash session (NSE provisional); 15 Dec not yet found",
   "note": "Foreign institutions bought ₹15,806.22 crore and sold ₹14,064.23 crore across NSE, BSE and MSEI.",
   "source": "NSE provisional cash-market activity",
   "source_url": "https://www.nseindia.com/api/fiidiiTradeReact"
@@ -200,7 +200,7 @@
   "change": null,
   "change_pct": null,
   "good_when": "up",
-  "as_of": "14 Dec cash session (NSE provisional); next figures after ~17:00 IST",
+  "as_of": "14 Dec cash session (NSE provisional); 15 Dec not yet found",
   "note": "Domestic institutions bought ₹14,303.37 crore and sold ₹13,491.04 crore across NSE, BSE and MSEI.",
   "source": "NSE provisional cash-market activity",
   "source_url": "https://www.nseindia.com/api/fiidiiTradeReact"
@@ -214,7 +214,7 @@
   "change_pct": null,
   "good_when": "none",
   "as_of": "14 Dec 2026 close (NSE F&O bhavcopy)",
-  "note": "Max pain for the Tue 15 Dec 2026 (weekly) Nifty expiry, calculated from exchange open interest. Put-call ratio 0.71 for strikes 24,400–27,500.",
+  "note": "Max pain for the Tue 15 Dec 2026 (weekly) Nifty expiry, which has now expired, calculated from exchange open interest. Put-call ratio 0.71 for strikes 24,400–27,500. The next expiry’s figure follows NSE’s 15 December F&O file.",
   "source": "NSE F&O bhavcopy",
   "source_url": "https://nsearchives.nseindia.com/content/fo/BhavCopy_NSE_FO_0_0_0_20261214_F_0000.csv.zip"
  }

@@ -1,14 +1,14 @@
 [
  {
-  "session": "Tue 15 Dec 2026",
-  "session_date": "2026-12-15",
-  "run": "Pre-open refresh",
-  "prepared_at": "Tue 15 Dec 2026, 15:12 IST",
+  "session": "Wed 16 Dec 2026",
+  "session_date": "2026-12-16",
+  "run": "Evening brief",
+  "prepared_at": "Tue 15 Dec 2026, 16:12 IST",
   "next_refresh": "Refreshed every hour, 24/7, weekends included",
-  "calendar_note": "Tuesday 15 December is an NSE trading session and Nifty weekly expiry. Monday’s official NSE index and derivatives reports are reflected in the market and positioning tables. NSE published provisional cross-exchange cash flows for 14 December. Global quotes carry their own source times. NSE confirms five securities in the 15 December F&O ban. Trades in the banned contracts may only reduce existing positions. The 14 December NSE Clearing position-limit report is reflected in the stocks section.",
+  "calendar_note": "Wednesday 16 December is an NSE trading session. Tuesday 15 December was a trading day and the Nifty weekly expiry. The market, options and stock-price tables still show Monday 14 December’s official NSE close, and update once NSE publishes Tuesday’s end-of-day files. Tuesday’s institutional cash flows and the F&O ban list for 16 December had not been found when this brief was prepared. Global quotes carry their own source times.",
   "calendar_source": "NSE trading holidays 2026 (circular FAOP71777)",
   "calendar_url": "https://nsearchives.nseindia.com/content/circulars/FAOP71777.pdf",
-  "headline": "Nifty at 25,920, Sensex at 84,496 at 15:00; Kospi fell 2.4%",
-  "stock_news_updated_at": "Tue 15 Dec 2026, 15:12 IST"
+  "headline": "Nifty slips to 25,901; EU–India trade pact signing due Wednesday",
+  "stock_news_updated_at": "Tue 15 Dec 2026, 16:12 IST"
  }
 ]

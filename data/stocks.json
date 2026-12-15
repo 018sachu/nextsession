@@ -66,53 +66,37 @@
   "pct": 0.86
  },
  {
-  "symbol": "DMART",
-  "name": "Avenue Supermarts (DMart)",
+  "symbol": "SUNPHARMA",
+  "name": "Sun Pharmaceutical Industries",
   "tags": [
-   "Regulatory"
+   "Acquisition"
   ],
   "impact": "Medium",
-  "headline": "Food regulator clears prosecution of a DMart unit over rice flour",
-  "detail": "India’s food safety regulator, FSSAI, said on Monday 14 December that a sample of DMart’s own-brand Premia rice flour contained the pesticide chlorpyrifos above the permitted limit. It sanctioned prosecution of Align Retail Trades, a wholly owned subsidiary, and others. The shares were down 0.34% at ₹3,508 at 10:05 IST on Tuesday, according to Univest.",
-  "watch": "Any exchange disclosure from the company, and further steps in the case.",
-  "source": "Univest, 15 Dec at 10:38 IST",
-  "source_url": "https://univest.in/blogs/dmart-share-price-krbl-in-focus-fssai-premia-rice-flour-india-gate-basmati-recall-december-2026",
-  "last": 3519.8,
-  "prev": 3535.0,
-  "pct": -0.43
+  "headline": "Sun Pharma leads the Nifty after closing its Organon purchase",
+  "detail": "Sun Pharma completed its all-cash purchase of US-based Organon at $14.00 a share on 11 December. Business Standard put the enterprise value at $11.75 billion. Angel One reported net debt of $8.1 billion after the deal and targeted synergies of more than $350 million a year within two to four years. The shares ended up 2.59% at ₹2,042.60 on Tuesday, after a 3.32% rise on Monday. Their record high is ₹2,047.55, set on 31 July.",
+  "watch": "Company updates on integration, debt reduction and credit ratings.",
+  "source": "Business Standard, 15 Dec; Angel One for the close and deal terms",
+  "source_url": "https://www.business-standard.com/markets/news/sun-pharma-shares-rally-5-in-3-days-near-record-high-here-s-why-126121500439_1.html",
+  "last": null,
+  "prev": null,
+  "pct": null
  },
  {
-  "symbol": "HEROMOTOCO",
-  "name": "Hero MotoCorp",
+  "symbol": "PATANJALI",
+  "name": "Patanjali Foods",
   "tags": [
-   "Regulatory"
+   "Buyback",
+   "Board meeting"
   ],
   "impact": "Medium",
-  "headline": "Draft rule would make anti-lock brakes mandatory on two-wheelers",
-  "detail": "The road transport ministry’s draft would require anti-lock braking on L2-category two-wheelers made from 1 April 2028, and two helmets with each new vehicle instead of one. It allows 30 days for comments. Hero MotoCorp shares fell as much as 6.69% to ₹5,130 on the BSE on Monday 14 December before recovering part of the loss. Business Standard listed it among the top Nifty Auto gainers at 12:10 IST on Tuesday.",
-  "watch": "The final notification, its start date and any company estimate of the added cost.",
-  "source": "Angel One",
-  "source_url": "https://www.angelone.in/news/stocks/hero-motocorp-share-price-falls-over-4-percent-as-govt-proposes-mandatory-abs-two-helmets-with-every-two-wheeler",
-  "last": 5257.5,
-  "prev": 5502.5,
-  "pct": -4.45
- },
- {
-  "symbol": "MPHASIS",
-  "name": "Mphasis",
-  "tags": [
-   "Stake sale",
-   "Block deal"
-  ],
-  "impact": "Medium",
-  "headline": "Mphasis rises after filing details promoter’s 11.85% stake sale",
-  "detail": "A filing shows promoter BCP Topco IX sold 2.263 crore Mphasis shares in the open market on 10 December, cutting its stake to 18.68% from 30.53%. Lenders’ agent Catalyst Trusteeship had released a pledge on 3 crore shares the day before. The shares touched ₹2,487 in early trade on Tuesday, up 2.76%.",
-  "watch": "The separate disclosure on the pledge release and re-pledge, and any further change in the promoter’s holding.",
-  "source": "Business Today, 15 Dec at 09:54 IST",
-  "source_url": "https://www.businesstoday.in/markets/stocks/story/mphasis-shares-jump-3-as-promoter-sells-stake-573282-2026-12-15",
-  "last": 2420.0,
-  "prev": 2401.0,
-  "pct": 0.79
+  "headline": "Patanjali Foods board considers a share buyback on Wednesday",
+  "detail": "The company told NSE on 13 December that its board will meet on Wednesday 16 December to consider a buyback of equity shares.",
+  "watch": "The board’s decision and, if approved, the size, price and method.",
+  "source": "Patanjali Foods NSE filing, 13 Dec at 22:09 IST",
+  "source_url": "https://archives.nseindia.com/corporate/RUCHI_13122026220927_Letter_to_SE.pdf",
+  "last": null,
+  "prev": null,
+  "pct": null
  },
  {
   "symbol": "IDEA",
@@ -139,7 +123,7 @@
   ],
   "impact": "Medium",
   "headline": "Nvidia invests ₹218.60 crore for 14.04% of L&T’s LTN Compute",
-  "detail": "L&T disclosed the allotment of shares to Nvidia in its AI infrastructure and data-centre unit, LTN Compute. L&T’s wholly owned Vyoma.AI subscribed ₹1,238.50 crore for additional shares and holds 85.96%. The shares rose as much as 1.05% to ₹4,219.40 on Tuesday, according to Upstox’s 12:49 IST report.",
+  "detail": "L&T disclosed the allotment of shares to Nvidia in its AI infrastructure and data-centre unit, LTN Compute. L&T’s wholly owned Vyoma.AI subscribed ₹1,238.50 crore for additional shares and holds 85.96%. The shares ended up 2.05% at ₹4,261 on Tuesday, according to Angel One.",
   "watch": "Company disclosures on facilities, capacity and commissioning milestones.",
   "source": "L&T NSE filing, 14 Dec at 20:08 IST",
   "source_url": "https://nsearchives.nseindia.in/corporate/AB_14122026200800_SEIntimation_Saleofdisposal_LTNCPL.pdf",
@@ -155,8 +139,8 @@
    "15 Dec F&O ban"
   ],
   "impact": "High",
-  "headline": "Steel Authority of India remains in NSE’s 15 December F&O ban",
-  "detail": "NSE listed Steel Authority of India in the F&O ban for Tuesday 15 December. On 15 December, trades in its derivatives may only reduce existing positions. The government’s offer for sale at a ₹148 floor ran for non-retail bidders on 10 December and for retail bidders on 11 December. NSE Clearing reported futures-equivalent open interest at 113.89% of the market-wide position limit at the 14 December close.",
+  "headline": "Steel Authority of India was in the 15 December F&O ban; 16 December list awaited",
+  "detail": "NSE listed Steel Authority of India in the F&O ban for Tuesday 15 December. During the ban, trades in its derivatives could only reduce existing positions. The government’s offer for sale at a ₹148 floor ran for non-retail bidders on 10 December and for retail bidders on 11 December. NSE Clearing reported futures-equivalent open interest at 113.89% of the market-wide position limit at the 14 December close. The list for 16 December had not been found at 16:12 IST on Tuesday.",
   "watch": "NSE’s next trade-date ban file. Normal trading resumes when exchange-wide usage falls to 80% of the limit.",
   "source": "NSE ban file for 15 December and NSE Clearing 14 December position-limit report",
   "source_url": "https://nsearchives.nseindia.in/content/fo/fo_secban.csv",
@@ -188,8 +172,8 @@
    "15 Dec F&O ban"
   ],
   "impact": "Medium",
-  "headline": "Ambuja Cements remains in NSE’s 15 December F&O ban",
-  "detail": "NSE listed Ambuja Cements in the F&O ban for Tuesday 15 December. On 15 December, trades in its derivatives may only reduce existing positions. NSE Clearing reported futures-equivalent open interest at 92.54% of the market-wide position limit at the 14 December close.",
+  "headline": "Ambuja Cements was in the 15 December F&O ban; 16 December list awaited",
+  "detail": "NSE listed Ambuja Cements in the F&O ban for Tuesday 15 December. During the ban, trades in its derivatives could only reduce existing positions. NSE Clearing reported futures-equivalent open interest at 92.54% of the market-wide position limit at the 14 December close. The list for 16 December had not been found at 16:12 IST on Tuesday.",
   "watch": "NSE’s next trade-date ban file. Normal trading resumes when exchange-wide usage falls to 80% of the limit.",
   "source": "NSE ban file for 15 December and NSE Clearing 14 December position-limit report",
   "source_url": "https://nsearchives.nseindia.in/content/fo/fo_secban.csv",
@@ -204,8 +188,8 @@
    "15 Dec F&O ban"
   ],
   "impact": "Medium",
-  "headline": "Kaynes Technology remains in NSE’s 15 December F&O ban",
-  "detail": "NSE listed Kaynes Technology in the F&O ban for Tuesday 15 December. On 15 December, trades in its derivatives may only reduce existing positions. NSE Clearing reported futures-equivalent open interest at 98.40% of the market-wide position limit at the 14 December close.",
+  "headline": "Kaynes Technology was in the 15 December F&O ban; 16 December list awaited",
+  "detail": "NSE listed Kaynes Technology in the F&O ban for Tuesday 15 December. During the ban, trades in its derivatives could only reduce existing positions. NSE Clearing reported futures-equivalent open interest at 98.40% of the market-wide position limit at the 14 December close. The list for 16 December had not been found at 16:12 IST on Tuesday.",
   "watch": "NSE’s next trade-date ban file. Normal trading resumes when exchange-wide usage falls to 80% of the limit.",
   "source": "NSE ban file for 15 December and NSE Clearing 14 December position-limit report",
   "source_url": "https://nsearchives.nseindia.in/content/fo/fo_secban.csv",
@@ -220,8 +204,8 @@
    "15 Dec F&O ban"
   ],
   "impact": "Medium",
-  "headline": "Manappuram Finance remains in NSE’s 15 December F&O ban",
-  "detail": "NSE listed Manappuram Finance in the F&O ban for Tuesday 15 December. On 15 December, trades in its derivatives may only reduce existing positions. NSE Clearing reported futures-equivalent open interest at 92.23% of the market-wide position limit at the 14 December close.",
+  "headline": "Manappuram Finance was in the 15 December F&O ban; 16 December list awaited",
+  "detail": "NSE listed Manappuram Finance in the F&O ban for Tuesday 15 December. During the ban, trades in its derivatives could only reduce existing positions. NSE Clearing reported futures-equivalent open interest at 92.23% of the market-wide position limit at the 14 December close. The list for 16 December had not been found at 16:12 IST on Tuesday.",
   "watch": "NSE’s next trade-date ban file. Normal trading resumes when exchange-wide usage falls to 80% of the limit.",
   "source": "NSE ban file for 15 December and NSE Clearing 14 December position-limit report",
   "source_url": "https://nsearchives.nseindia.in/content/fo/fo_secban.csv",
@@ -236,8 +220,8 @@
    "15 Dec F&O ban"
   ],
   "impact": "Medium",
-  "headline": "APL Apollo Tubes remains in NSE’s 15 December F&O ban",
-  "detail": "NSE listed APL Apollo Tubes in the F&O ban for Tuesday 15 December. On 15 December, trades in its derivatives may only reduce existing positions. NSE Clearing reported futures-equivalent open interest at 80.27% of the market-wide position limit at the 14 December close.",
+  "headline": "APL Apollo Tubes was in the 15 December F&O ban; 16 December list awaited",
+  "detail": "NSE listed APL Apollo Tubes in the F&O ban for Tuesday 15 December. During the ban, trades in its derivatives could only reduce existing positions. NSE Clearing reported futures-equivalent open interest at 80.27% of the market-wide position limit at the 14 December close. The list for 16 December had not been found at 16:12 IST on Tuesday.",
   "watch": "NSE’s next trade-date ban file. Normal trading resumes when exchange-wide usage falls to 80% of the limit.",
   "source": "NSE ban file for 15 December and NSE Clearing 14 December position-limit report",
   "source_url": "https://nsearchives.nseindia.in/content/fo/fo_secban.csv",
