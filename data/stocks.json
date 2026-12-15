@@ -78,9 +78,9 @@
   "watch": "Company disclosures on LTN Compute’s project plans and funding.",
   "source": "Upstox via WellsTrack, 15 Dec",
   "source_url": "https://wellstrack.com/news/article/174669/sensex-off-day-s-low-nifty-trades-flat-yatra-ixigo-ultratech-cement-l-t-among-bu",
-  "last": null,
-  "prev": null,
-  "pct": null
+  "last": 4261.0,
+  "prev": 4175.5,
+  "pct": 2.05
  },
  {
   "symbol": "SUNPHARMA",
