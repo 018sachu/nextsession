@@ -62,9 +62,9 @@
   "watch": "Any updated shareholding disclosure from GQG or the company.",
   "source": "TheReader.AI summary of NDTV Profit, 15 Dec",
   "source_url": "https://thereader.ai/news/market/stock-market-today-all-you-need-to-know-going-into-trade-on-dec-15-6b2092c3f4967e0e7c7ab7da",
-  "last": null,
-  "prev": null,
-  "pct": null
+  "last": 92.93,
+  "prev": 96.32,
+  "pct": -3.52
  },
  {
   "symbol": "DELHIVERY",
@@ -79,9 +79,9 @@
   "watch": "Company filings on the terms and timing of the business transfer.",
   "source": "TheReader.AI summary of NDTV Profit, 15 Dec",
   "source_url": "https://thereader.ai/news/market/stock-market-today-all-you-need-to-know-going-into-trade-on-dec-15-6b2092c3f4967e0e7c7ab7da",
-  "last": null,
-  "prev": null,
-  "pct": null
+  "last": 468.25,
+  "prev": 467.0,
+  "pct": 0.27
  },
  {
   "symbol": "LT",
