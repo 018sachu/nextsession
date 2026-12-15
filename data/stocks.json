@@ -11,9 +11,9 @@
   "watch": "PNB and other banks’ disclosures on potential provisions, funding and timing.",
   "source": "Supreme Court judgment, 2026 INSC 1345",
   "source_url": "https://api.sci.gov.in/supremecourt/2016/4295/4295_2016_2_1501_77172_Judgement_11-Dec-2026.pdf#page=52",
-  "last": 144.89,
-  "prev": 150.95,
-  "pct": -4.01
+  "last": 145.15,
+  "prev": 144.89,
+  "pct": 0.18
  },
  {
   "symbol": "ULTRACEMCO",
@@ -28,9 +28,9 @@
   "watch": "Project commissioning milestones, financing mix and cement capacity utilisation.",
   "source": "UltraTech Cement NSE filing, 14 Dec at 18:39 IST",
   "source_url": "https://nsearchives.nseindia.in/corporate/ULTRACEMCO1_14122026183902_Capacity_expansion.pdf",
-  "last": 12220.0,
-  "prev": 12200.0,
-  "pct": 0.16
+  "last": 12113.0,
+  "prev": 12220.0,
+  "pct": -0.88
  },
  {
   "symbol": "GAIL",
@@ -44,9 +44,9 @@
   "watch": "Oil prices, gas-trading margins and any company response.",
   "source": "Business Upturn, 15 Dec at 09:33 IST",
   "source_url": "https://businessupturn.com/finance/stock-market/gail-shares-fall-6-percent-december-15-jpmorgan-downgrade/",
-  "last": 200.88,
-  "prev": 201.72,
-  "pct": -0.42
+  "last": 186.65,
+  "prev": 200.88,
+  "pct": -7.08
  },
  {
   "symbol": "PETRONET",
@@ -61,9 +61,9 @@
   "watch": "QatarEnergy’s delivery updates, replacement cargoes and Petronet’s financial disclosures.",
   "source": "Petronet LNG filing to NSE, 14 Dec at 16:06 IST",
   "source_url": "https://nsearchives.nseindia.in/corporate/PETRONET_14122026160639_Dec2026forcemajeuresi.pdf",
-  "last": 347.95,
-  "prev": 345.0,
-  "pct": 0.86
+  "last": 330.9,
+  "prev": 347.95,
+  "pct": -4.9
  },
  {
   "symbol": "SUNPHARMA",
@@ -77,9 +77,9 @@
   "watch": "Company updates on integration, debt reduction and credit ratings.",
   "source": "Business Standard, 15 Dec; Angel One for the close and deal terms",
   "source_url": "https://www.business-standard.com/markets/news/sun-pharma-shares-rally-5-in-3-days-near-record-high-here-s-why-126121500439_1.html",
-  "last": 1991.0,
-  "prev": 1927.0,
-  "pct": 3.32
+  "last": 2042.6,
+  "prev": 1991.0,
+  "pct": 2.59
  },
  {
   "symbol": "PATANJALI",
@@ -94,9 +94,9 @@
   "watch": "The board’s decision and, if approved, the size, price and method.",
   "source": "Patanjali Foods NSE filing, 13 Dec at 22:09 IST",
   "source_url": "https://archives.nseindia.com/corporate/RUCHI_13122026220927_Letter_to_SE.pdf",
-  "last": 353.95,
-  "prev": 333.5,
-  "pct": 6.13
+  "last": 329.5,
+  "prev": 353.95,
+  "pct": -6.91
  },
  {
   "symbol": "IDEA",
@@ -110,9 +110,9 @@
   "watch": "An exchange filing confirming the sanction, its size and the conditions for drawing the loan.",
   "source": "HDFC Sky, 15 Dec at 12:53 IST; Business Standard",
   "source_url": "https://hdfcsky.com/news/trending-stocks-today-december-15-2026-sjvn-soars-11percent-vodafone-idea-gains-on-sbi-loan-report-ola-electric-slips",
-  "last": 11.34,
-  "prev": 11.73,
-  "pct": -3.32
+  "last": 11.5,
+  "prev": 11.34,
+  "pct": 1.41
  },
  {
   "symbol": "LT",
@@ -127,9 +127,9 @@
   "watch": "Company disclosures on facilities, capacity and commissioning milestones.",
   "source": "L&T NSE filing, 14 Dec at 20:08 IST",
   "source_url": "https://nsearchives.nseindia.in/corporate/AB_14122026200800_SEIntimation_Saleofdisposal_LTNCPL.pdf",
-  "last": 4175.5,
-  "prev": 4163.5,
-  "pct": 0.29
+  "last": 4261.0,
+  "prev": 4175.5,
+  "pct": 2.05
  },
  {
   "symbol": "SAIL",
@@ -144,9 +144,9 @@
   "watch": "NSE’s next trade-date ban file. Normal trading resumes when exchange-wide usage falls to 80% of the limit.",
   "source": "NSE ban file for 15 December and NSE Clearing 14 December position-limit report",
   "source_url": "https://nsearchives.nseindia.in/content/fo/fo_secban.csv",
-  "last": 155.95,
-  "prev": 156.9,
-  "pct": -0.61
+  "last": 155.99,
+  "prev": 155.95,
+  "pct": 0.03
  },
  {
   "symbol": "BANDHANBNK",
@@ -161,9 +161,9 @@
   "watch": "Credit leadership succession and position-limit usage relative to the 95% entry threshold.",
   "source": "NSE Clearing combined open interest, 14 December close",
   "source_url": "https://nsearchives.nseindia.com/archives/nsccl/mwpl/combineoi_14122026.zip",
-  "last": 157.71,
-  "prev": 157.51,
-  "pct": 0.13
+  "last": 154.6,
+  "prev": 157.71,
+  "pct": -1.97
  },
  {
   "symbol": "AMBUJACEM",
@@ -177,9 +177,9 @@
   "watch": "NSE’s next trade-date ban file. Normal trading resumes when exchange-wide usage falls to 80% of the limit.",
   "source": "NSE ban file for 15 December and NSE Clearing 14 December position-limit report",
   "source_url": "https://nsearchives.nseindia.in/content/fo/fo_secban.csv",
-  "last": 364.9,
-  "prev": 366.15,
-  "pct": -0.34
+  "last": 358.5,
+  "prev": 364.9,
+  "pct": -1.75
  },
  {
   "symbol": "KAYNES",
@@ -193,9 +193,9 @@
   "watch": "NSE’s next trade-date ban file. Normal trading resumes when exchange-wide usage falls to 80% of the limit.",
   "source": "NSE ban file for 15 December and NSE Clearing 14 December position-limit report",
   "source_url": "https://nsearchives.nseindia.in/content/fo/fo_secban.csv",
-  "last": 2658.0,
-  "prev": 2696.6,
-  "pct": -1.43
+  "last": 2622.0,
+  "prev": 2658.0,
+  "pct": -1.35
  },
  {
   "symbol": "MANAPPURAM",
@@ -209,9 +209,9 @@
   "watch": "NSE’s next trade-date ban file. Normal trading resumes when exchange-wide usage falls to 80% of the limit.",
   "source": "NSE ban file for 15 December and NSE Clearing 14 December position-limit report",
   "source_url": "https://nsearchives.nseindia.in/content/fo/fo_secban.csv",
-  "last": 260.0,
-  "prev": 265.2,
-  "pct": -1.96
+  "last": 255.25,
+  "prev": 260.0,
+  "pct": -1.83
  },
  {
   "symbol": "APLAPOLLO",
@@ -225,9 +225,9 @@
   "watch": "NSE’s next trade-date ban file. Normal trading resumes when exchange-wide usage falls to 80% of the limit.",
   "source": "NSE ban file for 15 December and NSE Clearing 14 December position-limit report",
   "source_url": "https://nsearchives.nseindia.in/content/fo/fo_secban.csv",
-  "last": 1605.9,
-  "prev": 1597.1,
-  "pct": 0.55
+  "last": 1590.5,
+  "prev": 1605.9,
+  "pct": -0.96
  },
  {
   "symbol": "LICHSGFIN",
@@ -241,8 +241,8 @@
   "watch": "Position-limit usage relative to the 95% entry threshold.",
   "source": "NSE Clearing combined open interest, 14 December close",
   "source_url": "https://nsearchives.nseindia.com/archives/nsccl/mwpl/combineoi_14122026.zip",
-  "last": 568.05,
-  "prev": 574.0,
-  "pct": -1.04
+  "last": 565.85,
+  "prev": 568.05,
+  "pct": -0.39
  }
 ]
