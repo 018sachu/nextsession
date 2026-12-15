@@ -755,15 +755,15 @@
    "id": "gold",
    "group": "Global macro",
    "name": "Gold spot ($/oz)",
-   "level": 3673.98,
+   "level": 3700,
    "change": null,
-   "change_pct": null,
+   "change_pct": 0.9,
    "good_when": "none",
-   "as_of": "15 Dec, 07:02 IST",
-   "note": "Spot price. The source reports a 0.28% rise but does not state the reference price, so no change is shown.",
-   "source": "Dalal Street Investment Journal",
-   "source_url": "https://insights.dsij.in/dsijarticledetail/pre-market-update-gift-nifty-rises-120-points-inflation-global-weakness-and-lng-supply-risks-in-focus-60985",
-   "quote_at": "2026-12-15T07:02:00+05:30"
+   "as_of": "15 Dec, Asian trade (investingLive, published 10:12 IST)",
+   "note": "Spot price, rounded by the source, which reports a rise of about 0.9% without stating the reference price.",
+   "source": "investingLive",
+   "source_url": "https://investinglive.com/news/investinglive-asia-pacific-market-news-kospi-sinks-4-below-5-000/",
+   "quote_at": "2026-12-15T10:12:27+05:30"
   },
   {
    "id": "usvix",

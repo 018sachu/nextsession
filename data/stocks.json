@@ -39,8 +39,8 @@
    "Broker downgrade"
   ],
   "impact": "High",
-  "headline": "GAIL falls about 6% after JPMorgan downgrade",
-  "detail": "JPMorgan moved GAIL to neutral from overweight with a ₹210 target. Its reported reasons were that lower oil prices could push part of the gas trading business into negative spreads by the fourth quarter and squeeze petrochemical and LPG margins. The shares were down 6.05% at ₹188.72 at 09:26 IST on Tuesday.",
+  "headline": "GAIL falls about 5% after JPMorgan downgrade",
+  "detail": "JPMorgan moved GAIL to neutral from overweight with a ₹210 target. Its reported reasons were that lower oil prices could push part of the gas trading business into negative spreads by the fourth quarter and squeeze petrochemical and LPG margins. The shares were down 6.05% at ₹188.72 at 09:26 IST on Tuesday, and DSIJ had them down 4.92% at ₹191 at 10:20.",
   "watch": "Oil prices, gas-trading margins and any company response.",
   "source": "Business Upturn, 15 Dec at 09:33 IST",
   "source_url": "https://businessupturn.com/finance/stock-market/gail-shares-fall-6-percent-december-15-jpmorgan-downgrade/",
@@ -64,6 +64,23 @@
   "last": 347.95,
   "prev": 345.0,
   "pct": 0.86
+ },
+ {
+  "symbol": "MPHASIS",
+  "name": "Mphasis",
+  "tags": [
+   "Stake sale",
+   "Block deal"
+  ],
+  "impact": "Medium",
+  "headline": "Mphasis rises after filing details promoter’s 11.85% stake sale",
+  "detail": "A filing shows promoter BCP Topco IX sold 2.263 crore Mphasis shares in the open market on 10 December, cutting its stake to 18.68% from 30.53%. Lenders’ agent Catalyst Trusteeship had released a pledge on 3 crore shares the day before. The shares touched ₹2,487 in early trade on Tuesday, up 2.76%.",
+  "watch": "The separate disclosure on the pledge release and re-pledge, and any further change in the promoter’s holding.",
+  "source": "Business Today, 15 Dec at 09:54 IST",
+  "source_url": "https://www.businesstoday.in/markets/stocks/story/mphasis-shares-jump-3-as-promoter-sells-stake-573282-2026-12-15",
+  "last": null,
+  "prev": null,
+  "pct": null
  },
  {
   "symbol": "IDEA",
