@@ -77,9 +77,9 @@
   "watch": "The final notification, its start date and any company estimate of the added cost.",
   "source": "Angel One",
   "source_url": "https://www.angelone.in/news/stocks/hero-motocorp-share-price-falls-over-4-percent-as-govt-proposes-mandatory-abs-two-helmets-with-every-two-wheeler",
-  "last": null,
-  "prev": null,
-  "pct": null
+  "last": 5257.5,
+  "prev": 5502.5,
+  "pct": -4.45
  },
  {
   "symbol": "MPHASIS",
