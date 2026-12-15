@@ -36,16 +36,16 @@
   "section": "top",
   "rank": 1,
   "priority": "High",
-  "headline": "Fed’s Williams sees more tightening as US stocks fall",
-  "what": "New York Fed President John Williams said on Tuesday that some further tightening will probably be appropriate next year, Reuters reported. He called inflation too high, with risks tilted upward, and does not expect it to reach 2% until 2029. He gave no timing or size for another move. The Fed raised its range to 4.00–4.25% last week. Earlier, the Bureau of Labor Statistics said November producer prices fell 0.1% on the month and rose 5.7% on the year. Excluding food and energy they rose 0.4%, against a 0.2% forecast reported by FXEmpire. At 01:12 IST, with US trading still under way, the S&P 500 was down 0.56% at 6,945.76, the Nasdaq Composite up 0.07% at 23,324.74 and the Dow down 1.12% at 47,954.21. On Monday the S&P 500 and Nasdaq had fallen 1.15% and 1.18%. TheStreet said only about 22% of S&P 500 stocks were higher around 22:45 IST, with energy the weakest sector and Oracle up about 10% after quarterly revenue rose 38% to $22.1 billion. Nvidia was down about 2.5% at $120.49 on Trading Economics. Reuters reported, citing two unnamed people, that it has halted shipments to China of several AI chips that meet US export rules; the sources gave no reason. JPMorgan cut its 2027 S&P 500 target to 7,700 from 8,200, and Jefferies to 8,200 from 9,000. In Asia on Tuesday the Kospi closed down 2.36%, the Hang Seng 0.92%, the Nikkei 0.83% and the Shanghai Composite 0.14%.",
+  "headline": "Dow loses 786 points as Fed and AI worries return",
+  "what": "US stocks closed lower for a second day on Tuesday. The S&P 500 fell 1.30% to 6,893.46, the Dow 1.62% to 47,713.51 and the Nasdaq Composite 0.87% to 23,106.43. The Dow is now down 0.7% for 2026. Losses widened into the close: at 02:12 IST the S&P 500 had been down 0.80%. Nvidia ended down about 3.6% near $119.2, which Yahoo Finance called its lowest close since May 2025. American Express lost 3.5%, and energy was the weakest sector. Oracle rose about 9.9% to $108.35 after quarterly revenue grew 38% to $22.1 billion. New York Fed President John Williams said some further tightening will probably be appropriate next year, Reuters reported; he called inflation too high and does not expect it to reach 2% until 2029. The Fed raised its range to 4.00–4.25% last week. November producer prices fell 0.1% on the month, but excluding food and energy they rose 0.4%, against a 0.2% forecast reported by FXEmpire. Separately, Al Jazeera said President Trump was due to host Xi Jinping for a private dinner in Miami on Tuesday. Trump said on 10 December that the US–China trade truce, which expires on 10 January, would be extended. No outcome from the dinner had been found when this was checked. In Asia on Tuesday the Kospi closed down 2.36%, the Hang Seng 0.92%, the Nikkei 0.83% and the Shanghai Composite 0.14%.",
   "who": "Indian IT services, metals and other globally linked stocks.",
   "why": "Higher US rates can affect the dollar, bond yields and foreign flows into India. TheStreet said futures put about 80% odds on another Fed increase in January.",
-  "watch": "The US close at 02:30 IST on Wednesday, the Asian open from about 05:30 IST, then US retail sales at 19:00 IST.",
+  "watch": "The Asian open from about 05:30 IST, any statement from the Trump–Xi dinner, then US retail sales at 19:00 IST.",
   "symbols": "NIFTY, NIFTY IT",
-  "source": "Reuters via Yahoo Finance for Williams; US Bureau of Labor Statistics for producer prices; FXEmpire for core prices and the forecast; Yahoo Finance for index levels; TheStreet for breadth, sectors, rate odds and index targets; PreMarket Daily for Oracle’s revenue; Trading Economics for Nvidia’s share price; Reuters via MarketScreener for Nvidia’s China shipments",
-  "source_url": "https://finance.yahoo.com/economy/policy/articles/feds-williams-says-further-tightening-181638951.html",
-  "event_time": "Tue 15 Dec, 19:00 IST (US data); 23:46 IST (Williams report)",
-  "updated": "Wed 16 Dec 2026, 02:11 IST"
+  "source": "AP via Yahoo Finance for index closes; JBizNews for Nvidia, Oracle and American Express; Yahoo Finance live blog for sectors and Nvidia’s low; Reuters via Yahoo Finance for Williams; US Bureau of Labor Statistics and FXEmpire for producer prices; PreMarket Daily for Oracle’s revenue; Al Jazeera and Reuters via Yahoo for the Trump–Xi dinner and truce; TheStreet for rate odds",
+  "source_url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-211621873.html",
+  "event_time": "Wed 16 Dec, 02:30 IST (US close)",
+  "updated": "Wed 16 Dec 2026, 03:11 IST"
  },
  {
   "id": "t-nov-trade-gap",
@@ -117,15 +117,15 @@
   "rank": 3,
   "priority": "High",
   "headline": "Brent settles at $83.17; GAIL and Petronet fell on Tuesday",
-  "what": "Brent settled at $83.17 a barrel on Tuesday, down 1.9% from $84.78, after touching $82.61. Trading Economics said it had reached its lowest since early August. Reports linked the fall to weaker demand and an expected 2027 surplus, which outweighed a Saudi output cut of more than 10% in November and tanker fires near the Strait of Hormuz. GAIL closed down 7.08% at ₹186.65 on Tuesday after JPMorgan cut it to neutral from overweight, citing the effect of lower oil prices on its margins. Petronet LNG closed down 4.90% at ₹330.90. It said on Monday that QatarEnergy’s 2027 delivery plan cuts annual volumes by one-third, and that the financial impact is unquantified.",
+  "what": "Brent settled at $83.17 a barrel on Tuesday, down 1.9% from $84.78, after touching $82.61. Reuters said that was its lowest close since 6 August. Reports linked the fall to weaker demand and an expected 2027 surplus, which outweighed a Saudi output cut of more than 10% in November and tanker fires near the Strait of Hormuz. GAIL closed down 7.08% at ₹186.65 on Tuesday after JPMorgan cut it to neutral from overweight, citing the effect of lower oil prices on its margins. Petronet LNG closed down 4.90% at ₹330.90. It said on Monday that QatarEnergy’s 2027 delivery plan cuts annual volumes by one-third, and that the financial impact is unquantified.",
   "who": "Petronet LNG, its customers GAIL, Indian Oil and BPCL, and other firms exposed to energy prices",
   "why": "The LNG reduction affects contracted supplies to India. Crude prices feed into the import bill and the rupee.",
   "watch": "Replacement LNG supply, any Petronet estimate of the financial impact, and tanker traffic through Hormuz.",
   "symbols": "PETRONET, GAIL, IOC, BPCL, USDINR",
-  "source": "MLQ.ai, citing CNBC data, for the settlement; Trading Economics and Reuters via Arab News on oil; NSE end-of-day file for share prices; Petronet LNG NSE filing; Business Upturn on the downgrade",
-  "source_url": "https://mlq.ai/news/brent-falls-below-83-a-four-month-low-as-demand-worries-build/",
+  "source": "Reuters via Yahoo Finance for the settlement; Reuters via Arab News on oil supply; NSE end-of-day file for share prices; Petronet LNG NSE filing; Business Upturn on the downgrade",
+  "source_url": "https://finance.yahoo.com/energy/articles/oil-prices-fall-four-month-202712970.html",
   "event_time": "Tue 15 Dec (Brent settlement); Mon 14 Dec, 16:06 IST (Petronet filing)",
-  "updated": "Wed 16 Dec 2026, 02:11 IST"
+  "updated": "Wed 16 Dec 2026, 03:11 IST"
  },
  {
   "id": "b-ixigo-yatra-stake",
