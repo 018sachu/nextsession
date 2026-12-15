@@ -1,5 +1,19 @@
 [
  {
+  "id": "r-amc-pay-15dec",
+  "date": "2026-12-15",
+  "type": "Circular",
+  "title": "SEBI replaces name-wise AMC pay disclosure with combined figures",
+  "summary": "Asset managers will publish the combined pay of the CEO, CIO and COO, the pay of the ten highest earners and the CEO-to-median pay ratio, instead of naming individuals. Investors can ask for the combined pay of their scheme’s fund managers.",
+  "affects": "Listed asset managers and mutual fund investors",
+  "effective": "Within one month of each financial year-end. Start date not confirmed.",
+  "impact": "Background",
+  "source": "Business Standard, 15 Dec at 17:41 IST",
+  "source_url": "https://www.business-standard.com/markets/news/sebi-eases-executive-pay-disclosure-norms-for-asset-management-companies-126121501021_1.html",
+  "alt_source": "TaxGuru (the earlier proposal)",
+  "alt_url": "https://taxguru.in/sebi/sebi-proposes-consolidated-amc-pay-disclosures-balance-transparency-privacy.html"
+ },
+ {
   "id": "r-demat-dormancy-14dec",
   "date": "2026-12-14",
   "type": "Consultation paper",
@@ -54,20 +68,6 @@
   "source_url": "https://www.sebi.gov.in/sebi_data/commondocs/dec-2026/Extension%20of%20timelines%20for%20compliance_p.pdf",
   "alt_source": "Corplaw Updates",
   "alt_url": "https://www.corplawupdates.in/updates/sebi-merchant-bankers-sbu-hyr-extension"
- },
- {
-  "id": "r13",
-  "date": "2026-12-03",
-  "type": "Circular",
-  "title": "Stricter disaster-recovery drills and resilience rules for MIIs",
-  "summary": "SEBI told exchanges and clearing corporations to run disaster-recovery drills that move live operations to the backup site for at least four hours on a non-working day, and set new fault-tolerance, stress-testing and logging requirements for their primary data centres. Exchanges may also recover lost trade data from clearing corporations; depositories get a separate drill mechanism later.",
-  "affects": "Listed market infrastructure: BSE, MCX, CDSL",
-  "effective": "Drills and trade-data recovery by 1 Mar 2027; primary-site resilience by 1 Jun 2027",
-  "impact": "Background",
-  "source": "SEBI circular (3 Dec 2026)",
-  "source_url": "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1796295889062.pdf",
-  "alt_source": "Corplaw Updates",
-  "alt_url": "https://www.corplawupdates.in/updates/sebi-bcp-dr-mii-circular-2026-dr-drills-4-hours"
  },
  {
   "id": "bse-msci-3dec",

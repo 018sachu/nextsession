@@ -162,7 +162,7 @@
   "change_pct": -1.21,
   "good_when": "down",
   "as_of": "15 Dec, afternoon IST (PTI, published 16:21 IST)",
-  "note": "Futures price quoted by PTI, not a settlement. PTI gave the 1.21% fall; the point change is worked out from Monday’s settlement of $84.78 a barrel.",
+  "note": "Futures price quoted by PTI, not a settlement. PTI gave the 1.21% fall; the point change is worked out from Monday’s settlement of $84.78 a barrel. Other reports on Tuesday afternoon ranged from $82.62 to $84.71.",
   "source": "PTI via The Sen Times",
   "source_url": "https://thesentimes.com/rupee-rises-17-paise-to-settle-at-92-against-us-dollar/"
  },
@@ -187,7 +187,7 @@
   "change": null,
   "change_pct": null,
   "good_when": "up",
-  "as_of": "14 Dec cash session (NSE provisional); 15 Dec not yet found",
+  "as_of": "14 Dec cash session (NSE provisional); 15 Dec not found by 18:11 IST",
   "note": "Foreign institutions bought ₹15,806.22 crore and sold ₹14,064.23 crore across NSE, BSE and MSEI.",
   "source": "NSE provisional cash-market activity",
   "source_url": "https://www.nseindia.com/api/fiidiiTradeReact"
@@ -200,7 +200,7 @@
   "change": null,
   "change_pct": null,
   "good_when": "up",
-  "as_of": "14 Dec cash session (NSE provisional); 15 Dec not yet found",
+  "as_of": "14 Dec cash session (NSE provisional); 15 Dec not found by 18:11 IST",
   "note": "Domestic institutions bought ₹14,303.37 crore and sold ₹13,491.04 crore across NSE, BSE and MSEI.",
   "source": "NSE provisional cash-market activity",
   "source_url": "https://www.nseindia.com/api/fiidiiTradeReact"
