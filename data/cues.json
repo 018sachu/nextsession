@@ -45,15 +45,15 @@
   "id": "dji",
   "group": "US markets",
   "name": "Dow Jones",
-  "level": 48531.01,
-  "change": 31.46,
-  "change_pct": 0.06,
+  "level": 48212.9,
+  "change": -286.65,
+  "change_pct": -0.59,
   "good_when": "up",
-  "as_of": "15 Dec, 20:10 IST (session quote)",
-  "note": "Regular-session index reading. Change is versus the previous close.",
-  "source": "Yahoo Finance",
-  "source_url": "https://finance.yahoo.com/quote/%5EDJI/",
-  "quote_at": "2026-12-15T14:40:45+00:00"
+  "as_of": "15 Dec, about 20:41 IST (session quote)",
+  "note": "Morning reading in New York, citing Yahoo Finance data; the time is the article’s. Change is versus the previous close.",
+  "source": "Around Prague",
+  "source_url": "https://aroundprague.cz/en/news/us/stock-market-today-dow-slips-287-points-nasdaq-edges-up-as-oracle-jumps-9-6-on",
+  "quote_at": "2026-12-15T15:11:00+00:00"
  },
  {
   "id": "ftse",
