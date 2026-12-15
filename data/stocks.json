@@ -50,6 +50,22 @@
   "pct": 0.86
  },
  {
+  "symbol": "IDEA",
+  "name": "Vodafone Idea",
+  "tags": [
+   "Bank funding"
+  ],
+  "impact": "Medium",
+  "headline": "SBI reported to have issued Vodafone Idea’s loan sanction letter",
+  "detail": "Business Standard reported, citing sources, that State Bank of India has issued the sanction letter for its share of Vodafone Idea’s bank loan, and that other state-owned lenders are expected to follow. The report gave no loan amount.",
+  "watch": "An exchange filing confirming the sanction, its size and the conditions for drawing the loan.",
+  "source": "Business Standard, 15 Dec",
+  "source_url": "https://www.business-standard.com/amp/markets/news/stocks-to-watch-december-15-textile-stocks-vodafone-idea-petronet-lng-ultratech-126121500131_1.html",
+  "last": null,
+  "prev": null,
+  "pct": null
+ },
+ {
   "symbol": "GMRAIRPORT",
   "name": "GMR Airports",
   "tags": [
@@ -65,23 +81,6 @@
   "last": 92.93,
   "prev": 96.32,
   "pct": -3.52
- },
- {
-  "symbol": "DELHIVERY",
-  "name": "Delhivery",
-  "tags": [
-   "Block deal",
-   "Restructuring"
-  ],
-  "impact": "Medium",
-  "headline": "Nexus Ventures sells Delhivery shares worth about ₹254 crore",
-  "detail": "Exchange bulk-deal data for 14 December show Nexus Ventures III sold 53.44 lakh Delhivery shares at ₹475.05 each. Separately, Delhivery is moving its last-mile business to its subsidiary Delhivery InCity Services through a slump sale.",
-  "watch": "Company filings on the terms and timing of the business transfer.",
-  "source": "TheReader.AI summary of NDTV Profit, 15 Dec",
-  "source_url": "https://thereader.ai/news/market/stock-market-today-all-you-need-to-know-going-into-trade-on-dec-15-6b2092c3f4967e0e7c7ab7da",
-  "last": 468.25,
-  "prev": 467.0,
-  "pct": 0.27
  },
  {
   "symbol": "LT",
