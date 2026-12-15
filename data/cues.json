@@ -157,14 +157,14 @@
   "id": "brent",
   "group": "Commodities & FX",
   "name": "Brent crude futures (Feb 2027)",
-  "level": 84.85,
-  "change": 0.07,
-  "change_pct": 0.08,
+  "level": 84.83,
+  "change": 0.05,
+  "change_pct": 0.06,
   "good_when": "down",
-  "as_of": "15 Dec, early Tuesday trade (AP, published 10:22 IST)",
-  "note": "AP described the move as +0.1%. Change here is worked out from Monday’s settlement of $84.78 a barrel.",
-  "source": "AP via WSLS",
-  "source_url": "https://www.wsls.com/business/2026/12/15/asian-stocks-drop-after-wall-street-ends-lower-in-a-shaky-day-of-trading/"
+  "as_of": "15 Dec, 13:18 IST (Reuters, 07:48 GMT)",
+  "note": "Reuters described the move as up 5 cents, or 0.1%. Change here is worked out from Monday’s settlement of $84.78 a barrel.",
+  "source": "Reuters via Euronext",
+  "source_url": "https://live.euronext.com/en/financial-news/oil-little-changed-surplus-concerns-even-saudi-arabia-cuts-output"
  },
  {
   "id": "usdinr",
@@ -175,7 +175,7 @@
   "change_pct": -0.16,
   "good_when": "down",
   "as_of": "15 Dec, early trade (PTI, published 09:57 IST)",
-  "note": "PTI reported a 91.95 open and a 92.17 close on Monday. FXStreet put opening trade near 91.88, a nine-month high for the rupee. No later timestamped rate was found by 14:12 IST.",
+  "note": "PTI reported a 91.95 open and a 92.17 close on Monday. FXStreet put opening trade near 91.88, a nine-month high for the rupee. No later timestamped rate was found by 15:12 IST.",
   "source": "PTI via The Sen Times",
   "source_url": "https://thesentimes.com/rupee-rises-15-paise-to-92-02-against-us-dollar-in-early-trade/"
  },

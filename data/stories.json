@@ -4,16 +4,16 @@
   "section": "top",
   "rank": 1,
   "priority": "High",
-  "headline": "Nifty slightly higher at 14:00 after India–US trade statement",
-  "what": "At 14:00 IST the Nifty 50 was at 25,951.85 (+0.08%) and the Sensex at 84,607.90 (+0.01%), after 25,938.30 and 84,547.59 at 13:00. Nifty had opened at 26,017.20 and ranged from 25,815.25 to 26,050.20 by 10:07. At 14:00 auto and bank indices were ahead of the market, realty and FMCG fell the most, and the Nifty Midcap 100 and Smallcap 100 were down 0.36% and 0.29%. Tech Mahindra, Titan and Tata Consumer led the Nifty gainers. Some exporters rose in the morning: Business Standard’s 09:56 report had Apex Frozen Foods up 15%, Avanti Feeds up 8.5%, and Gokaldas Exports and Trident up 4–7%. Rice and consumer exporters such as KRBL and LT Foods were also rising at 13:41. Commerce Minister Piyush Goyal and US Trade Representative Jamieson Greer signed a joint statement at the G20 in Miami saying talks on a first-phase trade pact are substantially concluded. The pact itself is not yet in force: the final text still has to be signed and domestic procedures completed, which an official told PTI may take another two to three months. The statement gives no tariff rate for India. PTI says 17% is the US trade office’s proposed rate if a deal is reached, against a proposed 25% without one, and that Indian exports currently face a 10% Section 301 duty, with some goods excluded. The terms include a quota for auto parts and continued duty-free access for current generic-drug exports. India intends to buy $500 billion of US goods over five years, subject to availability and commercial terms.",
+  "headline": "Nifty slips back to flat by 15:00 after India–US trade statement",
+  "what": "At 15:00 IST the Nifty 50 was at 25,919.85 (-0.04%) and the Sensex at 84,495.62 (-0.13%), after 25,951.85 and 84,607.90 at 14:00. Nifty had opened at 26,017.20 and ranged from 25,815.25 to 26,050.20 by 10:07. At 15:00 auto and bank indices were ahead of the market, and realty and FMCG fell the most. Tech Mahindra, Titan and Tata Consumer led the Nifty gainers. Tech Mahindra, Eicher Motors and Apollo Hospitals touched record highs during the day. DSIJ’s 14:25 report counted 1,804 advancing and 2,056 declining stocks. Some exporters rose in the morning: Business Standard’s 09:56 report had Apex Frozen Foods up 15%, Avanti Feeds up 8.5%, and Gokaldas Exports and Trident up 4–7%. Rice and consumer exporters such as KRBL and LT Foods were also rising at 13:41. Commerce Minister Piyush Goyal and US Trade Representative Jamieson Greer signed a joint statement at the G20 in Miami saying talks on a first-phase trade pact are substantially concluded. The pact itself is not yet in force: the final text still has to be signed and domestic procedures completed, which an official told PTI may take another two to three months. The statement gives no tariff rate for India. PTI says 17% is the US trade office’s proposed rate if a deal is reached, against a proposed 25% without one, and that Indian exports currently face a 10% Section 301 duty, with some goods excluded. The terms include a quota for auto parts and continued duty-free access for current generic-drug exports. India intends to buy $500 billion of US goods over five years, subject to availability and commercial terms.",
   "who": "Indian textile, leather, gems and jewellery, seafood, pharmaceutical and auto-component exporters, and the rupee.",
   "why": "The final rate and product coverage will set US market access for these exporters. Some reports describe 17% as already agreed, while PTI says it is not finalised.",
   "watch": "Index levels into the 15:30 weekly expiry. The final text and quota sizes. US comments on the proposed tariffs close on 5 January, with hearings on 25 January.",
   "symbols": "NIFTY, USDINR",
-  "source": "Business Standard for 13:00 and 14:00 levels and sectors (Nifty change checked against NSE’s 25,931.50 close); Univest for the open and range; PTI via ThePrint on trade terms",
+  "source": "Business Standard for 14:00 and 15:00 levels, sectors and record highs (Nifty change checked against NSE’s 25,931.50 close); DSIJ for breadth; Univest for the open and range; PTI via ThePrint on trade terms",
   "source_url": "https://www.business-standard.com/markets/news/stock-market-live-december-15-nse-bse-sensex-today-nifty50-gift-nifty-india-us-trade-deal-ipo-today-126121500116_1.html",
-  "event_time": "Tue 15 Dec, 14:00 IST (index levels); 04:45 IST (PTI explainer)",
-  "updated": "Tue 15 Dec 2026, 14:12 IST"
+  "event_time": "Tue 15 Dec, 15:00 IST (index levels); 04:45 IST (PTI explainer)",
+  "updated": "Tue 15 Dec 2026, 15:12 IST"
  },
  {
   "id": "t-us-close-oracle-fy27-q2",
@@ -21,15 +21,15 @@
   "rank": 2,
   "priority": "High",
   "headline": "Asian markets close lower; Nvidia pauses some China shipments",
-  "what": "The Kospi closed down 2.36% at 5,010.04 at 12:00 IST, after touching 4,899.99. Samsung Electronics ended 2.17% lower and SK hynix 3.02% lower, and foreign investors sold a net 2.8 trillion won. The Korea Times said SK hynix has nearly finished a 20 trillion won share buyback that had offset foreign selling. The Nikkei closed at 58,198.21 (-0.83%), the Hang Seng at 22,126.36 (-0.92%) and the Shanghai Composite at 3,627.56 (-0.14%). Reuters reported, citing two unnamed people, that Nvidia has halted shipments to China of several AI chips that meet US export rules. The sources gave no reason, and Nvidia had not responded when the report was published. Europe’s STOXX 600 slipped 0.27% to 640.41 in early trade. China’s November industrial output grew 4.6% from a year earlier, against a 5% Reuters poll forecast and 4.8% in October. Retail sales rose 0.5%, short of the 0.7% forecast, and fixed-asset investment fell 8.9% in January–November. On Monday the S&P 500, Nasdaq Composite and Dow closed down 1.15%, 1.18% and 1.01%. After that close Oracle said its contracted backlog fell to $638 billion from $664 billion, while quarterly revenue rose 38% to $22.1 billion.",
+  "what": "The Kospi closed down 2.36% at 5,010.04 at 12:00 IST, after touching 4,899.99. Samsung Electronics ended 2.17% lower and SK hynix 3.02% lower, and foreign investors sold a net 2.8 trillion won. The Korea Times said SK hynix has nearly finished a 20 trillion won share buyback that had offset foreign selling. The Nikkei closed at 58,198.21 (-0.83%), the Hang Seng at 22,126.36 (-0.92%) and the Shanghai Composite at 3,627.56 (-0.14%). Reuters reported, citing two unnamed people, that Nvidia has halted shipments to China of several AI chips that meet US export rules. The sources gave no reason, and Nvidia had not responded when the report was published. Europe’s STOXX 600 was down 0.27% at 640.41 at 13:43 IST, with technology and bank shares each down 0.7%. China’s November industrial output grew 4.6% from a year earlier, against a 5% Reuters poll forecast and 4.8% in October. Retail sales rose 0.5%, short of the 0.7% forecast, and fixed-asset investment fell 8.9% in January–November. On Monday the S&P 500, Nasdaq Composite and Dow closed down 1.15%, 1.18% and 1.01%. After that close Oracle said its contracted backlog fell to $638 billion from $664 billion, while quarterly revenue rose 38% to $22.1 billion.",
   "who": "Indian IT services, metals and other globally linked stocks.",
   "why": "Reports tied the share declines to interest rates and to the cost and returns of AI infrastructure. China’s figures bear on metals demand.",
   "watch": "Any Nvidia or US government comment on the China shipments, and US producer prices at 19:00 IST.",
   "symbols": "NIFTY, NIFTY IT",
-  "source": "Reuters via MarketScreener for Nvidia; The Korea Times and Yonhap for the Kospi; Yahoo Finance and FX168 for other index closes; IUX24 for the European open; Reuters for China data; Oracle earnings release",
+  "source": "Reuters via MarketScreener for Nvidia; The Korea Times and Yonhap for the Kospi; Yahoo Finance and FX168 for other index closes; Reuters via WNCY for Europe; Reuters for China data; Oracle earnings release",
   "source_url": "https://www.marketscreener.com/news/nvidia-halts-china-shipments-of-ai-chips-that-comply-with-us-export-rules-sources-say-ce7850dedf8af026",
   "event_time": "Tue 15 Dec, 10:38 IST (Nvidia report); 12:00–13:42 IST (Asian closes)",
-  "updated": "Tue 15 Dec 2026, 14:12 IST"
+  "updated": "Tue 15 Dec 2026, 15:12 IST"
  },
  {
   "id": "t-nov-trade-gap",
@@ -85,7 +85,7 @@
   "rank": 1,
   "priority": "High",
   "headline": "GAIL and Petronet fall on JPMorgan downgrade and Qatar LNG cut",
-  "what": "GAIL was down 4.92% at ₹191 at 10:20 IST, after falling 6.05% to ₹188.72 by 09:26. JPMorgan had cut it to neutral from overweight with a ₹210 target, citing the effect of lower oil prices on gas trading, petrochemical and LPG margins. Petronet LNG was down 4.1% at ₹333.65 in Trendlyne’s 10:49 report, and its low by 12:49 was ₹330.05, according to Upstox. It said on Monday that QatarEnergy’s delivery plan for contract year 2027 cuts annual volumes by one-third, the force majeure continues and the financial impact is unquantified. Separately, Iran’s navy said five tankers caught fire in the Strait of Hormuz on Monday and blamed naval mines. AP’s 10:22 report had Brent at $84.85 a barrel, up 0.1%. An OPEC report showed Saudi output fell more than 10% in November.",
+  "what": "GAIL was down 4.92% at ₹191 at 10:20 IST, after falling 6.05% to ₹188.72 by 09:26. JPMorgan had cut it to neutral from overweight with a ₹210 target, citing the effect of lower oil prices on gas trading, petrochemical and LPG margins. Petronet LNG was down 4.1% at ₹333.65 in Trendlyne’s 10:49 report, and its low by 12:49 was ₹330.05, according to Upstox. It said on Monday that QatarEnergy’s delivery plan for contract year 2027 cuts annual volumes by one-third, the force majeure continues and the financial impact is unquantified. Separately, Iran’s navy said five tankers caught fire in the Strait of Hormuz on Monday and blamed naval mines. Brent was at $84.83 a barrel, up 0.1%, at 13:18 IST, according to Reuters. An OPEC report showed Saudi output fell more than 10% in November.",
   "who": "Petronet LNG, its customers GAIL, Indian Oil and BPCL, and other firms exposed to energy prices",
   "why": "The LNG reduction affects contracted supplies to India. Crude prices feed into the import bill and the rupee. Reuters linked the dip in oil to expectations of a global surplus, which outweighed the Saudi cut and the shipping attacks.",
   "watch": "Replacement LNG supply, any Petronet estimate of the financial impact, and tanker traffic through Hormuz.",
@@ -93,7 +93,7 @@
   "source": "DSIJ, Trendlyne, Upstox and Business Upturn on share prices; Petronet LNG NSE filing; CNBC-TV18 via TopologyPro on the downgrade; AP, PTI and Reuters on oil",
   "source_url": "https://businessupturn.com/finance/stock-market/gail-shares-fall-6-percent-december-15-jpmorgan-downgrade/",
   "event_time": "Tue 15 Dec, 10:20 IST (GAIL price); Mon 14 Dec, 16:06 IST (Petronet filing)",
-  "updated": "Tue 15 Dec 2026, 14:12 IST"
+  "updated": "Tue 15 Dec 2026, 15:12 IST"
  },
  {
   "id": "t-dec15-expiry",

@@ -66,6 +66,22 @@
   "pct": 0.86
  },
  {
+  "symbol": "DMART",
+  "name": "Avenue Supermarts (DMart)",
+  "tags": [
+   "Regulatory"
+  ],
+  "impact": "Medium",
+  "headline": "Food regulator clears prosecution of a DMart unit over rice flour",
+  "detail": "India’s food safety regulator, FSSAI, said on Monday 14 December that a sample of DMart’s own-brand Premia rice flour contained the pesticide chlorpyrifos above the permitted limit. It sanctioned prosecution of Align Retail Trades, a wholly owned subsidiary, and others. The shares were down 0.34% at ₹3,508 at 10:05 IST on Tuesday, according to Univest.",
+  "watch": "Any exchange disclosure from the company, and further steps in the case.",
+  "source": "Univest, 15 Dec at 10:38 IST",
+  "source_url": "https://univest.in/blogs/dmart-share-price-krbl-in-focus-fssai-premia-rice-flour-india-gate-basmati-recall-december-2026",
+  "last": null,
+  "prev": null,
+  "pct": null
+ },
+ {
   "symbol": "HEROMOTOCO",
   "name": "Hero MotoCorp",
   "tags": [
@@ -130,22 +146,6 @@
   "last": 4175.5,
   "prev": 4163.5,
   "pct": 0.29
- },
- {
-  "symbol": "KOTAKBANK",
-  "name": "Kotak Mahindra Bank",
-  "tags": [
-   "Operational update"
-  ],
-  "impact": "Medium",
-  "headline": "Kotak Mahindra Bank says digital services are restored",
-  "detail": "Kotak said it temporarily suspended some services after detecting suspicious activity in parts of its cloud infrastructure. Net banking, mobile banking and UPI were restored. The bank said its assessment so far had found no customer-data compromise or financial loss.",
-  "watch": "Any further exchange disclosure on the investigation and service availability.",
-  "source": "Kotak Mahindra Bank NSE filing, 14 Dec at 20:28 IST",
-  "source_url": "https://nsearchives.nseindia.in/corporate/KMBLOMKAR_14122026202711_KMBLSecurityInstance14122026.pdf",
-  "last": 522.4,
-  "prev": 520.5,
-  "pct": 0.37
  },
  {
   "symbol": "SAIL",
