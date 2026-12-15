@@ -756,15 +756,15 @@
    "id": "gold",
    "group": "Global macro",
    "name": "Gold spot ($/oz)",
-   "level": 3663.18,
+   "level": 3658,
    "change": null,
-   "change_pct": -1.8,
+   "change_pct": null,
    "good_when": "none",
-   "as_of": "15 Dec, 00:35 IST (spot quote)",
-   "note": "Reuters reported spot gold down 1.8% to $3,663.18 per ounce in Monday US trading. The report gives no point change.",
-   "source": "Reuters",
-   "source_url": "https://www.reuters.com/world/india/gold-holds-steady-with-inflation-data-focus-2026-12-14/",
-   "quote_at": "2026-12-15T00:35:00+05:30"
+   "as_of": "15 Dec, 05:08 IST (early Asian trade, report time)",
+   "note": "Approximate spot price. The same report put Monday’s close at $3,665.67, down 1.72% on the day.",
+   "source": "FXBrokerTrust morning briefing",
+   "source_url": "https://www.fxbrokertrust.com/insights/morning-market-briefing-stronger-dollar-weighs-on-gold-glut-fears-cap-oil",
+   "quote_at": "2026-12-15T05:08:00+05:30"
   },
   {
    "id": "usvix",

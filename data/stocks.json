@@ -50,6 +50,40 @@
   "pct": 0.86
  },
  {
+  "symbol": "GMRAIRPORT",
+  "name": "GMR Airports",
+  "tags": [
+   "Block deal",
+   "Stake sale"
+  ],
+  "impact": "Medium",
+  "headline": "GQG sells about ₹1,095 crore of GMR Airports shares",
+  "detail": "Exchange bulk-deal data for 14 December show GQG Partners sold 11.78 crore GMR Airports shares at ₹93 each.",
+  "watch": "Any updated shareholding disclosure from GQG or the company.",
+  "source": "TheReader.AI summary of NDTV Profit, 15 Dec",
+  "source_url": "https://thereader.ai/news/market/stock-market-today-all-you-need-to-know-going-into-trade-on-dec-15-6b2092c3f4967e0e7c7ab7da",
+  "last": null,
+  "prev": null,
+  "pct": null
+ },
+ {
+  "symbol": "DELHIVERY",
+  "name": "Delhivery",
+  "tags": [
+   "Block deal",
+   "Restructuring"
+  ],
+  "impact": "Medium",
+  "headline": "Nexus Ventures sells Delhivery shares worth about ₹254 crore",
+  "detail": "Exchange bulk-deal data for 14 December show Nexus Ventures III sold 53.44 lakh Delhivery shares at ₹475.05 each. Separately, Delhivery is moving its last-mile business to its subsidiary Delhivery InCity Services through a slump sale.",
+  "watch": "Company filings on the terms and timing of the business transfer.",
+  "source": "TheReader.AI summary of NDTV Profit, 15 Dec",
+  "source_url": "https://thereader.ai/news/market/stock-market-today-all-you-need-to-know-going-into-trade-on-dec-15-6b2092c3f4967e0e7c7ab7da",
+  "last": null,
+  "prev": null,
+  "pct": null
+ },
+ {
   "symbol": "LT",
   "name": "Larsen & Toubro",
   "tags": [
@@ -67,23 +101,6 @@
   "pct": 0.29
  },
  {
-  "symbol": "TATASTEEL",
-  "name": "Tata Steel",
-  "tags": [
-   "Merger",
-   "Tribunal approval"
-  ],
-  "impact": "Medium",
-  "headline": "Tribunal approves Tata Steel’s Neelachal Ispat merger",
-  "detail": "Tata Steel said the NCLT’s Cuttack bench pronounced its order on 14 December sanctioning the amalgamation of wholly owned Neelachal Ispat Nigam into Tata Steel. The filing gives no effective date.",
-  "watch": "The written order and Tata Steel’s disclosure of the scheme’s effective date.",
-  "source": "Tata Steel NSE filing, 14 Dec at 21:28 IST",
-  "source_url": "https://nsearchives.nseindia.in/corporate/NIDHIFADNAVIS_14122026212642_BSENSE.pdf",
-  "last": 161.0,
-  "prev": 161.3,
-  "pct": -0.19
- },
- {
   "symbol": "KOTAKBANK",
   "name": "Kotak Mahindra Bank",
   "tags": [
@@ -98,22 +115,6 @@
   "last": 522.4,
   "prev": 520.5,
   "pct": 0.37
- },
- {
-  "symbol": "ADANIGREEN",
-  "name": "Adani Green Energy",
-  "tags": [
-   "Credit rating"
-  ],
-  "impact": "Medium",
-  "headline": "Crisil reaffirms Adani Green’s AA rating and raises the outlook to Positive",
-  "detail": "Adani Green disclosed that Crisil changed its long-term issuer outlook from Stable to Positive and reaffirmed the AA rating.",
-  "watch": "Any follow-up rating rationale or disclosure about financing.",
-  "source": "Adani Green NSE filing, 14 Dec at 20:58 IST",
-  "source_url": "https://nsearchives.nseindia.in/corporate/ADANIGREEN_14122026205819_Letters.pdf",
-  "last": 1145.6,
-  "prev": 1158.0,
-  "pct": -1.07
  },
  {
   "symbol": "ITC",
