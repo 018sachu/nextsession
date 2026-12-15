@@ -133,7 +133,7 @@
   "change": -206.01,
   "change_pct": -0.92,
   "good_when": "up",
-  "as_of": "15 Dec, 13:39 IST (session quote)",
+  "as_of": "15 Dec, 13:39 IST (close)",
   "note": "Regular-session index reading. Change is versus the previous close.",
   "source": "Yahoo Finance",
   "source_url": "https://finance.yahoo.com/quote/%5EHSI/",
@@ -156,15 +156,15 @@
  {
   "id": "brent",
   "group": "Commodities & FX",
-  "name": "Brent crude futures (Feb 2027)",
-  "level": 83.8,
-  "change": -0.98,
-  "change_pct": -1.16,
+  "name": "Brent crude",
+  "level": 82.91,
+  "change": -1.87,
+  "change_pct": -2.21,
   "good_when": "down",
-  "as_of": "15 Dec, 16:59 IST (Invezz)",
-  "note": "February futures price, not a settlement. Change is versus Monday’s settlement of $84.78 a barrel. Invezz put the day’s range at $83.26 to $85.24.",
-  "source": "Invezz",
-  "source_url": "https://invezz.com/news/2026/12/15/oil-price-today-brent-hits-lowest-since-early-august-surplus-fears/"
+  "as_of": "15 Dec, US trading hours (Trading Economics; time not shown)",
+  "note": "A price that tracks the benchmark, not an exchange settlement. Change is versus the previous day’s $84.78.",
+  "source": "Trading Economics",
+  "source_url": "https://tradingeconomics.com/commodity/brent-crude-oil"
  },
  {
   "id": "usdinr",
