@@ -5,15 +5,15 @@
   "rank": 1,
   "priority": "High",
   "headline": "Nifty ends at 25,901 as early trade-deal gains fade",
-  "what": "The Nifty 50 closed down 30.90 points (-0.12%) at 25,900.60 on its weekly expiry day, after touching 26,050.20. The Sensex fell 142.64 points (-0.17%) to 84,459.91. Nifty Pharma gained 1.22%, while Nifty Oil & Gas lost 1.26% and Nifty Media 1.17%. Sun Pharma (+2.59%), SBI Life (+2.20%) and L&T (+2.05%) led the Nifty. Infosys (-2.11%), Power Grid (-1.77%) and BSE (-1.43%) fell the most. On NSE, 1,736 stocks rose and 1,883 fell. The session followed Monday’s joint statement that talks on a first-phase India–US trade pact are substantially concluded. That pact is not in force, and an official told PTI that signing and domestic procedures may take two to three months.",
+  "what": "The Nifty 50 closed down 30.90 points (-0.12%) at 25,900.60 on its weekly expiry day, after touching 26,050.20. The Sensex fell 142.64 points (-0.17%) to 84,459.91 and Nifty Bank 309.90 points (-0.48%) to 64,081.75. Nifty Pharma gained 1.22%, while Nifty Oil & Gas lost 1.26% and Nifty Media 1.17%. Sun Pharma (+2.59%), SBI Life (+2.20%) and L&T (+2.05%) led the Nifty. Infosys (-2.11%), Power Grid (-1.77%) and BSE (-1.43%) fell the most. On NSE, 1,736 stocks rose and 1,883 fell. The session followed Monday’s joint statement that talks on a first-phase India–US trade pact are substantially concluded. The two sides signed the statement, not the pact, whose text still has to be prepared for signature. An official told PTI that signing and domestic procedures may take two to three months.",
   "who": "Nifty and Bank Nifty traders, and Indian exporters to the US.",
   "why": "The final text will set tariff rates and product coverage. PTI says 17% is the US trade office’s proposed rate if a deal is reached, against 25% without one, and that it is not finalised.",
   "watch": "NSE’s end-of-day files and institutional flows for Tuesday, then the final text of the pact. US comments on the proposed tariffs close on 5 January.",
   "symbols": "NIFTY, BANKNIFTY",
-  "source": "IANS via hi INDiA for index closes; Angel One for sectors, stocks and breadth; PTI via ThePrint on trade terms",
+  "source": "IANS via hi INDiA for index closes; Liquide for Nifty Bank; Angel One for sectors, stocks and breadth; PTI via ThePrint on trade terms",
   "source_url": "https://hiindia.com/sensex-nifty-end-lower-for-2nd-straight-session-on-weekly-expire/",
   "event_time": "Tue 15 Dec, market close",
-  "updated": "Tue 15 Dec 2026, 16:12 IST"
+  "updated": "Tue 15 Dec 2026, 17:11 IST"
  },
  {
   "id": "t-eu-india-fta",
@@ -23,29 +23,29 @@
   "headline": "EU and India due to sign free trade agreement on Wednesday",
   "what": "The signing is scheduled for Wednesday 16 December in Brussels, with Prime Minister Narendra Modi attending. EUalive reports that the EU would remove duties on 91.4% of its imports from India, rising to nearly 99% once partial cuts are counted. India would fully open 93% of the current value of its EU imports. Duty on European cars would fall from as much as 110% to 10% within a quota of 250,000 vehicles a year. Indian steel gets no exemption from the EU’s carbon border levy.",
   "who": "Textile, leather, pharmaceutical, chemical and engineering exporters, carmakers, steelmakers and alcoholic-drinks companies.",
-  "why": "The agreement changes market access in both directions. Signing does not bring it into force: the European Parliament must still approve it, and provisional application needs both sides to finish internal procedures.",
+  "why": "The agreement changes market access in both directions. Signing does not bring it into force: the European Parliament must still approve it, and provisional application needs both sides to finish internal procedures. PTI says entry into force could take at least a year.",
   "watch": "The signing itself, the published tariff schedules and any date for provisional application.",
   "symbols": "NIFTY, NIFTY AUTO",
-  "source": "EUalive, 15 Dec; Council of the European Union on the signature mandate",
+  "source": "EUalive, 15 Dec; PTI via Business Standard on timing; Council of the European Union on the signature mandate",
   "source_url": "https://eualive.net/eu-and-india-to-sign-free-trade-agreement-in-brussels-on-wednesday/",
   "event_time": "Wed 16 Dec, time to be confirmed",
-  "updated": "Tue 15 Dec 2026, 16:12 IST"
+  "updated": "Tue 15 Dec 2026, 17:11 IST"
  },
  {
   "id": "t-us-close-oracle-fy27-q2",
   "section": "top",
   "rank": 3,
   "priority": "High",
-  "headline": "Asia closes lower; US producer prices due at 19:00 IST",
-  "what": "The Kospi closed down 2.36% at 5,010.04, the Nikkei down 0.83% at 58,198.21, the Hang Seng down 0.92% at 22,126.36 and the Shanghai Composite down 0.14% at 3,627.56. On Monday the S&P 500 and Nasdaq Composite fell 1.15% and 1.18%. Reuters reported, citing two unnamed people, that Nvidia has halted shipments to China of several AI chips that meet US export rules; the sources gave no reason. Europe’s STOXX 600 was about 0.3% lower in early trade. China’s November industrial output grew 4.6%, below the 5% Reuters poll forecast. US November producer prices are due at 19:00 IST on Tuesday, and Saxo cites a forecast of a 0.2% monthly fall.",
+  "headline": "Asia closes lower; US futures up before 19:00 IST price data",
+  "what": "The Kospi closed down 2.36% at 5,010.04, the Nikkei down 0.83% at 58,198.21, the Hang Seng down 0.92% at 22,126.36 and the Shanghai Composite down 0.14% at 3,627.56. On Monday the S&P 500 and Nasdaq Composite fell 1.15% and 1.18%. At 14:36 IST on Tuesday S&P 500 futures were up 0.51% and Nasdaq-100 futures 0.7%, after Oracle reported quarterly revenue up 38% to $22.1 billion against a consensus of $21.32 billion. Reuters reported, citing two unnamed people, that Nvidia has halted shipments to China of several AI chips that meet US export rules; the sources gave no reason. Europe’s STOXX 600 was about 0.3% lower in early trade. China’s November industrial output grew 4.6%, below the 5% Reuters poll forecast. US November producer prices are due at 19:00 IST on Tuesday, with forecasts centred on a 0.2% monthly fall.",
   "who": "Indian IT services, metals and other globally linked stocks.",
   "why": "Reports tied the share declines to interest rates and to the cost and returns of AI spending. US inflation data feeds into Federal Reserve rate expectations; Saxo says futures imply about 85% odds of another increase in January.",
   "watch": "US producer prices and Tuesday’s US close, then US retail sales at 19:00 IST on Wednesday.",
   "symbols": "NIFTY, NIFTY IT",
-  "source": "Reuters via MarketScreener for Nvidia; Yahoo Finance for index closes; Investing.com for Europe; Reuters for China data; Saxo for US forecasts",
+  "source": "Reuters via MarketScreener for Nvidia; Yahoo Finance for index closes; Investing.com for Europe; Reuters for China data; PreMarket Daily and Yahoo Finance for US futures, Oracle and forecasts; Saxo on rate odds",
   "source_url": "https://www.marketscreener.com/news/nvidia-halts-china-shipments-of-ai-chips-that-comply-with-us-export-rules-sources-say-ce7850dedf8af026",
   "event_time": "Tue 15 Dec, 12:00–13:40 IST (Asian closes); 19:00 IST (US data)",
-  "updated": "Tue 15 Dec 2026, 16:12 IST"
+  "updated": "Tue 15 Dec 2026, 17:11 IST"
  },
  {
   "id": "t-nov-trade-gap",
@@ -56,12 +56,12 @@
   "what": "Commerce department data released on Monday put November’s merchandise trade gap at $49.63 billion, up from about $39.9 billion in October and about $25 billion a year earlier. Imports rose 45.65% from a year earlier to $91.71 billion, while exports rose 11.2% to $42.08 billion. Gold imports were up about 141% at $9.68 billion, and petroleum imports nearly doubled to $26.82 billion. The services surplus was estimated at about $16.1 billion.",
   "who": "The rupee, oil importers, jewellers and exporters.",
   "why": "A wider gap raises the country’s need for dollars. ICRA’s chief economist expects the current account deficit to exceed 3% of GDP in the December quarter. The commerce secretary put part of the import rise down to festival timing.",
-  "watch": "The rupee, last found at 92.02 in Tuesday’s early trade against Monday’s 92.17 close, and the RBI’s final services trade data later in December.",
+  "watch": "The rupee, which closed provisionally at 92.00 a dollar on Tuesday against 92.17 on Monday, and the RBI’s final services trade data later in December.",
   "symbols": "NIFTY, USDINR",
-  "source": "Deccan Herald; Business Standard for the services estimate and ICRA view",
+  "source": "Deccan Herald; Business Standard for the services estimate and ICRA view; PTI for the rupee",
   "source_url": "https://www.deccanherald.com/business/indias-trade-deficit-widens-to-record-496-billion-in-november-4254180",
   "event_time": "Mon 14 Dec (data release)",
-  "updated": "Tue 15 Dec 2026, 16:12 IST"
+  "updated": "Tue 15 Dec 2026, 17:11 IST"
  },
  {
   "id": "t-cpi",
@@ -77,7 +77,7 @@
   "source": "MoSPI; Reuters poll",
   "source_url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2349348&lang=1&reg=3",
   "event_time": "Mon 14 Dec, 12:00 IST (WPI); 16:00 IST (CPI)",
-  "updated": "Tue 15 Dec 2026, 16:12 IST"
+  "updated": "Tue 15 Dec 2026, 17:11 IST"
  },
  {
   "id": "t-psu-pension",
@@ -85,15 +85,15 @@
   "rank": 1,
   "priority": "High",
   "headline": "PSU banks slide after Supreme Court orders pension revision",
-  "what": "In MC Singla v. Union of India, a bench of Justices Vikram Nath and Sandeep Mehta ruled on Friday 11 December that banks which were Indian Banks' Association members when the 29 October 1993 bipartite settlement was signed must update retirees' pensions on the lines of RBI pensioners. Banks have three months to do the exercise, and revised pension and arrears run from 1 March 2019. Counsel for the pensioners put the extra yearly cost at about ₹3,524 crore, before arrears; the banks have not given a figure. At 15:40 IST on Monday the NSE PSU Bank index showed 9,593.90 (-2.59%).",
+  "what": "In MC Singla v. Union of India, a bench of Justices Vikram Nath and Sandeep Mehta ruled on Friday 11 December that banks which were Indian Banks' Association members when the 29 October 1993 bipartite settlement was signed must update retirees' pensions on the lines of RBI pensioners. Banks have three months to do the exercise, and revised pension and arrears run from 1 March 2019. Counsel for the pensioners put the extra yearly cost at about ₹3,524 crore, before arrears; the banks have not given a figure. At 15:40 IST on Monday the NSE PSU Bank index showed 9,593.90 (-2.59%). On Tuesday it ended 0.03% lower, according to DSIJ.",
   "who": "SBI, PNB, Union Bank, Bank of Baroda, Canara Bank, Bank of India, Bank of Maharashtra and other PSU lenders; Bank Nifty",
   "why": "The ruling creates potential recurring pension costs and arrears. The reported estimate is from counsel for the retirees. The amount and timing of any provisions will depend on bank disclosures.",
   "watch": "Bank disclosures on the cost, funding and timing of pension adjustments.",
   "symbols": "SBIN, PNB, UNIONBANK, BANKBARODA, CANBK, BANKINDIA",
-  "source": "Supreme Court judgment, 2026 INSC 1345; Business Standard and Free Press Journal on market reaction",
+  "source": "Supreme Court judgment, 2026 INSC 1345; Business Standard and Free Press Journal on Monday’s market reaction; DSIJ for Tuesday",
   "source_url": "https://api.sci.gov.in/supremecourt/2016/4295/4295_2016_2_1501_77172_Judgement_11-Dec-2026.pdf#page=52",
   "event_time": "Fri 11 Dec (judgment); Mon 14 Dec (market reaction)",
-  "updated": "Mon 14 Dec 2026, 16:03 IST"
+  "updated": "Tue 15 Dec 2026, 17:11 IST"
  },
  {
   "id": "b-central-banks-dec17",
@@ -109,7 +109,7 @@
   "source": "Saxo, 15 Dec",
   "source_url": "https://www.home.saxo/content/articles/macro/market-quick-take---risk-sentiment-brightens-on-oracle-earnings---15-december-2026-15122026",
   "event_time": "Thu 17 Dec and Fri 18 Dec",
-  "updated": "Tue 15 Dec 2026, 16:12 IST"
+  "updated": "Tue 15 Dec 2026, 17:11 IST"
  },
  {
   "id": "t-oil",
@@ -117,15 +117,15 @@
   "rank": 3,
   "priority": "High",
   "headline": "Brent near $84; GAIL and Petronet fall on LNG and margin news",
-  "what": "Brent was down 1% at $83.93 a barrel in a TokenPost report published at 15:22 IST. Reuters linked the dip to expectations of a 2027 surplus, which outweighed a Saudi output cut of more than 10% in November and tanker fires near the Strait of Hormuz. GAIL was down 4.92% at ₹191 at 10:20 IST on Tuesday after JPMorgan cut it to neutral from overweight, citing the effect of lower oil prices on its margins. Petronet LNG touched ₹330.05 by 12:49. It said on Monday that QatarEnergy’s 2027 delivery plan cuts annual volumes by one-third, and that the financial impact is unquantified.",
+  "what": "Brent futures were down 1.21% at $83.75 a barrel in a PTI report published at 16:21 IST. Reuters linked the dip to expectations of a 2027 surplus, which outweighed a Saudi output cut of more than 10% in November and tanker fires near the Strait of Hormuz. GAIL was down 4.92% at ₹191 at 10:20 IST on Tuesday after JPMorgan cut it to neutral from overweight, citing the effect of lower oil prices on its margins. Petronet LNG touched ₹330.05 by 12:49. It said on Monday that QatarEnergy’s 2027 delivery plan cuts annual volumes by one-third, and that the financial impact is unquantified.",
   "who": "Petronet LNG, its customers GAIL, Indian Oil and BPCL, and other firms exposed to energy prices",
   "why": "The LNG reduction affects contracted supplies to India. Crude prices feed into the import bill and the rupee.",
   "watch": "Replacement LNG supply, any Petronet estimate of the financial impact, and tanker traffic through Hormuz.",
   "symbols": "PETRONET, GAIL, IOC, BPCL, USDINR",
-  "source": "Reuters via Arab News and TokenPost on oil; DSIJ and Upstox on share prices; Petronet LNG NSE filing; Business Upturn on the downgrade",
+  "source": "PTI and Reuters via Arab News on oil; DSIJ and Upstox on share prices; Petronet LNG NSE filing; Business Upturn on the downgrade",
   "source_url": "https://businessupturn.com/finance/stock-market/gail-shares-fall-6-percent-december-15-jpmorgan-downgrade/",
-  "event_time": "Tue 15 Dec, 15:22 IST (Brent report); Mon 14 Dec, 16:06 IST (Petronet filing)",
-  "updated": "Tue 15 Dec 2026, 16:12 IST"
+  "event_time": "Tue 15 Dec, 16:21 IST (Brent report); Mon 14 Dec, 16:06 IST (Petronet filing)",
+  "updated": "Tue 15 Dec 2026, 17:11 IST"
  },
  {
   "id": "b-ixigo-yatra-stake",
