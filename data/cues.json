@@ -187,7 +187,7 @@
   "change": null,
   "change_pct": null,
   "good_when": "up",
-  "as_of": "14 Dec cash session (NSE provisional); 15 Dec not found by 18:11 IST",
+  "as_of": "14 Dec cash session (NSE provisional); 15 Dec not found by 19:10 IST",
   "note": "Foreign institutions bought ₹15,806.22 crore and sold ₹14,064.23 crore across NSE, BSE and MSEI.",
   "source": "NSE provisional cash-market activity",
   "source_url": "https://www.nseindia.com/api/fiidiiTradeReact"
@@ -200,7 +200,7 @@
   "change": null,
   "change_pct": null,
   "good_when": "up",
-  "as_of": "14 Dec cash session (NSE provisional); 15 Dec not found by 18:11 IST",
+  "as_of": "14 Dec cash session (NSE provisional); 15 Dec not found by 19:10 IST",
   "note": "Domestic institutions bought ₹14,303.37 crore and sold ₹13,491.04 crore across NSE, BSE and MSEI.",
   "source": "NSE provisional cash-market activity",
   "source_url": "https://www.nseindia.com/api/fiidiiTradeReact"

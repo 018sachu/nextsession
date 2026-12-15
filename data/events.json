@@ -1,16 +1,5 @@
 [
  {
-  "id": "e-us-ppi",
-  "date": "2026-12-15",
-  "day": "Tue 15 Dec",
-  "time_ist": "19:00",
-  "event": "US November producer price index",
-  "affects": "US yields, dollar and global equities",
-  "priority": "Medium",
-  "source": "US Bureau of Labor Statistics",
-  "source_url": "https://www.bls.gov/schedule/news_release/ppi.htm"
- },
- {
   "id": "e-us-retail-dec16",
   "date": "2026-12-16",
   "day": "Wed 16 Dec",

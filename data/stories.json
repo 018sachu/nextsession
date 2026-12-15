@@ -36,16 +36,16 @@
   "section": "top",
   "rank": 3,
   "priority": "High",
-  "headline": "Asia closes lower; US futures up before 19:00 IST price data",
-  "what": "The Kospi closed down 2.36% at 5,010.04, the Nikkei down 0.83% at 58,198.21, the Hang Seng down 0.92% at 22,126.36 and the Shanghai Composite down 0.14% at 3,627.56. On Monday the S&P 500 and Nasdaq Composite fell 1.15% and 1.18%. At about 16:50 IST on Tuesday March S&P 500 futures were up 0.4% and Nasdaq-100 futures 0.5% from Monday’s US cash close, after Oracle reported quarterly revenue up 38% to $22.1 billion against a consensus of $21.32 billion. Reuters reported, citing two unnamed people, that Nvidia has halted shipments to China of several AI chips that meet US export rules; the sources gave no reason. Europe’s STOXX 600 was about 0.3% lower in early trade. China’s November industrial output grew 4.6%, below the 5% Reuters poll forecast. US November producer prices are due at 19:00 IST on Tuesday, with forecasts centred on a 0.2% monthly fall.",
+  "headline": "US producer prices fall 0.1% in November; Asia closes lower",
+  "what": "US producer prices for final demand fell 0.1% in November from October and rose 5.7% from a year earlier, the Bureau of Labor Statistics said on Tuesday. Goods prices fell 1.4% and services prices rose 0.5%. TipRanks had listed forecasts of a 0.2% monthly fall and a 5.9% yearly rise. The Kospi closed down 2.36% at 5,010.04, the Nikkei down 0.83% at 58,198.21, the Hang Seng down 0.92% at 22,126.36 and the Shanghai Composite down 0.14% at 3,627.56. On Monday the S&P 500 and Nasdaq Composite fell 1.15% and 1.18%. At about 16:50 IST on Tuesday March S&P 500 futures were up 0.4% and Nasdaq-100 futures 0.5% from Monday’s US cash close, after Oracle reported quarterly revenue up 38% to $22.1 billion against a consensus of $21.32 billion. Reuters reported, citing two unnamed people, that Nvidia has halted shipments to China of several AI chips that meet US export rules; the sources gave no reason. Europe’s STOXX 600 was about 0.3% lower in early trade. China’s November industrial output grew 4.6%, below the 5% Reuters poll forecast. The futures and Europe readings here were taken before the US price data.",
   "who": "Indian IT services, metals and other globally linked stocks.",
   "why": "Reports tied the share declines to interest rates and to the cost and returns of AI spending. US inflation data feeds into Federal Reserve rate expectations; Saxo says futures imply about 85% odds of another increase in January.",
-  "watch": "US producer prices and Tuesday’s US close, then US retail sales at 19:00 IST on Wednesday.",
+  "watch": "Tuesday’s US close, then US retail sales at 19:00 IST on Wednesday.",
   "symbols": "NIFTY, NIFTY IT",
-  "source": "Reuters via MarketScreener for Nvidia; Yahoo Finance for index closes; Investing.com for Europe; Reuters for China data; The Company Chronicle for US futures; PreMarket Daily for Oracle and forecasts; Saxo on rate odds",
-  "source_url": "https://www.marketscreener.com/news/nvidia-halts-china-shipments-of-ai-chips-that-comply-with-us-export-rules-sources-say-ce7850dedf8af026",
+  "source": "US Bureau of Labor Statistics for producer prices; TipRanks for forecasts; Reuters via MarketScreener for Nvidia; Yahoo Finance for index closes; Investing.com for Europe; Reuters for China data; The Company Chronicle for US futures; PreMarket Daily for Oracle; Saxo on rate odds",
+  "source_url": "https://www.bls.gov/ppi/",
   "event_time": "Tue 15 Dec, 12:00–13:40 IST (Asian closes); 19:00 IST (US data)",
-  "updated": "Tue 15 Dec 2026, 18:11 IST"
+  "updated": "Tue 15 Dec 2026, 19:10 IST"
  },
  {
   "id": "t-nov-trade-gap",
