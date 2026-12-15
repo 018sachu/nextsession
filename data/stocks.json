@@ -44,9 +44,9 @@
   "watch": "Oil prices, gas-trading margins and any company response.",
   "source": "Business Upturn, 15 Dec at 09:33 IST",
   "source_url": "https://businessupturn.com/finance/stock-market/gail-shares-fall-6-percent-december-15-jpmorgan-downgrade/",
-  "last": null,
-  "prev": null,
-  "pct": null
+  "last": 200.88,
+  "prev": 201.72,
+  "pct": -0.42
  },
  {
   "symbol": "PETRONET",
