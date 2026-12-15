@@ -772,15 +772,15 @@
    "id": "usvix",
    "group": "Global macro",
    "name": "US VIX",
-   "level": 24.71,
-   "change": 0.1,
-   "change_pct": 0.41,
+   "level": 24.88,
+   "change": 0.27,
+   "change_pct": 1.1,
    "good_when": "down",
-   "as_of": "15 Dec, about 22:20 IST (Yahoo Finance)",
-   "note": "Intraday reading; the time is inferred from the page’s countdown to the US close. Change is versus Monday’s close of 24.61.",
+   "as_of": "16 Dec, about 00:03 IST (Yahoo Finance)",
+   "note": "Intraday reading; the time is when the page copy was saved. Change is versus Monday’s close of 24.61.",
    "source": "Yahoo Finance",
-   "source_url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-15-dow-sp-500-nasdaq-093033322.html",
-   "quote_at": "2026-12-15T22:20:00+05:30"
+   "source_url": "https://finance.yahoo.com/economy/policy/articles/feds-williams-says-further-tightening-181638951.html",
+   "quote_at": "2026-12-16T00:03:00+05:30"
   },
   {
    "id": "es-dec",
