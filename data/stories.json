@@ -5,15 +5,15 @@
   "rank": 1,
   "priority": "High",
   "headline": "Nifty ends at 25,901 as early trade-deal gains fade",
-  "what": "The Nifty 50 closed down 30.90 points (-0.12%) at 25,900.60 on its weekly expiry day, after touching 26,050.20. The Sensex fell 142.64 points (-0.17%) to 84,459.91 and Nifty Bank 309.90 points (-0.48%) to 64,081.75. Nifty Pharma gained 1.22%, while Nifty Oil & Gas lost 1.26% and Nifty Media 1.17%. Sun Pharma (+2.59%), SBI Life (+2.20%) and L&T (+2.05%) led the Nifty. Infosys (-2.11%), Power Grid (-1.77%) and BSE (-1.43%) fell the most. On NSE, 1,736 stocks rose and 1,883 fell. The session followed Monday’s joint statement that talks on a first-phase India–US trade pact are substantially concluded. The two sides signed the statement, not the pact, whose text still has to be prepared for signature. An official told PTI that signing and domestic procedures may take two to three months.",
+  "what": "The Nifty 50 closed down 30.90 points (-0.12%) at 25,900.60 on its weekly expiry day, after touching 26,050.20. The Sensex fell 142.64 points (-0.17%) to 84,459.91 and Nifty Bank 309.90 points (-0.48%) to 64,081.75. India VIX eased 4.81% to 14.25. Nifty Pharma gained 1.22%, while Nifty Oil & Gas lost 1.26% and Nifty Media 1.17%. Sun Pharma (+2.59%), SBI Life (+2.20%) and L&T (+2.05%) led the Nifty. Infosys (-2.11%), Power Grid (-1.77%) and BSE (-1.43%) fell the most. On NSE, 1,736 stocks rose and 1,883 fell. The session followed Monday’s joint statement that talks on a first-phase India–US trade pact are substantially concluded. The two sides signed the statement, not the pact, whose text still has to be prepared for signature. An official told PTI that signing and domestic procedures may take two to three months.",
   "who": "Nifty and Bank Nifty traders, and Indian exporters to the US.",
   "why": "The final text will set tariff rates and product coverage. PTI says 17% is the US trade office’s proposed rate if a deal is reached, against 25% without one, and that it is not finalised.",
-  "watch": "NSE’s end-of-day files and institutional flows for Tuesday, then the final text of the pact. US comments on the proposed tariffs close on 5 January.",
+  "watch": "NSE’s F&O file and institutional flows for Tuesday, then the final text of the pact. US comments on the proposed tariffs close on 5 January.",
   "symbols": "NIFTY, BANKNIFTY",
-  "source": "IANS via hi INDiA for index closes; Liquide for Nifty Bank; Angel One for sectors, stocks and breadth; PTI via ThePrint on trade terms",
+  "source": "IANS via hi INDiA for index closes; NSE end-of-day file for Nifty Bank and VIX; Angel One for sectors, stocks and breadth; PTI via ThePrint on trade terms",
   "source_url": "https://hiindia.com/sensex-nifty-end-lower-for-2nd-straight-session-on-weekly-expire/",
   "event_time": "Tue 15 Dec, market close",
-  "updated": "Tue 15 Dec 2026, 17:11 IST"
+  "updated": "Tue 15 Dec 2026, 17:14 IST"
  },
  {
   "id": "t-eu-india-fta",
@@ -85,15 +85,15 @@
   "rank": 1,
   "priority": "High",
   "headline": "PSU banks slide after Supreme Court orders pension revision",
-  "what": "In MC Singla v. Union of India, a bench of Justices Vikram Nath and Sandeep Mehta ruled on Friday 11 December that banks which were Indian Banks' Association members when the 29 October 1993 bipartite settlement was signed must update retirees' pensions on the lines of RBI pensioners. Banks have three months to do the exercise, and revised pension and arrears run from 1 March 2019. Counsel for the pensioners put the extra yearly cost at about ₹3,524 crore, before arrears; the banks have not given a figure. At 15:40 IST on Monday the NSE PSU Bank index showed 9,593.90 (-2.59%). On Tuesday it ended 0.03% lower, according to DSIJ.",
+  "what": "In MC Singla v. Union of India, a bench of Justices Vikram Nath and Sandeep Mehta ruled on Friday 11 December that banks which were Indian Banks' Association members when the 29 October 1993 bipartite settlement was signed must update retirees' pensions on the lines of RBI pensioners. Banks have three months to do the exercise, and revised pension and arrears run from 1 March 2019. Counsel for the pensioners put the extra yearly cost at about ₹3,524 crore, before arrears; the banks have not given a figure. At 15:40 IST on Monday the NSE PSU Bank index showed 9,593.90 (-2.59%). On Tuesday it closed at 9,591.45 (-0.03%).",
   "who": "SBI, PNB, Union Bank, Bank of Baroda, Canara Bank, Bank of India, Bank of Maharashtra and other PSU lenders; Bank Nifty",
   "why": "The ruling creates potential recurring pension costs and arrears. The reported estimate is from counsel for the retirees. The amount and timing of any provisions will depend on bank disclosures.",
   "watch": "Bank disclosures on the cost, funding and timing of pension adjustments.",
   "symbols": "SBIN, PNB, UNIONBANK, BANKBARODA, CANBK, BANKINDIA",
-  "source": "Supreme Court judgment, 2026 INSC 1345; Business Standard and Free Press Journal on Monday’s market reaction; DSIJ for Tuesday",
+  "source": "Supreme Court judgment, 2026 INSC 1345; Business Standard and Free Press Journal on Monday’s market reaction; NSE end-of-day file for Tuesday",
   "source_url": "https://api.sci.gov.in/supremecourt/2016/4295/4295_2016_2_1501_77172_Judgement_11-Dec-2026.pdf#page=52",
   "event_time": "Fri 11 Dec (judgment); Mon 14 Dec (market reaction)",
-  "updated": "Tue 15 Dec 2026, 17:11 IST"
+  "updated": "Tue 15 Dec 2026, 17:14 IST"
  },
  {
   "id": "b-central-banks-dec17",
@@ -116,16 +116,16 @@
   "section": "background",
   "rank": 3,
   "priority": "High",
-  "headline": "Brent near $84; GAIL and Petronet fall on LNG and margin news",
-  "what": "Brent futures were down 1.21% at $83.75 a barrel in a PTI report published at 16:21 IST. Reuters linked the dip to expectations of a 2027 surplus, which outweighed a Saudi output cut of more than 10% in November and tanker fires near the Strait of Hormuz. GAIL was down 4.92% at ₹191 at 10:20 IST on Tuesday after JPMorgan cut it to neutral from overweight, citing the effect of lower oil prices on its margins. Petronet LNG touched ₹330.05 by 12:49. It said on Monday that QatarEnergy’s 2027 delivery plan cuts annual volumes by one-third, and that the financial impact is unquantified.",
+  "headline": "GAIL ends down 7.1% and Petronet 4.9% as Brent slips below $84",
+  "what": "Brent futures were down 1.21% at $83.75 a barrel in a PTI report published at 16:21 IST. Reuters linked the dip to expectations of a 2027 surplus, which outweighed a Saudi output cut of more than 10% in November and tanker fires near the Strait of Hormuz. GAIL closed down 7.08% at ₹186.65 on Tuesday after JPMorgan cut it to neutral from overweight, citing the effect of lower oil prices on its margins. Petronet LNG closed down 4.90% at ₹330.90. It said on Monday that QatarEnergy’s 2027 delivery plan cuts annual volumes by one-third, and that the financial impact is unquantified.",
   "who": "Petronet LNG, its customers GAIL, Indian Oil and BPCL, and other firms exposed to energy prices",
   "why": "The LNG reduction affects contracted supplies to India. Crude prices feed into the import bill and the rupee.",
   "watch": "Replacement LNG supply, any Petronet estimate of the financial impact, and tanker traffic through Hormuz.",
   "symbols": "PETRONET, GAIL, IOC, BPCL, USDINR",
-  "source": "PTI and Reuters via Arab News on oil; DSIJ and Upstox on share prices; Petronet LNG NSE filing; Business Upturn on the downgrade",
+  "source": "PTI and Reuters via Arab News on oil; NSE end-of-day file for share prices; Petronet LNG NSE filing; Business Upturn on the downgrade",
   "source_url": "https://businessupturn.com/finance/stock-market/gail-shares-fall-6-percent-december-15-jpmorgan-downgrade/",
   "event_time": "Tue 15 Dec, 16:21 IST (Brent report); Mon 14 Dec, 16:06 IST (Petronet filing)",
-  "updated": "Tue 15 Dec 2026, 17:11 IST"
+  "updated": "Tue 15 Dec 2026, 17:14 IST"
  },
  {
   "id": "b-ixigo-yatra-stake",
