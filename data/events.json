@@ -273,5 +273,16 @@
   "priority": "Medium",
   "source": "BSE Index Services reconstitution notice",
   "source_url": "https://www.bseindices.com/Downloads/MediaRelease/Reconstitutionofindices20112026_20262011.pdf#page=1"
+ },
+ {
+  "id": "e-sebi-board-dec22",
+  "date": "2026-12-22",
+  "day": "Tue 22 Dec",
+  "time_ist": "Reported date",
+  "event": "SEBI board meeting (reported, not confirmed by SEBI): FPI disclosures, SME IPO rules and exchange governance likely on the agenda",
+  "affects": "FPI flows, SME IPOs, BSE, MCX and CDSL",
+  "priority": "Medium",
+  "source": "Business Today, citing Informist",
+  "source_url": "https://www.businesstoday.in/markets/trending-stocks/story/sebi-board-to-meet-on-december-22-fpi-disclosures-sme-ipo-rules-among-key-proposals-573268-2026-12-15"
  }
 ]
