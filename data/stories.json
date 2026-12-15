@@ -2,7 +2,7 @@
  {
   "id": "t-close-dec15",
   "section": "top",
-  "rank": 1,
+  "rank": 3,
   "priority": "High",
   "headline": "Nifty ends at 25,901 as early trade-deal gains fade",
   "what": "The Nifty 50 closed down 30.90 points (-0.12%) at 25,900.60 on its weekly expiry day, after touching 26,050.20. The Sensex fell 142.64 points (-0.17%) to 84,459.91 and Nifty Bank 309.90 points (-0.48%) to 64,081.75. India VIX eased 4.81% to 14.25. Nifty Pharma gained 1.22%, while Nifty Oil & Gas lost 1.26% and Nifty Media 1.17%. Sun Pharma (+2.59%), SBI Life (+2.20%) and L&T (+2.05%) led the Nifty. Nvidia has taken a 14.04% stake in L&T’s LTN Compute unit for ₹218.60 crore. Infosys (-2.11%), Power Grid (-1.77%) and BSE (-1.43%) fell the most. On NSE, 1,736 stocks rose and 1,883 fell. Provisional figures on Quantsapp and NiftyTrader show foreign institutions bought a net ₹1,068 crore of shares and domestic institutions sold a net ₹2,476 crore. The session followed Monday’s joint statement that talks on a first-phase India–US trade pact are substantially concluded. The two sides signed the statement, not the pact, whose text still has to be prepared for signature. An official told PTI that signing and domestic procedures may take two to three months.",
@@ -29,23 +29,23 @@
   "source": "ANI via The Tribune, 15 Dec at 20:12 IST, on the signing time; PTI via Business Standard on terms; EUalive on the carbon levy; Open magazine on the approval timeline",
   "source_url": "https://www.tribuneindia.com/news/business/india-eu-to-sign-free-trade-agreement-in-brussels-tomorrow-at-830-pm-ist",
   "event_time": "Wed 16 Dec, 20:30 IST",
-  "updated": "Tue 15 Dec 2026, 21:10 IST"
+  "updated": "Wed 16 Dec 2026, 00:12 IST"
  },
  {
   "id": "t-us-close-oracle-fy27-q2",
   "section": "top",
-  "rank": 3,
+  "rank": 1,
   "priority": "High",
-  "headline": "US core producer prices rise 0.4%, twice the forecast",
-  "what": "US producer prices for final demand fell 0.1% in November from October and rose 5.7% from a year earlier, the Bureau of Labor Statistics said on Tuesday. Goods prices fell 1.4% and services prices rose 0.5%. Excluding food and energy, prices rose 0.4% on the month against a 0.2% forecast, FXEmpire reported, and energy prices fell 6.8%. Forecasts for the headline figures varied by source: FXEmpire listed a 0.1% monthly fall and a 6.0% yearly rise, TipRanks a 0.2% fall and 5.9%. Bloomberg had the US 10-year yield up two basis points at 4.87% shortly after the US open. The Kospi closed down 2.36% at 5,010.04, the Nikkei down 0.83% at 58,198.21, the Hang Seng down 0.92% at 22,126.36 and the Shanghai Composite down 0.14% at 3,627.56. On Monday the S&P 500 and Nasdaq Composite fell 1.15% and 1.18%. On Tuesday they opened higher, up 0.49% and 0.93%, Reuters reported, but the early gains faded: at 22:13 IST the S&P 500 was down 0.52% and the Dow 1.08%, while the Nasdaq Composite was up 0.08%. Motley Fool’s midday report had Oracle shares up 9.8%. Oracle had posted quarterly revenue up 38% to $22.1 billion against a consensus of $21.32 billion. Reuters reported, citing two unnamed people, that Nvidia has halted shipments to China of several AI chips that meet US export rules; the sources gave no reason. Europe’s STOXX 600 was down about 1% at around 20:04 IST. China’s November industrial output grew 4.6%, below the 5% Reuters poll forecast.",
+  "headline": "US stocks turn lower after core producer prices beat forecasts",
+  "what": "US producer prices for final demand fell 0.1% in November from October and rose 5.7% from a year earlier, the Bureau of Labor Statistics said on Tuesday. Goods prices fell 1.4% and services prices rose 0.5%. Excluding food and energy, prices rose 0.4% on the month against a 0.2% forecast, FXEmpire reported, and energy prices fell 6.8%. Forecasts for the headline figures varied by source: FXEmpire listed a 0.1% monthly fall and a 6.0% yearly rise, TipRanks a 0.2% fall and 5.9%. The US 10-year yield was 4.87% shortly after the US open, Bloomberg reported, and later 4.83% on Trading Economics. The Kospi closed down 2.36% at 5,010.04, the Nikkei down 0.83% at 58,198.21, the Hang Seng down 0.92% at 22,126.36 and the Shanghai Composite down 0.14% at 3,627.56. On Monday the S&P 500 and Nasdaq Composite fell 1.15% and 1.18%. On Tuesday they opened higher, up 0.49% and 0.93%, Reuters reported, but the early gains faded. At 23:10 IST the S&P 500 was down 0.75% at 6,931.94 and the Nasdaq Composite 0.11% at 23,282.67; the Dow was last quoted down 1.08% at 22:13 IST. TheStreet said only about 22% of S&P 500 stocks were higher around 22:45 IST, with energy the weakest sector and Oracle up about 10%. Oracle had posted quarterly revenue up 38% to $22.1 billion against a consensus of $21.32 billion. Reuters reported, citing two unnamed people, that Nvidia has halted shipments to China of several AI chips that meet US export rules; the sources gave no reason. Europe’s STOXX 600 was down about 1% at around 20:04 IST. China’s November industrial output grew 4.6%, below the 5% Reuters poll forecast.",
   "who": "Indian IT services, metals and other globally linked stocks.",
   "why": "Reports tied the share declines to interest rates and to the cost and returns of AI spending. US inflation data feeds into Federal Reserve rate expectations; Saxo says futures imply about 85% odds of another increase in January.",
-  "watch": "Tuesday’s US close, then US retail sales at 19:00 IST on Wednesday.",
+  "watch": "The US close at 02:30 IST on Wednesday, the Asian open from about 05:30 IST, then US retail sales at 19:00 IST.",
   "symbols": "NIFTY, NIFTY IT",
-  "source": "US Bureau of Labor Statistics for producer prices; FXEmpire for core prices and forecasts; TipRanks for forecasts; Reuters via MarketScreener for Nvidia; Yahoo Finance for index levels; Reuters for China data; Reuters via Investing.com for the US open; Bloomberg via Swissinfo for Europe and the 10-year yield; PreMarket Daily for Oracle; Saxo on rate odds; Motley Fool for Oracle’s share price",
-  "source_url": "https://www.fxempire.com/forecasts/article/gold-and-silver-ease-as-hotter-core-ppi-pushes-treasury-yields-higher-1652502",
-  "event_time": "Tue 15 Dec, 12:00–13:40 IST (Asian closes); 19:00 IST (US data); 20:00 IST (US open)",
-  "updated": "Tue 15 Dec 2026, 23:10 IST"
+  "source": "US Bureau of Labor Statistics for producer prices; FXEmpire for core prices and forecasts; TipRanks for forecasts; Reuters via MarketScreener for Nvidia; Yahoo Finance for index levels; Reuters for China data; Reuters via Investing.com for the US open; Bloomberg via Swissinfo for Europe and the 10-year yield; PreMarket Daily for Oracle; Saxo on rate odds; TheStreet for breadth, sectors and Oracle’s share price; Trading Economics for the later yield",
+  "source_url": "https://pro.thestreet.com/stock-market-today/2026-12-15",
+  "event_time": "Tue 15 Dec, 19:00 IST (US data); 20:00 IST (US open)",
+  "updated": "Wed 16 Dec 2026, 00:12 IST"
  },
  {
   "id": "t-nov-trade-gap",
@@ -116,16 +116,16 @@
   "section": "background",
   "rank": 3,
   "priority": "High",
-  "headline": "GAIL ends down 7.1% and Petronet 4.9% as Brent slips below $83",
-  "what": "Brent was down $1.87 at $82.91 a barrel during US trading hours, Trading Economics showed, after $83.80 at 16:59 IST in an Invezz report. Reuters linked the dip to expectations of a 2027 surplus, which outweighed a Saudi output cut of more than 10% in November and tanker fires near the Strait of Hormuz. GAIL closed down 7.08% at ₹186.65 on Tuesday after JPMorgan cut it to neutral from overweight, citing the effect of lower oil prices on its margins. Petronet LNG closed down 4.90% at ₹330.90. It said on Monday that QatarEnergy’s 2027 delivery plan cuts annual volumes by one-third, and that the financial impact is unquantified.",
+  "headline": "GAIL ends down 7.1% and Petronet 4.9% as Brent falls below $84",
+  "what": "Brent was down $1.60 at $83.18 a barrel during US trading hours on Tuesday. Trading Economics said it had touched its lowest since early August. Reuters linked the dip to expectations of a 2027 surplus, which outweighed a Saudi output cut of more than 10% in November and tanker fires near the Strait of Hormuz. GAIL closed down 7.08% at ₹186.65 on Tuesday after JPMorgan cut it to neutral from overweight, citing the effect of lower oil prices on its margins. Petronet LNG closed down 4.90% at ₹330.90. It said on Monday that QatarEnergy’s 2027 delivery plan cuts annual volumes by one-third, and that the financial impact is unquantified.",
   "who": "Petronet LNG, its customers GAIL, Indian Oil and BPCL, and other firms exposed to energy prices",
   "why": "The LNG reduction affects contracted supplies to India. Crude prices feed into the import bill and the rupee.",
   "watch": "Replacement LNG supply, any Petronet estimate of the financial impact, and tanker traffic through Hormuz.",
   "symbols": "PETRONET, GAIL, IOC, BPCL, USDINR",
-  "source": "Trading Economics, Invezz and Reuters via Arab News on oil; NSE end-of-day file for share prices; Petronet LNG NSE filing; Business Upturn on the downgrade",
+  "source": "Trading Economics and Reuters via Arab News on oil; NSE end-of-day file for share prices; Petronet LNG NSE filing; Business Upturn on the downgrade",
   "source_url": "https://businessupturn.com/finance/stock-market/gail-shares-fall-6-percent-december-15-jpmorgan-downgrade/",
   "event_time": "Tue 15 Dec, US trading hours (Brent quote); Mon 14 Dec, 16:06 IST (Petronet filing)",
-  "updated": "Tue 15 Dec 2026, 22:10 IST"
+  "updated": "Wed 16 Dec 2026, 00:12 IST"
  },
  {
   "id": "b-ixigo-yatra-stake",
