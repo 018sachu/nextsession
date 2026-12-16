@@ -82,6 +82,22 @@
   "pct": -0.01
  },
  {
+  "symbol": "HDFCBANK",
+  "name": "HDFC Bank",
+  "tags": [
+   "Board change"
+  ],
+  "impact": "Medium",
+  "headline": "HDFC Bank names three independent directors",
+  "detail": "The board appointed Bharat Anand from 16 December 2026, Anshula Kant from 1 January 2027 and Shanti Lal Jain from 20 March 2027, each for four years. Two current directors, Sandeep Parekh and M D Ranganath, complete their terms in January 2027.",
+  "watch": "Shareholder approval of the appointments and any further board changes.",
+  "source": "Kotak Neo, 16 Dec at 08:33 IST",
+  "source_url": "https://www.kotakneo.com/news/market-news/stocks-to-watch-today-december-16-hdfc-bank-maruti-suzuki-nykaa-groww-grasim-industries-power-grid-corporation-of-india-and-more/",
+  "last": null,
+  "prev": null,
+  "pct": null
+ },
+ {
   "symbol": "PATANJALI",
   "name": "Patanjali Foods",
   "tags": [
@@ -136,14 +152,14 @@
   "name": "Steel Authority of India",
   "tags": [
    "Offer for sale",
-   "15 Dec F&O ban"
+   "In F&O ban"
   ],
   "impact": "High",
-  "headline": "Steel Authority of India was in the 15 December F&O ban; 16 December list awaited",
-  "detail": "NSE listed Steel Authority of India in the F&O ban for Tuesday 15 December. During the ban, trades in its derivatives could only reduce existing positions. The government’s offer for sale at a ₹148 floor ran for non-retail bidders on 10 December and for retail bidders on 11 December. Gale’s table for 15 December puts open interest at 112.7% of the market-wide position limit, against 113.89% in NSE Clearing’s 14 December file. The list for 16 December had not been found at 08:13 IST on Wednesday.",
-  "watch": "NSE’s next trade-date ban file. Normal trading resumes when exchange-wide usage falls to 80% of the limit.",
-  "source": "Gale for 15 December limit usage; NSE ban file and NSE Clearing for earlier data",
-  "source_url": "https://gale.in/futures-and-options/ban-list/",
+  "headline": "Steel Authority of India stays in the F&O ban for 16 December",
+  "detail": "Steel Authority of India is one of four stocks in the F&O ban for Wednesday 16 December. During the ban, trades in its derivatives can only reduce existing positions. Open interest is at 112.71% of the market-wide position limit. The government’s offer for sale at a ₹148 floor ran for non-retail bidders on 10 December and for retail bidders on 11 December. APL Apollo Tubes, in the ban on Tuesday, is not on Wednesday’s list.",
+  "watch": "NSE’s ban list for 17 December, published this evening. A stock leaves the ban when usage falls to 80% of the limit.",
+  "source": "Quantsapp, from NSE’s 15 December file; Kotak Neo for the same four names",
+  "source_url": "https://www.quantsapp.com/fo-ban-list",
   "last": 155.99,
   "prev": 155.95,
   "pct": 0.03
@@ -157,10 +173,10 @@
   ],
   "impact": "Medium",
   "headline": "Bandhan Bank uses 94.2% of its market-wide position limit",
-  "detail": "Bandhan Bank disclosed that its head of commercial and retail credit, Ravindra Gadiyar, resigned and is due to leave on 10 March 2027. Gale’s table for 15 December puts open interest at 94.2% of the market-wide position limit, against 92.96% in NSE Clearing’s 14 December file. NSE’s 15 December ban file does not list Bandhan Bank.",
+  "detail": "Bandhan Bank disclosed that its head of commercial and retail credit, Ravindra Gadiyar, resigned and is due to leave on 10 March 2027. Quantsapp puts open interest at 94.2% of the market-wide position limit, against 92.96% in NSE Clearing’s 14 December file. Quantsapp lists it as a possible entrant; the 16 December ban list does not include Bandhan Bank.",
   "watch": "Credit leadership succession and position-limit usage relative to the 95% entry threshold.",
-  "source": "Gale for 15 December limit usage; NSE ban file and NSE Clearing for earlier data; Bandhan Bank disclosure on the resignation",
-  "source_url": "https://gale.in/futures-and-options/ban-list/",
+  "source": "Quantsapp for limit usage and the ban list; NSE Clearing for earlier data; Bandhan Bank disclosure on the resignation",
+  "source_url": "https://www.quantsapp.com/fo-ban-list",
   "last": 154.6,
   "prev": 157.71,
   "pct": -1.97
@@ -169,14 +185,14 @@
   "symbol": "AMBUJACEM",
   "name": "Ambuja Cements",
   "tags": [
-   "15 Dec F&O ban"
+   "In F&O ban"
   ],
   "impact": "Medium",
-  "headline": "Ambuja Cements was in the 15 December F&O ban; 16 December list awaited",
-  "detail": "NSE listed Ambuja Cements in the F&O ban for Tuesday 15 December. During the ban, trades in its derivatives could only reduce existing positions. Gale’s table for 15 December puts open interest at 92.3% of the market-wide position limit, against 92.54% in NSE Clearing’s 14 December file. The list for 16 December had not been found at 08:13 IST on Wednesday.",
-  "watch": "NSE’s next trade-date ban file. Normal trading resumes when exchange-wide usage falls to 80% of the limit.",
-  "source": "Gale for 15 December limit usage; NSE ban file and NSE Clearing for earlier data",
-  "source_url": "https://gale.in/futures-and-options/ban-list/",
+  "headline": "Ambuja Cements stays in the F&O ban for 16 December",
+  "detail": "Ambuja Cements is one of four stocks in the F&O ban for Wednesday 16 December. During the ban, trades in its derivatives can only reduce existing positions. Open interest is at 92.29% of the market-wide position limit.",
+  "watch": "NSE’s ban list for 17 December, published this evening. A stock leaves the ban when usage falls to 80% of the limit.",
+  "source": "Quantsapp, from NSE’s 15 December file; Kotak Neo for the same four names",
+  "source_url": "https://www.quantsapp.com/fo-ban-list",
   "last": 358.5,
   "prev": 364.9,
   "pct": -1.75
@@ -185,14 +201,14 @@
   "symbol": "KAYNES",
   "name": "Kaynes Technology",
   "tags": [
-   "15 Dec F&O ban"
+   "In F&O ban"
   ],
   "impact": "Medium",
-  "headline": "Kaynes Technology was in the 15 December F&O ban; 16 December list awaited",
-  "detail": "NSE listed Kaynes Technology in the F&O ban for Tuesday 15 December. During the ban, trades in its derivatives could only reduce existing positions. Gale’s table for 15 December puts open interest at 96.8% of the market-wide position limit, against 98.40% in NSE Clearing’s 14 December file. The list for 16 December had not been found at 08:13 IST on Wednesday.",
-  "watch": "NSE’s next trade-date ban file. Normal trading resumes when exchange-wide usage falls to 80% of the limit.",
-  "source": "Gale for 15 December limit usage; NSE ban file and NSE Clearing for earlier data",
-  "source_url": "https://gale.in/futures-and-options/ban-list/",
+  "headline": "Kaynes Technology stays in the F&O ban for 16 December",
+  "detail": "Kaynes Technology is one of four stocks in the F&O ban for Wednesday 16 December. During the ban, trades in its derivatives can only reduce existing positions. Open interest is at 96.77% of the market-wide position limit.",
+  "watch": "NSE’s ban list for 17 December, published this evening. A stock leaves the ban when usage falls to 80% of the limit.",
+  "source": "Quantsapp, from NSE’s 15 December file; Kotak Neo for the same four names",
+  "source_url": "https://www.quantsapp.com/fo-ban-list",
   "last": 2622.0,
   "prev": 2658.0,
   "pct": -1.35
@@ -201,33 +217,17 @@
   "symbol": "MANAPPURAM",
   "name": "Manappuram Finance",
   "tags": [
-   "15 Dec F&O ban"
+   "In F&O ban"
   ],
   "impact": "Medium",
-  "headline": "Manappuram Finance was in the 15 December F&O ban; 16 December list awaited",
-  "detail": "NSE listed Manappuram Finance in the F&O ban for Tuesday 15 December. During the ban, trades in its derivatives could only reduce existing positions. Gale’s table for 15 December puts open interest at 91.4% of the market-wide position limit, against 92.23% in NSE Clearing’s 14 December file. The list for 16 December had not been found at 08:13 IST on Wednesday.",
-  "watch": "NSE’s next trade-date ban file. Normal trading resumes when exchange-wide usage falls to 80% of the limit.",
-  "source": "Gale for 15 December limit usage; NSE ban file and NSE Clearing for earlier data",
-  "source_url": "https://gale.in/futures-and-options/ban-list/",
+  "headline": "Manappuram Finance stays in the F&O ban for 16 December",
+  "detail": "Manappuram Finance is one of four stocks in the F&O ban for Wednesday 16 December. During the ban, trades in its derivatives can only reduce existing positions. Open interest is at 91.43% of the market-wide position limit.",
+  "watch": "NSE’s ban list for 17 December, published this evening. A stock leaves the ban when usage falls to 80% of the limit.",
+  "source": "Quantsapp, from NSE’s 15 December file; Kotak Neo for the same four names",
+  "source_url": "https://www.quantsapp.com/fo-ban-list",
   "last": 255.25,
   "prev": 260.0,
   "pct": -1.83
- },
- {
-  "symbol": "APLAPOLLO",
-  "name": "APL Apollo Tubes",
-  "tags": [
-   "15 Dec F&O ban"
-  ],
-  "impact": "Medium",
-  "headline": "APL Apollo Tubes was in the 15 December F&O ban; 16 December list awaited",
-  "detail": "NSE listed APL Apollo Tubes in the F&O ban for Tuesday 15 December. During the ban, trades in its derivatives could only reduce existing positions. Gale’s table for 15 December puts open interest at 78.9% of the market-wide position limit, against 80.27% in NSE Clearing’s 14 December file. That is below the 80% level at which a stock leaves the ban, but NSE’s list has not confirmed an exit. The list for 16 December had not been found at 08:13 IST on Wednesday.",
-  "watch": "NSE’s next trade-date ban file. Normal trading resumes when exchange-wide usage falls to 80% of the limit.",
-  "source": "Gale for 15 December limit usage; NSE ban file and NSE Clearing for earlier data",
-  "source_url": "https://gale.in/futures-and-options/ban-list/",
-  "last": 1590.5,
-  "prev": 1605.9,
-  "pct": -0.96
  },
  {
   "symbol": "LICHSGFIN",
@@ -237,10 +237,10 @@
   ],
   "impact": "Medium",
   "headline": "LIC Housing Finance uses 94.5% of its market-wide position limit",
-  "detail": "Gale’s table for 15 December puts open interest at 94.5% of the market-wide position limit, against 92.61% in NSE Clearing’s 14 December file. NSE’s 15 December ban file does not list LIC Housing Finance.",
+  "detail": "Quantsapp puts open interest at 94.5% of the market-wide position limit, against 92.61% in NSE Clearing’s 14 December file. Quantsapp lists it as a possible entrant; the 16 December ban list does not include LIC Housing Finance.",
   "watch": "Position-limit usage relative to the 95% entry threshold.",
-  "source": "Gale for 15 December limit usage; NSE ban file and NSE Clearing for earlier data",
-  "source_url": "https://gale.in/futures-and-options/ban-list/",
+  "source": "Quantsapp for limit usage and the ban list; NSE Clearing for earlier data",
+  "source_url": "https://www.quantsapp.com/fo-ban-list",
   "last": 565.85,
   "prev": 568.05,
   "pct": -0.39
