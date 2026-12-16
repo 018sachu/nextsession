@@ -157,14 +157,14 @@
   "id": "brent",
   "group": "Commodities & FX",
   "name": "Brent crude",
-  "level": 85.56,
-  "change": 2.39,
-  "change_pct": 2.88,
+  "level": 85.42,
+  "change": 2.25,
+  "change_pct": 2.71,
   "good_when": "down",
-  "as_of": "16 Dec, collected about 21:05 IST (page gives no exact time)",
+  "as_of": "16 Dec, 21:15 IST (report time)",
   "note": "Change is versus Tuesday’s settlement of $83.17, which Reuters called the lowest close since 6 August.",
-  "source": "Trading Economics",
-  "source_url": "https://tradingeconomics.com/united-states/government-bond-yield"
+  "source": "FinScans, citing OilPrice.com",
+  "source_url": "https://finscans.com/news/2026/12/16/wti-and-brent-rally-as-eia-reports-21-million-barrel-crude"
  },
  {
   "id": "usdinr",

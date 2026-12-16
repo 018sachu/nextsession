@@ -738,14 +738,14 @@
    "id": "us10y",
    "group": "Global macro",
    "name": "US 10-year yield (%)",
-   "level": 4.879,
+   "level": 4.87,
    "change": 0.04,
    "change_pct": 0.83,
    "good_when": "none",
-   "as_of": "16 Dec, about 19:50 IST (just before the US open)",
-   "note": "Change is in percentage points versus Tuesday’s close of about 4.84%.",
-   "source": "Yahoo Finance",
-   "source_url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-16-dow-sp-500-nasdaq-093640971.html"
+   "as_of": "16 Dec, about 20:42 IST (US morning trading)",
+   "note": "Change is in percentage points, as reported by Bloomberg (up four basis points).",
+   "source": "Bloomberg via SWI swissinfo.ch",
+   "source_url": "https://www.swissinfo.ch/eng/tech-propels-us-stocks-higher;-dollar-advances:-markets-wrap/92549032"
   },
   {
    "id": "dxy",
