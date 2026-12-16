@@ -80,12 +80,12 @@
   "id": "e-lalbaba-list",
   "date": "2026-12-17",
   "day": "Thu 17 Dec",
-  "time_ist": "Listing day (tentative)",
-  "event": "Lalbaba Engineering due to list after its ₹967 crore IPO, priced at ₹400–422",
+  "time_ist": "BSE listing",
+  "event": "Lalbaba Engineering lists on BSE following its ₹422-per-share IPO",
   "affects": "Primary market",
   "priority": "Background",
-  "source": "Zerodha",
-  "source_url": "https://zerodha.com/ipo/448243/lalbaba-engineering/"
+  "source": "BSE notice 20261216-32 via NoticeBlue",
+  "source_url": "https://noticeblue.com/circulars/3fba8579-81c2-4f93-a27a-8b7076665429"
  },
  {
   "id": "e-micron-dec18",
