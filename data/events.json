@@ -18,8 +18,8 @@
   "event": "Bank of England rate decision",
   "affects": "Global yields, sterling",
   "priority": "Medium",
-  "source": "Admiral Markets central bank calendar",
-  "source_url": "https://admiralmarkets.com/analytics/traders-blog/central-bank-decisions-december-2026-dates-times"
+  "source": "Bank of England",
+  "source_url": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026"
  },
  {
   "id": "e-ecb",
@@ -36,7 +36,7 @@
   "id": "e-us-export-controls-dec17",
   "date": "2026-12-17",
   "day": "Thu 17 Dec",
-  "time_ist": "US morning",
+  "time_ist": "19:30",
   "event": "U.S. Senate hearing on export controls with Commerce Secretary Howard Lutnick",
   "affects": "Semiconductors, AI supply chains and global technology shares",
   "priority": "Medium",
