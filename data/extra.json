@@ -418,13 +418,18 @@
    "date": "2026-12-15",
    "fii": 1068.2,
    "dii": -2475.95
+  },
+  {
+   "date": "2026-12-16",
+   "fii": 1984,
+   "dii": -426
   }
  ],
  "flows_src": {
-  "name": "December totals through 15 Dec (provisional; 15 Dec via Quantsapp, 14 Dec NSE, 10–11 Dec via CNBC-TV18; historical through 8 Dec via Tapetide)",
-  "url": "https://www.quantsapp.com/fii-dii",
-  "mtd_fii": 1556.87,
-  "mtd_dii": 24032.87
+  "name": "December totals through 16 Dec (provisional; 16 Dec via Chartix, 15 Dec via Quantsapp, 14 Dec NSE, 10–11 Dec via CNBC-TV18; historical through 8 Dec via Tapetide)",
+  "url": "https://chartix.in/tools/fii-dii/history",
+  "mtd_fii": 3540.87,
+  "mtd_dii": 23606.87
  },
  "movers": [
   {

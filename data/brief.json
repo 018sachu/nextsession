@@ -3,12 +3,12 @@
   "session": "Thu 17 Dec 2026",
   "session_date": "2026-12-17",
   "run": "Evening brief",
-  "prepared_at": "Wed 16 Dec 2026, 18:10 IST",
+  "prepared_at": "Wed 16 Dec 2026, 18:59 IST",
   "next_refresh": "Refreshed every hour, 24/7, weekends included",
-  "calendar_note": "Thursday 17 December is the next NSE trading session. Wednesday 16 December was a trading day. Index levels and stock prices show Wednesday’s NSE close. Options, futures and max pain still show Tuesday’s until NSE’s derivatives file for Wednesday is published this evening. Institutional flows are Tuesday’s provisional figures, from Quantsapp, and were not checked against NSE’s own page. The F&O ban details are from Wednesday’s list; Thursday’s is due this evening. US index figures are Tuesday’s closes, and Asian figures are Wednesday’s closes. European changes here are measured from Tuesday’s closes, but the automatic feed can later measure European changes from Monday’s close instead of Tuesday’s, which overstates a fall. Tuesday’s closes were 10,604.86 for the FTSE 100, 25,141.77 for the DAX and 8,124.02 for the CAC 40. The next NSE holiday is Friday 25 December.",
+  "calendar_note": "Thursday 17 December is the next NSE trading session. Wednesday 16 December was a trading day. Index levels and stock prices show Wednesday’s NSE close. Options, futures and max pain still show Tuesday’s until NSE’s derivatives file for Wednesday is published this evening. Institutional flows are Wednesday’s figures from Chartix, which cites NSE; they were not checked against NSE’s own page. The F&O ban details are from Wednesday’s list; Thursday’s is due this evening. US index figures are Tuesday’s closes, and Asian figures are Wednesday’s closes. European changes here are measured from Tuesday’s closes, but the automatic feed can later measure European changes from Monday’s close instead of Tuesday’s, which overstates a fall. Tuesday’s closes were 10,604.86 for the FTSE 100, 25,141.77 for the DAX and 8,124.02 for the CAC 40. The next NSE holiday is Friday 25 December.",
   "calendar_source": "NSE trading holidays 2026 (circular FAOP71777)",
   "calendar_url": "https://nsearchives.nseindia.com/content/circulars/FAOP71777.pdf",
   "headline": "Nifty falls 0.9% on PSU banks and IT; ECB and BoE decide Thursday",
-  "stock_news_updated_at": "Wed 16 Dec 2026, 18:15 IST"
+  "stock_news_updated_at": "Wed 16 Dec 2026, 18:59 IST"
  }
 ]
