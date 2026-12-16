@@ -47,12 +47,12 @@
   "id": "e-india-flash-pmi",
   "date": "2026-12-16",
   "day": "Wed 16 Dec",
-  "time_ist": "Time to be confirmed",
-  "event": "India December flash manufacturing and services PMIs",
+  "time_ist": "Released",
+  "event": "India December flash PMI: composite 58.2 (November 56.6), manufacturing 56.5, services 57.6",
   "affects": "Indian equities, rupee and yields",
   "priority": "Medium",
-  "source": "S&P Global December PMI briefing",
-  "source_url": "https://www.spglobal.com/content/dam/spglobal/mi/en/documents/news-insights/research/2026/12/6334661_6334658_0.1.pdf#page=4"
+  "source": "Business Standard",
+  "source_url": "https://www.business-standard.com/economy/news/india-s-flash-composite-pmi-rises-to-58-2-in-december-as-orders-pick-up-126121600274_1.html"
  },
  {
   "id": "e-flash-pmi",

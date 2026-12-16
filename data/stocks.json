@@ -3,15 +3,16 @@
   "symbol": "MAHABANK",
   "name": "Bank of Maharashtra",
   "tags": [
-   "Microfinance stress",
-   "Maharashtra"
+   "Farm-loan relief",
+   "Maharashtra",
+   "Pension ruling"
   ],
   "impact": "High",
-  "headline": "Bank of Maharashtra falls about 8% on state microfinance worries",
-  "detail": "The shares were down 8.49% at ₹95.41, from ₹104.26, in a Business Upturn report at 09:58 IST on Wednesday. It linked the fall to CreditAccess Grameen’s Tuesday update, in which loans at least one day overdue in Maharashtra rose to 10.5% in November from 2.1% in September. That figure is for CreditAccess, not for this bank, and no statement from Bank of Maharashtra had been found when this was checked.",
-  "watch": "Any exchange filing from the bank on its exposure and asset quality.",
-  "source": "Business Upturn, 16 Dec at 09:58 IST; EquityBulls for the CreditAccess figures",
-  "source_url": "https://businessupturn.com/finance/stock-market/why-is-bank-of-maharashtra-down-8-explained/",
+  "headline": "Bank of Maharashtra falls over 10% after state farm relief",
+  "detail": "The shares fell as much as 10.3% to ₹93.40 on Wednesday, Business Standard reported, and Trade Brains had them at ₹93.18 at 10:58 IST, against Tuesday’s ₹104.26. Maharashtra announced a ₹57,557 crore package for drought-hit farmers on Tuesday. SBI Securities told Business Standard that about 40% of the bank’s branches are in the state and that its farm loans could deteriorate. The article also cited the Supreme Court’s pension ruling. An earlier Business Upturn report linked the fall to late microfinance loans at CreditAccess Grameen. No statement from the bank had been found when this was checked.",
+  "watch": "Any exchange filing from the bank on its farm-loan exposure and asset quality.",
+  "source": "Business Standard, 16 Dec, updated 10:26 IST; Trade Brains for the 10:58 IST price",
+  "source_url": "https://www.business-standard.com/amp/markets/news/bom-shares-plunge-10-as-state-announces-farmer-relief-package-126121600220_1.html",
   "last": 104.26,
   "prev": 103.98,
   "pct": 0.27
@@ -33,20 +34,37 @@
   "pct": 0.4
  },
  {
-  "symbol": "PNB",
-  "name": "Punjab National Bank",
+  "symbol": "BANKINDIA",
+  "name": "Bank of India",
   "tags": [
+   "PSU banks",
    "Pension ruling"
   ],
-  "impact": "High",
-  "headline": "PSU lenders face pension revision after Supreme Court ruling",
-  "detail": "The Supreme Court directed eligible banks covered by the 1993 settlement to apply the pension revision formula and calculate arrears from 1 March 2019. The court gave the banks three months to complete the exercise.",
-  "watch": "PNB and other banks’ disclosures on potential provisions, funding and timing.",
-  "source": "Supreme Court judgment, 2026 INSC 1345",
-  "source_url": "https://api.sci.gov.in/supremecourt/2016/4295/4295_2016_2_1501_77172_Judgement_11-Dec-2026.pdf#page=52",
-  "last": 145.15,
-  "prev": 144.89,
-  "pct": 0.18
+  "impact": "Medium",
+  "headline": "Bank of India drops 4% as public-sector lenders fall",
+  "detail": "The shares were down 4.22% at ₹167.03 at 09:59 IST on Wednesday, the second-largest fall among state-run banks after Bank of Maharashtra. Business Upturn gave no company-specific reason. DSIJ tied the sector’s weakness to the Supreme Court’s pension ruling and the move to expected-credit-loss rules from 1 April 2027, among other factors.",
+  "watch": "Bank disclosures on pension provisions and timing.",
+  "source": "Business Upturn, 16 Dec at 10:08 IST; DSIJ for reasons cited",
+  "source_url": "https://businessupturn.com/finance/stock-market/psu-stocks-today-december-16-bank-of-maharashtra-plunges-10-61-bank-of-india-falls-4-22-concor-bhel-gain-over-2/",
+  "last": null,
+  "prev": null,
+  "pct": null
+ },
+ {
+  "symbol": "DATAPATTNS",
+  "name": "Data Patterns (India)",
+  "tags": [
+   "Defence"
+  ],
+  "impact": "Medium",
+  "headline": "Data Patterns rises as much as 7% on defence project hopes",
+  "detail": "The shares touched ₹4,967.15 on BSE on Wednesday and were up 6% at ₹4,919.80 at 10:18 IST. Business Standard cited Lockheed Martin’s plan for a C-130J assembly hub in India if it wins the Air Force’s 60-aircraft transport contract. It also noted that a consortium in which Data Patterns holds 20%, with Bharat Forge and BEML, was the lowest bidder last week for the ₹15,000 crore AMCA fighter programme. The article reported no new order for the company.",
+  "watch": "Contract decisions on the transport aircraft and AMCA programmes.",
+  "source": "Business Standard, 16 Dec at 10:50 IST",
+  "source_url": "https://www.business-standard.com/markets/news/data-patterns-surges-7-in-weak-market-what-s-driving-the-defence-stock-126121600265_1.html",
+  "last": null,
+  "prev": null,
+  "pct": null
  },
  {
   "symbol": "GAIL",
@@ -96,22 +114,6 @@
   "last": 13653.0,
   "prev": 13655.0,
   "pct": -0.01
- },
- {
-  "symbol": "HDFCBANK",
-  "name": "HDFC Bank",
-  "tags": [
-   "Board change"
-  ],
-  "impact": "Medium",
-  "headline": "HDFC Bank names three independent directors",
-  "detail": "The board appointed Bharat Anand from 16 December 2026, Anshula Kant from 1 January 2027 and Shanti Lal Jain from 20 March 2027, each for four years. Two current directors, Sandeep Parekh and M D Ranganath, complete their terms in January 2027.",
-  "watch": "Shareholder approval of the appointments and any further board changes.",
-  "source": "Kotak Neo, 16 Dec at 08:33 IST",
-  "source_url": "https://www.kotakneo.com/news/market-news/stocks-to-watch-today-december-16-hdfc-bank-maruti-suzuki-nykaa-groww-grasim-industries-power-grid-corporation-of-india-and-more/",
-  "last": 874.2,
-  "prev": 875.0,
-  "pct": -0.09
  },
  {
   "symbol": "PATANJALI",
