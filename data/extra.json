@@ -738,15 +738,15 @@
    "id": "us10y",
    "group": "Global macro",
    "name": "US 10-year yield (%)",
-   "level": 4.891,
-   "change": 0.052,
-   "change_pct": 1.07,
+   "level": 4.907,
+   "change": 0.068,
+   "change_pct": 1.41,
    "good_when": "none",
-   "as_of": "16 Dec, 23:43:55 IST (Cboe Treasury yield index quote)",
-   "note": "Change is versus the prior reference of 4.839. The point change is in percentage points.",
-   "source": "Yahoo Finance",
-   "source_url": "https://finance.yahoo.com/quote/%5ETNX/",
-   "quote_at": "2026-12-16T23:43:55+05:30"
+   "as_of": "16 Dec US close (report published 17 Dec, 02:35 IST)",
+   "note": "Change is versus the prior reference of 4.839. The point change is in percentage points. The report does not give the exact time of the quote.",
+   "source": "Investrade market review",
+   "source_url": "https://investrade.com/market-review-december-16-2026/",
+   "quote_at": "2026-12-17T02:35:32+05:30"
   },
   {
    "id": "dxy",
