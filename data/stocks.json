@@ -46,9 +46,9 @@
   "watch": "Belgian regulatory approval and transaction closing.",
   "source": "APAR Industries NSE filing, 16 Dec at 20:36 IST",
   "source_url": "https://nsearchives.nseindia.in/corporate/APARINDSSM_16122026203538_IntimationofAcquisition.pdf",
-  "last": null,
-  "prev": null,
-  "pct": null
+  "last": 14669.0,
+  "prev": 15055.0,
+  "pct": -2.56
  },
  {
   "symbol": "TVSMOTOR",
@@ -245,8 +245,8 @@
   "watch": "Position-limit usage relative to the 95% entry threshold.",
   "source": "NSE Clearing 16 December position limits and NSE 17 December ban list",
   "source_url": "https://nsearchives.nseindia.com/archives/nsccl/mwpl/combineoi_16122026.zip",
-  "last": null,
-  "prev": null,
-  "pct": null
+  "last": 1589.7,
+  "prev": 1590.5,
+  "pct": -0.05
  }
 ]
