@@ -8,11 +8,11 @@
    "Pension ruling"
   ],
   "impact": "High",
-  "headline": "Bank of Maharashtra falls over 11% after state farm relief",
-  "detail": "The shares fell as much as 11.5% to ₹92.25 on Wednesday, Upstox reported at 11:38 IST, against Tuesday’s close of ₹104.26. Free Press Journal called it the steepest fall since June 2024. Maharashtra announced a ₹57,557 crore package for drought-hit farmers on Tuesday. The bank’s farm loans across India stand at ₹44,408 crore, and the state accounts for 52% of its total lending. SBI Securities told Business Standard that the farm loans could deteriorate. Upstox, citing media reports, said management had seen no significant farm-loan stress so far. No exchange filing from the bank had been found when this was checked.",
+  "headline": "Bank of Maharashtra falls over 12% after state farm relief",
+  "detail": "The shares fell as much as 12.4% to ₹91.30 on Wednesday, Upstox reported at 13:02 IST, against Tuesday’s close of ₹104.26. Free Press Journal called it the steepest fall since June 2024. Maharashtra announced a ₹57,557 crore package for drought-hit farmers on Tuesday. The bank’s farm loans across India stand at ₹44,408 crore, and the state accounts for 52% of its total lending. SBI Securities told Business Standard that the farm loans could deteriorate. Upstox, citing media reports, said management had seen no significant farm-loan stress so far. No exchange filing from the bank had been found when this was checked.",
   "watch": "Any exchange filing from the bank on its farm-loan exposure and asset quality.",
-  "source": "Upstox, 16 Dec at 11:38 IST; Free Press Journal for the loan figures; Business Standard for SBI Securities",
-  "source_url": "https://upstox.com/news/market-news/stocks/bank-of-maharashtra-shares-crash-12-drags-nifty-psu-bank-index-down-3-what-investors-need-to-know/article-205122/",
+  "source": "Upstox, 16 Dec at 13:02 IST; Free Press Journal for the loan figures; Business Standard for SBI Securities",
+  "source_url": "https://upstox.com/news/market-news/stocks/samvardhana-motherson-bo-m-among-buzzing-stocks-as-sensex-drops-over-750-pts-nifty-below-25-700/article-205134/",
   "last": 104.26,
   "prev": 103.98,
   "pct": 0.27
@@ -34,21 +34,21 @@
   "pct": 0.4
  },
  {
-  "symbol": "BANKINDIA",
-  "name": "Bank of India",
+  "symbol": "MOTHERSON",
+  "name": "Samvardhana Motherson",
   "tags": [
-   "PSU banks",
-   "Pension ruling"
+   "Deal",
+   "Acquisition"
   ],
-  "impact": "Medium",
-  "headline": "Bank of India drops 4% as public-sector lenders fall",
-  "detail": "The shares were down 4.22% at ₹167.03 at 09:59 IST on Wednesday, the second-largest fall among state-run banks after Bank of Maharashtra. Business Upturn gave no company-specific reason. DSIJ tied the sector’s weakness to the Supreme Court’s pension ruling and the move to expected-credit-loss rules from 1 April 2027, among other factors.",
-  "watch": "Bank disclosures on pension provisions and timing.",
-  "source": "Business Upturn, 16 Dec at 10:08 IST; DSIJ for reasons cited",
-  "source_url": "https://businessupturn.com/finance/stock-market/psu-stocks-today-december-16-bank-of-maharashtra-plunges-10-61-bank-of-india-falls-4-22-concor-bhel-gain-over-2/",
-  "last": 174.39,
-  "prev": 173.11,
-  "pct": 0.74
+  "impact": "High",
+  "headline": "Motherson agrees to buy control of IMI and Akebono Brake",
+  "detail": "The auto-parts maker said on Wednesday it had signed agreements for two overseas acquisitions. One is a 52.7% stake in Philippines-listed Integrated Micro-Electronics (IMI), followed by a tender offer for the rest, at an equity value of $269–291 million for the whole company. The other is a tender offer for control of Tokyo-listed Akebono Brake, valued at about ¥38.6 billion ($242 million) in total; the seller, a Japanese fund, holds about 50.8% of the votes. Both need approvals. The shares rose as much as 2% to ₹172.44.",
+  "watch": "Regulatory approvals, the final tender prices and how the company funds the purchases.",
+  "source": "Upstox, 16 Dec at 12:51 IST, on IMI; Multibagg on Akebono; Upstox for the share price",
+  "source_url": "https://upstox.com/news/market-news/stocks/samvardhana-motherson-to-acquire-imi-in-philippines-akebono-brake-in-japan-shares-in-focus/article-205133/",
+  "last": null,
+  "prev": null,
+  "pct": null
  },
  {
   "symbol": "GAIL",
