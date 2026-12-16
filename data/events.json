@@ -66,6 +66,28 @@
   "source_url": "https://www.ipoji.com/blog/mainboard-ipos-16-17-december-2026/"
  },
  {
+  "id": "e-fibe-list",
+  "date": "2026-12-17",
+  "day": "Thu 17 Dec",
+  "time_ist": "Listing day (tentative)",
+  "event": "Fibe due to list after its roughly ₹1,418 crore IPO, priced at ₹170–179",
+  "affects": "Primary market, NBFCs and digital lenders",
+  "priority": "Background",
+  "source": "IPO Ji",
+  "source_url": "https://www.ipoji.com/ipo/fibe-ipo"
+ },
+ {
+  "id": "e-lalbaba-list",
+  "date": "2026-12-17",
+  "day": "Thu 17 Dec",
+  "time_ist": "Listing day (tentative)",
+  "event": "Lalbaba Engineering due to list after its ₹967 crore IPO, priced at ₹400–422",
+  "affects": "Primary market",
+  "priority": "Background",
+  "source": "Zerodha",
+  "source_url": "https://zerodha.com/ipo/448243/lalbaba-engineering/"
+ },
+ {
   "id": "e-micron-dec18",
   "date": "2026-12-18",
   "day": "Fri 18 Dec",
@@ -130,6 +152,17 @@
   "priority": "Medium",
   "source": "FTSE Russell quarterly review, 11 Dec",
   "source_url": "https://research.ftserussell.com/products/index-notices/home/getnotice/?id=2622906"
+ },
+ {
+  "id": "e-oyo-list",
+  "date": "2026-12-18",
+  "day": "Fri 18 Dec",
+  "time_ist": "Listing day (tentative)",
+  "event": "OYO parent PRISM due to list on NSE and BSE after its ₹3,350 crore IPO, priced at ₹12–13",
+  "affects": "Primary market, hotels and travel",
+  "priority": "Background",
+  "source": "Upstox",
+  "source_url": "https://upstox.com/news/market-news/ipo/oyo-ipo-fully-subscribed-on-day-3-check-allotment-date-and-steps/article-205049/"
  },
  {
   "id": "e-atomberg-listing",

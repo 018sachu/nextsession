@@ -85,7 +85,7 @@
   "rank": 1,
   "priority": "High",
   "headline": "Brent futures extend rebound from Tuesday’s four-month low",
-  "what": "February NYMEX Brent futures traded at $86.42 a barrel, up 3.91% from the prior reference, at 00:46:19 IST on 17 December. Brent was at $85.25 a barrel, up 2.5%, at 21:42 IST on Wednesday, Reuters reported. It had settled at $83.17 on Tuesday, down 1.9%, which Reuters called the lowest close since 6 August. Reports linked that fall to weaker demand and an expected 2027 surplus, which outweighed a Saudi output cut in November and tanker fires near the Strait of Hormuz. US government figures released on Wednesday evening showed crude stocks fell about 2.1 million barrels in the week to 11 December, the first weekly fall in six weeks, while petrol stocks rose 3.1 million. Drones also hit two tankers loading near Basra in Iraq, and other tankers were struck in the region. Petronet LNG closed down 4.90% at ₹330.90 on Tuesday after saying QatarEnergy’s 2027 delivery plan cuts annual volumes by one-third; it has not quantified the financial impact. GAIL closed down 7.08% at ₹186.65 on Tuesday after a JPMorgan downgrade.",
+  "what": "February NYMEX Brent futures traded at $86.42 a barrel, up 3.91% from the prior reference, at 00:46:19 IST on 17 December. Brent was at $85.25 a barrel, up 2.5%, at 21:42 IST on Wednesday, Reuters reported. It had settled at $83.17 on Tuesday, down 1.9%, which Reuters called the lowest close since 6 August. Reports linked that fall to weaker demand and an expected 2027 surplus, which outweighed a Saudi output cut in November and tanker fires near the Strait of Hormuz. US government figures released on Wednesday evening showed crude stocks fell about 2.1 million barrels in the week to 11 December, the first weekly fall in six weeks, while petrol stocks rose 3.1 million. Bloomberg reported, via Newsquawk on Wednesday, that the US Treasury has discussed with at least five companies the possible purchase of sanctioned tankers to help oil move through Hormuz; no deal has been announced. Drones also hit two tankers loading near Basra in Iraq, and other tankers were struck in the region. Petronet LNG closed down 4.90% at ₹330.90 on Tuesday after saying QatarEnergy’s 2027 delivery plan cuts annual volumes by one-third; it has not quantified the financial impact. GAIL closed down 7.08% at ₹186.65 on Tuesday after a JPMorgan downgrade.",
   "who": "Petronet LNG, its customers GAIL, Indian Oil and BPCL, and other firms exposed to energy prices",
   "why": "The LNG reduction affects contracted supplies to India. Crude prices feed into the import bill and the rupee.",
   "watch": "Replacement LNG supply, any Petronet estimate of the financial impact, and tanker traffic through Hormuz.",
@@ -93,7 +93,7 @@
   "source": "Reuters via Euronext for Wednesday’s price, crude stocks and tanker attacks; FinScans for petrol stocks; Trading Economics for the six-week comparison; Reuters via Yahoo Finance for the settlement; NSE end-of-day file for share prices; Petronet LNG NSE filing; Business Upturn on the downgrade and Yahoo Finance for the later NYMEX quote",
   "source_url": "https://live.euronext.com/en/financial-news/oil-prices-rise-more-2-us-crude-stock-draw-middle-east-tanker-attacks",
   "event_time": "Wed 16 Dec, evening IST (Brent); Tue 15 Dec (settlement)",
-  "updated": "Thu 17 Dec 2026, 00:58 IST"
+  "updated": "Thu 17 Dec 2026, 01:10 IST"
  },
  {
   "id": "t-nov-trade-gap",
