@@ -80,12 +80,12 @@
   "id": "e-fibe-list",
   "date": "2026-12-17",
   "day": "Thu 17 Dec",
-  "time_ist": "Listing day (tentative)",
-  "event": "Fibe due to list after its roughly ₹1,418 crore IPO, priced at ₹170–179",
+  "time_ist": "BSE special pre-open",
+  "event": "Fibe lists on BSE following its ₹179-per-share IPO",
   "affects": "Primary market, NBFCs and digital lenders",
   "priority": "Background",
-  "source": "IPO Ji",
-  "source_url": "https://www.ipoji.com/ipo/fibe-ipo"
+  "source": "BSE listing notice 20261216-38, 16 Dec",
+  "source_url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261216-38/20261216-38.pdf"
  },
  {
   "id": "e-lalbaba-list",
