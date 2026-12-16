@@ -3,17 +3,17 @@
   "id": "t-close-dec16",
   "priority": "High",
   "headline": "Nifty closes 0.9% lower at 25,666.70 as PSU banks and IT fall",
-  "what": "The Nifty 50 fell 233.90 points (-0.90%) to 25,666.70 on Wednesday and the Sensex 922.59 points (-1.09%) to 83,537.32, Business Standard and PTI reported. Some reports carry 25,652.20 and 83,530.66, timed around 15:30 IST. NSE’s end-of-day file was not out when this was checked, so the market tables still show Tuesday. Nifty PSU Bank lost 3.75%, Nifty IT 2.71%, Nifty Auto 1.27% and Nifty Bank 1.30%; Nifty FMCG rose 0.28%. HCL Technologies (-4.37%), State Bank of India (-4.06%), Infosys (-3.12%), TCS (-2.58%) and Reliance (-2.44%) were among the biggest losers, while Sun Pharma gained 2.04%. Midcap 100 fell 0.78% and Smallcap 100 0.84%. At 15:46 IST, 1,180 NSE stocks were up and 2,427 down, and 177 were at 52-week lows. India VIX was at 14.68, up about 3%, in a 15:45 IST report. Tata Motors Passenger Vehicles signed a preliminary agreement with Gujarat for a ₹4,000 crore plant at Sanand.",
+  "what": "The Nifty 50 fell 233.90 points (-0.90%) to 25,666.70 on Wednesday and the Sensex 922.59 points (-1.09%) to 83,537.32, Business Standard and PTI reported. NSE’s end-of-day file confirms the Nifty close and puts Nifty Bank at 63,250.95. Nifty PSU Bank lost 3.75%, Nifty IT 2.71%, Nifty Auto 1.27% and Nifty Bank 1.30%; Nifty FMCG rose 0.28%. HCL Technologies (-4.37%), State Bank of India (-4.06%), Infosys (-3.12%), TCS (-2.58%) and Reliance (-2.44%) were among the biggest losers, while Sun Pharma gained 2.04%. Midcap 100 fell 0.78% and Smallcap 100 0.84%. At 15:46 IST, 1,180 NSE stocks were up and 2,427 down, and 177 were at 52-week lows. India VIX rose 2.32% to 14.58. Tata Motors Passenger Vehicles signed a preliminary agreement with Gujarat for a ₹4,000 crore plant at Sanand.",
   "who": "Nifty and Bank Nifty traders, state-run banks and IT services companies.",
   "why": "Reports cited weak global technology shares, inflation, expected rate increases by major central banks and uncertainty over final US tariff terms. Business Today said Jefferies cut Indian IT to underweight on Monday.",
-  "watch": "NSE’s end-of-day file, Wednesday’s institutional flows and the 17 December F&O ban list, all due this evening.",
+  "watch": "NSE’s options and futures file, Wednesday’s institutional flows and the 17 December F&O ban list, all due this evening.",
   "symbols": "NIFTY, BANKNIFTY, SENSEX",
-  "source": "Business Standard and PTI for the closes; DSIJ, 16:05 IST, for sectors, stocks and breadth; Business Standard and Upstox for the 15:30 readings; ChiniMandi for VIX; Business Today on IT; Trade Brains for Tata Motors",
+  "source": "Business Standard and PTI for the closes; DSIJ, 16:05 IST, for sectors, stocks and breadth; NSE end-of-day file for index closes and VIX; Business Today on IT; Trade Brains for Tata Motors",
   "source_url": "https://insights.dsij.in/dsijarticledetail/closing-bell-sensex-plunges-over-900-points-nifty-50-falls-below-25700-psu-bank-stocks-tumble-375-61034",
   "event_time": "Wed 16 Dec, market close",
   "section": "top",
   "rank": 1,
-  "updated": "Wed 16 Dec 2026, 17:10 IST"
+  "updated": "Wed 16 Dec 2026, 17:15 IST"
  },
  {
   "id": "t-psu-pension",
@@ -21,15 +21,15 @@
   "rank": 2,
   "priority": "High",
   "headline": "PSU Bank index drops 3.75% on farm relief and pension costs",
-  "what": "Nifty PSU Bank closed down 3.75% on Wednesday, the weakest sector, and State Bank of India fell 4.06%, DSIJ reported. Earlier in the day Business Today had Bank of Maharashtra down 12.58% at ₹91.33, Bank of India down 6.53%, Union Bank 5.2%, Bank of Baroda 3.66% and Canara Bank 3.46%. On Tuesday Maharashtra announced a ₹57,557 crore package for drought-hit farmers and, IANS reported, suspended loan recovery; the report gave no scope or duration. Bank of Maharashtra’s farm loans across India stood at ₹44,408 crore in the September quarter, and ICICI Securities estimates ₹27,400 crore of that is in the state. Separately, the Supreme Court ruled on 11 December in MC Singla v. Union of India that banks covered by the 1993 wage settlement must update retirees’ pensions within three months, with arrears from 1 March 2019. Counsel for the pensioners put the extra yearly cost at about ₹3,524 crore before arrears; the banks have not given a figure.",
+  "what": "Nifty PSU Bank closed down 3.75% on Wednesday, the weakest sector, and State Bank of India fell 4.06%, DSIJ reported. Bank of Maharashtra ended 9.03% lower at ₹94.85, NSE’s file shows. Earlier in the day Business Today had Bank of Maharashtra down 12.58% at ₹91.33, Bank of India down 6.53%, Union Bank 5.2%, Bank of Baroda 3.66% and Canara Bank 3.46%. On Tuesday Maharashtra announced a ₹57,557 crore package for drought-hit farmers and, IANS reported, suspended loan recovery; the report gave no scope or duration. Bank of Maharashtra’s farm loans across India stood at ₹44,408 crore in the September quarter, and ICICI Securities estimates ₹27,400 crore of that is in the state. Separately, the Supreme Court ruled on 11 December in MC Singla v. Union of India that banks covered by the 1993 wage settlement must update retirees’ pensions within three months, with arrears from 1 March 2019. Counsel for the pensioners put the extra yearly cost at about ₹3,524 crore before arrears; the banks have not given a figure.",
   "who": "SBI, PNB, Union Bank, Bank of Baroda, Canara Bank, Bank of India, Bank of Maharashtra and other PSU lenders; Bank Nifty",
   "why": "Farm-loan relief can slow repayments, and the ruling creates recurring pension costs and arrears. Neither effect has been quantified by the banks.",
   "watch": "Bank disclosures on farm-loan exposure and pension provisions, and the state’s order setting out the recovery suspension.",
   "symbols": "MAHABANK, BANKINDIA, UNIONBANK, CANBK, SBIN, PNB, BANKBARODA",
-  "source": "DSIJ for closing moves; Business Today for intraday prices and loan figures; IANS via Social News XYZ for the recovery suspension; Supreme Court judgment, 2026 INSC 1345",
+  "source": "DSIJ and NSE’s end-of-day file for closing moves; Business Today for intraday prices and loan figures; IANS via Social News XYZ for the recovery suspension; Supreme Court judgment, 2026 INSC 1345",
   "source_url": "https://www.businesstoday.in/markets/stocks/story/bank-of-maharashtra-boi-central-bank-pnb-union-bank-shares-tumble-up-to-12-heres-why-573664-2026-12-16",
   "event_time": "Wed 16 Dec (share prices); Tue 15 Dec (relief package); Fri 11 Dec (judgment)",
-  "updated": "Wed 16 Dec 2026, 17:10 IST"
+  "updated": "Wed 16 Dec 2026, 17:15 IST"
  },
  {
   "id": "t-global-dec16",
@@ -45,7 +45,7 @@
   "source": "MLQ News for futures; Regards of Wall Street for yields; Investing.com, Yahoo Finance and PreMarket Daily for Nvidia; Reuters via CNBC for the China shipments; ABC News for the dinner; Yahoo Finance for US closes, retail sales consensus and Europe; Trading Economics for the Hang Seng low; The Korea Times, HK MoneyClub and Longbridge for Asian closes",
   "source_url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-16-dow-sp-500-nasdaq-093640971.html",
   "event_time": "Wed 16 Dec, 16:42 IST (US futures); Asian closes by 13:38 IST",
-  "updated": "Wed 16 Dec 2026, 17:10 IST"
+  "updated": "Wed 16 Dec 2026, 17:15 IST"
  },
  {
   "id": "t-eu-india-fta",
@@ -61,7 +61,7 @@
   "source": "ANI via The Tribune on the signing time; PTI via Daily Excelsior on the arrival; Deccan Herald, 16 Dec at 14:52 IST, on coverage; PTI via Business Standard on terms; EUalive on the carbon levy; Open magazine on the approval timeline; Reuters via Free Press Journal on the investment pact",
   "source_url": "https://www.tribuneindia.com/news/business/india-eu-to-sign-free-trade-agreement-in-brussels-tomorrow-at-830-pm-ist",
   "event_time": "Wed 16 Dec, 20:30 IST",
-  "updated": "Wed 16 Dec 2026, 17:10 IST"
+  "updated": "Wed 16 Dec 2026, 17:15 IST"
  },
  {
   "id": "b-central-banks-dec17",
@@ -77,7 +77,7 @@
   "source": "MLQ News, citing investingLive, for UK inflation and Bank of England odds; Saxo, 15 Dec, for ECB and Bank of Japan pricing; Yahoo Finance for expectations",
   "source_url": "https://mlq.ai/news/european-stocks-fall-05-at-the-open-as-the-pound-slides-after-uk-cpi/",
   "event_time": "Thu 17 Dec and Fri 18 Dec",
-  "updated": "Wed 16 Dec 2026, 17:10 IST"
+  "updated": "Wed 16 Dec 2026, 17:15 IST"
  },
  {
   "id": "t-oil",
@@ -93,7 +93,7 @@
   "source": "MLQ News for Wednesday’s price; Reuters via Yahoo Finance for the settlement; OilPrice.com for US stocks; NSE end-of-day file for share prices; Petronet LNG NSE filing; Business Upturn on the downgrade",
   "source_url": "https://finance.yahoo.com/energy/articles/oil-prices-fall-four-month-202712970.html",
   "event_time": "Wed 16 Dec, 16:42 IST (Brent); Tue 15 Dec (settlement)",
-  "updated": "Wed 16 Dec 2026, 17:10 IST"
+  "updated": "Wed 16 Dec 2026, 17:15 IST"
  },
  {
   "id": "t-nov-trade-gap",
@@ -109,7 +109,7 @@
   "source": "Deccan Herald; Business Standard for the services estimate and ICRA view; PTI via The Sen Times for the rupee",
   "source_url": "https://www.deccanherald.com/business/indias-trade-deficit-widens-to-record-496-billion-in-november-4254180",
   "event_time": "Mon 14 Dec (data release)",
-  "updated": "Wed 16 Dec 2026, 17:10 IST"
+  "updated": "Wed 16 Dec 2026, 17:15 IST"
  },
  {
   "id": "t-cpi",
@@ -125,7 +125,7 @@
   "source": "Business Standard for the flash PMI; MoSPI and a Reuters poll for inflation",
   "source_url": "https://www.business-standard.com/economy/news/india-s-flash-composite-pmi-rises-to-58-2-in-december-as-orders-pick-up-126121600274_1.html",
   "event_time": "Wed 16 Dec, 10:49 IST (PMI report); Mon 14 Dec, 16:00 IST (CPI)",
-  "updated": "Wed 16 Dec 2026, 17:10 IST"
+  "updated": "Wed 16 Dec 2026, 17:15 IST"
  },
  {
   "id": "b-us-trade-accenture",
@@ -141,6 +141,6 @@
   "event_time": "Thu 17 Dec, 17:30 IST (call)",
   "section": "background",
   "rank": 4,
-  "updated": "Wed 16 Dec 2026, 17:10 IST"
+  "updated": "Wed 16 Dec 2026, 17:15 IST"
  }
 ]
