@@ -111,9 +111,9 @@
   "watch": "The unit’s shareholder vote and the allotment dates.",
   "source": "Upstox, 15 Dec at 20:09 IST; Multibagg for the shareholding change",
   "source_url": "https://upstox.com/news/market-news/stocks/grasim-industries-shares-in-focus-as-board-approves-600-crore-investment-in-aditya-birla-renewables/article-205093/",
-  "last": null,
-  "prev": null,
-  "pct": null
+  "last": 3144.7,
+  "prev": 3122.9,
+  "pct": 0.7
  },
  {
   "symbol": "IDEA",
