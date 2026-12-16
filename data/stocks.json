@@ -163,9 +163,9 @@
   "watch": "Which models are affected, and whether other carmakers announce January increases.",
   "source": "Univest, 16 Dec at 10:11 IST; NSE end-of-day file for the index",
   "source_url": "https://univest.in/blogs/stocks-to-watch-today-16-december-2026-hdfc-bank-maruti-suzuki-nykaa-infosys-sky-gold-hg-infra",
-  "last": null,
-  "prev": null,
-  "pct": null
+  "last": 13600.0,
+  "prev": 13653.0,
+  "pct": -0.39
  },
  {
   "symbol": "SAIL",
