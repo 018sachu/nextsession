@@ -421,15 +421,15 @@
   },
   {
    "date": "2026-12-16",
-   "fii": 1984,
-   "dii": -426
+   "fii": 1984.41,
+   "dii": -426.36
   }
  ],
  "flows_src": {
-  "name": "December totals through 16 Dec (provisional; 16 Dec via Chartix, 15 Dec via Quantsapp, 14 Dec NSE, 10–11 Dec via CNBC-TV18; historical through 8 Dec via Tapetide)",
-  "url": "https://chartix.in/tools/fii-dii/history",
-  "mtd_fii": 3540.87,
-  "mtd_dii": 23606.87
+  "name": "December totals through 16 Dec (provisional; 16 Dec via Market Dekho, 15 Dec via Quantsapp, 14 Dec NSE, 10–11 Dec via CNBC-TV18; historical through 8 Dec via Tapetide)",
+  "url": "https://market-dekho.com/fii-dii-data",
+  "mtd_fii": 3541.28,
+  "mtd_dii": 23606.51
  },
  "movers": [
   {
@@ -738,14 +738,14 @@
    "id": "us10y",
    "group": "Global macro",
    "name": "US 10-year yield (%)",
-   "level": 4.839,
-   "change": null,
-   "change_pct": null,
+   "level": 4.879,
+   "change": 0.04,
+   "change_pct": 0.83,
    "good_when": "none",
-   "as_of": "16 Dec, about 15:21 IST",
-   "note": "Yahoo Finance and Investing.com show the same yield. Their changes on the day point in opposite directions, so none is given.",
-   "source": "Regards of Wall Street",
-   "source_url": "https://www.regardsofwallstreet.com/premarket"
+   "as_of": "16 Dec, about 19:50 IST (just before the US open)",
+   "note": "Change is in percentage points versus Tuesday’s close of about 4.84%.",
+   "source": "Yahoo Finance",
+   "source_url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-16-dow-sp-500-nasdaq-093640971.html"
   },
   {
    "id": "dxy",
@@ -764,70 +764,70 @@
    "id": "gold",
    "group": "Global macro",
    "name": "Gold spot ($/oz)",
-   "level": 3654.76,
+   "level": 3637.47,
    "change": null,
    "change_pct": null,
    "good_when": "none",
-   "as_of": "16 Dec, 16:56 IST",
-   "note": "Spot gold. The report put it down 1.37% on the day but did not name the reference price. Futures trade at a different level.",
-   "source": "MLQ News, citing CNBC market data",
-   "source_url": "https://mlq.ai/news/us-futures-rise-05-as-nvidia-steadies-gold-falls-14-on-a-firm-dollar/"
+   "as_of": "16 Dec, after the 19:00 IST US data (page gives no exact time)",
+   "note": "Spot gold. The page shows it down 1.80% on the day but its point change has the opposite sign, so no change is given. Futures trade at a different level.",
+   "source": "Trading Economics",
+   "source_url": "https://tradingeconomics.com/united-states/government-bond-yield"
   },
   {
    "id": "usvix",
    "group": "Global macro",
    "name": "US VIX",
-   "level": 25.4,
-   "change": 0.79,
-   "change_pct": 3.21,
+   "level": 24.32,
+   "change": -1.08,
+   "change_pct": -4.25,
    "good_when": "down",
-   "as_of": "15 Dec US close (16 Dec, 02:45 IST)",
-   "note": "Change is versus Monday’s close of 24.61.",
-   "source": "Kaohoon International",
-   "source_url": "https://www.kaohooninternational.com/markets/596570",
-   "quote_at": "2026-12-16T02:45:00+05:30"
+   "as_of": "16 Dec, about 19:50 IST (just before the US open)",
+   "note": "Change is versus Tuesday’s close of 25.40.",
+   "source": "Yahoo Finance",
+   "source_url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-16-dow-sp-500-nasdaq-093640971.html",
+   "quote_at": "2026-12-16T19:50:00+05:30"
   },
   {
    "id": "es-dec",
    "group": "US equity futures",
    "name": "S&P 500 futures (Mar)",
    "good_when": "up",
-   "note": "Front-month contract; the source does not name the month. Change is versus the previous settlement, worked out from the reported percentage and an earlier quote.",
-   "level": 6996,
-   "change": 36,
-   "change_pct": 0.52,
-   "as_of": "16 Dec, 16:42 IST (before the US open)",
-   "quote_at": "2026-12-16T16:42:00+05:30",
-   "source": "MLQ News, citing CNBC market data",
-   "source_url": "https://mlq.ai/news/us-futures-rise-05-as-nvidia-steadies-gold-falls-14-on-a-firm-dollar/"
+   "note": "Front-month contract; the source does not name the month. Change is versus the previous settlement.",
+   "level": 6998,
+   "change": 38.25,
+   "change_pct": 0.55,
+   "as_of": "16 Dec, about 19:50 IST (just before the US open)",
+   "quote_at": "2026-12-16T19:50:00+05:30",
+   "source": "Yahoo Finance",
+   "source_url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-16-dow-sp-500-nasdaq-093640971.html"
   },
   {
    "id": "nq-dec",
    "group": "US equity futures",
    "name": "Nasdaq-100 futures (Mar)",
    "good_when": "up",
-   "note": "Front-month contract; the source does not name the month. Change is versus the previous settlement, worked out from the reported percentage and an earlier quote.",
-   "level": 26255.25,
-   "change": 239.25,
-   "change_pct": 0.92,
-   "as_of": "16 Dec, 16:42 IST (before the US open)",
-   "quote_at": "2026-12-16T16:42:00+05:30",
-   "source": "MLQ News, citing CNBC market data",
-   "source_url": "https://mlq.ai/news/us-futures-rise-05-as-nvidia-steadies-gold-falls-14-on-a-firm-dollar/"
+   "note": "Front-month contract; the source does not name the month. Change is versus the previous settlement.",
+   "level": 26373.25,
+   "change": 357,
+   "change_pct": 1.37,
+   "as_of": "16 Dec, about 19:50 IST (just before the US open)",
+   "quote_at": "2026-12-16T19:50:00+05:30",
+   "source": "Yahoo Finance",
+   "source_url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-16-dow-sp-500-nasdaq-093640971.html"
   },
   {
    "id": "ym-dec",
    "group": "US equity futures",
    "name": "Dow futures (Mar)",
    "good_when": "up",
-   "note": "Front-month contract; the source does not name the month. Change is versus the previous settlement, worked out from the reported percentage and an earlier quote.",
-   "level": 48195,
-   "change": 52,
-   "change_pct": 0.11,
-   "as_of": "16 Dec, 16:42 IST (before the US open)",
-   "quote_at": "2026-12-16T16:42:00+05:30",
-   "source": "MLQ News, citing CNBC market data",
-   "source_url": "https://mlq.ai/news/us-futures-rise-05-as-nvidia-steadies-gold-falls-14-on-a-firm-dollar/"
+   "note": "Front-month contract; the source does not name the month. Change is versus the previous settlement.",
+   "level": 48098,
+   "change": -45,
+   "change_pct": -0.09,
+   "as_of": "16 Dec, about 19:50 IST (just before the US open)",
+   "quote_at": "2026-12-16T19:50:00+05:30",
+   "source": "Yahoo Finance",
+   "source_url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-16-dow-sp-500-nasdaq-093640971.html"
   }
  ]
 }

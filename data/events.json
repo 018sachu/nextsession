@@ -14,12 +14,12 @@
   "id": "e-flash-pmi",
   "date": "2026-12-16",
   "day": "Wed 16 Dec",
-  "time_ist": "20:15",
-  "event": "US December flash PMIs (composite was 53.7 in November). Already out: euro zone composite 51.3 (November 51.9), Germany 53.1, France 46.0",
+  "time_ist": "20:15 (released)",
+  "event": "US December flash composite PMI: 51.3, down from 53.7 in November. Earlier: euro zone composite 51.3 (November 51.9), Germany 53.1, France 46.0",
   "affects": "Global equities, dollar",
   "priority": "Medium",
-  "source": "ActionForex; FXStreet for the UK",
-  "source_url": "https://www.actionforex.com/live-comments/664349-eurozone-pmi-composite-falls-to-51-3-as-cooling-inflation-tempers-ecb-hike-expectations/"
+  "source": "Trading Economics for the US; ActionForex for the euro zone",
+  "source_url": "https://tradingeconomics.com/united-states/composite-pmi"
  },
  {
   "id": "e-patanjali-dec16",
@@ -36,7 +36,7 @@
   "id": "e-india-eu-fta-dec16",
   "date": "2026-12-16",
   "day": "Wed 16 Dec",
-  "time_ist": "20:30",
+  "time_ist": "20:30 (confirmation awaited)",
   "event": "EU–India trade agreement scheduled for signature in Brussels",
   "affects": "Exporters, autos and industrial goods. The European Parliament must still approve it. Reports on when it takes effect range from March 2027 to about 1 June 2027.",
   "priority": "High",

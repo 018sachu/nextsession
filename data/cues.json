@@ -157,14 +157,14 @@
   "id": "brent",
   "group": "Commodities & FX",
   "name": "Brent crude",
-  "level": 84.48,
-  "change": 1.31,
-  "change_pct": 1.58,
+  "level": 85.42,
+  "change": 2.25,
+  "change_pct": 2.71,
   "good_when": "down",
-  "as_of": "16 Dec, about 17:43 IST",
+  "as_of": "16 Dec, after the 19:00 IST US data (page gives no exact time)",
   "note": "Change is versus Tuesday’s settlement of $83.17, which Reuters called the lowest close since 6 August.",
-  "source": "Zhitong via Longbridge",
-  "source_url": "https://longbridge.com/en/news/308929269"
+  "source": "Trading Economics",
+  "source_url": "https://tradingeconomics.com/united-states/government-bond-yield"
  },
  {
   "id": "usdinr",
@@ -183,27 +183,27 @@
   "id": "fii",
   "group": "Flows & positioning",
   "name": "FII/FPI net cash (₹ cr)",
-  "level": 1984,
+  "level": 1984.41,
   "change": null,
   "change_pct": null,
   "good_when": "up",
-  "as_of": "16 Dec cash session (early figures via Chartix, 18:30 IST)",
-  "note": "Foreign institutions bought ₹15,166 crore and sold ₹13,182 crore. From one source that cites NSE; not checked against NSE’s own page.",
-  "source": "Chartix",
-  "source_url": "https://chartix.in/tools/fii-dii/history"
+  "as_of": "16 Dec cash session (provisional, collected 19:00 IST)",
+  "note": "Foreign institutions bought ₹15,165.96 crore and sold ₹13,181.55 crore. Two other trackers, Chartix and Tapetide, show the same rounded figures.",
+  "source": "Market Dekho",
+  "source_url": "https://market-dekho.com/fii-dii-data"
  },
  {
   "id": "dii",
   "group": "Flows & positioning",
   "name": "DII net cash (₹ cr)",
-  "level": -426,
+  "level": -426.36,
   "change": null,
   "change_pct": null,
   "good_when": "up",
-  "as_of": "16 Dec cash session (early figures via Chartix, 18:30 IST)",
-  "note": "Domestic institutions bought ₹16,891 crore and sold ₹17,317 crore. From one source that cites NSE; not checked against NSE’s own page.",
-  "source": "Chartix",
-  "source_url": "https://chartix.in/tools/fii-dii/history"
+  "as_of": "16 Dec cash session (provisional, collected 19:00 IST)",
+  "note": "Domestic institutions bought ₹16,890.94 crore and sold ₹17,317.30 crore. Two other trackers, Chartix and Tapetide, show the same rounded figures.",
+  "source": "Market Dekho",
+  "source_url": "https://market-dekho.com/fii-dii-data"
  },
  {
   "id": "maxpain",
