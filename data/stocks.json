@@ -13,9 +13,9 @@
   "watch": "Any exchange filing from the bank on its farm-loan exposure and asset quality.",
   "source": "Business Today, 16 Dec at 13:00 IST",
   "source_url": "https://www.businesstoday.in/markets/stocks/story/bank-of-maharashtra-boi-central-bank-pnb-union-bank-shares-tumble-up-to-12-heres-why-573664-2026-12-16",
-  "last": 104.26,
-  "prev": 103.98,
-  "pct": 0.27
+  "last": 94.85,
+  "prev": 104.26,
+  "pct": -9.03
  },
  {
   "symbol": "SBIN",
@@ -30,9 +30,9 @@
   "watch": "Any disclosure on pension provisions or farm-loan exposure in Maharashtra.",
   "source": "DSIJ, 16 Dec at 16:05 IST, for the share move",
   "source_url": "https://insights.dsij.in/dsijarticledetail/closing-bell-sensex-plunges-over-900-points-nifty-50-falls-below-25700-psu-bank-stocks-tumble-375-61034",
-  "last": 1119.4,
-  "prev": 1127.1,
-  "pct": -0.68
+  "last": 1074.0,
+  "prev": 1119.4,
+  "pct": -4.06
  },
  {
   "symbol": "HCLTECH",
@@ -47,9 +47,9 @@
   "watch": "Accenture’s quarterly results on Thursday, with a call at 17:30 IST, after the Indian cash close.",
   "source": "DSIJ for closing moves; Business Today for the reasons cited",
   "source_url": "https://insights.dsij.in/dsijarticledetail/closing-bell-sensex-plunges-over-900-points-nifty-50-falls-below-25700-psu-bank-stocks-tumble-375-61034",
-  "last": 1528.8,
-  "prev": 1521.0,
-  "pct": 0.51
+  "last": 1462.0,
+  "prev": 1528.8,
+  "pct": -4.37
  },
  {
   "symbol": "UJJIVANSFB",
@@ -63,9 +63,9 @@
   "watch": "The bank’s own collection and asset-quality figures, and news on a permanent chief executive.",
   "source": "Business Upturn, updated 16 Dec at 10:11 IST; Business Standard for the day’s low",
   "source_url": "https://businessupturn.com/finance/stock-market/why-is-ujjivan-small-finance-bank-down-4-explained/",
-  "last": 52.25,
-  "prev": 52.04,
-  "pct": 0.4
+  "last": 51.16,
+  "prev": 52.25,
+  "pct": -2.09
  },
  {
   "symbol": "MOTHERSON",
@@ -80,9 +80,9 @@
   "watch": "Regulatory approvals, the final tender prices and how the company funds the purchases.",
   "source": "Upstox, 16 Dec at 12:51 IST, on IMI; Multibagg on Akebono; Upstox for the share price",
   "source_url": "https://upstox.com/news/market-news/stocks/samvardhana-motherson-to-acquire-imi-in-philippines-akebono-brake-in-japan-shares-in-focus/article-205133/",
-  "last": 169.0,
-  "prev": 167.75,
-  "pct": 0.75
+  "last": 168.37,
+  "prev": 169.0,
+  "pct": -0.37
  },
  {
   "symbol": "PETRONET",
@@ -97,9 +97,9 @@
   "watch": "QatarEnergy’s delivery updates, replacement cargoes and Petronet’s financial disclosures.",
   "source": "Petronet LNG filing to NSE, 14 Dec at 16:06 IST",
   "source_url": "https://nsearchives.nseindia.in/corporate/PETRONET_14122026160639_Dec2026forcemajeuresi.pdf",
-  "last": 330.9,
-  "prev": 347.95,
-  "pct": -4.9
+  "last": 326.3,
+  "prev": 330.9,
+  "pct": -1.39
  },
  {
   "symbol": "PATANJALI",
@@ -114,9 +114,9 @@
   "watch": "The board’s decision and, if approved, the size, price and method.",
   "source": "Patanjali Foods NSE filing, 13 Dec at 22:09 IST",
   "source_url": "https://archives.nseindia.com/corporate/RUCHI_13122026220927_Letter_to_SE.pdf",
-  "last": 329.5,
-  "prev": 353.95,
-  "pct": -6.91
+  "last": 330.0,
+  "prev": 329.5,
+  "pct": 0.15
  },
  {
   "symbol": "HINDALCO",
@@ -131,9 +131,9 @@
   "watch": "The investment size, ownership split and a definitive agreement.",
   "source": "Autocar Professional, 16 Dec",
   "source_url": "https://www.autocarpro.in/news/hindalco-rio-tinto-plan-aluminium-smelting-jv-in-india-136614",
-  "last": 923.95,
-  "prev": 924.7,
-  "pct": -0.08
+  "last": 925.0,
+  "prev": 923.95,
+  "pct": 0.11
  },
  {
   "symbol": "DATAPATTNS",
@@ -147,9 +147,9 @@
   "watch": "A formal AMCA award and the timetable for the transport aircraft tender.",
   "source": "Business Standard, 16 Dec at 10:50 IST",
   "source_url": "https://www.business-standard.com/markets/news/data-patterns-surges-7-in-weak-market-what-s-driving-the-defence-stock-126121600265_1.html",
-  "last": 4645.0,
-  "prev": 4660.0,
-  "pct": -0.32
+  "last": 5049.0,
+  "prev": 4645.0,
+  "pct": 8.7
  },
  {
   "symbol": "SAIL",
@@ -164,9 +164,9 @@
   "watch": "NSE’s ban list for 17 December, due this evening. A stock leaves the ban when usage falls to 80% of the limit.",
   "source": "Quantsapp, from NSE’s 15 December file; Kotak Neo for the same four names",
   "source_url": "https://www.quantsapp.com/fo-ban-list",
-  "last": 155.99,
-  "prev": 155.95,
-  "pct": 0.03
+  "last": 154.49,
+  "prev": 155.99,
+  "pct": -0.96
  },
  {
   "symbol": "BANDHANBNK",
@@ -181,9 +181,9 @@
   "watch": "Credit leadership succession and position-limit usage relative to the 95% entry threshold.",
   "source": "Quantsapp for limit usage and the ban list; NSE Clearing for earlier data; Bandhan Bank disclosure on the resignation",
   "source_url": "https://www.quantsapp.com/fo-ban-list",
-  "last": 154.6,
-  "prev": 157.71,
-  "pct": -1.97
+  "last": 151.06,
+  "prev": 154.6,
+  "pct": -2.29
  },
  {
   "symbol": "AMBUJACEM",
@@ -197,9 +197,9 @@
   "watch": "NSE’s ban list for 17 December, due this evening. A stock leaves the ban when usage falls to 80% of the limit.",
   "source": "Quantsapp, from NSE’s 15 December file; Kotak Neo for the same four names",
   "source_url": "https://www.quantsapp.com/fo-ban-list",
-  "last": 358.5,
-  "prev": 364.9,
-  "pct": -1.75
+  "last": 351.0,
+  "prev": 358.5,
+  "pct": -2.09
  },
  {
   "symbol": "KAYNES",
@@ -213,9 +213,9 @@
   "watch": "NSE’s ban list for 17 December, due this evening. A stock leaves the ban when usage falls to 80% of the limit.",
   "source": "Quantsapp, from NSE’s 15 December file; Kotak Neo for the same four names",
   "source_url": "https://www.quantsapp.com/fo-ban-list",
-  "last": 2622.0,
-  "prev": 2658.0,
-  "pct": -1.35
+  "last": 2605.0,
+  "prev": 2622.0,
+  "pct": -0.65
  },
  {
   "symbol": "MANAPPURAM",
@@ -229,9 +229,9 @@
   "watch": "NSE’s ban list for 17 December, due this evening. A stock leaves the ban when usage falls to 80% of the limit.",
   "source": "Quantsapp, from NSE’s 15 December file; Kotak Neo for the same four names",
   "source_url": "https://www.quantsapp.com/fo-ban-list",
-  "last": 255.25,
-  "prev": 260.0,
-  "pct": -1.83
+  "last": 257.0,
+  "prev": 255.25,
+  "pct": 0.69
  },
  {
   "symbol": "LICHSGFIN",
@@ -245,8 +245,8 @@
   "watch": "Position-limit usage relative to the 95% entry threshold.",
   "source": "Quantsapp for limit usage and the ban list; NSE Clearing for earlier data",
   "source_url": "https://www.quantsapp.com/fo-ban-list",
-  "last": 565.85,
-  "prev": 568.05,
-  "pct": -0.39
+  "last": 561.8,
+  "prev": 565.85,
+  "pct": -0.72
  }
 ]
