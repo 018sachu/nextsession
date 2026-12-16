@@ -416,15 +416,15 @@
   },
   {
    "date": "2026-12-15",
-   "fii": 1068,
-   "dii": -2476
+   "fii": 1068.2,
+   "dii": -2475.95
   }
  ],
  "flows_src": {
   "name": "December totals through 15 Dec (provisional; 15 Dec via Quantsapp, 14 Dec NSE, 10–11 Dec via CNBC-TV18; historical through 8 Dec via Tapetide)",
   "url": "https://www.quantsapp.com/fii-dii",
-  "mtd_fii": 1556.67,
-  "mtd_dii": 24032.82
+  "mtd_fii": 1556.87,
+  "mtd_dii": 24032.87
  },
  "movers": [
   {
@@ -733,54 +733,54 @@
    "id": "us10y",
    "group": "Global macro",
    "name": "US 10-year yield (%)",
-   "level": 4.838,
-   "change": -0.011,
+   "level": 4.841,
+   "change": 0.001,
    "change_pct": null,
    "good_when": "none",
-   "as_of": "15 Dec, US session (Trading Economics; checked around 03:10 IST on 16 Dec, quote time not shown)",
-   "note": "Change is on the day, in percentage points. Yahoo Finance showed 4.839% after the US close.",
+   "as_of": "16 Dec, early trade (Trading Economics; checked around 08:13 IST, quote time not shown)",
+   "note": "Change is on the day, in percentage points. From the cross-market table on the linked page.",
    "source": "Trading Economics",
-   "source_url": "https://tradingeconomics.com/united-states/government-bond-yield"
+   "source_url": "https://tradingeconomics.com/commodity/brent-crude-oil"
   },
   {
    "id": "dxy",
    "group": "Global macro",
    "name": "US dollar index",
-   "level": 105.74,
-   "change": -0.18,
-   "change_pct": -0.17,
+   "level": 105.96,
+   "change": 0.16,
+   "change_pct": 0.15,
    "good_when": "down",
-   "as_of": "15 Dec, US session (Trading Economics; checked around 03:10 IST on 16 Dec, quote time not shown)",
+   "as_of": "16 Dec, early trade (Trading Economics; checked around 08:13 IST, quote time not shown)",
    "note": "Level and change are from the cross-market table on the linked page.",
    "source": "Trading Economics",
-   "source_url": "https://tradingeconomics.com/united-states/government-bond-yield"
+   "source_url": "https://tradingeconomics.com/commodity/brent-crude-oil"
   },
   {
    "id": "gold",
    "group": "Global macro",
    "name": "Gold spot ($/oz)",
-   "level": 3709.34,
-   "change": 45.55,
-   "change_pct": 1.24,
+   "level": 3677.64,
+   "change": -26.38,
+   "change_pct": -0.71,
    "good_when": "none",
-   "as_of": "15 Dec, US session (Trading Economics; checked around 03:10 IST on 16 Dec, quote time not shown)",
+   "as_of": "16 Dec, early trade (Trading Economics; checked around 08:13 IST, quote time not shown)",
    "note": "Level and change are from the cross-market table on the linked page. This is spot gold; futures trade at a different level.",
    "source": "Trading Economics",
-   "source_url": "https://tradingeconomics.com/united-states/government-bond-yield"
+   "source_url": "https://tradingeconomics.com/commodity/brent-crude-oil"
   },
   {
    "id": "usvix",
    "group": "Global macro",
    "name": "US VIX",
-   "level": 25.3,
-   "change": 0.69,
-   "change_pct": 2.8,
+   "level": 25.4,
+   "change": 0.79,
+   "change_pct": 3.21,
    "good_when": "down",
-   "as_of": "16 Dec, after the US close at 02:30 IST (Yahoo Finance, quote time not shown)",
+   "as_of": "15 Dec US close (16 Dec, 02:45 IST)",
    "note": "Change is versus Monday’s close of 24.61.",
-   "source": "Yahoo Finance",
-   "source_url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-slips-sp-500-and-nasdaq-pare-gains-as-oracle-stock-rises-bitcoin-drops-154553516.html",
-   "quote_at": "2026-12-16T02:38:00+05:30"
+   "source": "Kaohoon International",
+   "source_url": "https://www.kaohooninternational.com/markets/596570",
+   "quote_at": "2026-12-16T02:45:00+05:30"
   },
   {
    "id": "es-dec",

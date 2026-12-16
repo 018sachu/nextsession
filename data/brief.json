@@ -3,12 +3,12 @@
   "session": "Wed 16 Dec 2026",
   "session_date": "2026-12-16",
   "run": "Pre-open refresh",
-  "prepared_at": "Wed 16 Dec 2026, 07:11 IST",
+  "prepared_at": "Wed 16 Dec 2026, 08:13 IST",
   "next_refresh": "Refreshed every hour, 24/7, weekends included",
-  "calendar_note": "Wednesday 16 December is an NSE trading session. Tuesday 15 December was a trading day and the Nifty weekly expiry. Index, stock-price, options, futures and max pain figures show Tuesday’s NSE close. Tuesday’s institutional cash flows are provisional and appear on Quantsapp and NiftyTrader; they were not checked against NSE’s own page. The F&O ban list for 16 December had not been found when this brief was prepared. US figures are Tuesday’s closing levels. Seoul and Tokyo opened at 05:30 IST, and Hong Kong and Shanghai at 07:00 IST; each Asian row gives the time of its own figure. The automatic feed can measure the Kospi and Nikkei change from Monday’s close instead of Tuesday’s, which overstates the fall. Tuesday’s closes were 5,010.04 for the Kospi and 58,198.21 for the Nikkei. Global quotes carry their own source times.",
+  "calendar_note": "Wednesday 16 December is an NSE trading session. Tuesday 15 December was a trading day and the Nifty weekly expiry. Index, stock-price, options, futures and max pain figures show Tuesday’s NSE close. Tuesday’s institutional cash flows are provisional and appear on Quantsapp, NiftyTrader, Upstox and DSIJ; they were not checked against NSE’s own page. The F&O ban list for 16 December had not been found when this brief was prepared. US figures are Tuesday’s closing levels. Seoul and Tokyo opened at 05:30 IST, and Hong Kong and Shanghai at 07:00 IST; each Asian row gives the time of its own figure. The automatic feed can measure Asian index changes from Monday’s close instead of Tuesday’s, which misstates the move. Tuesday’s closes were 5,010.04 for the Kospi, 58,198.21 for the Nikkei, 22,126.36 for the Hang Seng and 3,627.56 for the Shanghai Composite. Global quotes carry their own source times.",
   "calendar_source": "NSE trading holidays 2026 (circular FAOP71777)",
   "calendar_url": "https://nsearchives.nseindia.com/content/circulars/FAOP71777.pdf",
-  "headline": "Asian markets open lower after the Dow’s 786-point fall",
-  "stock_news_updated_at": "Wed 16 Dec 2026, 07:11 IST"
+  "headline": "Asian markets slide after the Dow’s 786-point fall",
+  "stock_news_updated_at": "Wed 16 Dec 2026, 08:13 IST"
  }
 ]
