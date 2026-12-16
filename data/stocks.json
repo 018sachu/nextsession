@@ -110,7 +110,7 @@
   ],
   "impact": "Medium",
   "headline": "Patanjali Foods buyback decision awaited after board meeting",
-  "detail": "The company told NSE on 13 December that its board would meet on Wednesday 16 December to consider a buyback of equity shares. The shares rose 6.13% on Monday, closed down 6.91% on Tuesday and ended Wednesday little changed at ₹330.00. No outcome had been found when this was checked at about 17:10 IST on Wednesday.",
+  "detail": "The company told NSE on 13 December that its board would meet on Wednesday 16 December to consider a buyback of equity shares. The shares rose 6.13% on Monday, closed down 6.91% on Tuesday and ended Wednesday little changed at ₹330.00. No outcome had been found when this was checked at about 18:10 IST on Wednesday.",
   "watch": "The board’s decision and, if approved, the size, price and method.",
   "source": "Patanjali Foods NSE filing, 13 Dec at 22:09 IST",
   "source_url": "https://archives.nseindia.com/corporate/RUCHI_13122026220927_Letter_to_SE.pdf",
@@ -150,6 +150,22 @@
   "last": 5049.0,
   "prev": 4645.0,
   "pct": 8.7
+ },
+ {
+  "symbol": "MARUTI",
+  "name": "Maruti Suzuki",
+  "tags": [
+   "Price increase"
+  ],
+  "impact": "Medium",
+  "headline": "Maruti Suzuki to raise prices by up to ₹30,000 from January",
+  "detail": "The carmaker will raise prices on selected models by up to ₹30,000 a vehicle from January 2027, citing input costs, Univest reported on Wednesday. Nifty Auto closed 1.27% lower the same day.",
+  "watch": "Which models are affected, and whether other carmakers announce January increases.",
+  "source": "Univest, 16 Dec at 10:11 IST; NSE end-of-day file for the index",
+  "source_url": "https://univest.in/blogs/stocks-to-watch-today-16-december-2026-hdfc-bank-maruti-suzuki-nykaa-infosys-sky-gold-hg-infra",
+  "last": null,
+  "prev": null,
+  "pct": null
  },
  {
   "symbol": "SAIL",

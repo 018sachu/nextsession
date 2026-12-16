@@ -6,12 +6,24 @@
   "title": "SEBI replaces name-wise AMC pay disclosure with combined figures",
   "summary": "Asset managers will publish the combined pay of the CEO, CIO and COO, the pay of the ten highest earners and the CEO-to-median pay ratio, instead of naming individuals. Investors can ask for the combined pay of their scheme’s fund managers.",
   "affects": "Listed asset managers and mutual fund investors",
-  "effective": "Within one month of each financial year-end. Start date not confirmed.",
+  "effective": "15 Dec 2026; yearly disclosure due within one month of each financial year-end",
   "impact": "Background",
-  "source": "Business Standard, 15 Dec at 17:41 IST",
-  "source_url": "https://www.business-standard.com/markets/news/sebi-eases-executive-pay-disclosure-norms-for-asset-management-companies-126121501021_1.html",
-  "alt_source": "TaxGuru (the earlier proposal)",
-  "alt_url": "https://taxguru.in/sebi/sebi-proposes-consolidated-amc-pay-disclosures-balance-transparency-privacy.html"
+  "source": "TaxGuru, circular HO/24/13/15(6)2026-IMD-POD-1 I/27906/2026",
+  "source_url": "https://taxguru.in/sebi/sebis-amc-executive-remuneration-disclosure-rules-compliance-guide-15-december-2026.html",
+  "alt_source": "Business Standard",
+  "alt_url": "https://www.business-standard.com/markets/news/sebi-eases-executive-pay-disclosure-norms-for-asset-management-companies-126121501021_1.html"
+ },
+ {
+  "id": "nse-suspension-14dec",
+  "date": "2026-12-14",
+  "type": "Circular",
+  "title": "NSE sets out when it will suspend trading in companies with basic failings",
+  "summary": "NSE can suspend a listed company whose registered office, controlling people, shareholding or main assets cannot be verified. The company gets written notice and 21 days to reply; suspension can start on the trading day after 30 days from the notice, and promoter holdings are then frozen.",
+  "affects": "Shareholders and promoters of listed companies that fail these checks",
+  "effective": "NSE circular NSE/CML/2026/26, dated 14 Dec 2026",
+  "impact": "Medium",
+  "source": "TaxGuru",
+  "source_url": "https://taxguru.in/sebi/nse-issues-sop-trading-suspension-non-compliant-listed-companies.html"
  },
  {
   "id": "r-demat-dormancy-14dec",
@@ -54,20 +66,6 @@
   "source_url": "https://taxguru.in/sebi/sebi-proposes-standalone-esg-rating-providers-regulations-simplified-regulatory-framework.html",
   "alt_source": "Corplaw Updates",
   "alt_url": "https://www.corplawupdates.in/category/sebi"
- },
- {
-  "id": "r-mb-9dec",
-  "date": "2026-12-09",
-  "type": "Circular",
-  "title": "More time for merchant bankers to set up separate business units",
-  "summary": "SEBI extended by six months, to 30 June 2027, the deadline for merchant bankers to move non-SEBI-regulated activities into a separate business unit, and deferred the revised half-yearly report format until it is available on its SI portal.",
-  "affects": "Merchant bankers and IPO intermediaries",
-  "effective": "30 Jun 2027 (SBU); report format deferred",
-  "impact": "Background",
-  "source": "SEBI circular HO/49/14/15(6)2026-CFD-POD1/I/27406/2026",
-  "source_url": "https://www.sebi.gov.in/sebi_data/commondocs/dec-2026/Extension%20of%20timelines%20for%20compliance_p.pdf",
-  "alt_source": "Corplaw Updates",
-  "alt_url": "https://www.corplawupdates.in/updates/sebi-merchant-bankers-sbu-hyr-extension"
  },
  {
   "id": "bse-msci-3dec",
@@ -128,9 +126,9 @@
   "date": "2026-11-20",
   "type": "Consultation paper",
   "title": "Governance norms for exchanges, clearing corporations and depositories",
-  "summary": "Proposes capping a managing director's tenure at 12 years and lowering the age limit for public-interest directors to 70. Comments are due by 11 Dec 2026.",
+  "summary": "Proposes capping a managing director's tenure at 12 years and lowering the age limit for public-interest directors to 70. Comments closed on 11 December 2026.",
   "affects": "Listed market infrastructure: BSE, MCX, CDSL",
-  "effective": "Proposal (comments by 11 Dec)",
+  "effective": "Proposal (comments closed 11 Dec)",
   "impact": "Medium",
   "source": "Corplaw Updates",
   "source_url": "https://www.corplawupdates.in/updates/sebi-consultation-paper-mii-governance-tenure-caps"
