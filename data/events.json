@@ -36,12 +36,12 @@
   "id": "e-listings-dec16",
   "date": "2026-12-16",
   "day": "Wed 16 Dec",
-  "time_ist": "Listing day",
-  "event": "InCred Holdings and Veritas Finance shares list after their IPOs",
+  "time_ist": "Listed",
+  "event": "Veritas Finance listed at ₹325 on NSE (issue price ₹351); InCred Holdings at ₹129.80 (issue price ₹130)",
   "affects": "Primary market, NBFCs",
   "priority": "Background",
-  "source": "Kotak Neo",
-  "source_url": "https://www.kotakneo.com/news/market-news/stocks-to-watch-today-december-16-hdfc-bank-maruti-suzuki-nykaa-groww-grasim-industries-power-grid-corporation-of-india-and-more/"
+  "source": "Upstox, 16 Dec at 10:01 IST",
+  "source_url": "https://upstox.com/news/market-news/ipo/veritas-finance-shares-list-at-over-7-discount-on-nse-bse-here-s-how-much-investors-lost-per-lot/article-205111/"
  },
  {
   "id": "e-india-flash-pmi",

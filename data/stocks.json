@@ -1,5 +1,38 @@
 [
  {
+  "symbol": "MAHABANK",
+  "name": "Bank of Maharashtra",
+  "tags": [
+   "Microfinance stress",
+   "Maharashtra"
+  ],
+  "impact": "High",
+  "headline": "Bank of Maharashtra falls about 8% on state microfinance worries",
+  "detail": "The shares were down 8.49% at ₹95.41, from ₹104.26, in a Business Upturn report at 09:58 IST on Wednesday. It linked the fall to CreditAccess Grameen’s Tuesday update, in which loans at least one day overdue in Maharashtra rose to 10.5% in November from 2.1% in September. That figure is for CreditAccess, not for this bank, and no statement from Bank of Maharashtra had been found when this was checked.",
+  "watch": "Any exchange filing from the bank on its exposure and asset quality.",
+  "source": "Business Upturn, 16 Dec at 09:58 IST; EquityBulls for the CreditAccess figures",
+  "source_url": "https://businessupturn.com/finance/stock-market/why-is-bank-of-maharashtra-down-8-explained/",
+  "last": null,
+  "prev": null,
+  "pct": null
+ },
+ {
+  "symbol": "UJJIVANSFB",
+  "name": "Ujjivan Small Finance Bank",
+  "tags": [
+   "Microfinance stress"
+  ],
+  "impact": "High",
+  "headline": "Ujjivan Small Finance Bank drops to a 52-week low",
+  "detail": "The shares touched ₹48.80 on Wednesday, down about 6.6% and a 52-week low, and were at ₹49.42 (-5.42%) in a report updated at 10:11 IST. Business Upturn cited the rise in late microfinance loans that CreditAccess Grameen disclosed for Maharashtra, and uncertainty over the bank’s change of leadership.",
+  "watch": "The bank’s own collection and asset-quality figures, and news on a permanent chief executive.",
+  "source": "Business Upturn, updated 16 Dec at 10:11 IST; Business Standard for the day’s low",
+  "source_url": "https://businessupturn.com/finance/stock-market/why-is-ujjivan-small-finance-bank-down-4-explained/",
+  "last": null,
+  "prev": null,
+  "pct": null
+ },
+ {
   "symbol": "PNB",
   "name": "Punjab National Bank",
   "tags": [
@@ -14,23 +47,6 @@
   "last": 145.15,
   "prev": 144.89,
   "pct": 0.18
- },
- {
-  "symbol": "ULTRACEMCO",
-  "name": "UltraTech Cement",
-  "tags": [
-   "Capacity expansion",
-   "Capex"
-  ],
-  "impact": "High",
-  "headline": "UltraTech approves ₹13,779 crore cement capacity expansion",
-  "detail": "The board approved 30 million tonnes a year of additional grey cement capacity. Four new sites account for 12.6 million tonnes and nine existing sites will add 17.4 million tonnes. UltraTech plans phased commissioning from FY29 to FY31 and expects to use internal accruals and debt. The shares rose as much as 1.5% to ₹12,409 on Tuesday, according to Upstox, then closed down 0.88% at ₹12,113.",
-  "watch": "Project commissioning milestones, financing mix and cement capacity utilisation.",
-  "source": "UltraTech Cement NSE filing, 14 Dec at 18:39 IST",
-  "source_url": "https://nsearchives.nseindia.in/corporate/ULTRACEMCO1_14122026183902_Capacity_expansion.pdf",
-  "last": 12113.0,
-  "prev": 12220.0,
-  "pct": -0.88
  },
  {
   "symbol": "GAIL",
@@ -130,22 +146,6 @@
   "last": 3144.7,
   "prev": 3122.9,
   "pct": 0.7
- },
- {
-  "symbol": "IDEA",
-  "name": "Vodafone Idea",
-  "tags": [
-   "Bank funding"
-  ],
-  "impact": "Medium",
-  "headline": "SBI reported to have issued Vodafone Idea’s loan sanction letter",
-  "detail": "Business Standard reported, citing sources, that State Bank of India has issued the sanction letter for its share of Vodafone Idea’s bank loan, and that other state-owned lenders are expected to follow. HDFC Sky put the proposed package at ₹35,000 crore, of which ₹25,000 crore is funded, backing a ₹45,000 crore three-year capex plan. The shares closed up 1.41% at ₹11.50 on Tuesday, after Business Standard had the gain at nearly 5% at 13:50 IST.",
-  "watch": "An exchange filing confirming the sanction, its size and the conditions for drawing the loan.",
-  "source": "HDFC Sky, 15 Dec at 12:53 IST; Business Standard",
-  "source_url": "https://hdfcsky.com/news/trending-stocks-today-december-15-2026-sjvn-soars-11percent-vodafone-idea-gains-on-sbi-loan-report-ola-electric-slips",
-  "last": 11.5,
-  "prev": 11.34,
-  "pct": 1.41
  },
  {
   "symbol": "SAIL",
