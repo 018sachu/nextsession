@@ -8,14 +8,48 @@
    "Pension ruling"
   ],
   "impact": "High",
-  "headline": "Bank of Maharashtra falls over 12% after state farm relief",
-  "detail": "The shares fell as much as 12.4% to ₹91.30 on Wednesday, Upstox reported at 13:02 IST, against Tuesday’s close of ₹104.26. Free Press Journal called it the steepest fall since June 2024. Maharashtra announced a ₹57,557 crore package for drought-hit farmers on Tuesday. The bank’s farm loans across India stand at ₹44,408 crore, and the state accounts for 52% of its total lending. SBI Securities told Business Standard that the farm loans could deteriorate. Upstox, citing media reports, said management had seen no significant farm-loan stress so far. No exchange filing from the bank had been found when this was checked.",
+  "headline": "Bank of Maharashtra slides as much as 12.6% after farm relief",
+  "detail": "The shares were down 12.58% at ₹91.33 on Wednesday in a Business Today report updated at 13:00 IST, against Tuesday’s close of ₹104.26. Maharashtra announced a ₹57,557 crore package for drought-hit farmers on Tuesday, and separately a waiver of farm electricity arrears. The bank’s farm loans across India stood at ₹44,408 crore in the September quarter; ICICI Securities estimates ₹27,400 crore of that is in Maharashtra, including ₹6,300 crore of crop loans. No statement from the bank had been found when this was checked.",
   "watch": "Any exchange filing from the bank on its farm-loan exposure and asset quality.",
-  "source": "Upstox, 16 Dec at 13:02 IST; Free Press Journal for the loan figures; Business Standard for SBI Securities",
-  "source_url": "https://upstox.com/news/market-news/stocks/samvardhana-motherson-bo-m-among-buzzing-stocks-as-sensex-drops-over-750-pts-nifty-below-25-700/article-205134/",
+  "source": "Business Today, 16 Dec at 13:00 IST",
+  "source_url": "https://www.businesstoday.in/markets/stocks/story/bank-of-maharashtra-boi-central-bank-pnb-union-bank-shares-tumble-up-to-12-heres-why-573664-2026-12-16",
   "last": 104.26,
   "prev": 103.98,
   "pct": 0.27
+ },
+ {
+  "symbol": "SBIN",
+  "name": "State Bank of India",
+  "tags": [
+   "Pension ruling",
+   "Farm-loan relief"
+  ],
+  "impact": "High",
+  "headline": "State Bank of India falls 4.06% as PSU banks sell off",
+  "detail": "The shares were the second-biggest Nifty 50 loser on Wednesday, down 4.06%, and took about 41 points off the index, DSIJ reported. State-run banks face two issues: an 11 December Supreme Court ruling that requires updated pensions for retirees covered by the 1993 wage settlement, and Maharashtra’s drought relief for farmers. The bank has not put a figure on either.",
+  "watch": "Any disclosure on pension provisions or farm-loan exposure in Maharashtra.",
+  "source": "DSIJ, 16 Dec at 16:05 IST, for the share move",
+  "source_url": "https://insights.dsij.in/dsijarticledetail/closing-bell-sensex-plunges-over-900-points-nifty-50-falls-below-25700-psu-bank-stocks-tumble-375-61034",
+  "last": null,
+  "prev": null,
+  "pct": null
+ },
+ {
+  "symbol": "HCLTECH",
+  "name": "HCL Technologies",
+  "tags": [
+   "IT services",
+   "Sector sell-off"
+  ],
+  "impact": "High",
+  "headline": "HCL Technologies leads Nifty losers with a 4.37% fall",
+  "detail": "HCL Technologies fell 4.37% on Wednesday, the most in the Nifty 50, while Infosys lost 3.12% and TCS 2.58%, DSIJ reported. Nifty IT closed down 2.71%. Business Today cited a stronger rupee than in October, weak discretionary demand and AI uncertainty, and said Jefferies cut the sector to underweight on Monday.",
+  "watch": "Accenture’s quarterly results on Thursday, with a call at 17:30 IST, after the Indian cash close.",
+  "source": "DSIJ for closing moves; Business Today for the reasons cited",
+  "source_url": "https://insights.dsij.in/dsijarticledetail/closing-bell-sensex-plunges-over-900-points-nifty-50-falls-below-25700-psu-bank-stocks-tumble-375-61034",
+  "last": null,
+  "prev": null,
+  "pct": null
  },
  {
   "symbol": "UJJIVANSFB",
@@ -42,29 +76,13 @@
   ],
   "impact": "High",
   "headline": "Motherson agrees to buy control of IMI and Akebono Brake",
-  "detail": "The auto-parts maker said on Wednesday it had signed agreements for two overseas acquisitions. One is a 52.7% stake in Philippines-listed Integrated Micro-Electronics (IMI), followed by a tender offer for the rest, at an equity value of $269–291 million for the whole company. The other is a tender offer for control of Tokyo-listed Akebono Brake, valued at about ¥38.6 billion ($242 million) in total; the seller, a Japanese fund, holds about 50.8% of the votes. Both need approvals. The shares rose as much as 2% to ₹172.44.",
+  "detail": "The auto-parts maker said on Wednesday it had signed agreements for two overseas acquisitions. One is a 52.7% stake in Philippines-listed Integrated Micro-Electronics (IMI), followed by a tender offer for the rest, at an equity value of $269–291 million for the whole company. The other is a tender offer for control of Tokyo-listed Akebono Brake, valued at about ¥38.6 billion ($242 million) in total; the seller, a Japanese fund, holds about 50.8% of the votes. Both need approvals, and Trade Brains says they are expected to close by the first half of FY28. The shares rose as much as 2% to ₹172.44.",
   "watch": "Regulatory approvals, the final tender prices and how the company funds the purchases.",
   "source": "Upstox, 16 Dec at 12:51 IST, on IMI; Multibagg on Akebono; Upstox for the share price",
   "source_url": "https://upstox.com/news/market-news/stocks/samvardhana-motherson-to-acquire-imi-in-philippines-akebono-brake-in-japan-shares-in-focus/article-205133/",
   "last": 169.0,
   "prev": 167.75,
   "pct": 0.75
- },
- {
-  "symbol": "GAIL",
-  "name": "GAIL (India)",
-  "tags": [
-   "Broker downgrade"
-  ],
-  "impact": "High",
-  "headline": "GAIL closes down 7% after JPMorgan downgrade",
-  "detail": "JPMorgan moved GAIL to neutral from overweight with a ₹210 target. Its reported reasons were that lower oil prices could push part of the gas trading business into negative spreads by the fourth quarter and squeeze petrochemical and LPG margins. The shares closed down 7.08% at ₹186.65 on Tuesday, from ₹200.88.",
-  "watch": "Oil prices, gas-trading margins and any company response.",
-  "source": "Business Upturn, 15 Dec at 09:33 IST",
-  "source_url": "https://businessupturn.com/finance/stock-market/gail-shares-fall-6-percent-december-15-jpmorgan-downgrade/",
-  "last": 186.65,
-  "prev": 200.88,
-  "pct": -7.08
  },
  {
   "symbol": "PETRONET",
@@ -84,39 +102,6 @@
   "pct": -4.9
  },
  {
-  "symbol": "JIOFIN",
-  "name": "Jio Financial Services",
-  "tags": [
-   "Deal",
-   "Regulatory"
-  ],
-  "impact": "Medium",
-  "headline": "Competition regulator clears Bank of America’s Jio Credit stake",
-  "detail": "The Competition Commission of India said on Tuesday evening that it had approved NB Holdings, a Bank of America group company, taking up to 49.90% of Jio Credit, Jio Financial’s lending unit. NewsBytes puts the investment at up to ₹18,268 crore, split between shares and warrants. The deal was first announced in August. Clearance does not mean it has closed, and the regulator’s detailed order had not been published when Newsage reported it.",
-  "watch": "Completion of the share issue, any remaining approvals and the regulator’s detailed order.",
-  "source": "NewsBytes, 15 Dec at 22:46; Newsage for the status of the order",
-  "source_url": "https://www.newsbytesapp.com/news/business/indias-competition-regulator-approves-bank-of-americas-jio-credit-stake/tldr",
-  "last": 212.45,
-  "prev": 212.49,
-  "pct": -0.02
- },
- {
-  "symbol": "MARUTI",
-  "name": "Maruti Suzuki India",
-  "tags": [
-   "Price increase"
-  ],
-  "impact": "Medium",
-  "headline": "Maruti Suzuki to raise prices by up to ₹30,000 in January",
-  "detail": "The carmaker said after Tuesday’s close that it will raise prices on select models by up to ₹30,000 from January 2027, citing continued cost pressures. The amount varies by model, and revised prices have not been published. Business Standard says it is the fifth increase since May. A 0.31% weighted average rise was announced on 22 November.",
-  "watch": "The model-wise price list and December sales figures.",
-  "source": "Business Standard, 15 Dec at 19:07 IST",
-  "source_url": "https://www.business-standard.com/companies/news/maruti-suzuki-announces-fifth-car-price-hike-since-may-amid-rising-costs-126121501233_1.html",
-  "last": 13653.0,
-  "prev": 13655.0,
-  "pct": -0.01
- },
- {
   "symbol": "PATANJALI",
   "name": "Patanjali Foods",
   "tags": [
@@ -124,8 +109,8 @@
    "Board meeting"
   ],
   "impact": "Medium",
-  "headline": "Patanjali Foods board considers a share buyback on Wednesday",
-  "detail": "The company told NSE on 13 December that its board will meet on Wednesday 16 December to consider a buyback of equity shares. The shares rose 6.13% on Monday, then closed down 6.91% at ₹329.50 on Tuesday. No outcome had been found when this was checked at about 15:11 IST on Wednesday.",
+  "headline": "Patanjali Foods buyback decision awaited after board meeting",
+  "detail": "The company told NSE on 13 December that its board would meet on Wednesday 16 December to consider a buyback of equity shares. The shares rose 6.13% on Monday, then closed down 6.91% at ₹329.50 on Tuesday. No outcome had been found when this was checked at about 16:13 IST on Wednesday.",
   "watch": "The board’s decision and, if approved, the size, price and method.",
   "source": "Patanjali Foods NSE filing, 13 Dec at 22:09 IST",
   "source_url": "https://archives.nseindia.com/corporate/RUCHI_13122026220927_Letter_to_SE.pdf",
@@ -134,33 +119,49 @@
   "pct": -6.91
  },
  {
-  "symbol": "GRASIM",
-  "name": "Grasim Industries",
+  "symbol": "HINDALCO",
+  "name": "Hindalco Industries",
   "tags": [
-   "Investment",
-   "Renewables"
+   "Joint venture",
+   "Preliminary agreement"
   ],
   "impact": "Medium",
-  "headline": "Grasim approves ₹600 crore investment in its renewables arm",
-  "detail": "Grasim’s board on Tuesday approved buying about 59.11 crore new shares of Aditya Birla Renewables at ₹10.15 each, about ₹600 crore in all. The unit also approved raising ₹1,500 crore from investor GIP: ₹820 crore of convertible preference shares and ₹680 crore of optionally convertible debentures at 7.50%. The issues need the unit’s shareholders’ approval and nothing has been allotted yet. Multibagg says Grasim’s equity holding would rise to 79.95% from 73.76%.",
-  "watch": "The unit’s shareholder vote and the allotment dates.",
-  "source": "Upstox, 15 Dec at 20:09 IST; Multibagg for the shareholding change",
-  "source_url": "https://upstox.com/news/market-news/stocks/grasim-industries-shares-in-focus-as-board-approves-600-crore-investment-in-aditya-birla-renewables/article-205093/",
-  "last": 3144.7,
-  "prev": 3122.9,
-  "pct": 0.7
+  "headline": "Hindalco and Rio Tinto explore aluminium smelter venture",
+  "detail": "The two companies signed a non-binding agreement on Wednesday to explore a joint venture adding about 375,000 tonnes a year of primary aluminium capacity at Hindalco’s Mahan site in Madhya Pradesh. Rio Tinto would license its smelting technology and hold a minority stake. The investment and shareholding have not been settled, and definitive agreements and approvals are still needed.",
+  "watch": "The investment size, ownership split and a definitive agreement.",
+  "source": "Autocar Professional, 16 Dec",
+  "source_url": "https://www.autocarpro.in/news/hindalco-rio-tinto-plan-aluminium-smelting-jv-in-india-136614",
+  "last": null,
+  "prev": null,
+  "pct": null
+ },
+ {
+  "symbol": "DATAPATTNS",
+  "name": "Data Patterns (India)",
+  "tags": [
+   "Defence"
+  ],
+  "impact": "Medium",
+  "headline": "Data Patterns rises as much as 7% on defence prospects",
+  "detail": "The shares touched ₹4,967.15 on BSE on Wednesday, up 7%, while the wider market fell. Business Standard linked the move to Lockheed Martin’s plan for a C-130J assembly hub in India, which depends on it winning an air force tender for 60 transport aircraft. Last week a consortium that includes Data Patterns (20%) was the lowest bidder for the ₹15,000 crore AMCA fighter programme.",
+  "watch": "A formal AMCA award and the timetable for the transport aircraft tender.",
+  "source": "Business Standard, 16 Dec at 10:50 IST",
+  "source_url": "https://www.business-standard.com/markets/news/data-patterns-surges-7-in-weak-market-what-s-driving-the-defence-stock-126121600265_1.html",
+  "last": null,
+  "prev": null,
+  "pct": null
  },
  {
   "symbol": "SAIL",
   "name": "Steel Authority of India",
   "tags": [
    "Offer for sale",
-   "In F&O ban"
+   "In F&O ban (16 Dec)"
   ],
   "impact": "High",
-  "headline": "Steel Authority of India stays in the F&O ban for 16 December",
-  "detail": "Steel Authority of India is one of four stocks in the F&O ban for Wednesday 16 December. During the ban, trades in its derivatives can only reduce existing positions. Open interest is at 112.71% of the market-wide position limit. The government’s offer for sale at a ₹148 floor ran for non-retail bidders on 10 December and for retail bidders on 11 December. APL Apollo Tubes, in the ban on Tuesday, is not on Wednesday’s list.",
-  "watch": "NSE’s ban list for 17 December, published this evening. A stock leaves the ban when usage falls to 80% of the limit.",
+  "headline": "Steel Authority of India was in Wednesday’s F&O ban; new list due tonight",
+  "detail": "Steel Authority of India was one of four stocks in the F&O ban on Wednesday 16 December, with open interest at 112.71% of the market-wide position limit in NSE’s 15 December file. During a ban, trades in a stock’s derivatives can only reduce existing positions. The list for Thursday 17 December had not been published when this was checked. The government’s offer for sale at a ₹148 floor closed on 11 December.",
+  "watch": "NSE’s ban list for 17 December, due this evening. A stock leaves the ban when usage falls to 80% of the limit.",
   "source": "Quantsapp, from NSE’s 15 December file; Kotak Neo for the same four names",
   "source_url": "https://www.quantsapp.com/fo-ban-list",
   "last": 155.99,
@@ -176,7 +177,7 @@
   ],
   "impact": "Medium",
   "headline": "Bandhan Bank uses 94.2% of its market-wide position limit",
-  "detail": "Bandhan Bank disclosed that its head of commercial and retail credit, Ravindra Gadiyar, resigned and is due to leave on 10 March 2027. Quantsapp puts open interest at 94.2% of the market-wide position limit, against 92.96% in NSE Clearing’s 14 December file. Quantsapp lists it as a possible entrant; the 16 December ban list does not include Bandhan Bank.",
+  "detail": "Bandhan Bank disclosed that its head of commercial and retail credit, Ravindra Gadiyar, resigned and is due to leave on 10 March 2027. Quantsapp puts open interest at 94.2% of the market-wide position limit, against 92.96% in NSE Clearing’s 14 December file. Quantsapp lists it as a possible entrant; Wednesday’s ban list did not include Bandhan Bank. These figures are from NSE’s 15 December file; Wednesday’s had not been published when this was checked.",
   "watch": "Credit leadership succession and position-limit usage relative to the 95% entry threshold.",
   "source": "Quantsapp for limit usage and the ban list; NSE Clearing for earlier data; Bandhan Bank disclosure on the resignation",
   "source_url": "https://www.quantsapp.com/fo-ban-list",
@@ -188,12 +189,12 @@
   "symbol": "AMBUJACEM",
   "name": "Ambuja Cements",
   "tags": [
-   "In F&O ban"
+   "In F&O ban (16 Dec)"
   ],
   "impact": "Medium",
-  "headline": "Ambuja Cements stays in the F&O ban for 16 December",
-  "detail": "Ambuja Cements is one of four stocks in the F&O ban for Wednesday 16 December. During the ban, trades in its derivatives can only reduce existing positions. Open interest is at 92.29% of the market-wide position limit.",
-  "watch": "NSE’s ban list for 17 December, published this evening. A stock leaves the ban when usage falls to 80% of the limit.",
+  "headline": "Ambuja Cements was in Wednesday’s F&O ban; new list due tonight",
+  "detail": "Ambuja Cements was one of four stocks in the F&O ban on Wednesday 16 December, with open interest at 92.29% of the market-wide position limit in NSE’s 15 December file. During a ban, trades in a stock’s derivatives can only reduce existing positions. The list for Thursday 17 December had not been published when this was checked.",
+  "watch": "NSE’s ban list for 17 December, due this evening. A stock leaves the ban when usage falls to 80% of the limit.",
   "source": "Quantsapp, from NSE’s 15 December file; Kotak Neo for the same four names",
   "source_url": "https://www.quantsapp.com/fo-ban-list",
   "last": 358.5,
@@ -204,12 +205,12 @@
   "symbol": "KAYNES",
   "name": "Kaynes Technology",
   "tags": [
-   "In F&O ban"
+   "In F&O ban (16 Dec)"
   ],
   "impact": "Medium",
-  "headline": "Kaynes Technology stays in the F&O ban for 16 December",
-  "detail": "Kaynes Technology is one of four stocks in the F&O ban for Wednesday 16 December. During the ban, trades in its derivatives can only reduce existing positions. Open interest is at 96.77% of the market-wide position limit.",
-  "watch": "NSE’s ban list for 17 December, published this evening. A stock leaves the ban when usage falls to 80% of the limit.",
+  "headline": "Kaynes Technology was in Wednesday’s F&O ban; new list due tonight",
+  "detail": "Kaynes Technology was one of four stocks in the F&O ban on Wednesday 16 December, with open interest at 96.77% of the market-wide position limit in NSE’s 15 December file. During a ban, trades in a stock’s derivatives can only reduce existing positions. The list for Thursday 17 December had not been published when this was checked.",
+  "watch": "NSE’s ban list for 17 December, due this evening. A stock leaves the ban when usage falls to 80% of the limit.",
   "source": "Quantsapp, from NSE’s 15 December file; Kotak Neo for the same four names",
   "source_url": "https://www.quantsapp.com/fo-ban-list",
   "last": 2622.0,
@@ -220,12 +221,12 @@
   "symbol": "MANAPPURAM",
   "name": "Manappuram Finance",
   "tags": [
-   "In F&O ban"
+   "In F&O ban (16 Dec)"
   ],
   "impact": "Medium",
-  "headline": "Manappuram Finance stays in the F&O ban for 16 December",
-  "detail": "Manappuram Finance is one of four stocks in the F&O ban for Wednesday 16 December. During the ban, trades in its derivatives can only reduce existing positions. Open interest is at 91.43% of the market-wide position limit.",
-  "watch": "NSE’s ban list for 17 December, published this evening. A stock leaves the ban when usage falls to 80% of the limit.",
+  "headline": "Manappuram Finance was in Wednesday’s F&O ban; new list due tonight",
+  "detail": "Manappuram Finance was one of four stocks in the F&O ban on Wednesday 16 December, with open interest at 91.43% of the market-wide position limit in NSE’s 15 December file. During a ban, trades in a stock’s derivatives can only reduce existing positions. The list for Thursday 17 December had not been published when this was checked.",
+  "watch": "NSE’s ban list for 17 December, due this evening. A stock leaves the ban when usage falls to 80% of the limit.",
   "source": "Quantsapp, from NSE’s 15 December file; Kotak Neo for the same four names",
   "source_url": "https://www.quantsapp.com/fo-ban-list",
   "last": 255.25,
@@ -240,7 +241,7 @@
   ],
   "impact": "Medium",
   "headline": "LIC Housing Finance uses 94.5% of its market-wide position limit",
-  "detail": "Quantsapp puts open interest at 94.5% of the market-wide position limit, against 92.61% in NSE Clearing’s 14 December file. Quantsapp lists it as a possible entrant; the 16 December ban list does not include LIC Housing Finance.",
+  "detail": "Quantsapp puts open interest at 94.5% of the market-wide position limit, against 92.61% in NSE Clearing’s 14 December file. Quantsapp lists it as a possible entrant; Wednesday’s ban list did not include LIC Housing Finance. These figures are from NSE’s 15 December file; Wednesday’s had not been published when this was checked.",
   "watch": "Position-limit usage relative to the 95% entry threshold.",
   "source": "Quantsapp for limit usage and the ban list; NSE Clearing for earlier data",
   "source_url": "https://www.quantsapp.com/fo-ban-list",

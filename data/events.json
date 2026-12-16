@@ -11,55 +11,11 @@
   "source_url": "https://www.atfxcapital.com/en/analysis/market-news/20261216-daily-market-highlight"
  },
  {
-  "id": "e-sebi-fpo",
-  "date": "2026-12-16",
-  "day": "Wed 16 Dec",
-  "time_ist": "Deadline",
-  "event": "SEBI: comments close on early pay-out for farmer producer organisations in commodity derivatives",
-  "affects": "Commodity derivatives, MCX and NCDEX",
-  "priority": "Background",
-  "source": "Corplaw Updates",
-  "source_url": "https://www.corplawupdates.in/updates/sebi-consultation-early-pay-out-fpos-2026"
- },
- {
-  "id": "e-svatantra",
-  "date": "2026-12-16",
-  "day": "Wed 16 Dec",
-  "time_ist": "Subscription opens",
-  "event": "Svatantra Microfin ₹2,116 crore IPO opens at ₹104–110 (closes 18 Dec); Sillverton Industries ₹425 crore IPO opens",
-  "affects": "Primary market, NBFCs",
-  "priority": "Medium",
-  "source": "Upstox",
-  "source_url": "https://upstox.com/news/market-news/ipo/upcoming-ip-os-dec-14-week-svatantra-microfin-appl-containers-sillverton-6-other-issues-to-open-16-listings-scheduled/article-204905/"
- },
- {
-  "id": "e-listings-dec16",
-  "date": "2026-12-16",
-  "day": "Wed 16 Dec",
-  "time_ist": "Listed",
-  "event": "Veritas Finance listed at ₹325 on NSE (issue price ₹351); InCred Holdings at ₹129.80 (issue price ₹130)",
-  "affects": "Primary market, NBFCs",
-  "priority": "Background",
-  "source": "Upstox, 16 Dec at 10:01 IST",
-  "source_url": "https://upstox.com/news/market-news/ipo/veritas-finance-shares-list-at-over-7-discount-on-nse-bse-here-s-how-much-investors-lost-per-lot/article-205111/"
- },
- {
-  "id": "e-india-flash-pmi",
-  "date": "2026-12-16",
-  "day": "Wed 16 Dec",
-  "time_ist": "Released",
-  "event": "India December flash PMI: composite 58.2 (November 56.6), manufacturing 56.5, services 57.6",
-  "affects": "Indian equities, rupee and yields",
-  "priority": "Medium",
-  "source": "Business Standard",
-  "source_url": "https://www.business-standard.com/economy/news/india-s-flash-composite-pmi-rises-to-58-2-in-december-as-orders-pick-up-126121600274_1.html"
- },
- {
   "id": "e-flash-pmi",
   "date": "2026-12-16",
   "day": "Wed 16 Dec",
-  "time_ist": "14:30–20:15",
-  "event": "December flash PMIs. Already out: euro zone composite 51.3 (November 51.9), Germany 53.1 (55.9), France 46.0 (47.1), UK services 50.5. US figures follow this evening",
+  "time_ist": "20:15",
+  "event": "US December flash PMIs (composite was 53.7 in November). Already out: euro zone composite 51.3 (November 51.9), Germany 53.1, France 46.0",
   "affects": "Global equities, dollar",
   "priority": "Medium",
   "source": "ActionForex; FXStreet for the UK",
@@ -69,7 +25,7 @@
   "id": "e-patanjali-dec16",
   "date": "2026-12-16",
   "day": "Wed 16 Dec",
-  "time_ist": "Time to be confirmed",
+  "time_ist": "Outcome awaited",
   "event": "Patanjali Foods board considers an equity share buyback",
   "affects": "Patanjali Foods",
   "priority": "Medium",
@@ -121,17 +77,6 @@
   "source_url": "https://admiralmarkets.com/analytics/traders-blog/central-bank-decisions-december-2026-dates-times"
  },
  {
-  "id": "e-appl",
-  "date": "2026-12-17",
-  "day": "Thu 17 Dec",
-  "time_ist": "Subscription opens",
-  "event": "Appl Containers ₹307 crore IPO opens at ₹774–819 (closes 21 Dec)",
-  "affects": "Primary market",
-  "priority": "Background",
-  "source": "Upstox",
-  "source_url": "https://upstox.com/news/market-news/ipo/upcoming-ip-os-dec-14-week-svatantra-microfin-appl-containers-sillverton-6-other-issues-to-open-16-listings-scheduled/article-204905/"
- },
- {
   "id": "e-us-export-controls-dec17",
   "date": "2026-12-17",
   "day": "Thu 17 Dec",
@@ -152,6 +97,17 @@
   "priority": "Medium",
   "source": "Carlsberg India red herring prospectus; price band and size reported by Reuters",
   "source_url": "https://carlsbergindia.com/media/fnhp1h4a/rhp-filing-version-ii-signed.pdf#page=1"
+ },
+ {
+  "id": "e-ipos-dec17",
+  "date": "2026-12-17",
+  "day": "Thu 17 Dec",
+  "time_ist": "Subscription opens",
+  "event": "Appl Containers (₹307 crore, ₹774–819), Hotel Polo Towers (about ₹418 crore, ₹235–268) and Ujin Pharma (up to ₹293 crore, ₹145–153) IPOs open; all close 21 Dec",
+  "affects": "Primary market",
+  "priority": "Background",
+  "source": "IPO Ji",
+  "source_url": "https://www.ipoji.com/blog/mainboard-ipos-16-17-december-2026/"
  },
  {
   "id": "e-micron-dec18",
@@ -231,6 +187,17 @@
   "source_url": "https://groww.in/blog/atomberg-technologies-ipo-day-3-subscription-status-timeline-and-key-issue-details"
  },
  {
+  "id": "e-svatantra-close",
+  "date": "2026-12-18",
+  "day": "Fri 18 Dec",
+  "time_ist": "Subscription closes",
+  "event": "Svatantra Microfin (₹2,116 crore) and Sillverton Industries (₹425 crore) IPOs close",
+  "affects": "Primary market, NBFCs",
+  "priority": "Background",
+  "source": "IPO Ji",
+  "source_url": "https://www.ipoji.com/blog/mainboard-ipos-16-17-december-2026/"
+ },
+ {
   "id": "e-sensex-dec21-effective",
   "date": "2026-12-21",
   "day": "Mon 21 Dec",
@@ -240,6 +207,17 @@
   "priority": "Medium",
   "source": "BSE Index Services reconstitution notice",
   "source_url": "https://www.bseindices.com/Downloads/MediaRelease/Reconstitutionofindices20112026_20262011.pdf#page=1"
+ },
+ {
+  "id": "e-china-lpr-dec21",
+  "date": "2026-12-21",
+  "day": "Mon 21 Dec",
+  "time_ist": "Time to be confirmed",
+  "event": "China rate decision",
+  "affects": "Asian markets, metals",
+  "priority": "Background",
+  "source": "Saxo Morning Brew, 16 Dec",
+  "source_url": "https://www.home.saxo/en-ch/content/articles/morning-brew/morning-brew-december-16-2026-16122026"
  },
  {
   "id": "e-sebi-board-dec22",
@@ -262,5 +240,27 @@
   "priority": "High",
   "source": "NSE index-derivatives expiry trading hours",
   "source_url": "https://nsearchives.nseindia.com/web/mediaattachment/2026-11/FAQs_for_CM_and_FO_FOR_CAS_2.0_20261109152618.pdf#page=5"
+ },
+ {
+  "id": "e-svatantra-list",
+  "date": "2026-12-23",
+  "day": "Wed 23 Dec",
+  "time_ist": "Listing day (tentative)",
+  "event": "Svatantra Microfin due to list on NSE and BSE",
+  "affects": "Primary market, NBFCs",
+  "priority": "Background",
+  "source": "Univest",
+  "source_url": "https://univest.in/blogs/svatantra-microfin-initial-public-offering-day-1-subscription-16-december-2026"
+ },
+ {
+  "id": "e-christmas",
+  "date": "2026-12-25",
+  "day": "Fri 25 Dec",
+  "time_ist": "Closed",
+  "event": "NSE holiday: Christmas",
+  "affects": "All segments",
+  "priority": "Medium",
+  "source": "NSE circular FAOP71777",
+  "source_url": "https://nsearchives.nseindia.com/content/circulars/FAOP71777.pdf"
  }
 ]

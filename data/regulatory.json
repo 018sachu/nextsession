@@ -84,18 +84,16 @@
   "alt_url": "https://www.angelone.in/news/stocks/bse-share-price-gains-nearly-2-receives-sebi-approval-to-launch-msci-bse-india-index-derivatives"
  },
  {
-  "id": "r-reit-3dec",
-  "date": "2026-12-03",
+  "id": "r-mii-subs-1dec",
+  "date": "2026-12-01",
   "type": "Circular",
-  "title": "Revised exit-offer rules when a REIT sponsor changes",
-  "summary": "SEBI revised the exit offer process for REIT unitholders who vote against a change in sponsor, setting fixed timelines for the tender and payment.",
-  "affects": "Listed REITs, their sponsors and unitholders",
-  "effective": "Immediately",
-  "impact": "Background",
-  "source": "SEBI circular",
-  "source_url": "https://www.sebi.gov.in/legal/circulars/dec-2026/review-of-framework-related-to-exit-offer-in-case-of-change-in-sponsor-for-reits-_84390.html",
-  "alt_source": "Corplaw Updates",
-  "alt_url": "https://www.corplawupdates.in/updates/sebi-reit-circular-2026-exit-offer-sponsor-change"
+  "title": "Technology and cyber rules extended to exchange subsidiaries",
+  "summary": "Subsidiaries of exchanges, clearing corporations and depositories must follow the parent’s IT and cybersecurity framework if they carry out the parent’s regulated work, handle its data or share its infrastructure. Only those caught by the shared-infrastructure test alone can seek an exemption.",
+  "affects": "BSE, MCX, CDSL and other market infrastructure institutions",
+  "effective": "1 Apr 2027",
+  "impact": "Medium",
+  "source": "Corplaw Updates",
+  "source_url": "https://www.corplawupdates.in/updates/sebi-technology-governance-framework-mii-subsidiaries-2026"
  },
  {
   "id": "r1",
