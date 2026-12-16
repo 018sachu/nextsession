@@ -25,23 +25,23 @@
   "id": "e-patanjali-dec16",
   "date": "2026-12-16",
   "day": "Wed 16 Dec",
-  "time_ist": "Outcome awaited",
-  "event": "Patanjali Foods board considers an equity share buyback",
+  "time_ist": "After market (reported)",
+  "event": "Patanjali Foods board: open-market buyback of up to ₹965 crore at no more than ₹400 a share, per a summary of its BSE filing",
   "affects": "Patanjali Foods",
   "priority": "Medium",
-  "source": "Patanjali Foods NSE filing, 13 Dec at 22:09 IST",
-  "source_url": "https://archives.nseindia.com/corporate/RUCHI_13122026220927_Letter_to_SE.pdf"
+  "source": "Perivis summary of the BSE filing",
+  "source_url": "https://blog.perivis.com/2026/12/16/patanjali-foods-buyback-approval/"
  },
  {
   "id": "e-india-eu-fta-dec16",
   "date": "2026-12-16",
   "day": "Wed 16 Dec",
-  "time_ist": "20:30 (confirmation awaited)",
-  "event": "EU–India trade agreement scheduled for signature in Brussels",
+  "time_ist": "Evening (signed)",
+  "event": "EU–India free trade agreement signed in Brussels",
   "affects": "Exporters, autos and industrial goods. The European Parliament must still approve it. Reports on when it takes effect range from March 2027 to about 1 June 2027.",
   "priority": "High",
-  "source": "ANI via The Tribune, 15 Dec",
-  "source_url": "https://www.tribuneindia.com/news/business/india-eu-to-sign-free-trade-agreement-in-brussels-tomorrow-at-830-pm-ist"
+  "source": "Business Today, 16 Dec at 21:06 IST",
+  "source_url": "https://www.businesstoday.in/latest/economy/story/its-a-hat-trick-india-seals-eu-trade-deal-third-agreement-in-four-days-573848-2026-12-16"
  },
  {
   "id": "e-accenture-dec17",

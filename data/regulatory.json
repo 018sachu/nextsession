@@ -1,5 +1,19 @@
 [
  {
+  "id": "r-bullion-vault-15dec",
+  "date": "2026-12-15",
+  "type": "Circular",
+  "title": "SEBI extends bullion vaulting rules to gold ETFs and derivatives",
+  "summary": "One set of vaulting rules will cover gold held for electronic gold receipts, bullion ETFs and bullion derivatives, including insurance, physical checks and investor compensation. Exchanges, clearing corporations, depositories, fund houses and custodians must update their systems.",
+  "affects": "Bullion ETFs, commodity exchanges including MCX, vault managers, custodians",
+  "effective": "7 Jan 2027",
+  "impact": "Medium",
+  "source": "ANI via The Tribune",
+  "source_url": "https://www.tribuneindia.com/news/business/sebi-updates-framework-for-electronic-gold-receipts-and-vaulting-services",
+  "alt_source": "NDTV Profit via TheReader",
+  "alt_url": "https://thereader.ai/news/market/is-the-gold-behind-your-etf-really-there-sebi-tightens-rules-on-bullion-vaults-from-jan-7-6b228d03b25e6a3110943ae8"
+ },
+ {
   "id": "r-amc-pay-15dec",
   "date": "2026-12-15",
   "type": "Circular",
@@ -50,20 +64,6 @@
   "impact": "Medium",
   "source": "TaxGuru",
   "source_url": "https://taxguru.in/sebi/sebi-proposes-review-financial-disincentives-error-account-transactions.html",
-  "alt_source": "Corplaw Updates",
-  "alt_url": "https://www.corplawupdates.in/category/sebi"
- },
- {
-  "id": "r-esg-10dec",
-  "date": "2026-12-10",
-  "type": "Consultation paper",
-  "title": "Standalone rules proposed for ESG rating providers",
-  "summary": "SEBI proposed separate regulations and a simpler framework for ESG rating providers, with comments due by 24 January 2027.",
-  "affects": "ESG rating providers, listed companies",
-  "effective": "Comments by 24 Jan 2027",
-  "impact": "Background",
-  "source": "TaxGuru",
-  "source_url": "https://taxguru.in/sebi/sebi-proposes-standalone-esg-rating-providers-regulations-simplified-regulatory-framework.html",
   "alt_source": "Corplaw Updates",
   "alt_url": "https://www.corplawupdates.in/category/sebi"
  },
