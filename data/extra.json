@@ -737,36 +737,36 @@
    "change": 0.005,
    "change_pct": null,
    "good_when": "none",
-   "as_of": "16 Dec, midday trade (Trading Economics; checked around 13:08 IST, quote time not shown)",
+   "as_of": "16 Dec, early-afternoon trade (Trading Economics; checked around 14:10 IST, quote time not shown)",
    "note": "Change is on the day, in percentage points. From the cross-market table on the linked page.",
    "source": "Trading Economics",
-   "source_url": "https://tradingeconomics.com/commodity/brent-crude-oil"
+   "source_url": "https://tradingeconomics.com/hong-kong/stock-market"
   },
   {
    "id": "dxy",
    "group": "Global macro",
    "name": "US dollar index",
-   "level": 106.0,
-   "change": 0.28,
-   "change_pct": 0.27,
+   "level": 106.07,
+   "change": 0.35,
+   "change_pct": 0.33,
    "good_when": "down",
-   "as_of": "16 Dec, midday trade (Trading Economics; checked around 13:08 IST, quote time not shown)",
+   "as_of": "16 Dec, early-afternoon trade (Trading Economics; checked around 14:10 IST, quote time not shown)",
    "note": "Level and change are from the cross-market table on the linked page.",
    "source": "Trading Economics",
-   "source_url": "https://tradingeconomics.com/commodity/brent-crude-oil"
+   "source_url": "https://tradingeconomics.com/hong-kong/stock-market"
   },
   {
    "id": "gold",
    "group": "Global macro",
    "name": "Gold spot ($/oz)",
-   "level": 3679.45,
-   "change": -24.57,
-   "change_pct": -0.66,
+   "level": 3677.26,
+   "change": -26.76,
+   "change_pct": -0.72,
    "good_when": "none",
-   "as_of": "16 Dec, midday trade (Trading Economics; checked around 13:08 IST, quote time not shown)",
+   "as_of": "16 Dec, early-afternoon trade (Trading Economics; checked around 14:10 IST, quote time not shown)",
    "note": "Level and change are from the cross-market table on the linked page. This is spot gold; futures trade at a different level.",
    "source": "Trading Economics",
-   "source_url": "https://tradingeconomics.com/commodity/brent-crude-oil"
+   "source_url": "https://tradingeconomics.com/hong-kong/stock-market"
   },
   {
    "id": "usvix",

@@ -4,11 +4,11 @@
   "date": "2026-12-16",
   "day": "Wed 16 Dec",
   "time_ist": "19:00",
-  "event": "US November retail sales",
+  "event": "US November retail sales (consensus: no change; October +0.2%)",
   "affects": "US yields, dollar and global equities",
   "priority": "Medium",
-  "source": "US Census Bureau",
-  "source_url": "https://www.census.gov/retail/release_schedule.html"
+  "source": "US Census Bureau schedule; ATFX for the consensus",
+  "source_url": "https://www.atfxcapital.com/en/analysis/market-news/20261216-daily-market-highlight"
  },
  {
   "id": "e-sebi-fpo",
@@ -58,12 +58,12 @@
   "id": "e-flash-pmi",
   "date": "2026-12-16",
   "day": "Wed 16 Dec",
-  "time_ist": "14:00–20:15",
-  "event": "December flash PMIs for Germany, the euro zone, the UK and the US",
+  "time_ist": "14:30–20:15",
+  "event": "December flash PMIs for the euro zone, the UK and the US. Already out: Germany composite 53.1 (November 55.9), France 46.0 (November 47.1)",
   "affects": "Global equities, dollar",
   "priority": "Medium",
-  "source": "LiteFinance weekly calendar",
-  "source_url": "https://www.litefinance.org/blog/analysts-opinions/weekly-economic-calendar-for-14122026-20122026/"
+  "source": "MLQ News",
+  "source_url": "https://mlq.ai/news/german-and-french-flash-pmis-miss-forecasts-as-france-shrinks-faster/"
  },
  {
   "id": "e-patanjali-dec16",
