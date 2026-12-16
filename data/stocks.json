@@ -12,9 +12,9 @@
   "watch": "Any exchange filing from the bank on its exposure and asset quality.",
   "source": "Business Upturn, 16 Dec at 09:58 IST; EquityBulls for the CreditAccess figures",
   "source_url": "https://businessupturn.com/finance/stock-market/why-is-bank-of-maharashtra-down-8-explained/",
-  "last": null,
-  "prev": null,
-  "pct": null
+  "last": 104.26,
+  "prev": 103.98,
+  "pct": 0.27
  },
  {
   "symbol": "UJJIVANSFB",
@@ -28,9 +28,9 @@
   "watch": "The bank’s own collection and asset-quality figures, and news on a permanent chief executive.",
   "source": "Business Upturn, updated 16 Dec at 10:11 IST; Business Standard for the day’s low",
   "source_url": "https://businessupturn.com/finance/stock-market/why-is-ujjivan-small-finance-bank-down-4-explained/",
-  "last": null,
-  "prev": null,
-  "pct": null
+  "last": 52.25,
+  "prev": 52.04,
+  "pct": 0.4
  },
  {
   "symbol": "PNB",
