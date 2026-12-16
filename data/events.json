@@ -33,6 +33,17 @@
   "source_url": "https://www.ecb.europa.eu/press/calendars/weekly/html/index.en.html"
  },
  {
+  "id": "e-us-claims-dec17",
+  "date": "2026-12-17",
+  "day": "Thu 17 Dec",
+  "time_ist": "19:00",
+  "event": "US weekly jobless claims and November housing starts",
+  "affects": "US yields, dollar",
+  "priority": "Background",
+  "source": "TD Economics",
+  "source_url": "https://economics.td.com/domains/economics.td.com/documents/reports/bottom-line/tables/2026-12-11/upcoming.htm"
+ },
+ {
   "id": "e-us-export-controls-dec17",
   "date": "2026-12-17",
   "day": "Thu 17 Dec",
