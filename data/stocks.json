@@ -52,20 +52,21 @@
   "pct": -4.37
  },
  {
-  "symbol": "UJJIVANSFB",
-  "name": "Ujjivan Small Finance Bank",
+  "symbol": "TVSMOTOR",
+  "name": "TVS Motor Company",
   "tags": [
-   "Microfinance stress"
+   "Promoter family",
+   "Legal"
   ],
-  "impact": "High",
-  "headline": "Ujjivan Small Finance Bank drops to a 52-week low",
-  "detail": "The shares touched ₹48.80 on Wednesday, down about 6.6% and a 52-week low, then recovered to close at ₹51.16 (-2.09%). Business Upturn cited the rise in late microfinance loans that CreditAccess Grameen disclosed for Maharashtra, and uncertainty over the bank’s change of leadership.",
-  "watch": "The bank’s own collection and asset-quality figures, and news on a permanent chief executive.",
-  "source": "Business Upturn, updated 16 Dec at 10:11 IST; Business Standard for the day’s low; NSE end-of-day file for the close",
-  "source_url": "https://businessupturn.com/finance/stock-market/why-is-ujjivan-small-finance-bank-down-4-explained/",
-  "last": 51.16,
-  "prev": 52.25,
-  "pct": -2.09
+  "impact": "Medium",
+  "headline": "Court reserves orders in TVS promoter family dispute",
+  "detail": "The Madras High Court on Wednesday reserved orders in Lakshmi Venu’s suit seeking a division of family assets held by the Venu Srinivasan branch, and assured her that her rights would be protected until the next hearing, Business Standard reported. The assets are put at about ₹1 trillion, mostly held through a family trust. NewsBytes says her claim covers parts of TVS Holdings, TVS Motor’s parent, and Sundaram-Clayton. Neither report names TVS Motor shares as directly in dispute.",
+  "watch": "The court’s decision on temporary relief, which NewsBytes expects in January, and any disclosure from TVS group companies.",
+  "source": "Business Standard, 16 Dec at 20:01 IST; NewsBytes, 16 Dec",
+  "source_url": "https://www.business-standard.com/companies/news/tvs-family-feud-madras-hc-assures-protection-of-lakshmi-venu-s-rights-126121601292_1.html",
+  "last": null,
+  "prev": null,
+  "pct": null
  },
  {
   "symbol": "MOTHERSON",

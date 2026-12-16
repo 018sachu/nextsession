@@ -157,14 +157,14 @@
   "id": "brent",
   "group": "Commodities & FX",
   "name": "Brent crude",
-  "level": 85.42,
-  "change": 2.25,
-  "change_pct": 2.71,
+  "level": 85.25,
+  "change": 2.08,
+  "change_pct": 2.5,
   "good_when": "down",
-  "as_of": "16 Dec, 21:15 IST (report time)",
+  "as_of": "16 Dec, 21:42 IST (11:12 a.m. New York)",
   "note": "Change is versus Tuesday’s settlement of $83.17, which Reuters called the lowest close since 6 August.",
-  "source": "FinScans, citing OilPrice.com",
-  "source_url": "https://finscans.com/news/2026/12/16/wti-and-brent-rally-as-eia-reports-21-million-barrel-crude"
+  "source": "Reuters via Euronext",
+  "source_url": "https://live.euronext.com/en/financial-news/oil-prices-rise-more-2-us-crude-stock-draw-middle-east-tanker-attacks"
  },
  {
   "id": "usdinr",
@@ -187,10 +187,10 @@
   "change": null,
   "change_pct": null,
   "good_when": "up",
-  "as_of": "16 Dec cash session (provisional, collected 19:00 IST)",
-  "note": "Foreign institutions bought ₹15,165.96 crore and sold ₹13,181.55 crore. Two other trackers, Chartix and Tapetide, show the same rounded figures.",
-  "source": "Market Dekho",
-  "source_url": "https://market-dekho.com/fii-dii-data"
+  "as_of": "16 Dec cash session (provisional)",
+  "note": "Foreign institutions bought ₹15,165.96 crore and sold ₹13,181.55 crore, a third straight session of net buying, CNBC-TV18 reported from exchange data.",
+  "source": "CNBC-TV18 via TradingView",
+  "source_url": "https://www.tradingview.com/news/cnbctv:24ec54fb8094b:0/"
  },
  {
   "id": "dii",
@@ -200,10 +200,10 @@
   "change": null,
   "change_pct": null,
   "good_when": "up",
-  "as_of": "16 Dec cash session (provisional, collected 19:00 IST)",
-  "note": "Domestic institutions bought ₹16,890.94 crore and sold ₹17,317.30 crore. Two other trackers, Chartix and Tapetide, show the same rounded figures.",
-  "source": "Market Dekho",
-  "source_url": "https://market-dekho.com/fii-dii-data"
+  "as_of": "16 Dec cash session (provisional)",
+  "note": "Domestic institutions bought ₹16,890.94 crore and sold ₹17,317.30 crore, CNBC-TV18 reported from exchange data.",
+  "source": "CNBC-TV18 via TradingView",
+  "source_url": "https://www.tradingview.com/news/cnbctv:24ec54fb8094b:0/"
  },
  {
   "id": "maxpain",

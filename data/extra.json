@@ -426,8 +426,8 @@
   }
  ],
  "flows_src": {
-  "name": "December totals through 16 Dec (provisional; 16 Dec via Market Dekho, 15 Dec via Quantsapp, 14 Dec NSE, 10–11 Dec via CNBC-TV18; historical through 8 Dec via Tapetide)",
-  "url": "https://market-dekho.com/fii-dii-data",
+  "name": "December totals through 16 Dec (provisional; 16 Dec via CNBC-TV18, 15 Dec via Quantsapp, 14 Dec NSE, 10–11 Dec via CNBC-TV18; historical through 8 Dec via Tapetide)",
+  "url": "https://www.tradingview.com/news/cnbctv:24ec54fb8094b:0/",
   "mtd_fii": 3541.28,
   "mtd_dii": 23606.51
  },
@@ -777,15 +777,15 @@
    "id": "usvix",
    "group": "Global macro",
    "name": "US VIX",
-   "level": 24.32,
-   "change": -1.08,
-   "change_pct": -4.25,
+   "level": 25.24,
+   "change": -0.16,
+   "change_pct": -0.63,
    "good_when": "down",
-   "as_of": "16 Dec, about 19:50 IST (just before the US open)",
+   "as_of": "16 Dec, about 21:00 IST (US morning; report time)",
    "note": "Change is versus Tuesday’s close of 25.40.",
-   "source": "Yahoo Finance",
-   "source_url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-16-dow-sp-500-nasdaq-093640971.html",
-   "quote_at": "2026-12-16T19:50:00+05:30"
+   "source": "Around Prague, from Yahoo Finance data",
+   "source_url": "https://aroundprague.cz/en/news/us/stock-market-today-nasdaq-rises-1-and-s-p-500-gains-0-5-as-dow-slips-66-points",
+   "quote_at": "2026-12-16T21:02:00+05:30"
   },
   {
    "id": "es-dec",
