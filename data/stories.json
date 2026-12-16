@@ -3,17 +3,17 @@
   "id": "t-close-dec16",
   "priority": "High",
   "headline": "Nifty closes 0.9% lower at 25,666.70 as PSU banks and IT fall",
-  "what": "The Nifty 50 fell 233.90 points (-0.90%) to 25,666.70 on Wednesday and the Sensex 923.40 points (-1.09%) to 83,536.51, DSIJ and ANI reported. Some reports carry 25,652.20 and 83,530.66, timed around 15:30 IST. NSE’s end-of-day file was not out when this was checked, so the market tables still show Tuesday. Nifty PSU Bank lost 3.75%, Nifty IT 2.71%, Nifty Auto 1.27% and Nifty Bank 1.30%; Nifty FMCG rose 0.28%. HCL Technologies (-4.37%), State Bank of India (-4.06%), Infosys (-3.12%), TCS (-2.58%) and Reliance (-2.44%) were among the biggest losers, while Sun Pharma gained 2.04%. Midcap 100 fell 0.78% and Smallcap 100 0.84%. At 15:46 IST, 1,180 NSE stocks were up and 2,427 down, and 177 were at 52-week lows. India VIX was at 14.68, up about 3%, in a 15:45 IST report. Tata Motors Passenger Vehicles signed a preliminary agreement with Gujarat for a ₹4,000 crore plant at Sanand.",
+  "what": "The Nifty 50 fell 233.90 points (-0.90%) to 25,666.70 on Wednesday and the Sensex 922.59 points (-1.09%) to 83,537.32, Business Standard and PTI reported. Some reports carry 25,652.20 and 83,530.66, timed around 15:30 IST. NSE’s end-of-day file was not out when this was checked, so the market tables still show Tuesday. Nifty PSU Bank lost 3.75%, Nifty IT 2.71%, Nifty Auto 1.27% and Nifty Bank 1.30%; Nifty FMCG rose 0.28%. HCL Technologies (-4.37%), State Bank of India (-4.06%), Infosys (-3.12%), TCS (-2.58%) and Reliance (-2.44%) were among the biggest losers, while Sun Pharma gained 2.04%. Midcap 100 fell 0.78% and Smallcap 100 0.84%. At 15:46 IST, 1,180 NSE stocks were up and 2,427 down, and 177 were at 52-week lows. India VIX was at 14.68, up about 3%, in a 15:45 IST report. Tata Motors Passenger Vehicles signed a preliminary agreement with Gujarat for a ₹4,000 crore plant at Sanand.",
   "who": "Nifty and Bank Nifty traders, state-run banks and IT services companies.",
   "why": "Reports cited weak global technology shares, inflation, expected rate increases by major central banks and uncertainty over final US tariff terms. Business Today said Jefferies cut Indian IT to underweight on Monday.",
   "watch": "NSE’s end-of-day file, Wednesday’s institutional flows and the 17 December F&O ban list, all due this evening.",
   "symbols": "NIFTY, BANKNIFTY, SENSEX",
-  "source": "DSIJ, 16:05 IST, for closes, sectors, stocks and breadth; ANI via Punjab Kesari for the closes; Business Standard and Upstox for the 15:30 readings; ChiniMandi for VIX; Business Today on IT; Trade Brains for Tata Motors",
+  "source": "Business Standard and PTI for the closes; DSIJ, 16:05 IST, for sectors, stocks and breadth; Business Standard and Upstox for the 15:30 readings; ChiniMandi for VIX; Business Today on IT; Trade Brains for Tata Motors",
   "source_url": "https://insights.dsij.in/dsijarticledetail/closing-bell-sensex-plunges-over-900-points-nifty-50-falls-below-25700-psu-bank-stocks-tumble-375-61034",
   "event_time": "Wed 16 Dec, market close",
   "section": "top",
   "rank": 1,
-  "updated": "Wed 16 Dec 2026, 16:13 IST"
+  "updated": "Wed 16 Dec 2026, 17:10 IST"
  },
  {
   "id": "t-psu-pension",
@@ -29,23 +29,23 @@
   "source": "DSIJ for closing moves; Business Today for intraday prices and loan figures; IANS via Social News XYZ for the recovery suspension; Supreme Court judgment, 2026 INSC 1345",
   "source_url": "https://www.businesstoday.in/markets/stocks/story/bank-of-maharashtra-boi-central-bank-pnb-union-bank-shares-tumble-up-to-12-heres-why-573664-2026-12-16",
   "event_time": "Wed 16 Dec (share prices); Tue 15 Dec (relief package); Fri 11 Dec (judgment)",
-  "updated": "Wed 16 Dec 2026, 16:13 IST"
+  "updated": "Wed 16 Dec 2026, 17:10 IST"
  },
  {
   "id": "t-global-dec16",
   "section": "top",
   "rank": 3,
   "priority": "High",
-  "headline": "US futures rise after two down days; Nvidia’s China supply in focus",
-  "what": "US index futures were higher before Wednesday’s open: S&P 500 futures were up 0.79%, Nasdaq-100 futures 1.16% and Dow futures 0.38% at about 15:21 IST. On Tuesday the S&P 500 had lost 1.30% to 6,893.46, the Dow 1.62% to 47,713.51 and the Nasdaq Composite 0.87% to 23,106.43. Nvidia was up about 5.9% before the open, PreMarket Daily said, after a report of talks on a guarantee for data-centre loans. Reuters reported on Tuesday, citing sources, that Nvidia had suspended shipments to China of several AI chips that meet US export rules. China’s account of Tuesday’s Trump–Xi dinner said the US is willing to export more chips to China; the White House had issued no statement on the dinner, ABC News reported. The US–China trade truce runs to 10 January. Asian markets closed mixed: the Kospi rose 0.59% to 5,039.69, while the Nikkei 225 fell 0.28% to 58,033.11, the Hang Seng 0.77% to 21,956.81, its lowest close since late April, and the Shanghai Composite 0.15% to 3,622.14. European shares opened lower for a fifth day.",
+  "headline": "US futures trim gains after two down days; Nvidia in focus",
+  "what": "US index futures were higher before Wednesday’s open: S&P 500 futures were up 0.52%, Nasdaq-100 futures 0.92% and Dow futures 0.11% at 16:42 IST, smaller gains than an hour earlier. On Tuesday the S&P 500 had lost 1.30% to 6,893.46, the Dow 1.62% to 47,713.51 and the Nasdaq Composite 0.87% to 23,106.43. Nvidia was higher before the open, though reports differ on how much: about 1.2% to 1.5% in some, 5.9% in PreMarket Daily, which tied it to talks on a guarantee for data-centre loans. Reuters reported on Tuesday, citing sources, that Nvidia had suspended shipments to China of several AI chips that meet US export rules. China’s account of Tuesday’s Trump–Xi dinner said the US is willing to export more chips to China; the White House had issued no statement on the dinner, ABC News reported. The US–China trade truce runs to 10 January. Asian markets closed mixed: the Kospi rose 0.59% to 5,039.69, while the Nikkei 225 fell 0.28% to 58,033.11, the Hang Seng 0.77% to 21,956.81, its lowest close since late April, and the Shanghai Composite 0.15% to 3,622.14. European shares opened lower for a fifth day.",
   "who": "Indian IT services, metals and other globally linked stocks.",
   "why": "Moves in global technology shares and US yields can affect Indian IT stocks and foreign flows. The US 10-year yield was at 4.839%.",
   "watch": "US retail sales at 19:00 IST (consensus: no change on the month), Wednesday’s US close, and Thursday’s Senate hearing on chip export controls.",
   "symbols": "NIFTY, NIFTY IT",
-  "source": "Regards of Wall Street for futures and yields; PreMarket Daily for Nvidia; Reuters via CNBC for the China shipments; ABC News for the dinner; Yahoo Finance for US closes, retail sales consensus and Europe; Trading Economics for the Hang Seng low; The Korea Times, HK MoneyClub and Longbridge for Asian closes",
+  "source": "MLQ News for futures; Regards of Wall Street for yields; Investing.com, Yahoo Finance and PreMarket Daily for Nvidia; Reuters via CNBC for the China shipments; ABC News for the dinner; Yahoo Finance for US closes, retail sales consensus and Europe; Trading Economics for the Hang Seng low; The Korea Times, HK MoneyClub and Longbridge for Asian closes",
   "source_url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-16-dow-sp-500-nasdaq-093640971.html",
-  "event_time": "Wed 16 Dec, about 15:21 IST (US futures); Asian closes by 13:38 IST",
-  "updated": "Wed 16 Dec 2026, 16:13 IST"
+  "event_time": "Wed 16 Dec, 16:42 IST (US futures); Asian closes by 13:38 IST",
+  "updated": "Wed 16 Dec 2026, 17:10 IST"
  },
  {
   "id": "t-eu-india-fta",
@@ -53,15 +53,15 @@
   "rank": 4,
   "priority": "High",
   "headline": "EU–India trade pact due to be signed at 20:30 IST on Wednesday",
-  "what": "The signing is set for 20:30 IST on Wednesday 16 December in Brussels, ANI reported, so Thursday is the first Indian session after it. It had not been confirmed when this was checked. Deccan Herald says tariffs would be cut on 99% of Indian exports to the EU and more than 97% of EU exports to India. PTI reports that about $33 billion of Indian exports now taxed at up to 10% would move to zero duty on the first day. India would let in up to 100,000 EU-made petrol, diesel and hybrid cars a year at reduced duty, rising to 160,000 from the tenth year, and only for cars priced above €15,000. A separate investment protection pact will not be signed alongside it, Reuters reported, citing industry sources. EUalive says Indian steel gets no exemption from the EU’s carbon border levy.",
+  "what": "The signing is set for 20:30 IST on Wednesday 16 December in Brussels, ANI reported, so Thursday is the first Indian session after it. Prime Minister Modi had arrived in Brussels for it, PTI reported at 15:59 IST; the signing itself had not been confirmed when this was checked. Deccan Herald says tariffs would be cut on 99% of Indian exports to the EU and more than 97% of EU exports to India. PTI reports that about $33 billion of Indian exports now taxed at up to 10% would move to zero duty on the first day. India would let in up to 100,000 EU-made petrol, diesel and hybrid cars a year at reduced duty, rising to 160,000 from the tenth year, and only for cars priced above €15,000. A separate investment protection pact will not be signed alongside it, Reuters reported, citing industry sources. EUalive says Indian steel gets no exemption from the EU’s carbon border levy.",
   "who": "Textile, leather, pharmaceutical, chemical and engineering exporters, carmakers, steelmakers and alcoholic-drinks companies.",
   "why": "The agreement changes market access in both directions. Signing does not bring it into force: the European Parliament must still approve it. Reports differ on timing. PTI expects it to take effect in March or April 2027. Open magazine cites the chair of the Parliament’s trade committee as expecting the final vote in April or May and a start around 1 June.",
   "watch": "The signing itself, the published tariff schedules and any date for provisional application.",
   "symbols": "NIFTY, NIFTY AUTO",
-  "source": "ANI via The Tribune on the signing time; Deccan Herald, 16 Dec at 14:52 IST, on coverage; PTI via Business Standard on terms; EUalive on the carbon levy; Open magazine on the approval timeline; Reuters via Free Press Journal on the investment pact",
+  "source": "ANI via The Tribune on the signing time; PTI via Daily Excelsior on the arrival; Deccan Herald, 16 Dec at 14:52 IST, on coverage; PTI via Business Standard on terms; EUalive on the carbon levy; Open magazine on the approval timeline; Reuters via Free Press Journal on the investment pact",
   "source_url": "https://www.tribuneindia.com/news/business/india-eu-to-sign-free-trade-agreement-in-brussels-tomorrow-at-830-pm-ist",
   "event_time": "Wed 16 Dec, 20:30 IST",
-  "updated": "Wed 16 Dec 2026, 16:13 IST"
+  "updated": "Wed 16 Dec 2026, 17:10 IST"
  },
  {
   "id": "b-central-banks-dec17",
@@ -77,7 +77,7 @@
   "source": "MLQ News, citing investingLive, for UK inflation and Bank of England odds; Saxo, 15 Dec, for ECB and Bank of Japan pricing; Yahoo Finance for expectations",
   "source_url": "https://mlq.ai/news/european-stocks-fall-05-at-the-open-as-the-pound-slides-after-uk-cpi/",
   "event_time": "Thu 17 Dec and Fri 18 Dec",
-  "updated": "Wed 16 Dec 2026, 16:13 IST"
+  "updated": "Wed 16 Dec 2026, 17:10 IST"
  },
  {
   "id": "t-oil",
@@ -85,15 +85,15 @@
   "rank": 1,
   "priority": "High",
   "headline": "Brent rises to about $84 after Tuesday’s four-month low",
-  "what": "Brent was at $84.01 a barrel, up 1.02%, in a 15:33 IST report on Wednesday. It had settled at $83.17 on Tuesday, down 1.9%, which Reuters called the lowest close since 6 August. Reports linked that fall to weaker demand and an expected 2027 surplus, which outweighed a Saudi output cut in November and tanker fires near the Strait of Hormuz. American Petroleum Institute figures showed US crude stocks fell 1.43 million barrels in the week to 11 December, against an expected rise of 0.5 million, OilPrice.com reported. Petronet LNG closed down 4.90% at ₹330.90 on Tuesday after saying QatarEnergy’s 2027 delivery plan cuts annual volumes by one-third; it has not quantified the financial impact. GAIL closed down 7.08% at ₹186.65 on Tuesday after a JPMorgan downgrade.",
+  "what": "Brent was at $84.22 a barrel, up 1.26%, at 16:42 IST on Wednesday. It had settled at $83.17 on Tuesday, down 1.9%, which Reuters called the lowest close since 6 August. Reports linked that fall to weaker demand and an expected 2027 surplus, which outweighed a Saudi output cut in November and tanker fires near the Strait of Hormuz. American Petroleum Institute figures showed US crude stocks fell 1.43 million barrels in the week to 11 December, against an expected rise of 0.5 million, OilPrice.com reported. Petronet LNG closed down 4.90% at ₹330.90 on Tuesday after saying QatarEnergy’s 2027 delivery plan cuts annual volumes by one-third; it has not quantified the financial impact. GAIL closed down 7.08% at ₹186.65 on Tuesday after a JPMorgan downgrade.",
   "who": "Petronet LNG, its customers GAIL, Indian Oil and BPCL, and other firms exposed to energy prices",
   "why": "The LNG reduction affects contracted supplies to India. Crude prices feed into the import bill and the rupee.",
   "watch": "Replacement LNG supply, any Petronet estimate of the financial impact, and tanker traffic through Hormuz.",
   "symbols": "PETRONET, GAIL, IOC, BPCL, USDINR",
-  "source": "PreMarket Daily for Wednesday’s price; Reuters via Yahoo Finance for the settlement; OilPrice.com for US stocks; NSE end-of-day file for share prices; Petronet LNG NSE filing; Business Upturn on the downgrade",
+  "source": "MLQ News for Wednesday’s price; Reuters via Yahoo Finance for the settlement; OilPrice.com for US stocks; NSE end-of-day file for share prices; Petronet LNG NSE filing; Business Upturn on the downgrade",
   "source_url": "https://finance.yahoo.com/energy/articles/oil-prices-fall-four-month-202712970.html",
-  "event_time": "Wed 16 Dec, 15:33 IST (Brent); Tue 15 Dec (settlement)",
-  "updated": "Wed 16 Dec 2026, 16:13 IST"
+  "event_time": "Wed 16 Dec, 16:42 IST (Brent); Tue 15 Dec (settlement)",
+  "updated": "Wed 16 Dec 2026, 17:10 IST"
  },
  {
   "id": "t-nov-trade-gap",
@@ -104,12 +104,12 @@
   "what": "Commerce department data released on Monday put November’s merchandise trade gap at $49.63 billion, up from about $39.9 billion in October and about $25 billion a year earlier. Imports rose 45.65% from a year earlier to $91.71 billion, while exports rose 11.2% to $42.08 billion. Gold imports were up about 141% at $9.68 billion, and petroleum imports nearly doubled to $26.82 billion. The services surplus was estimated at about $16.1 billion.",
   "who": "The rupee, oil importers, jewellers and exporters.",
   "why": "A wider gap raises the country’s need for dollars. ICRA’s chief economist expects the current account deficit to exceed 3% of GDP in the December quarter. The commerce secretary put part of the import rise down to festival timing.",
-  "watch": "The rupee, which ChiniMandi put at 92.09 a dollar at 15:45 IST on Wednesday against a previous close of 92.00, and the RBI’s final services trade data later in December.",
+  "watch": "The rupee, which PTI said settled at a provisional 92.11 a dollar on Wednesday, 12 paise weaker, and the RBI’s final services trade data later in December.",
   "symbols": "NIFTY, USDINR",
-  "source": "Deccan Herald; Business Standard for the services estimate and ICRA view; ChiniMandi for the rupee",
+  "source": "Deccan Herald; Business Standard for the services estimate and ICRA view; PTI via The Sen Times for the rupee",
   "source_url": "https://www.deccanherald.com/business/indias-trade-deficit-widens-to-record-496-billion-in-november-4254180",
   "event_time": "Mon 14 Dec (data release)",
-  "updated": "Wed 16 Dec 2026, 16:13 IST"
+  "updated": "Wed 16 Dec 2026, 17:10 IST"
  },
  {
   "id": "t-cpi",
@@ -125,7 +125,7 @@
   "source": "Business Standard for the flash PMI; MoSPI and a Reuters poll for inflation",
   "source_url": "https://www.business-standard.com/economy/news/india-s-flash-composite-pmi-rises-to-58-2-in-december-as-orders-pick-up-126121600274_1.html",
   "event_time": "Wed 16 Dec, 10:49 IST (PMI report); Mon 14 Dec, 16:00 IST (CPI)",
-  "updated": "Wed 16 Dec 2026, 16:13 IST"
+  "updated": "Wed 16 Dec 2026, 17:10 IST"
  },
  {
   "id": "b-us-trade-accenture",
@@ -141,6 +141,6 @@
   "event_time": "Thu 17 Dec, 17:30 IST (call)",
   "section": "background",
   "rank": 4,
-  "updated": "Wed 16 Dec 2026, 16:13 IST"
+  "updated": "Wed 16 Dec 2026, 17:10 IST"
  }
 ]
