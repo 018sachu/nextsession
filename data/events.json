@@ -1,53 +1,9 @@
 [
  {
-  "id": "e-us-retail-dec16",
-  "date": "2026-12-16",
-  "day": "Wed 16 Dec",
-  "time_ist": "19:00 (released)",
-  "event": "US November retail sales: unchanged on the month, as expected; October revised to +0.3%",
-  "affects": "US yields, dollar and global equities",
-  "priority": "Medium",
-  "source": "Trading Economics",
-  "source_url": "https://www.tradingeconomics.com/united-states/retail-sales"
- },
- {
-  "id": "e-flash-pmi",
-  "date": "2026-12-16",
-  "day": "Wed 16 Dec",
-  "time_ist": "20:15 (released)",
-  "event": "US December flash composite PMI: 51.3, down from 53.7 in November. Earlier: euro zone composite 51.3 (November 51.9), Germany 53.1, France 46.0",
-  "affects": "Global equities, dollar",
-  "priority": "Medium",
-  "source": "Trading Economics for the US; ActionForex for the euro zone",
-  "source_url": "https://tradingeconomics.com/united-states/composite-pmi"
- },
- {
-  "id": "e-patanjali-dec16",
-  "date": "2026-12-16",
-  "day": "Wed 16 Dec",
-  "time_ist": "After market (reported)",
-  "event": "Patanjali Foods board: open-market buyback of up to ₹965 crore at no more than ₹400 a share",
-  "affects": "Patanjali Foods",
-  "priority": "Medium",
-  "source": "Business Upturn, from the exchange filing",
-  "source_url": "https://businessupturn.com/business/patanjali-foods-approves-share-buyback-worth-inr-9-65-00-00-000/"
- },
- {
-  "id": "e-india-eu-fta-dec16",
-  "date": "2026-12-16",
-  "day": "Wed 16 Dec",
-  "time_ist": "Evening (signed)",
-  "event": "EU–India free trade agreement signed in Brussels",
-  "affects": "Exporters, autos and industrial goods. The European Parliament must still approve it. Reports on when it takes effect range from March 2027 to about 1 June 2027.",
-  "priority": "High",
-  "source": "Business Today, 16 Dec at 21:06 IST",
-  "source_url": "https://www.businesstoday.in/latest/economy/story/its-a-hat-trick-india-seals-eu-trade-deal-third-agreement-in-four-days-573848-2026-12-16"
- },
- {
   "id": "e-accenture-dec17",
   "date": "2026-12-17",
   "day": "Thu 17 Dec",
-  "time_ist": "17:30 call",
+  "time_ist": "18:30 call",
   "event": "Accenture quarterly earnings, with the release before the call",
   "affects": "Indian IT services and global tech sentiment",
   "priority": "Medium",
@@ -73,8 +29,8 @@
   "event": "European Central Bank rate decision (press conference 19:15 IST)",
   "affects": "Global yields, euro, FPI flows",
   "priority": "Medium",
-  "source": "Admiral Markets central bank calendar",
-  "source_url": "https://admiralmarkets.com/analytics/traders-blog/central-bank-decisions-december-2026-dates-times"
+  "source": "ECB weekly calendar",
+  "source_url": "https://www.ecb.europa.eu/press/calendars/weekly/html/index.en.html"
  },
  {
   "id": "e-us-export-controls-dec17",

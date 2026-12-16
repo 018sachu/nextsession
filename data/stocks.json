@@ -35,21 +35,20 @@
   "pct": -4.06
  },
  {
-  "symbol": "HCLTECH",
-  "name": "HCL Technologies",
+  "symbol": "APARINDS",
+  "name": "APAR Industries",
   "tags": [
-   "IT services",
-   "Sector sell-off"
+   "Acquisition"
   ],
   "impact": "High",
-  "headline": "HCL Technologies leads Nifty losers with a 4.37% fall",
-  "detail": "HCL Technologies fell 4.37% on Wednesday, the most in the Nifty 50, while Infosys lost 3.12% and TCS 2.58%, DSIJ reported. Nifty IT closed down 2.71%. Business Today cited a stronger rupee than in October, weak discretionary demand and AI uncertainty, and said Jefferies cut the sector to underweight on Monday.",
-  "watch": "Accenture’s quarterly results on Thursday, with a call at 17:30 IST, after the Indian cash close.",
-  "source": "DSIJ for closing moves; Business Today for the reasons cited",
-  "source_url": "https://insights.dsij.in/dsijarticledetail/closing-bell-sensex-plunges-over-900-points-nifty-50-falls-below-25700-psu-bank-stocks-tumble-375-61034",
-  "last": 1462.0,
-  "prev": 1528.8,
-  "pct": -4.37
+  "headline": "APAR agrees to buy control of Lamifil’s Belgian parent",
+  "detail": "APAR’s Singapore subsidiary agreed to acquire 50% plus one share of Lessius NV, which owns 97.66% of conductor and cable maker Lamifil. The upfront cash amount is €60 million, subject to a performance adjustment. Closing is expected in Q4 FY27, subject to Belgian investment-screening approval and other conditions.",
+  "watch": "Belgian regulatory approval and transaction closing.",
+  "source": "APAR Industries NSE filing, 16 Dec at 20:36 IST",
+  "source_url": "https://nsearchives.nseindia.in/corporate/APARINDSSM_16122026203538_IntimationofAcquisition.pdf",
+  "last": null,
+  "prev": null,
+  "pct": null
  },
  {
   "symbol": "TVSMOTOR",
@@ -137,34 +136,18 @@
   "pct": 0.11
  },
  {
-  "symbol": "DATAPATTNS",
-  "name": "Data Patterns (India)",
-  "tags": [
-   "Defence"
-  ],
-  "impact": "Medium",
-  "headline": "Data Patterns closes 8.7% higher on defence prospects",
-  "detail": "The shares closed up 8.70% at ₹5,049 on NSE on Wednesday, while the wider market fell. Business Standard linked the morning’s gain to Lockheed Martin’s plan for a C-130J assembly hub in India, which depends on it winning an air force tender for 60 transport aircraft. Last week a consortium that includes Data Patterns (20%) was the lowest bidder for the ₹15,000 crore AMCA fighter programme.",
-  "watch": "A formal AMCA award and the timetable for the transport aircraft tender.",
-  "source": "Business Standard, 16 Dec at 10:50 IST; NSE end-of-day file for the close",
-  "source_url": "https://www.business-standard.com/markets/news/data-patterns-surges-7-in-weak-market-what-s-driving-the-defence-stock-126121600265_1.html",
-  "last": 5049.0,
-  "prev": 4645.0,
-  "pct": 8.7
- },
- {
   "symbol": "SAIL",
   "name": "Steel Authority of India",
   "tags": [
    "Offer for sale",
-   "In F&O ban (16 Dec)"
+   "In F&O ban (17 Dec)"
   ],
   "impact": "High",
-  "headline": "Steel Authority of India was in Wednesday’s F&O ban",
-  "detail": "Steel Authority of India was one of four stocks in the F&O ban on Wednesday 16 December, with open interest at 112.71% of the market-wide position limit in NSE’s 15 December file. During a ban, trades in a stock’s derivatives can only reduce existing positions. The list for Thursday 17 December had not been published when this was checked. The government’s offer for sale at a ₹148 floor closed on 11 December.",
-  "watch": "NSE’s ban list for 17 December. A stock leaves the ban when usage falls to 80% of the limit.",
-  "source": "Quantsapp, from NSE’s 15 December file; Kotak Neo for the same four names",
-  "source_url": "https://www.quantsapp.com/fo-ban-list",
+  "headline": "Steel Authority of India remains in Thursday’s F&O ban",
+  "detail": "NSE lists Steel Authority of India in the F&O ban for 17 December. Its futures-equivalent open interest was 111.58% of its market-wide position limit at the 16 December close. Trades during the ban may only reduce existing positions. The government’s offer for sale at a ₹148 floor closed on 11 December.",
+  "watch": "NSE lifts the ban once aggregate open interest falls to 80% or below.",
+  "source": "NSE 17 December ban list and NSE Clearing 16 December position limits",
+  "source_url": "https://nsearchives.nseindia.in/content/fo/fo_secban.csv",
   "last": 154.49,
   "prev": 155.99,
   "pct": -0.96
@@ -177,11 +160,11 @@
    "Management change"
   ],
   "impact": "Medium",
-  "headline": "Bandhan Bank uses 94.2% of its market-wide position limit",
-  "detail": "Bandhan Bank disclosed that its head of commercial and retail credit, Ravindra Gadiyar, resigned and is due to leave on 10 March 2027. Quantsapp puts open interest at 94.2% of the market-wide position limit, against 92.96% in NSE Clearing’s 14 December file. Quantsapp lists it as a possible entrant; Wednesday’s ban list did not include Bandhan Bank. These figures are from NSE’s 15 December file; Wednesday’s had not been published when this was checked.",
+  "headline": "Bandhan Bank uses 94.00% of its market-wide limit",
+  "detail": "NSE Clearing puts futures-equivalent open interest at 94.00% of the market-wide position limit on 16 December. NSE’s 17 December ban list excludes this stock. Ravindra Gadiyar, head of commercial and retail credit, is due to leave on 10 March 2027.",
   "watch": "Credit leadership succession and position-limit usage relative to the 95% entry threshold.",
-  "source": "Quantsapp for limit usage and the ban list; NSE Clearing for earlier data; Bandhan Bank disclosure on the resignation",
-  "source_url": "https://www.quantsapp.com/fo-ban-list",
+  "source": "NSE Clearing 16 December position limits and NSE 17 December ban list",
+  "source_url": "https://nsearchives.nseindia.com/archives/nsccl/mwpl/combineoi_16122026.zip",
   "last": 151.06,
   "prev": 154.6,
   "pct": -2.29
@@ -190,14 +173,14 @@
   "symbol": "AMBUJACEM",
   "name": "Ambuja Cements",
   "tags": [
-   "In F&O ban (16 Dec)"
+   "In F&O ban (17 Dec)"
   ],
   "impact": "Medium",
-  "headline": "Ambuja Cements was in Wednesday’s F&O ban",
-  "detail": "Ambuja Cements was one of four stocks in the F&O ban on Wednesday 16 December, with open interest at 92.29% of the market-wide position limit in NSE’s 15 December file. During a ban, trades in a stock’s derivatives can only reduce existing positions. The list for Thursday 17 December had not been published when this was checked.",
-  "watch": "NSE’s ban list for 17 December. A stock leaves the ban when usage falls to 80% of the limit.",
-  "source": "Quantsapp, from NSE’s 15 December file; Kotak Neo for the same four names",
-  "source_url": "https://www.quantsapp.com/fo-ban-list",
+  "headline": "Ambuja Cements remains in Thursday’s F&O ban",
+  "detail": "NSE lists Ambuja Cements in the F&O ban for 17 December. Its futures-equivalent open interest was 92.01% of its market-wide position limit at the 16 December close. Trades during the ban may only reduce existing positions.",
+  "watch": "NSE lifts the ban once aggregate open interest falls to 80% or below.",
+  "source": "NSE 17 December ban list and NSE Clearing 16 December position limits",
+  "source_url": "https://nsearchives.nseindia.in/content/fo/fo_secban.csv",
   "last": 351.0,
   "prev": 358.5,
   "pct": -2.09
@@ -206,14 +189,14 @@
   "symbol": "KAYNES",
   "name": "Kaynes Technology",
   "tags": [
-   "In F&O ban (16 Dec)"
+   "In F&O ban (17 Dec)"
   ],
   "impact": "Medium",
-  "headline": "Kaynes Technology was in Wednesday’s F&O ban",
-  "detail": "Kaynes Technology was one of four stocks in the F&O ban on Wednesday 16 December, with open interest at 96.77% of the market-wide position limit in NSE’s 15 December file. During a ban, trades in a stock’s derivatives can only reduce existing positions. The list for Thursday 17 December had not been published when this was checked.",
-  "watch": "NSE’s ban list for 17 December. A stock leaves the ban when usage falls to 80% of the limit.",
-  "source": "Quantsapp, from NSE’s 15 December file; Kotak Neo for the same four names",
-  "source_url": "https://www.quantsapp.com/fo-ban-list",
+  "headline": "Kaynes Technology remains in Thursday’s F&O ban",
+  "detail": "NSE lists Kaynes Technology in the F&O ban for 17 December. Its futures-equivalent open interest was 95.60% of its market-wide position limit at the 16 December close. Trades during the ban may only reduce existing positions.",
+  "watch": "NSE lifts the ban once aggregate open interest falls to 80% or below.",
+  "source": "NSE 17 December ban list and NSE Clearing 16 December position limits",
+  "source_url": "https://nsearchives.nseindia.in/content/fo/fo_secban.csv",
   "last": 2605.0,
   "prev": 2622.0,
   "pct": -0.65
@@ -222,14 +205,14 @@
   "symbol": "MANAPPURAM",
   "name": "Manappuram Finance",
   "tags": [
-   "In F&O ban (16 Dec)"
+   "In F&O ban (17 Dec)"
   ],
   "impact": "Medium",
-  "headline": "Manappuram Finance was in Wednesday’s F&O ban",
-  "detail": "Manappuram Finance was one of four stocks in the F&O ban on Wednesday 16 December, with open interest at 91.43% of the market-wide position limit in NSE’s 15 December file. During a ban, trades in a stock’s derivatives can only reduce existing positions. The list for Thursday 17 December had not been published when this was checked.",
-  "watch": "NSE’s ban list for 17 December. A stock leaves the ban when usage falls to 80% of the limit.",
-  "source": "Quantsapp, from NSE’s 15 December file; Kotak Neo for the same four names",
-  "source_url": "https://www.quantsapp.com/fo-ban-list",
+  "headline": "Manappuram Finance remains in Thursday’s F&O ban",
+  "detail": "NSE lists Manappuram Finance in the F&O ban for 17 December. Its futures-equivalent open interest was 90.78% of its market-wide position limit at the 16 December close. Trades during the ban may only reduce existing positions.",
+  "watch": "NSE lifts the ban once aggregate open interest falls to 80% or below.",
+  "source": "NSE 17 December ban list and NSE Clearing 16 December position limits",
+  "source_url": "https://nsearchives.nseindia.in/content/fo/fo_secban.csv",
   "last": 257.0,
   "prev": 255.25,
   "pct": 0.69
@@ -241,13 +224,29 @@
    "Near F&O ban"
   ],
   "impact": "Medium",
-  "headline": "LIC Housing Finance uses 94.5% of its market-wide position limit",
-  "detail": "Quantsapp puts open interest at 94.5% of the market-wide position limit, against 92.61% in NSE Clearing’s 14 December file. Quantsapp lists it as a possible entrant; Wednesday’s ban list did not include LIC Housing Finance. These figures are from NSE’s 15 December file; Wednesday’s had not been published when this was checked.",
+  "headline": "LIC Housing Finance uses 94.11% of its market-wide limit",
+  "detail": "NSE Clearing puts futures-equivalent open interest at 94.11% of the market-wide position limit on 16 December. NSE’s 17 December ban list excludes this stock.",
   "watch": "Position-limit usage relative to the 95% entry threshold.",
-  "source": "Quantsapp for limit usage and the ban list; NSE Clearing for earlier data",
-  "source_url": "https://www.quantsapp.com/fo-ban-list",
+  "source": "NSE Clearing 16 December position limits and NSE 17 December ban list",
+  "source_url": "https://nsearchives.nseindia.com/archives/nsccl/mwpl/combineoi_16122026.zip",
   "last": 561.8,
   "prev": 565.85,
   "pct": -0.72
+ },
+ {
+  "symbol": "APLAPOLLO",
+  "name": "APL Apollo Tubes",
+  "tags": [
+   "Near F&O ban"
+  ],
+  "impact": "Medium",
+  "headline": "APL Apollo Tubes returns to 91.06% of its position limit",
+  "detail": "NSE Clearing’s 16 December file puts futures-equivalent open interest at 91.06% of the market-wide position limit. APL Apollo remains outside the 17 December F&O ban.",
+  "watch": "Position-limit usage relative to the 95% entry threshold.",
+  "source": "NSE Clearing 16 December position limits and NSE 17 December ban list",
+  "source_url": "https://nsearchives.nseindia.com/archives/nsccl/mwpl/combineoi_16122026.zip",
+  "last": null,
+  "prev": null,
+  "pct": null
  }
 ]

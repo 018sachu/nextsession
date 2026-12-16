@@ -1,17 +1,31 @@
 [
  {
   "id": "r-bullion-vault-15dec",
-  "date": "2026-12-15",
+  "date": "2026-12-16",
   "type": "Circular",
   "title": "SEBI extends bullion vaulting rules to gold ETFs and derivatives",
   "summary": "One set of vaulting rules will cover gold held for electronic gold receipts, bullion ETFs and bullion derivatives, including insurance, physical checks and investor compensation. Exchanges, clearing corporations, depositories, fund houses and custodians must update their systems.",
   "affects": "Bullion ETFs, commodity exchanges including MCX, vault managers, custodians",
   "effective": "7 Jan 2027",
   "impact": "Medium",
-  "source": "ANI via The Tribune",
-  "source_url": "https://www.tribuneindia.com/news/business/sebi-updates-framework-for-electronic-gold-receipts-and-vaulting-services",
-  "alt_source": "NDTV Profit via TheReader",
-  "alt_url": "https://thereader.ai/news/market/is-the-gold-behind-your-etf-really-there-sebi-tightens-rules-on-bullion-vaults-from-jan-7-6b228d03b25e6a3110943ae8"
+  "source": "SEBI circular HO/47/16/13(18)2026-MRD-POD1/I/27778/2026",
+  "source_url": "https://www.sebi.gov.in/legal/circulars/dec-2026/framework-for-electronic-gold-receipts-and-standard-operating-procedures-for-providing-vaulting-services-for-bullion-underlying-the-bullion-related-instruments_106309.html",
+  "alt_source": "CAalley copy of SEBI circular",
+  "alt_url": "https://www.caalley.com/sebi26/1797421603889.pdf"
+ },
+ {
+  "id": "r-gmp-dec16",
+  "date": "2026-12-16",
+  "type": "Advisory",
+  "title": "SEBI tells regulated entities to stop distributing IPO grey-market premiums",
+  "summary": "SEBI advised exchanges, clearing corporations, registered intermediaries and other regulated entities to avoid publishing IPO grey-market premium figures or partnering with platforms that distribute them. The advisory also applies to dissemination through their agents and service providers.",
+  "affects": "IPO investors, exchanges, brokers and registered intermediaries",
+  "effective": "Advisory dated 16 Dec 2026",
+  "impact": "Medium",
+  "source": "SEBI advisory HO/49/14/17(50)2026-CFD-POD1/I/28018/2026",
+  "source_url": "https://www.sebi.gov.in/legal/advisory-guidance/dec-2026/advisory-on-publication-and-dissemination-of-information-relating-to-grey-market-premium_106308.html",
+  "alt_source": "CAalley copy of SEBI advisory",
+  "alt_url": "https://www.caalley.com/sebi26/1797420314167.pdf"
  },
  {
   "id": "r-amc-pay-15dec",
@@ -38,20 +52,6 @@
   "impact": "Medium",
   "source": "TaxGuru",
   "source_url": "https://taxguru.in/sebi/nse-issues-sop-trading-suspension-non-compliant-listed-companies.html"
- },
- {
-  "id": "r-demat-dormancy-14dec",
-  "date": "2026-12-14",
-  "type": "Consultation paper",
-  "title": "SEBI proposes common inactivity rules for demat and trading accounts",
-  "summary": "SEBI proposes a 24-month inactivity threshold for demat accounts to match trading accounts. Eligible dormant demat accounts could face a debit freeze after five years of inactivity, with prior notice and an exception if a linked trading account is active.",
-  "affects": "Investors, brokers, depositories and depository participants",
-  "effective": "Comments due 4 Jan 2027. Consultation open.",
-  "impact": "Background",
-  "source": "SEBI consultation paper",
-  "source_url": "https://www.sebi.gov.in/reports-and-statistics/reports/dec-2026/consultation-paper-on-enhanced-safeguards-for-dormant-demat-accounts-and-harmonisation-of-dormancy-criteria-for-demat-and-trading-accounts-_106280.html",
-  "alt_source": "Reuters",
-  "alt_url": "https://www.reuters.com/world/india/india-markets-regulator-proposes-tighter-safeguards-dormant-demat-accounts-2026-12-14/"
  },
  {
   "id": "r-error-acct-10dec",
