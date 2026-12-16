@@ -157,15 +157,15 @@
   "id": "brent",
   "group": "Commodities & FX",
   "name": "Brent crude",
-  "level": 86.57,
-  "change": 3.4,
-  "change_pct": 4.09,
+  "level": 86.52,
+  "change": 0.34,
+  "change_pct": 0.39,
   "good_when": "down",
-  "as_of": "17 Dec, 01:53:27 IST (February NYMEX futures trade)",
-  "note": "February 2027 NYMEX Brent Crude Oil Last Day Financial Futures. The change is versus the prior $83.17 reference. Reuters reported the separate Brent benchmark settled Wednesday at $86.18, up 3.62%.",
+  "as_of": "17 Dec, 04:38:35 IST (February NYMEX futures trade)",
+  "note": "February 2027 NYMEX Brent Crude Oil Last Day Financial Futures. The reopened session change is versus $86.18. Reuters reported Wednesday’s Brent benchmark settlement at $86.18, up 3.62%.",
   "source": "Yahoo Finance",
   "source_url": "https://finance.yahoo.com/quote/BZG27.NYM/",
-  "quote_at": "2026-12-17T01:53:27+05:30"
+  "quote_at": "2026-12-17T04:38:35+05:30"
  },
  {
   "id": "usdinr",

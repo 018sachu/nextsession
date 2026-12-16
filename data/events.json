@@ -70,11 +70,11 @@
   "date": "2026-12-17",
   "day": "Thu 17 Dec",
   "time_ist": "Subscription opens",
-  "event": "Appl Containers (₹307 crore, ₹774–819), Hotel Polo Towers (about ₹418 crore, ₹235–268) and Ujin Pharma (up to ₹293 crore, ₹145–153) IPOs open; all close 21 Dec",
+  "event": "Appl Containers (₹307 crore, ₹774–819), Hotel Polo Towers (about ₹418 crore, ₹255–268) and Ujin Pharma (up to ₹293 crore, ₹145–153) IPOs open; all close 21 Dec",
   "affects": "Primary market",
   "priority": "Background",
-  "source": "IPO Ji",
-  "source_url": "https://www.ipoji.com/blog/mainboard-ipos-16-17-december-2026/"
+  "source": "NSE current public issues for price bands and dates",
+  "source_url": "https://www.nseindia.com/api/ipo-current-issue"
  },
  {
   "id": "e-fibe-list",
