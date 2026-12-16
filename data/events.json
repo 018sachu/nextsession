@@ -3,12 +3,12 @@
   "id": "e-us-retail-dec16",
   "date": "2026-12-16",
   "day": "Wed 16 Dec",
-  "time_ist": "19:00",
-  "event": "US November retail sales (consensus: no change; October +0.2%)",
+  "time_ist": "19:00 (released)",
+  "event": "US November retail sales: unchanged on the month, as expected; October revised to +0.3%",
   "affects": "US yields, dollar and global equities",
   "priority": "Medium",
-  "source": "US Census Bureau schedule; ATFX for the consensus",
-  "source_url": "https://www.atfxcapital.com/en/analysis/market-news/20261216-daily-market-highlight"
+  "source": "Trading Economics",
+  "source_url": "https://www.tradingeconomics.com/united-states/retail-sales"
  },
  {
   "id": "e-flash-pmi",
