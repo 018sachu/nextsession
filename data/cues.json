@@ -170,14 +170,14 @@
   "id": "usdinr",
   "group": "Commodities & FX",
   "name": "USD/INR",
-  "level": 92.1,
-  "change": 0.11,
-  "change_pct": 0.12,
+  "level": 92.16,
+  "change": 0.15,
+  "change_pct": 0.16,
   "good_when": "down",
-  "as_of": "16 Dec, morning trade (PTI report, 10:39 IST)",
-  "note": "PTI says the rupee opened at 91.90 a dollar and slipped to 92.10, 11 paise weaker than Tuesday’s close, which puts that close at 91.99. A lower figure means a stronger rupee.",
-  "source": "PTI via Deccan Herald",
-  "source_url": "https://www.deccanherald.com/business/markets/rupee-falls-by-11-paise-to-9210-against-us-dollar-in-early-trade-4256026"
+  "as_of": "16 Dec, about 14:09 IST (Trading Economics page copy; quote time not shown)",
+  "note": "Change is Trading Economics’ own daily change. PTI put Tuesday’s close at 91.99 and had the rupee at 92.10 a dollar in a 10:39 IST report. A lower figure means a stronger rupee.",
+  "source": "Trading Economics",
+  "source_url": "https://tradingeconomics.com/hong-kong/stock-market"
  },
  {
   "id": "fii",

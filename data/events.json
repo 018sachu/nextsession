@@ -59,11 +59,11 @@
   "date": "2026-12-16",
   "day": "Wed 16 Dec",
   "time_ist": "14:30–20:15",
-  "event": "December flash PMIs for the euro zone, the UK and the US. Already out: Germany composite 53.1 (November 55.9), France 46.0 (November 47.1)",
+  "event": "December flash PMIs. Already out: euro zone composite 51.3 (November 51.9), Germany 53.1 (55.9), France 46.0 (47.1), UK services 50.5. US figures follow this evening",
   "affects": "Global equities, dollar",
   "priority": "Medium",
-  "source": "MLQ News",
-  "source_url": "https://mlq.ai/news/german-and-french-flash-pmis-miss-forecasts-as-france-shrinks-faster/"
+  "source": "ActionForex; FXStreet for the UK",
+  "source_url": "https://www.actionforex.com/live-comments/664349-eurozone-pmi-composite-falls-to-51-3-as-cooling-inflation-tempers-ecb-hike-expectations/"
  },
  {
   "id": "e-patanjali-dec16",
