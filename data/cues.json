@@ -3,29 +3,29 @@
   "id": "gift",
   "group": "India pre-open",
   "name": "GIFT Nifty (Dec futures)",
-  "level": 25694.5,
-  "change": -35.5,
-  "change_pct": -0.14,
+  "level": 25684.5,
+  "change": -45.5,
+  "change_pct": -0.18,
   "good_when": "up",
-  "as_of": "17 Dec, 02:07 IST (NSE IX last trade)",
+  "as_of": "17 Dec, 02:44:54 IST (NSE IX last trade)",
   "note": "Last traded price of the GIFT Nifty Dec 2026 futures contract on NSE IX; change is versus the contract's previous close of 25,730.00. GIFT futures typically trade at a premium to the Nifty cash index.",
   "source": "NSE IX",
   "source_url": "https://www.nseix.com/derivative-watch",
-  "quote_at": "2026-12-17T02:07:16+05:30"
+  "quote_at": "2026-12-17T02:44:54+05:30"
  },
  {
   "id": "spx",
   "group": "US markets",
   "name": "S&P 500",
-  "level": 6974.06,
-  "change": 80.6,
+  "level": 6974.08,
+  "change": 80.62,
   "change_pct": 1.17,
   "good_when": "up",
-  "as_of": "17 Dec, 02:30 IST (Wednesday’s close)",
-  "note": "Change is versus Tuesday’s close.",
-  "source": "ChainCatcher, citing Gate market data",
-  "source_url": "https://www.chaincatcher.com/en/article/2313568",
-  "quote_at": "2026-12-16T21:00:00+00:00"
+  "as_of": "17 Dec, 02:30 IST (16 Dec US cash close)",
+  "note": "Wednesday US cash close. Change is versus Tuesday’s close.",
+  "source": "Associated Press close; Yahoo Finance verification",
+  "source_url": "https://apnews.com/article/06c2cab741b294aee574c10ebe5e6073",
+  "quote_at": "2026-12-17T02:50:01+05:30"
  },
  {
   "id": "ixic",
@@ -35,11 +35,11 @@
   "change": 342.07,
   "change_pct": 1.48,
   "good_when": "up",
-  "as_of": "17 Dec, 02:30 IST (Wednesday’s close)",
-  "note": "Change is versus Tuesday’s close.",
-  "source": "ChainCatcher, citing Gate market data",
-  "source_url": "https://www.chaincatcher.com/en/article/2313568",
-  "quote_at": "2026-12-16T21:00:00+00:00"
+  "as_of": "17 Dec, 02:30 IST (16 Dec US cash close)",
+  "note": "Wednesday US cash close. Change is versus Tuesday’s close.",
+  "source": "Associated Press close; Yahoo Finance verification",
+  "source_url": "https://apnews.com/article/06c2cab741b294aee574c10ebe5e6073",
+  "quote_at": "2026-12-17T02:58:52+05:30"
  },
  {
   "id": "dji",
@@ -49,11 +49,11 @@
   "change": 202.91,
   "change_pct": 0.43,
   "good_when": "up",
-  "as_of": "17 Dec, 02:30 IST (Wednesday’s close)",
-  "note": "Change is versus Tuesday’s close.",
-  "source": "ChainCatcher, citing Gate market data",
-  "source_url": "https://www.chaincatcher.com/en/article/2313568",
-  "quote_at": "2026-12-16T21:00:00+00:00"
+  "as_of": "17 Dec, 02:30 IST (16 Dec US cash close)",
+  "note": "Wednesday US cash close. Change is versus Tuesday’s close.",
+  "source": "Associated Press close; Yahoo Finance verification",
+  "source_url": "https://apnews.com/article/06c2cab741b294aee574c10ebe5e6073",
+  "quote_at": "2026-12-17T02:50:01+05:30"
  },
  {
   "id": "ftse",
