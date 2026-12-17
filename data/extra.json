@@ -738,15 +738,15 @@
    "id": "us10y",
    "group": "Global macro",
    "name": "US 10-year yield (%)",
-   "level": 4.937,
-   "change": 0.035,
-   "change_pct": 0.71,
+   "level": 4.947,
+   "change": 0.045,
+   "change_pct": 0.92,
    "good_when": "none",
-   "as_of": "17 Dec, page read about 13:08 IST",
+   "as_of": "17 Dec, page read about 15:10 IST",
    "note": "Read from the source’s cross-market table, which does not show an exact quote time. Change is in percentage points.",
    "source": "Trading Economics",
-   "source_url": "https://tradingeconomics.com/china/stock-market",
-   "quote_at": "2026-12-17T13:08:00+05:30"
+   "source_url": "https://tradingeconomics.com/india/stock-market",
+   "quote_at": "2026-12-17T15:10:00+05:30"
   },
   {
    "id": "dxy",
@@ -766,15 +766,15 @@
    "id": "gold",
    "group": "Global macro",
    "name": "Gold spot ($/oz)",
-   "level": 3682.84,
-   "change": 26.28,
-   "change_pct": 0.72,
+   "level": 3681.6,
+   "change": 25.04,
+   "change_pct": 0.68,
    "good_when": "none",
-   "as_of": "17 Dec, page read about 13:08 IST",
+   "as_of": "17 Dec, page read about 15:10 IST",
    "note": "Read from the source’s cross-market table, which does not show an exact quote time. Change is as reported. Gold hit a two-week low on Wednesday.",
    "source": "Trading Economics",
-   "source_url": "https://tradingeconomics.com/china/stock-market",
-   "quote_at": "2026-12-17T13:08:00+05:30"
+   "source_url": "https://tradingeconomics.com/india/stock-market",
+   "quote_at": "2026-12-17T15:10:00+05:30"
   },
   {
    "id": "usvix",

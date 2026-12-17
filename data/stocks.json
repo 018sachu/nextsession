@@ -68,22 +68,21 @@
   "pct": -0.37
  },
  {
-  "symbol": "KPITTECH",
-  "name": "KPIT Technologies",
+  "symbol": "HINDALCO",
+  "name": "Hindalco Industries",
   "tags": [
-   "Auto software",
-   "US legislation",
-   "India–EU FTA"
+   "Joint venture",
+   "Aluminium"
   ],
   "impact": "Medium",
-  "headline": "KPIT and Tata Elxsi rise on EU trade deal and US car bill",
-  "detail": "KPIT Technologies and Tata Elxsi were among the top F&O gainers on Thursday, Business Upturn reported at 11:35 IST without giving percentages. It linked the move to the India–EU trade agreement and possible extra engineering work from European carmakers. Separately, the US Senate unanimously passed a bill on Wednesday that would bar Chinese-made cars and related connected-vehicle technology until at least 2042. The amended bill needs another House vote and the president’s signature.",
-  "watch": "The House vote on the amended bill, and any order announcements from European or US carmakers.",
-  "source": "Business Upturn, 17 Dec at 11:35 IST",
-  "source_url": "https://businessupturn.com/finance/stock-market/kpit-technologies-and-tata-elxsi-jump-as-india-eu-fta-fuels-a-second-order-bet-on-auto-engineering-services/",
-  "last": 536.15,
-  "prev": 551.45,
-  "pct": -2.77
+  "headline": "Hindalco and Rio Tinto explore a joint smelter at Mahan",
+  "detail": "The companies signed a non-binding memorandum to study a joint venture adding about 375,000 tonnes a year of aluminium smelting at Hindalco’s Mahan site in Madhya Pradesh, Rio Tinto said in a release dated 16 December. Rio Tinto would hold a minority stake and license its smelting technology. The investment size and exact stakes have not been disclosed. Angel One had the shares at ₹913.10, down 1.29%, at 10:53 IST on Thursday, and did not link the fall to the memorandum.",
+  "watch": "Definitive agreements, the investment size and regulatory approvals.",
+  "source": "Rio Tinto release, 16 Dec; Angel One, 17 Dec at 13:15 IST, for the share price",
+  "source_url": "https://www.riotinto.com/en/news/releases/2026/hindalco-and-rio-tinto-sign-mou-to-explore-joint-venture-to-expand-smelting-capacity-in-india",
+  "last": null,
+  "prev": null,
+  "pct": null
  },
  {
   "symbol": "ZYDUSLIFE",
