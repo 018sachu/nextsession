@@ -771,15 +771,15 @@
    "id": "gold",
    "group": "Global macro",
    "name": "Gold spot ($/oz)",
-   "level": 3676.28,
-   "change": 15.63,
-   "change_pct": 0.43,
+   "level": 3684,
+   "change": 23,
+   "change_pct": 0.6,
    "good_when": "none",
-   "as_of": "17 Dec, 16:30 IST (spot)",
-   "note": "Spot price at 06:00 New York time. Change is versus the previous close of $3,660.65.",
-   "source": "USA TODAY via Yahoo Finance",
-   "source_url": "https://finance.yahoo.com/markets/commodities/articles/gold-price-today-december-17-110904457.html",
-   "quote_at": "2026-12-17T16:30:00+05:30"
+   "as_of": "17 Dec, 19:55 IST (article time, spot)",
+   "note": "Approximate spot price in an article published at 09:25 New York time. Change is versus Wednesday’s price of about $3,661.",
+   "source": "24/7 Wall St",
+   "source_url": "https://247wallst.com/investing/2026/12/17/gold-prices-today-what-investors-need-to-know-about-golds-latest-move-3/",
+   "quote_at": "2026-12-17T19:55:00+05:30"
   },
   {
    "id": "usvix",

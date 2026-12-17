@@ -147,11 +147,11 @@
   "date": "2026-12-22",
   "day": "Tue 22 Dec",
   "time_ist": "Reported date",
-  "event": "SEBI board meeting (reported, not confirmed by SEBI): likely to consider scrapping extra FPI disclosure rules",
-  "affects": "FPI flows",
+  "event": "SEBI board meeting (reported, not confirmed by SEBI): extra FPI disclosure rules, SME IPO framework and exchange governance likely on the agenda",
+  "affects": "FPI flows, SME IPOs, BSE, MCX and CDSL",
   "priority": "Medium",
-  "source": "Reuters via Business Standard, 14 Dec, citing two sources",
-  "source_url": "https://www.business-standard.com/markets/news/sebi-likely-to-drop-additional-disclosure-rules-for-foreign-investors-126121400473_1.html"
+  "source": "Business Today, 15 Dec, citing Informist",
+  "source_url": "https://www.businesstoday.in/markets/trending-stocks/story/sebi-board-to-meet-on-december-22-fpi-disclosures-sme-ipo-rules-among-key-proposals-573268-2026-12-15"
  },
  {
   "id": "e-nifty-dec22",

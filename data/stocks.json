@@ -102,23 +102,6 @@
   "pct": -1.34
  },
  {
-  "symbol": "JIOFIN",
-  "name": "Jio Financial Services",
-  "tags": [
-   "Regulatory approval",
-   "Investment"
-  ],
-  "impact": "High",
-  "headline": "RBI and CCI clear Bank of America’s Jio Credit investment",
-  "detail": "Jio Financial said both regulators cleared the proposed investment in its lending subsidiary, Jio Credit, on 15 December. Bank of America subsidiary NB Holdings would invest up to ₹18,268.22 crore for 49.90% of Jio Credit’s equity after the issue. In a separate 17 December filing, Jio Financial said it and BlackRock each invested ₹101 crore in their investment-advisory joint venture through a rights issue. Jio Financial’s total investment in that venture is now ₹334 crore.",
-  "watch": "Transaction closing and Jio Credit’s investment and lending plans.",
-  "source": "Jio Financial Services NSE filing, 16 Dec at 18:05 IST Separate NSE filing on the BlackRock joint venture, 17 Dec at 18:27:53 IST.",
-  "source_url": "https://nsearchives.nseindia.in/corporate/JIOFINANCIAL_16122026180501_JFSL.pdf",
-  "last": 211.2,
-  "prev": 210.55,
-  "pct": 0.31
- },
- {
   "symbol": "ZYDUSLIFE",
   "name": "Zydus Lifesciences",
   "tags": [
@@ -141,17 +124,34 @@
   "name": "Patanjali Foods",
   "tags": [
    "Buyback",
-   "Board meeting"
+   "Board meeting",
+   "Short build-up"
   ],
   "impact": "High",
   "headline": "Patanjali Foods hits a 52-week low after ₹965 crore buyback plan",
-  "detail": "Patanjali Foods reached ₹299.20 and closed at ₹313.00, down 5.15%, in NSE’s final 17 December equity bhavcopy. The board approved an open-market buyback on 16 December of up to ₹965 crore at a maximum ₹400 per share. At those limits, it would cover about 2.41 crore shares, or 2.22% of paid-up capital. The company’s filing excludes promoters and people in control. It says the company must use at least 75% of the buyback amount, with at least 40% of the maximum in the first half of the 66-working-day window.",
+  "detail": "Patanjali Foods reached ₹299.20 and closed at ₹313.00, down 5.15%, in NSE’s final 17 December equity bhavcopy. The board approved an open-market buyback on 16 December of up to ₹965 crore at a maximum ₹400 per share. At those limits, it would cover about 2.41 crore shares, or 2.22% of paid-up capital. The company’s filing excludes promoters and people in control. It says the company must use at least 75% of the buyback amount, with at least 40% of the maximum in the first half of the 66-working-day window. NiftyTrader’s scan shows its open interest rose 12.88% on Thursday.",
   "watch": "The public announcement with the buyback’s start date, due within two working days of the board’s decision.",
-  "source": "Patanjali Foods’ 16 Dec NSE buyback filing at 21:13 IST and final NSE equity bhavcopy for 17 Dec.",
+  "source": "Patanjali Foods’ 16 Dec NSE buyback filing at 21:13 IST and final NSE equity bhavcopy for 17 Dec. NiftyTrader, 17 Dec, for the open-interest change.",
   "source_url": "https://nsearchives.nseindia.in/corporate/RUCHI_16122026211313_Outcome.pdf",
   "last": 313.0,
   "prev": 330.0,
   "pct": -5.15
+ },
+ {
+  "symbol": "SWIGGY",
+  "name": "Swiggy",
+  "tags": [
+   "Short build-up"
+  ],
+  "impact": "Medium",
+  "headline": "Swiggy falls as open interest jumps 29%",
+  "detail": "Swiggy closed down 4.67% at ₹209.04 on Thursday while its open interest rose 29.02%, NiftyTrader’s scan shows. The scan gives no company-specific cause. HDFC Sky linked the fall to concerns about Instamart’s growth and profitability, after two sessions of gains on reports that Instamart would leave about 10 smaller cities.",
+  "watch": "Company statements on Instamart’s city footprint and any new rules for delivery platforms.",
+  "source": "NiftyTrader, 17 Dec at 17:38 IST, for price and open interest; HDFC Sky, 17 Dec at 13:02 IST, for context",
+  "source_url": "https://www.niftytrader.in/markets/fo-buildup-report-dec-17-77-short-signals/",
+  "last": null,
+  "prev": null,
+  "pct": null
  },
  {
   "symbol": "RELIANCE",
@@ -239,13 +239,14 @@
   "symbol": "APLAPOLLO",
   "name": "APL Apollo Tubes",
   "tags": [
-   "Near F&O ban"
+   "Near F&O ban",
+   "Long build-up"
   ],
   "impact": "Medium",
   "headline": "APL Apollo Tubes at 91.16% of its position limit",
-  "detail": "NSE Clearing records futures-equivalent open interest at 91.16% of its market-wide position limit at the 17 December close. The stock is outside the 18 December exchange ban list.",
+  "detail": "NSE Clearing records futures-equivalent open interest at 91.16% of its market-wide position limit at the 17 December close. The stock is outside the 18 December exchange ban list. NiftyTrader’s 17 December scan shows the share price up 5.05% with futures open interest up 18.22%.",
   "watch": "Position-limit usage relative to the 95% entry threshold.",
-  "source": "NSE Clearing’s 17 Dec position-limit file and NSE ban list for 18 Dec.",
+  "source": "NSE Clearing’s 17 Dec position-limit file and NSE ban list for 18 Dec. NiftyTrader, 17 Dec, for the open-interest change.",
   "source_url": "https://nsearchives.nseindia.com/archives/nsccl/mwpl/combineoi_17122026.zip",
   "last": 1670.0,
   "prev": 1589.7,
