@@ -149,9 +149,9 @@
   "watch": "Company statements on Instamart’s city footprint and any new rules for delivery platforms.",
   "source": "NiftyTrader, 17 Dec at 17:38 IST, for price and open interest; HDFC Sky, 17 Dec at 13:02 IST, for context",
   "source_url": "https://www.niftytrader.in/markets/fo-buildup-report-dec-17-77-short-signals/",
-  "last": null,
-  "prev": null,
-  "pct": null
+  "last": 209.04,
+  "prev": 219.28,
+  "pct": -4.67
  },
  {
   "symbol": "RELIANCE",
