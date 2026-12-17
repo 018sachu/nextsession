@@ -80,23 +80,23 @@
   "id": "e-fibe-list",
   "date": "2026-12-17",
   "day": "Thu 17 Dec",
-  "time_ist": "BSE special pre-open",
-  "event": "Fibe lists on BSE following its ₹179-per-share IPO",
+  "time_ist": "Listed",
+  "event": "Fibe (Social Worth Technologies) listed at ₹177.95 on NSE, 0.59% below its ₹179 issue price, and at ₹175.10 on BSE",
   "affects": "Primary market, NBFCs and digital lenders",
   "priority": "Background",
-  "source": "BSE listing notice 20261216-38, 16 Dec",
-  "source_url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261216-38/20261216-38.pdf"
+  "source": "Upstox, 17 Dec at 09:58 IST",
+  "source_url": "https://upstox.com/news/market-news/ipo/social-worth-technologies-shares-list-at-0-6-discount-on-nse-here-s-how-much-investors-lost-per-lot/article-205189/"
  },
  {
   "id": "e-lalbaba-list",
   "date": "2026-12-17",
   "day": "Thu 17 Dec",
-  "time_ist": "BSE listing",
-  "event": "Lalbaba Engineering lists on BSE following its ₹422-per-share IPO",
+  "time_ist": "Listed",
+  "event": "Lalbaba Engineering listed at ₹530.05 on NSE, 25.6% above its ₹422 issue price, and at ₹530.50 on BSE",
   "affects": "Primary market",
   "priority": "Background",
-  "source": "BSE notice 20261216-32 via NoticeBlue",
-  "source_url": "https://noticeblue.com/circulars/3fba8579-81c2-4f93-a27a-8b7076665429"
+  "source": "Upstox, 17 Dec at 09:54 IST",
+  "source_url": "https://upstox.com/news/market-news/ipo/lalbaba-engineering-shares-list-at-26-premium-on-nse-here-s-how-much-investors-made-per-lot/article-205184/"
  },
  {
   "id": "e-micron-dec18",

@@ -85,21 +85,21 @@
   "pct": -0.37
  },
  {
-  "symbol": "GLENMARK",
-  "name": "Glenmark Pharmaceuticals",
+  "symbol": "HINDALCO",
+  "name": "Hindalco Industries",
   "tags": [
-   "US FDA",
-   "Clinical trial"
+   "Deal",
+   "Joint venture"
   ],
   "impact": "Medium",
-  "headline": "Glenmark gets FDA clearance to start Phase 1 cancer study",
-  "detail": "Glenmark said its subsidiary Ichnos Glenmark Innovation received clearance from the US FDA to begin a first-in-human study of investigational cancer drug ISB 2301. The company plans to start enrolling adults with advanced solid tumours in the first half of 2027.",
-  "watch": "Trial initiation and enrolment updates.",
-  "source": "Glenmark NSE filing, 17 Dec at 08:50 IST",
-  "source_url": "https://nsearchives.nseindia.in/corporate/GLENMARK_17122026084820_SEPressRelease17122026.pdf",
-  "last": 3125.2,
-  "prev": 3083.1,
-  "pct": 1.37
+  "headline": "Hindalco and Rio Tinto explore a smelter joint venture",
+  "detail": "The companies said on Wednesday they had signed a non-binding agreement to explore a joint venture that would add about 375,000 tonnes a year of primary aluminium smelting at Hindalco’s Mahan plant in Madhya Pradesh. Rio Tinto would take a minority stake and license its smelting technology. The structure and investment amount are still being discussed, and definitive agreements and regulatory approvals are needed.",
+  "watch": "Definitive agreements, the size of the investment and how the stake is split.",
+  "source": "Hindalco and Rio Tinto release, 16 Dec, via Yahoo Finance",
+  "source_url": "https://finance.yahoo.com/energy/articles/hindalco-rio-tinto-sign-mou-104200728.html",
+  "last": null,
+  "prev": null,
+  "pct": null
  },
  {
   "symbol": "PATANJALI",
