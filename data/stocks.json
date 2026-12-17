@@ -237,14 +237,15 @@
   "symbol": "APLAPOLLO",
   "name": "APL Apollo Tubes",
   "tags": [
+   "Bulk deal",
    "Near F&O ban"
   ],
   "impact": "Medium",
-  "headline": "APL Apollo Tubes returns to 91.06% of its position limit",
-  "detail": "NSE Clearing’s 16 December file puts futures-equivalent open interest at 91.06% of the market-wide position limit. APL Apollo remains outside the 17 December F&O ban.",
+  "headline": "BofA Securities buys 0.54% of APL Apollo in a bulk deal",
+  "detail": "BofA Securities Europe bought 14.92 lakh shares on NSE at an average of ₹1,581.66, about ₹236 crore, DSIJ reported on Thursday. NSE Clearing’s 16 December file puts futures-equivalent open interest at 91.06% of the market-wide position limit. APL Apollo remains outside the 17 December F&O ban.",
   "watch": "Position-limit usage relative to the 95% entry threshold.",
-  "source": "NSE Clearing 16 December position limits and NSE 17 December ban list",
-  "source_url": "https://nsearchives.nseindia.com/archives/nsccl/mwpl/combineoi_16122026.zip",
+  "source": "DSIJ, 17 Dec, for the bulk deal; NSE Clearing 16 December position limits and NSE 17 December ban list",
+  "source_url": "https://insights.dsij.in/dsijarticledetail/pre-market-update-gift-nifty-signals-muted-start-india-eu-fta-pmi-at-7-month-high-and-global-tech-rally-in-focus-61039",
   "last": 1589.7,
   "prev": 1590.5,
   "pct": -0.05
