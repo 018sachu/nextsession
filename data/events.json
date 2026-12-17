@@ -264,6 +264,17 @@
   "source_url": "https://univest.in/blogs/svatantra-microfin-initial-public-offering-day-1-subscription-16-december-2026"
  },
  {
+  "id": "e-ioc-dividend-dec23",
+  "date": "2026-12-23",
+  "day": "Wed 23 Dec",
+  "time_ist": "Board meeting",
+  "event": "Indian Oil board to consider an FY27 interim dividend",
+  "affects": "Indian Oil",
+  "priority": "Medium",
+  "source": "Indian Oil NSE filing, 17 Dec at 12:14 IST",
+  "source_url": "https://nsearchives.nseindia.in/corporate/IOC_17122026121407_2026_12_17_Reg_29_Intimation_of_Board_Meeting_Int_Div_26_27_S.pdf"
+ },
+ {
   "id": "e-christmas",
   "date": "2026-12-25",
   "day": "Fri 25 Dec",

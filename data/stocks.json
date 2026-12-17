@@ -88,15 +88,16 @@
   "symbol": "ZYDUSLIFE",
   "name": "Zydus Lifesciences",
   "tags": [
+   "Health Canada",
    "US FDA",
-   "Plant inspection"
+   "Biosimilar"
   ],
   "impact": "Medium",
-  "headline": "US FDA closes inspection of Zydus’s Moraiya plant",
-  "detail": "Zydus said it received the FDA’s establishment inspection report for its Moraiya manufacturing plant in Ahmedabad. The regulator classified the 5–13 October inspection as Voluntary Action Indicated and closed it.",
-  "watch": "Any company update on remedial measures at the plant.",
-  "source": "Zydus NSE filing, 17 Dec at 10:56 IST",
-  "source_url": "https://nsearchives.nseindia.in/corporate/Cadilahc_17122026105450_PressRelease17122026_1.pdf",
+  "headline": "Health Canada accepts Zydus and Formycon biosimilar filing for review",
+  "detail": "Zydus and Formycon said Health Canada accepted FYB206, their proposed pembrolizumab biosimilar, for regulatory review. Zydus holds exclusive Canadian commercialization rights. Separately, Zydus reported that the US FDA closed its October Moraiya plant inspection with a Voluntary Action Indicated classification.",
+  "watch": "Health Canada’s review decision and any updates on the Moraiya plant.",
+  "source": "Zydus NSE filings, 17 Dec at 13:00 IST and 10:56 IST",
+  "source_url": "https://nsearchives.nseindia.in/corporate/Cadilahc_17122026124917_PressRelease17122026.pdf",
   "last": 1253.2,
   "prev": 1264.5,
   "pct": -0.89
