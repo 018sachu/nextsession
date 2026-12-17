@@ -45,15 +45,15 @@
   "id": "dji",
   "group": "US markets",
   "name": "Dow Jones",
-  "level": 48855.74,
-  "change": 939.32,
-  "change_pct": 1.96,
+  "level": 48902.96,
+  "change": 986.54,
+  "change_pct": 2.06,
   "good_when": "up",
-  "as_of": "17 Dec, 23:06 IST (session quote)",
+  "as_of": "18 Dec, 00:05 IST (session quote)",
   "note": "Regular-session index reading. Change is versus the previous close.",
   "source": "Yahoo Finance",
   "source_url": "https://finance.yahoo.com/quote/%5EDJI/",
-  "quote_at": "2026-12-17T17:36:36+00:00"
+  "quote_at": "2026-12-18T00:05:01+05:30"
  },
  {
   "id": "ftse",
@@ -157,15 +157,15 @@
   "id": "brent",
   "group": "Commodities & FX",
   "name": "Brent crude",
-  "level": 89.45,
-  "change": 3.27,
-  "change_pct": 3.79,
+  "level": 89.15,
+  "change": 2.97,
+  "change_pct": 3.45,
   "good_when": "down",
-  "as_of": "17 Dec, 22:47:41 IST (February NYMEX futures trade)",
+  "as_of": "17 Dec, 23:54:34 IST (February NYMEX futures trade)",
   "note": "February 2027 NYMEX Brent Crude Oil Last Day Financial Futures. The reopened session change is versus $86.18. Reuters reported Wednesday’s Brent benchmark settlement at $86.18, up 3.62%.",
   "source": "Yahoo Finance",
   "source_url": "https://finance.yahoo.com/quote/BZG27.NYM/",
-  "quote_at": "2026-12-17T17:17:41+00:00"
+  "quote_at": "2026-12-17T23:54:34+05:30"
  },
  {
   "id": "usdinr",
