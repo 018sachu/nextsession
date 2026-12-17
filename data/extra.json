@@ -423,13 +423,18 @@
    "date": "2026-12-16",
    "fii": 1984.41,
    "dii": -426.36
+  },
+  {
+   "date": "2026-12-17",
+   "dii": 1350.49,
+   "fii": 1472.66
   }
  ],
  "flows_src": {
-  "name": "December totals through 16 Dec (provisional; 16 Dec via CNBC-TV18, 15 Dec via Quantsapp, 14 Dec NSE, 10–11 Dec via CNBC-TV18; historical through 8 Dec via Tapetide)",
-  "url": "https://www.tradingview.com/news/cnbctv:24ec54fb8094b:0/",
-  "mtd_fii": 3541.28,
-  "mtd_dii": 23606.51
+  "name": "December totals through 17 Dec (provisional; 17 Dec and 14 Dec from NSE; prior dates from CNBC-TV18, Quantsapp and Tapetide)",
+  "url": "https://www.nseindia.com/api/fiidiiTradeReact",
+  "mtd_fii": 5013.94,
+  "mtd_dii": 24957.0
  },
  "movers": [
   {

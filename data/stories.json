@@ -3,17 +3,17 @@
   "id": "t-close-dec17",
   "priority": "High",
   "headline": "Nifty closes flat as IT slides and banks and pharma rise",
-  "what": "NSE’s final 17 December index file puts the Nifty 50 at 25,660.25, down 6.45 points (0.03%), after a low of 25,455.90 and a high of 25,679.65. Nineteen constituents rose, 30 fell and one was unchanged. Nifty Bank rose 0.52% to 63,579.75, Nifty PSU Bank gained 0.58% and Pharma rose 1.37%. Nifty IT fell 2.10%, with TCS down 2.65% and Infosys 2.48%, Investing.com reported. Midcap 100 rose 0.39%, Smallcap 100 gained 0.92% and India VIX fell 2.85% to 14.16. Reuters reported the Sensex up 0.06% at 83,586.55. The NSE equity bhavcopy shows Zydus Lifesciences up 6.41% to ₹1,333.50 and Glenmark up 5.31% to ₹3,291. The rupee closed at 92.2925 per US dollar, compared with 92.09 on Wednesday, Reuters reported. The latest provisional cash flows available from NSE remained Wednesday’s: foreign institutions bought a net ₹1,984.41 crore and domestic institutions sold a net ₹426.36 crore.",
+  "what": "NSE’s final 17 December index file puts the Nifty 50 at 25,660.25, down 6.45 points (0.03%), after a low of 25,455.90 and a high of 25,679.65. Nineteen constituents rose, 30 fell and one was unchanged. Nifty Bank rose 0.52% to 63,579.75, Nifty PSU Bank gained 0.58% and Pharma rose 1.37%. Nifty IT fell 2.10%, with TCS down 2.65% and Infosys 2.48%, Investing.com reported. Midcap 100 rose 0.39%, Smallcap 100 gained 0.92% and India VIX fell 2.85% to 14.16. Reuters reported the Sensex up 0.06% at 83,586.55. The NSE equity bhavcopy shows Zydus Lifesciences up 6.41% to ₹1,333.50 and Glenmark up 5.31% to ₹3,291. The rupee closed at 92.2925 per US dollar, compared with 92.09 on Wednesday, Reuters reported. Provisional NSE data show foreign institutions bought a net ₹1,472.66 crore and domestic institutions bought a net ₹1,350.49 crore in Thursday’s cash market.",
   "who": "Nifty 50 and Nifty Bank, IT services, pharma and rate-sensitive shares.",
   "why": "Gains in banks and pharma offset losses in IT. Higher oil prices and a stronger dollar weighed on the rupee, Reuters reported.",
   "watch": "NSE’s Friday F&O ban list and Thursday’s final derivatives file. Thursday’s four stock restrictions apply to the 17 December trading date.",
   "symbols": "NIFTY, BANKNIFTY, SENSEX, NIFTY IT, ZYDUSLIFE",
-  "source": "NSE final index and equity files for 17 Dec, plus NSE’s 15:40 IST market snapshot for breadth and provisional exchange flows dated 16 Dec. Reuters, 17 Dec, for the Sensex and interbank rupee close.",
+  "source": "NSE final index and equity files for 17 Dec, plus NSE’s 15:40 IST market snapshot for breadth and provisional exchange flows dated 17 Dec. Reuters, 17 Dec, for the Sensex and interbank rupee close.",
   "source_url": "https://nsearchives.nseindia.com/content/indices/ind_close_all_17122026.csv",
-  "event_time": "Thu 17 Dec (NSE cash close), Wed 16 Dec (institutional flows)",
+  "event_time": "Thu 17 Dec (NSE cash close), Thu 17 Dec (provisional institutional flows)",
   "section": "top",
   "rank": 1,
-  "updated": "Thu 17 Dec 2026, 17:03 IST"
+  "updated": "Thu 17 Dec 2026, 18:11 IST"
  },
  {
   "id": "b-central-banks-dec17",
