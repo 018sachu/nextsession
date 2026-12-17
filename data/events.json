@@ -14,12 +14,12 @@
   "id": "e-taiwan-cbc-dec17",
   "date": "2026-12-17",
   "day": "Thu 17 Dec",
-  "time_ist": "After the policy meeting",
-  "event": "Taiwan central bank rate decision and press conference",
+  "time_ist": "14:00 (approx.)",
+  "event": "Taiwan central bank rate decision (consensus 2.125%, from 2%)",
   "affects": "Taiwan dollar and Asian technology shares",
   "priority": "Background",
-  "source": "Central Bank of the Republic of China (Taiwan)",
-  "source_url": "https://www.cbc.gov.tw/en/cp-448-189515-f1342-2.html"
+  "source": "Trading Economics",
+  "source_url": "https://tradingeconomics.com/taiwan/interest-rate"
  },
  {
   "id": "e-boe",
