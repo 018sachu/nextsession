@@ -766,15 +766,15 @@
    "id": "gold",
    "group": "Global macro",
    "name": "Gold spot ($/oz)",
-   "level": 3671.82,
+   "level": 3680,
    "change": null,
-   "change_pct": 0.4,
+   "change_pct": 0.7,
    "good_when": "none",
-   "as_of": "17 Dec, 07:13 IST (spot quote)",
-   "note": "Percentage change is as reported. Gold fell 1.8% on Wednesday.",
-   "source": "Investing.com",
-   "source_url": "https://in.investing.com/news/commodities-news/gold-edges-higher-but-stronger-dollar-and-fed-hike-bets-limit-upside-5761989",
-   "quote_at": "2026-12-17T07:13:00+05:30"
+   "as_of": "17 Dec, report published 10:01 IST",
+   "note": "Approximate level and percentage change as reported; the exact quote time is not given. Gold hit a two-week low on Wednesday.",
+   "source": "investingLive",
+   "source_url": "https://investinglive.com/news/investinglive-asia-pacific-market-news-chip-shares-rebound/",
+   "quote_at": "2026-12-17T10:01:00+05:30"
   },
   {
    "id": "usvix",
