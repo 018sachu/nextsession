@@ -17,6 +17,22 @@
   "pct": 1.05
  },
  {
+  "symbol": "UNITDSPR",
+  "name": "United Spirits",
+  "tags": [
+   "Subsidiary sale"
+  ],
+  "impact": "High",
+  "headline": "United Spirits completes ₹16,660 crore Royal Challengers Sports sale",
+  "detail": "United Spirits completed the sale of its wholly owned Royal Challengers Sports subsidiary on 17 December for ₹16,660 crore. The company said the transaction conditions were met, including Competition Commission of India and Board of Control for Cricket in India approvals. United Spirits sold its entire holding, and Royal Challengers Sports ceased to be its subsidiary on 17 December.",
+  "watch": "Accounting for the disposal and any disclosure on use of the proceeds.",
+  "source": "United Spirits NSE filing posted 17 Dec at 22:14:43 IST.",
+  "source_url": "https://nsearchives.nseindia.in/corporate/MCDOWELL_17122026221331_SEDisclosure_17122026_sd.pdf",
+  "last": null,
+  "prev": null,
+  "pct": null
+ },
+ {
   "symbol": "PAYTM",
   "name": "One 97 Communications",
   "tags": [
@@ -234,22 +250,5 @@
   "last": 557.25,
   "prev": 561.8,
   "pct": -0.81
- },
- {
-  "symbol": "APLAPOLLO",
-  "name": "APL Apollo Tubes",
-  "tags": [
-   "Near F&O ban",
-   "Long build-up"
-  ],
-  "impact": "Medium",
-  "headline": "APL Apollo Tubes at 91.16% of its position limit",
-  "detail": "NSE Clearing records futures-equivalent open interest at 91.16% of its market-wide position limit at the 17 December close. The stock is outside the 18 December exchange ban list. NiftyTrader’s 17 December scan shows the share price up 5.05% with futures open interest up 18.22%.",
-  "watch": "Position-limit usage relative to the 95% entry threshold.",
-  "source": "NSE Clearing’s 17 Dec position-limit file and NSE ban list for 18 Dec. NiftyTrader, 17 Dec, for the open-interest change.",
-  "source_url": "https://nsearchives.nseindia.com/archives/nsccl/mwpl/combineoi_17122026.zip",
-  "last": 1670.0,
-  "prev": 1589.7,
-  "pct": 5.05
  }
 ]
