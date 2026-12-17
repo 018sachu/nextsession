@@ -12,9 +12,9 @@
   "watch": "Model-level price changes and any effect on volumes and margins.",
   "source": "Tata Motors Passenger Vehicles NSE filing, 17 Dec at 15:57:50 IST",
   "source_url": "https://nsearchives.nseindia.in/corporate/TATAMOTORSSJS_17122026155446_NSEBSEPriceHike.pdf",
-  "last": null,
-  "prev": null,
-  "pct": null
+  "last": 257.45,
+  "prev": 261.6,
+  "pct": -1.59
  },
  {
   "symbol": "APARINDS",
