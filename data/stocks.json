@@ -18,23 +18,6 @@
   "pct": -9.03
  },
  {
-  "symbol": "SBIN",
-  "name": "State Bank of India",
-  "tags": [
-   "Pension ruling",
-   "Farm-loan relief"
-  ],
-  "impact": "High",
-  "headline": "State Bank of India falls 4.06% as PSU banks sell off",
-  "detail": "The shares were the second-biggest Nifty 50 loser on Wednesday, down 4.06%, and took about 41 points off the index, DSIJ reported. State-run banks face two issues: an 11 December Supreme Court ruling that requires updated pensions for retirees covered by the 1993 wage settlement, and Maharashtra’s drought relief for farmers. The bank has not put a figure on either.",
-  "watch": "Any disclosure on pension provisions or farm-loan exposure in Maharashtra.",
-  "source": "DSIJ, 16 Dec at 16:05 IST, for the share move",
-  "source_url": "https://insights.dsij.in/dsijarticledetail/closing-bell-sensex-plunges-over-900-points-nifty-50-falls-below-25700-psu-bank-stocks-tumble-375-61034",
-  "last": 1074.0,
-  "prev": 1119.4,
-  "pct": -4.06
- },
- {
   "symbol": "APARINDS",
   "name": "APAR Industries",
   "tags": [
@@ -83,6 +66,24 @@
   "last": 168.37,
   "prev": 169.0,
   "pct": -0.37
+ },
+ {
+  "symbol": "KPITTECH",
+  "name": "KPIT Technologies",
+  "tags": [
+   "Auto software",
+   "US legislation",
+   "India–EU FTA"
+  ],
+  "impact": "Medium",
+  "headline": "KPIT and Tata Elxsi rise on EU trade deal and US car bill",
+  "detail": "KPIT Technologies and Tata Elxsi were among the top F&O gainers on Thursday, Business Upturn reported at 11:35 IST without giving percentages. It linked the move to the India–EU trade agreement and possible extra engineering work from European carmakers. Separately, the US Senate unanimously passed a bill on Wednesday that would bar Chinese-made cars and related connected-vehicle technology until at least 2042. The amended bill needs another House vote and the president’s signature.",
+  "watch": "The House vote on the amended bill, and any order announcements from European or US carmakers.",
+  "source": "Business Upturn, 17 Dec at 11:35 IST",
+  "source_url": "https://businessupturn.com/finance/stock-market/kpit-technologies-and-tata-elxsi-jump-as-india-eu-fta-fuels-a-second-order-bet-on-auto-engineering-services/",
+  "last": null,
+  "prev": null,
+  "pct": null
  },
  {
   "symbol": "ZYDUSLIFE",
