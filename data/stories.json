@@ -3,7 +3,7 @@
   "id": "t-close-dec17",
   "priority": "High",
   "headline": "Nifty closes flat as IT slides and banks and pharma rise",
-  "what": "NSE’s 15:40 IST post-close snapshot put the Nifty 50 at 25,660.25, down 6.45 points (0.03%), after a low of 25,455.90 and a high of 25,679.65. Nineteen constituents rose, 30 fell and one was unchanged. Nifty Bank rose 0.52% to 63,579.75, Nifty PSU Bank gained 0.58% and Pharma rose 1.37%. Nifty IT fell 2.10%. Midcap 100 rose 0.39%, Smallcap 100 gained 0.92% and India VIX fell 2.84% to 14.16. Reuters reported the Sensex up 0.06% at 83,586.55, with Zydus Lifesciences up 6.4% and Glenmark up 5.3%. The rupee closed at 92.2925 per US dollar, compared with 92.09 on Wednesday, Reuters reported. The latest provisional cash flows available from NSE remained Wednesday’s: foreign institutions bought a net ₹1,984.41 crore and domestic institutions sold a net ₹426.36 crore.",
+  "what": "NSE’s 15:40 IST post-close snapshot put the Nifty 50 at 25,660.25, down 6.45 points (0.03%), after a low of 25,455.90 and a high of 25,679.65. Nineteen constituents rose, 30 fell and one was unchanged. Nifty Bank rose 0.52% to 63,579.75, Nifty PSU Bank gained 0.58% and Pharma rose 1.37%. Nifty IT fell 2.10%, with TCS down 2.65% and Infosys 2.48%, Investing.com reported. Midcap 100 rose 0.39%, Smallcap 100 gained 0.92% and India VIX fell 2.84% to 14.16. Reuters reported the Sensex up 0.06% at 83,586.55, with Zydus Lifesciences up 6.4% and Glenmark up 5.3%. The rupee closed at 92.2925 per US dollar, compared with 92.09 on Wednesday, Reuters reported. The latest provisional cash flows available from NSE remained Wednesday’s: foreign institutions bought a net ₹1,984.41 crore and domestic institutions sold a net ₹426.36 crore.",
   "who": "Nifty 50 and Nifty Bank, IT services, pharma and rate-sensitive shares.",
   "why": "Gains in banks and pharma offset losses in IT. Higher oil prices and a stronger dollar weighed on the rupee, Reuters reported.",
   "watch": "NSE’s Friday F&O ban list and Thursday’s final derivatives and cash-market files. Thursday’s four stock restrictions apply to the 17 December trading date.",
@@ -13,7 +13,7 @@
   "event_time": "Thu 17 Dec, 15:40 IST (NSE index snapshot), Wed 16 Dec (institutional flows)",
   "section": "top",
   "rank": 1,
-  "updated": "Thu 17 Dec 2026, 16:09 IST"
+  "updated": "Thu 17 Dec 2026, 16:13 IST"
  },
  {
   "id": "b-central-banks-dec17",
@@ -21,7 +21,7 @@
   "rank": 2,
   "priority": "High",
   "headline": "BoJ decision and RBI minutes on Friday’s calendar",
-  "what": "The Bank of Japan releases its policy decision on Friday, with Governor Kazuo Ueda’s press conference scheduled for 12:00 IST. Friday is also the RBI’s scheduled release date for minutes of its 2–4 December policy meeting. Thursday’s Bank of England and ECB decisions are scheduled for 17:30 and 18:45 IST. Taiwan’s central bank raised its discount rate by 12.5 basis points to 2.125%, effective Friday, and raised its 2026 growth forecast to 13.5%.",
+  "what": "The Bank of Japan releases its policy decision on Friday, with Governor Kazuo Ueda’s press conference scheduled for 12:00 IST. It sets no exact time for the statement; Newsquawk says it tends to come any time after 08:00 IST. All 70 economists in a Reuters poll expected a rise to 1.50% from 1.25%, and money markets put the odds at 97%. Friday is also the RBI’s scheduled release date for minutes of its 2–4 December policy meeting. Thursday’s Bank of England and ECB decisions are scheduled for 17:30 and 18:45 IST. In a Reuters poll published on 11 December, 34 of 60 economists expected the BoE to raise its rate to 4.25% from 4%. FXStreet says the ECB is widely expected to raise its deposit rate to 2.75%. Taiwan’s central bank raised its discount rate by 12.5 basis points to 2.125%, effective Friday, and raised its 2026 growth forecast to 13.5%.",
   "who": "Foreign portfolio flows, the rupee, and banks and other rate-sensitive stocks.",
   "why": "Higher overseas rates can affect global bond yields, currencies and flows into emerging markets.",
   "watch": "Thursday’s Bank of England and ECB decisions, followed by Friday’s Bank of Japan decision and India’s policy minutes.",
@@ -29,7 +29,7 @@
   "source": "Bank of Japan release schedule, RBI Monetary Policy Committee resolution, Bank of England and ECB calendars, and Taiwan central bank decision, 17 Dec.",
   "source_url": "https://www.boj.or.jp/en/about/calendar/",
   "event_time": "Thu 17 Dec (Taiwan, BoE and ECB decisions), Fri 18 Dec (BoJ decision and RBI minutes)",
-  "updated": "Thu 17 Dec 2026, 16:09 IST"
+  "updated": "Thu 17 Dec 2026, 16:13 IST"
  },
  {
   "id": "t-oil",
@@ -69,7 +69,7 @@
   "rank": 5,
   "priority": "High",
   "headline": "India and EU sign free trade agreement in Brussels",
-  "what": "Commerce minister Piyush Goyal and EU trade commissioner Maroš Šefčovič signed the agreement in Brussels on Wednesday, with Prime Minister Modi, Ursula von der Leyen and António Costa present. Reports came after the Indian cash close, so Thursday is the first session to follow it. Goyal said India gets preferential access on 96.8% of EU tariff lines, covering 99.5% of its exports by value, and that 90.7% of exports by value become duty-free on the day the pact takes effect. About $33 billion of labour-intensive exports, including textiles, leather, footwear and jewellery, move to zero duty. Dairy, cereals, poultry and soymeal stay protected. India will cut duties on EU cars, machinery, chemicals, pharmaceuticals and farm goods. PTI earlier reported that up to 100,000 EU-made petrol, diesel and hybrid cars a year would enter at reduced duty, rising to 160,000 from the tenth year, and only those priced above €15,000. EUalive says Indian steel gets no exemption from the EU’s carbon border levy. On Thursday KPIT Technologies and Tata Elxsi were among the top F&O gainers; Business Upturn tied the move to hopes of more European auto engineering work.",
+  "what": "Commerce minister Piyush Goyal and EU trade commissioner Maroš Šefčovič signed the agreement in Brussels on Wednesday, with Prime Minister Modi, Ursula von der Leyen and António Costa present. Reports came after Wednesday’s Indian cash close. Goyal said India gets preferential access on 96.8% of EU tariff lines, covering 99.5% of its exports by value, and that 90.7% of exports by value become duty-free on the day the pact takes effect. About $33 billion of labour-intensive exports, including textiles, leather, footwear and jewellery, move to zero duty. Dairy, cereals, poultry and soymeal stay protected. India will cut duties on EU cars, machinery, chemicals, pharmaceuticals and farm goods. PTI earlier reported that up to 100,000 EU-made petrol, diesel and hybrid cars a year would enter at reduced duty, rising to 160,000 from the tenth year, and only those priced above €15,000. EUalive says Indian steel gets no exemption from the EU’s carbon border levy. On Thursday KPIT Technologies and Tata Elxsi were among the top F&O gainers; Business Upturn tied the move to hopes of more European auto engineering work.",
   "who": "Textile, leather, pharmaceutical, chemical and engineering exporters, carmakers, steelmakers and alcoholic-drinks companies.",
   "why": "The agreement changes market access in both directions. Signing does not bring it into force: the European Parliament must still approve it. Reports differ on timing. PTI expects it to take effect in March or April 2027. Open magazine cites the chair of the Parliament’s trade committee as expecting the final vote in April or May and a start around 1 June.",
   "watch": "The published tariff schedules, the European Parliament’s timetable and any date for the pact to take effect.",
@@ -77,7 +77,7 @@
   "source": "Business Today, 21:06 IST, for Goyal’s figures; DPA via Yahoo Finance and ANI via Asianet Newsable on the signing; PTI via Business Standard on car quotas; EUalive on the carbon levy; PTI and Open magazine on the approval timeline; Business Upturn, 11:35 IST on 17 Dec, for KPIT and Tata Elxsi",
   "source_url": "https://www.businesstoday.in/latest/economy/story/its-a-hat-trick-india-seals-eu-trade-deal-third-agreement-in-four-days-573848-2026-12-16",
   "event_time": "Wed 16 Dec, evening IST (signing)",
-  "updated": "Thu 17 Dec 2026, 13:12 IST"
+  "updated": "Thu 17 Dec 2026, 16:13 IST"
  },
  {
   "id": "t-psu-pension",
@@ -104,12 +104,12 @@
   "what": "Commerce department data released on Monday put November’s merchandise trade gap at $49.63 billion, up from about $39.9 billion in October and about $25 billion a year earlier. Imports rose 45.65% from a year earlier to $91.71 billion, while exports rose 11.2% to $42.08 billion. Gold imports were up about 141% at $9.68 billion, and petroleum imports nearly doubled to $26.82 billion. The services surplus was estimated at about $16.1 billion.",
   "who": "The rupee, oil importers, jewellers and exporters.",
   "why": "A wider gap raises the country’s need for dollars. ICRA’s chief economist expects the current account deficit to exceed 3% of GDP in the December quarter. The commerce secretary put part of the import rise down to festival timing.",
-  "watch": "The rupee, which opened at 92.30 a dollar on Thursday, 20 paise weaker, and the RBI’s final services trade data later in December.",
+  "watch": "The rupee, which closed at 92.29 a dollar on Thursday, weaker than Wednesday’s 92.09, and the RBI’s final services trade data later in December.",
   "symbols": "NIFTY, USDINR",
   "source": "Deccan Herald; Business Standard for the services estimate and ICRA view; Business Standard, 09:01 IST on 17 Dec, for the rupee",
   "source_url": "https://www.deccanherald.com/business/indias-trade-deficit-widens-to-record-496-billion-in-november-4254180",
   "event_time": "Mon 14 Dec (data release)",
-  "updated": "Thu 17 Dec 2026, 09:33 IST"
+  "updated": "Thu 17 Dec 2026, 16:13 IST"
  },
  {
   "id": "t-cpi",
@@ -131,7 +131,7 @@
   "id": "b-us-trade-accenture",
   "priority": "Medium",
   "headline": "Accenture reports on Thursday; India–US trade text still pending",
-  "what": "Accenture publishes quarterly results on Thursday, with a call at 18:30 IST, after the Indian cash market closes. Nifty IT fell 2.71% on Wednesday. Separately, India and the US said on Monday that talks on a first-phase trade pact are substantially concluded. They signed a joint statement. The agreement’s final text is still pending. An official told PTI that signing and domestic procedures may take two to three months.",
+  "what": "Accenture publishes quarterly results on Thursday, with a call at 18:30 IST, after the Indian cash market closes. Nifty IT fell 2.71% on Wednesday and 2.10% on Thursday. Friday is the first Indian session after the results. Separately, India and the US said on Monday that talks on a first-phase trade pact are substantially concluded. They signed a joint statement. The agreement’s final text is still pending. An official told PTI that signing and domestic procedures may take two to three months.",
   "who": "Indian IT services companies and exporters to the US.",
   "why": "Accenture’s outlook is a reading on global demand for IT services. The final trade text will set tariff rates and product coverage.",
   "watch": "Accenture’s revenue outlook. US comments on the proposed tariffs close on 5 January.",
@@ -141,6 +141,6 @@
   "event_time": "Thu 17 Dec, 18:30 IST (call)",
   "section": "background",
   "rank": 4,
-  "updated": "Thu 17 Dec 2026, 00:01 IST"
+  "updated": "Thu 17 Dec 2026, 16:13 IST"
  }
 ]
