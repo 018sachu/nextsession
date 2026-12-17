@@ -85,21 +85,21 @@
   "pct": -0.37
  },
  {
-  "symbol": "ICICILIFE",
-  "name": "ICICI Life Insurance",
+  "symbol": "GLENMARK",
+  "name": "Glenmark Pharmaceuticals",
   "tags": [
-   "Regulatory",
-   "Promoter change"
+   "US FDA",
+   "Clinical trial"
   ],
   "impact": "Medium",
-  "headline": "ICICI Life says regulator will let Prudential become an investor",
-  "detail": "The insurance regulator IRDAI has approved changing Prudential Corporation Holdings from promoter to investor, ICICI Life said in a filing on Wednesday, PTI reported. Prudential must cut its stake below 14% within 12 months of the 16 December letter and below 10% within 18 months. It is buying 75% of Bharti Life Insurance and cannot be promoter of two life insurers. It stays a promoter under SEBI’s rules until further notice. The shares closed up 0.79% at ₹467.15 before the report.",
-  "watch": "How and when Prudential sells down its stake, and the change of status under SEBI’s rules.",
-  "source": "PTI via Upstox, 16 Dec at 18:49 IST",
-  "source_url": "https://upstox.com/news/market-news/stocks/icici-life-shares-in-focus-as-irdai-grants-approval-to-reclassify-prudential-from-promoter-to-investor/article-205164/",
-  "last": 467.15,
-  "prev": 463.5,
-  "pct": 0.79
+  "headline": "Glenmark gets FDA clearance to start Phase 1 cancer study",
+  "detail": "Glenmark said its subsidiary Ichnos Glenmark Innovation received clearance from the US FDA to begin a first-in-human study of investigational cancer drug ISB 2301. The company plans to start enrolling adults with advanced solid tumours in the first half of 2027.",
+  "watch": "Trial initiation and enrolment updates.",
+  "source": "Glenmark NSE filing, 17 Dec at 08:50 IST",
+  "source_url": "https://nsearchives.nseindia.in/corporate/GLENMARK_17122026084820_SEPressRelease17122026.pdf",
+  "last": null,
+  "prev": null,
+  "pct": null
  },
  {
   "symbol": "PATANJALI",
@@ -127,10 +127,10 @@
   ],
   "impact": "High",
   "headline": "Reliance signs Venezuelan heavy-oil production deal",
-  "detail": "Repsol said Reliance Industries, ONGC Videsh and Repsol signed an agreement with Venezuela’s state oil company PDVSA to operate the Carabobo 1 Centro y Norte block in the Orinoco Belt. The three partners will each hold a one-third working interest. They aim to raise output to 210,000 barrels a day.",
+  "detail": "Reliance’s NSE filing confirmed its subsidiary signed an agreement with Venezuela’s state oil company PDVSA alongside ONGC Videsh and Repsol to operate the Carabobo 1 Centro Norte block. The three partners will each hold a one-third participating interest and aim to raise production in phases from about 7,000 to 210,000 barrels a day. In a separate filing, ONGC said Indian Oil and Oil India hold minority stakes in the subsidiary through which ONGC Videsh will participate.",
   "watch": "The investment timetable and production ramp-up.",
-  "source": "Repsol release, 17 Dec at 00:12 IST",
-  "source_url": "https://www.repsol.com/en/press-room/press-releases/2026/repsol-ramp-up-carabobo-operations-partnership-reliance-ongc-videsh/index.cshtml",
+  "source": "Reliance NSE filing, 17 Dec at 08:20 IST, and ONGC NSE filing at 08:18 IST",
+  "source_url": "https://nsearchives.nseindia.in/corporate/kavinavora_17122026081958_17122026.pdf",
   "last": 1240.0,
   "prev": 1271.0,
   "pct": -2.44
