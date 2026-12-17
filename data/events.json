@@ -14,12 +14,12 @@
   "id": "e-taiwan-cbc-dec17",
   "date": "2026-12-17",
   "day": "Thu 17 Dec",
-  "time_ist": "14:00 (approx.)",
-  "event": "Taiwan central bank rate decision (consensus 2.125%, from 2%)",
+  "time_ist": "Announced",
+  "event": "Taiwan raised its discount rate from 2.00% to 2.125%, effective 18 Dec",
   "affects": "Taiwan dollar and Asian technology shares",
   "priority": "Background",
-  "source": "Trading Economics",
-  "source_url": "https://tradingeconomics.com/taiwan/interest-rate"
+  "source": "Central Bank of the Republic of China (Taiwan)",
+  "source_url": "https://www.cbc.gov.tw/tw/cp-357-197347-b0c83-1.html"
  },
  {
   "id": "e-boe",
