@@ -1,19 +1,19 @@
 [
  {
-  "id": "t-close-dec17",
-  "priority": "High",
-  "headline": "Bandhan Bank joins Friday’s F&O ban after Nifty closes flat",
-  "what": "NSE added Bandhan Bank to the 18 December F&O ban after its futures-equivalent open interest reached 95.89% of its market-wide position limit at Thursday’s close. Ambuja Cements, Kaynes Technology, Manappuram Finance and SAIL remain in the ban. Trades in affected derivatives may only reduce existing positions. NSE’s final 17 December index file puts the Nifty 50 at 25,660.25, down 6.45 points (0.03%), after a low of 25,455.90 and a high of 25,679.65. Nineteen constituents rose, 30 fell and one was unchanged. Nifty Bank rose 0.52% to 63,579.75, Nifty PSU Bank gained 0.58% and Pharma rose 1.37%. Nifty IT fell 2.10%, with Infosys down 2.89% and TCS 2.62% in NSE’s closing file. Midcap 100 rose 0.39%, Smallcap 100 gained 0.92% and India VIX fell 2.88% to 14.16. Reuters reported the Sensex up 0.06% at 83,586.55. The NSE equity bhavcopy shows Zydus Lifesciences up 6.41% to ₹1,333.50 and Glenmark up 5.31% to ₹3,291. The rupee closed at 92.2925 per US dollar, compared with 92.09 on Wednesday, Reuters reported. Provisional NSE data show foreign institutions bought a net ₹1,472.66 crore and domestic institutions bought a net ₹1,350.49 crore in Thursday’s cash market.",
-  "who": "Nifty 50 and Nifty Bank, IT services, pharma and rate-sensitive shares.",
-  "why": "Gains in banks and pharma offset losses in IT. Higher oil prices and a stronger dollar weighed on the rupee, Reuters reported.",
-  "watch": "Friday’s trading restrictions in the five named stocks and the next exchange position-limit report.",
-  "symbols": "NIFTY, BANKNIFTY, SENSEX, NIFTY IT, ZYDUSLIFE",
-  "source": "NSE final index and equity files for 17 Dec, plus NSE’s 15:40 IST market snapshot for breadth and provisional exchange flows dated 17 Dec. Reuters, 17 Dec, for the Sensex and interbank rupee close. NSE’s 18 Dec F&O ban list and NSE Clearing’s 17 Dec market-wide position-limit file verify the restrictions.",
-  "source_url": "https://nsearchives.nseindia.com/content/indices/ind_close_all_17122026.csv",
-  "event_time": "Fri 18 Dec (NSE ban trade date), Thu 17 Dec (NSE cash close, position limits and provisional flows)",
+  "id": "t-global-dec16",
   "section": "top",
   "rank": 1,
-  "updated": "Thu 17 Dec 2026, 21:08 IST"
+  "priority": "High",
+  "headline": "Micron announces $25 billion packaging plan as US chip rally extends",
+  "what": "Micron announced at 19:50 IST that it plans to invest $25 billion in an advanced packaging facility for high-bandwidth memory in Marcy, New York, with production expected to begin in 2031. It expects to start pilot production in leased Wolfspeed space in 2028. The announcement followed Wednesday’s Micron–Apple agreement covering about $8.5 billion in direct financial commitments, including memory purchases from Micron’s Virginia plant. Accenture reported September–November revenue of $19.44 billion, up 5% in local currency and above the $19.33 billion LSEG analyst average cited by Reuters. Bookings rose 4% in local currency to $21.45 billion. Accenture kept its 3–6% full-year local-currency revenue growth outlook and cut its full-year EPS outlook to $14.11–14.53 from $14.39–14.81, citing currency effects. Reuters reported a premarket gain of more than 7%. The shares reversed in regular trading and were down 3.63% at $212.89 at 00:05 IST on Friday. Its $17.85–18.50 billion quarterly revenue forecast was below the $18.66 billion LSEG consensus cited by Reuters. The Nikkei 225 rose 2.99% and the Kospi 2.26%. The Hang Seng fell 0.38% and the Shanghai Composite 0.17%. European markets closed higher, led by the DAX (+1.42%). On Wednesday, the S&P 500 rose 1.17%, the Nasdaq Composite 1.48% and the Dow 0.43%. Around 00:05 IST on Friday, during Thursday’s US session, the S&P 500 was up 3.00%, the Nasdaq Composite 3.96% and the Dow 2.06%. Micron reports after Thursday’s US close and holds its call at 03:00 IST on Friday. US jobless claims fell 14,000 to 181,000 for the week to 12 December. November housing starts fell 7.1% to a 1.191 million annual rate. Commerce Secretary Howard Lutnick testified at a Senate Banking Committee hearing on US chip export controls. Reuters reported the committee plans to seek testimony from Nvidia’s board chair and other officials. AP’s live coverage up to 20:19 IST reported no new export policy. Lutnick told senators he expects a Chinese businesswoman linked to the Nvidia case to be indicted soon. Treasury Secretary Scott Bessent ruled out selling China AI chips more advanced than Nvidia’s H200. Nvidia was up about 10% at 23:01 IST, with US technology shares up 4.7%, about 80% of S&P 500 stocks higher and the US VIX at 20.88, TheStreet Pro reported. It put the Philadelphia semiconductor index up 5.9% at about 21:05 IST, a two-day gain of 12.2%. The Atlanta Fed’s running estimate of fourth-quarter US growth slipped to 1.47% from 1.66%.",
+  "who": "Indian IT services, metals and other globally linked stocks.",
+  "why": "Accenture’s results are a reading on demand for Indian IT services, and they came out after the Indian close. Micron’s results can affect sentiment across semiconductor and technology shares.",
+  "watch": "The US close at 02:30 IST on Friday, Micron’s results and 03:00 IST call, and follow-up from the Senate Banking Committee.",
+  "symbols": "NIFTY, NIFTY IT",
+  "source": "Fisco via Diamond ZAi and Etoday for Japanese and Korean closes. Longbridge and Shanghai Stock Exchange for Hong Kong and Shanghai. Associated Press for Wednesday’s US cash close, Yahoo Finance for European indices and March US futures. Accenture’s SEC filing, 17 Dec, for its results, Reuters via Investing.com for estimates and the premarket move, and Micron investor relations for its schedule. US Labor Department and US Census Bureau/HUD releases, 17 Dec at 19:00 IST, for claims and housing. Yahoo Finance provided timestamped Thursday US cash index readings. Yahoo Finance for Accenture’s regular-session quote. Senate Banking Committee and Reuters for the export-controls hearing. AP via PBS NewsHour for Lutnick’s remarks. Reuters via Kitco, updated 21:14 IST on 17 Dec, for Bessent’s remarks. TheStreet Pro, 17 Dec, for Nvidia, sector moves, the semiconductor index, the VIX and the Atlanta Fed estimate. Micron’s 17 Dec release at 19:50 IST for the packaging investment and Apple’s 16 Dec release for the supply agreement.",
+  "source_url": "https://micron.gcs-web.com/node/51301/pdf",
+  "event_time": "Thu 17 Dec, 19:50 IST (Micron plan), Fri 18 Dec, about 00:05 IST (Thursday US session quotes)",
+  "updated": "Fri 18 Dec 2026, 00:11 IST"
  },
  {
   "id": "b-central-banks-dec17",
@@ -48,20 +48,20 @@
   "updated": "Fri 18 Dec 2026, 00:07 IST"
  },
  {
-  "id": "t-global-dec16",
+  "id": "t-close-dec17",
+  "priority": "High",
+  "headline": "Bandhan Bank joins Friday’s F&O ban after Nifty closes flat",
+  "what": "NSE added Bandhan Bank to the 18 December F&O ban after its futures-equivalent open interest reached 95.89% of its market-wide position limit at Thursday’s close. Ambuja Cements, Kaynes Technology, Manappuram Finance and SAIL remain in the ban. Trades in affected derivatives may only reduce existing positions. NSE’s final 17 December index file puts the Nifty 50 at 25,660.25, down 6.45 points (0.03%), after a low of 25,455.90 and a high of 25,679.65. Nineteen constituents rose, 30 fell and one was unchanged. Nifty Bank rose 0.52% to 63,579.75, Nifty PSU Bank gained 0.58% and Pharma rose 1.37%. Nifty IT fell 2.10%, with Infosys down 2.89% and TCS 2.62% in NSE’s closing file. Midcap 100 rose 0.39%, Smallcap 100 gained 0.92% and India VIX fell 2.88% to 14.16. Reuters reported the Sensex up 0.06% at 83,586.55. The NSE equity bhavcopy shows Zydus Lifesciences up 6.41% to ₹1,333.50 and Glenmark up 5.31% to ₹3,291. The rupee closed at 92.2925 per US dollar, compared with 92.09 on Wednesday, Reuters reported. Provisional NSE data show foreign institutions bought a net ₹1,472.66 crore and domestic institutions bought a net ₹1,350.49 crore in Thursday’s cash market.",
+  "who": "Nifty 50 and Nifty Bank, IT services, pharma and rate-sensitive shares.",
+  "why": "Gains in banks and pharma offset losses in IT. Higher oil prices and a stronger dollar weighed on the rupee, Reuters reported.",
+  "watch": "Friday’s trading restrictions in the five named stocks and the next exchange position-limit report.",
+  "symbols": "NIFTY, BANKNIFTY, SENSEX, NIFTY IT, ZYDUSLIFE",
+  "source": "NSE final index and equity files for 17 Dec, plus NSE’s 15:40 IST market snapshot for breadth and provisional exchange flows dated 17 Dec. Reuters, 17 Dec, for the Sensex and interbank rupee close. NSE’s 18 Dec F&O ban list and NSE Clearing’s 17 Dec market-wide position-limit file verify the restrictions.",
+  "source_url": "https://nsearchives.nseindia.com/content/indices/ind_close_all_17122026.csv",
+  "event_time": "Fri 18 Dec (NSE ban trade date), Thu 17 Dec (NSE cash close, position limits and provisional flows)",
   "section": "top",
   "rank": 4,
-  "priority": "High",
-  "headline": "Micron announces $25 billion packaging plan as US chip rally extends",
-  "what": "Micron announced at 19:50 IST that it plans to invest $25 billion in an advanced packaging facility for high-bandwidth memory in Marcy, New York, with production expected to begin in 2031. It expects to start pilot production in leased Wolfspeed space in 2028. The announcement followed Wednesday’s Micron–Apple agreement covering about $8.5 billion in direct financial commitments, including memory purchases from Micron’s Virginia plant. Accenture reported September–November revenue of $19.44 billion, up 5% in local currency and above the $19.33 billion LSEG analyst average cited by Reuters. Bookings rose 4% in local currency to $21.45 billion. Accenture kept its 3–6% full-year local-currency revenue growth outlook and cut its full-year EPS outlook to $14.11–14.53 from $14.39–14.81, citing currency effects. Reuters reported a premarket gain of more than 7%. The shares reversed in regular trading and were down 3.63% at $212.89 at 00:05 IST on Friday. Its $17.85–18.50 billion quarterly revenue forecast was below the $18.66 billion LSEG consensus cited by Reuters. The Nikkei 225 rose 2.99% and the Kospi 2.26%. The Hang Seng fell 0.38% and the Shanghai Composite 0.17%. European markets closed higher, led by the DAX (+1.42%). On Wednesday, the S&P 500 rose 1.17%, the Nasdaq Composite 1.48% and the Dow 0.43%. Around 00:05 IST on Friday, during Thursday’s US session, the S&P 500 was up 3.00%, the Nasdaq Composite 3.96% and the Dow 2.06%. Micron reports after Thursday’s US close and holds its call at 03:00 IST on Friday. US jobless claims fell 14,000 to 181,000 for the week to 12 December. November housing starts fell 7.1% to a 1.191 million annual rate. Commerce Secretary Howard Lutnick testified at a Senate Banking Committee hearing on US chip export controls. Reuters reported the committee plans to seek testimony from Nvidia’s board chair and other officials. AP’s live coverage up to 20:19 IST reported no new export policy. Lutnick told senators he expects a Chinese businesswoman linked to the Nvidia case to be indicted soon. Treasury Secretary Scott Bessent ruled out selling China AI chips more advanced than Nvidia’s H200. Reuters reported Nvidia up 8.5% and the Philadelphia semiconductor index up 5.6% at about 20:32 IST.",
-  "who": "Indian IT services, metals and other globally linked stocks.",
-  "why": "Accenture’s results are a reading on demand for Indian IT services, and they came out after the Indian close. Micron’s results can affect sentiment across semiconductor and technology shares.",
-  "watch": "Micron’s guidance after the US close and follow-up announcements from the Senate Banking Committee.",
-  "symbols": "NIFTY, NIFTY IT",
-  "source": "Fisco via Diamond ZAi and Etoday for Japanese and Korean closes. Longbridge and Shanghai Stock Exchange for Hong Kong and Shanghai. Associated Press for Wednesday’s US cash close, Yahoo Finance for European indices and March US futures. Accenture’s SEC filing, 17 Dec, for its results, Reuters via Investing.com for estimates and the premarket move, and Micron investor relations for its schedule. US Labor Department and US Census Bureau/HUD releases, 17 Dec at 19:00 IST, for claims and housing. Yahoo Finance provided timestamped Thursday US cash index readings. Yahoo Finance for Accenture’s regular-session quote. Senate Banking Committee and Reuters for the export-controls hearing. AP via PBS NewsHour for Lutnick’s remarks. Reuters via Kitco, updated 21:14 IST on 17 Dec, for Nvidia, the semiconductor index and Bessent’s remarks. Micron’s 17 Dec release at 19:50 IST for the packaging investment and Apple’s 16 Dec release for the supply agreement.",
-  "source_url": "https://micron.gcs-web.com/node/51301/pdf",
-  "event_time": "Thu 17 Dec, 19:50 IST (Micron plan), Fri 18 Dec, about 00:05 IST (Thursday US session quotes)",
-  "updated": "Fri 18 Dec 2026, 00:07 IST"
+  "updated": "Thu 17 Dec 2026, 21:08 IST"
  },
  {
   "id": "t-united-spirits-rcb-dec17",
@@ -80,22 +80,6 @@
   "updated": "Thu 17 Dec 2026, 23:01 IST"
  },
  {
-  "id": "t-eu-india-fta",
-  "section": "background",
-  "rank": 2,
-  "priority": "High",
-  "headline": "India and EU sign free trade agreement in Brussels",
-  "what": "Commerce minister Piyush Goyal and EU trade commissioner Maroš Šefčovič signed the agreement in Brussels on Wednesday, with Prime Minister Modi, Ursula von der Leyen and António Costa present. Reports came after Wednesday’s Indian cash close. Goyal said India gets preferential access on 96.8% of EU tariff lines, covering 99.5% of its exports by value, and that 90.7% of exports by value become duty-free on the day the pact takes effect. About $33 billion of labour-intensive exports, including textiles, leather, footwear and jewellery, move to zero duty. Dairy, cereals, poultry and soymeal stay protected. India will cut duties on EU cars, machinery, chemicals, pharmaceuticals and farm goods. PTI earlier reported that up to 100,000 EU-made petrol, diesel and hybrid cars a year would enter at reduced duty, rising to 160,000 from the tenth year, and only those priced above €15,000. EUalive says Indian steel gets no exemption from the EU’s carbon border levy. On Thursday KPIT Technologies and Tata Elxsi were among the top F&O gainers; Business Upturn tied the move to hopes of more European auto engineering work.",
-  "who": "Textile, leather, pharmaceutical, chemical and engineering exporters, carmakers, steelmakers and alcoholic-drinks companies.",
-  "why": "The agreement changes market access in both directions. Signing does not bring it into force: the European Parliament must still approve it. Reports differ on timing. PTI expects it to take effect in March or April 2027. Open magazine cites the chair of the Parliament’s trade committee as expecting the final vote in April or May and a start around 1 June.",
-  "watch": "The published tariff schedules, the European Parliament’s timetable and any date for the pact to take effect.",
-  "symbols": "NIFTY, NIFTY AUTO",
-  "source": "Business Today, 21:06 IST, for Goyal’s figures; DPA via Yahoo Finance and ANI via Asianet Newsable on the signing; PTI via Business Standard on car quotas; EUalive on the carbon levy; PTI and Open magazine on the approval timeline; Business Upturn, 11:35 IST on 17 Dec, for KPIT and Tata Elxsi",
-  "source_url": "https://www.businesstoday.in/latest/economy/story/its-a-hat-trick-india-seals-eu-trade-deal-third-agreement-in-four-days-573848-2026-12-16",
-  "event_time": "Wed 16 Dec, evening IST (signing)",
-  "updated": "Thu 17 Dec 2026, 16:13 IST"
- },
- {
   "id": "t-psu-pension",
   "section": "background",
   "rank": 1,
@@ -110,6 +94,22 @@
   "source_url": "https://www.businesstoday.in/markets/stocks/story/bank-of-maharashtra-boi-central-bank-pnb-union-bank-shares-tumble-up-to-12-heres-why-573664-2026-12-16",
   "event_time": "Thu 17 Dec, 15:40 IST (index snapshot), Wed 16 Dec (share prices), Tue 15 Dec (relief), Fri 11 Dec (judgment)",
   "updated": "Thu 17 Dec 2026, 22:02 IST"
+ },
+ {
+  "id": "t-eu-india-fta",
+  "section": "background",
+  "rank": 2,
+  "priority": "High",
+  "headline": "India and EU sign free trade agreement in Brussels",
+  "what": "Commerce minister Piyush Goyal and EU trade commissioner Maroš Šefčovič signed the agreement in Brussels on Wednesday, with Prime Minister Modi, Ursula von der Leyen and António Costa present. Reports came after Wednesday’s Indian cash close. Goyal said India gets preferential access on 96.8% of EU tariff lines, covering 99.5% of its exports by value, and that 90.7% of exports by value become duty-free on the day the pact takes effect. About $33 billion of labour-intensive exports, including textiles, leather, footwear and jewellery, move to zero duty. Dairy, cereals, poultry and soymeal stay protected. India will cut duties on EU cars, machinery, chemicals, pharmaceuticals and farm goods. PTI earlier reported that up to 100,000 EU-made petrol, diesel and hybrid cars a year would enter at reduced duty, rising to 160,000 from the tenth year, and only those priced above €15,000. EUalive says Indian steel gets no exemption from the EU’s carbon border levy. On Thursday KPIT Technologies and Tata Elxsi were among the top F&O gainers; Business Upturn tied the move to hopes of more European auto engineering work.",
+  "who": "Textile, leather, pharmaceutical, chemical and engineering exporters, carmakers, steelmakers and alcoholic-drinks companies.",
+  "why": "The agreement changes market access in both directions. Signing does not bring it into force: the European Parliament must still approve it. Reports differ on timing. PTI expects it to take effect in March or April 2027. Open magazine cites the chair of the Parliament’s trade committee as expecting the final vote in April or May and a start around 1 June.",
+  "watch": "The published tariff schedules, the European Parliament’s timetable and any date for the pact to take effect.",
+  "symbols": "NIFTY, NIFTY AUTO",
+  "source": "Business Today, 21:06 IST, for Goyal’s figures; DPA via Yahoo Finance and ANI via Asianet Newsable on the signing; PTI via Business Standard on car quotas; EUalive on the carbon levy; PTI and Open magazine on the approval timeline; Business Upturn, 11:35 IST on 17 Dec, for KPIT and Tata Elxsi",
+  "source_url": "https://www.businesstoday.in/latest/economy/story/its-a-hat-trick-india-seals-eu-trade-deal-third-agreement-in-four-days-573848-2026-12-16",
+  "event_time": "Wed 16 Dec, evening IST (signing)",
+  "updated": "Thu 17 Dec 2026, 16:13 IST"
  },
  {
   "id": "b-kec-shalimar-dec17",

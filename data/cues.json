@@ -188,7 +188,7 @@
   "change": null,
   "change_pct": null,
   "good_when": "up",
-  "as_of": "17 Dec cash session (provisional)",
+  "as_of": "17 Dec cash session (provisional); next figures after ~17:00 IST, 18 Dec",
   "note": "Exchange provisional data show purchases of ₹14,220.80 crore and sales of ₹12,748.14 crore.",
   "source": "NSE provisional cash-market activity",
   "source_url": "https://www.nseindia.com/api/fiidiiTradeReact"
@@ -201,7 +201,7 @@
   "change": null,
   "change_pct": null,
   "good_when": "up",
-  "as_of": "17 Dec cash session (provisional)",
+  "as_of": "17 Dec cash session (provisional); next figures after ~17:00 IST, 18 Dec",
   "note": "Exchange provisional data show purchases of ₹15,790.01 crore and sales of ₹14,439.52 crore.",
   "source": "NSE provisional cash-market activity",
   "source_url": "https://www.nseindia.com/api/fiidiiTradeReact"
