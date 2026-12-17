@@ -752,15 +752,15 @@
    "id": "dxy",
    "group": "Global macro",
    "name": "US dollar index",
-   "level": 106.633,
-   "change": 0.912,
-   "change_pct": 0.86,
+   "level": 106.59,
+   "change": null,
+   "change_pct": 0.7,
    "good_when": "down",
-   "as_of": "16 Dec, 23:48:59 IST (US Dollar Index quote)",
-   "note": "Change is versus the prior reference of 105.721.",
-   "source": "Yahoo Finance",
-   "source_url": "https://finance.yahoo.com/quote/DX-Y.NYB/",
-   "quote_at": "2026-12-16T23:48:59+05:30"
+   "as_of": "17 Dec, 03:20 IST (after the US close)",
+   "note": "Touched 106.65 on Wednesday, its highest since March 2025, Newsquawk said. The report gives the percentage change only.",
+   "source": "Newsquawk",
+   "source_url": "https://www.newsquawk.com/headlines/daily-asia-pac-opening-news---17th-december-2026",
+   "quote_at": "2026-12-17T03:20:00+05:30"
   },
   {
    "id": "gold",
