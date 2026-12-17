@@ -246,8 +246,8 @@
   "watch": "Position-limit usage relative to the 95% entry threshold.",
   "source": "NSE Clearing’s 17 Dec position-limit file and NSE ban list for 18 Dec.",
   "source_url": "https://nsearchives.nseindia.com/archives/nsccl/mwpl/combineoi_17122026.zip",
-  "last": null,
-  "prev": null,
-  "pct": null
+  "last": 1670.0,
+  "prev": 1589.7,
+  "pct": 5.05
  }
 ]
