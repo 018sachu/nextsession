@@ -21,15 +21,15 @@
   "rank": 2,
   "priority": "High",
   "headline": "BoE holds at 4%; BoJ decision and RBI minutes due Friday",
-  "what": "The Bank of Japan releases its policy decision on Friday, with Governor Kazuo Ueda’s press conference scheduled for 12:00 IST. It sets no exact time for the statement; Newsquawk says it tends to come any time after 08:00 IST. All 70 economists in a Reuters poll expected a rise to 1.50% from 1.25%, and money markets put the odds at 97%. Friday is also the RBI’s scheduled release date for minutes of its 2–4 December policy meeting. The Bank of England kept its rate at 4% on Thursday at 17:30 IST. In a Reuters poll published on 11 December, 34 of 60 economists had expected a rise to 4.25%. The ECB decision is scheduled for 18:45 IST on Thursday; FXStreet says it is widely expected to raise its deposit rate to 2.75%. Taiwan’s central bank raised its discount rate by 12.5 basis points to 2.125%, effective Friday, and raised its 2026 growth forecast to 13.5%.",
+  "what": "The Bank of Japan releases its policy decision on Friday, with Governor Kazuo Ueda’s press conference scheduled for 12:00 IST. It sets no exact time for the statement; Newsquawk says it tends to come any time after 08:00 IST. All 70 economists in a Reuters poll expected a rise to 1.50% from 1.25%, and money markets put the odds at 97%. Friday is also the RBI’s scheduled release date for minutes of its 2–4 December policy meeting. The Bank of England voted 5–4 to keep Bank Rate at 4% on Thursday at 17:30 IST. The four dissenters preferred a quarter-point increase to 4.25%. In a Reuters poll published on 11 December, 34 of 60 economists had expected a rise to 4.25%. The ECB decision is scheduled for 18:45 IST on Thursday; FXStreet says it is widely expected to raise its deposit rate to 2.75%. Taiwan’s central bank raised its discount rate by 12.5 basis points to 2.125%, effective Friday, and raised its 2026 growth forecast to 13.5%. India’s November retail inflation was 6.17% year over year, above the RBI’s 6% upper tolerance limit.",
   "who": "Foreign portfolio flows, the rupee, and banks and other rate-sensitive stocks.",
   "why": "Higher overseas rates can affect global bond yields, currencies and flows into emerging markets.",
   "watch": "The ECB decision at 18:45 IST on Thursday, then Friday’s Bank of Japan decision and India’s policy minutes.",
   "symbols": "NIFTY, BANKNIFTY, USDINR",
-  "source": "Bank of Japan release schedule, RBI Monetary Policy Committee resolution, ECB calendar, Taiwan central bank decision, and The Intermediary and MoneyWeek, 17 Dec, for the Bank of England decision.",
-  "source_url": "https://www.boj.or.jp/en/about/calendar/",
+  "source": "Bank of England Monetary Policy Summary and minutes dated 17 Dec, Bank of Japan release schedule, RBI policy resolution, Indian statistics ministry release, ECB calendar, Taiwan central bank decision and Reuters.",
+  "source_url": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026",
   "event_time": "Thu 17 Dec (Taiwan, BoE and ECB decisions), Fri 18 Dec (BoJ decision and RBI minutes)",
-  "updated": "Thu 17 Dec 2026, 17:42 IST"
+  "updated": "Thu 17 Dec 2026, 18:06 IST"
  },
  {
   "id": "t-oil",
@@ -37,15 +37,15 @@
   "rank": 3,
   "priority": "High",
   "headline": "Brent trades near $88 as tanker attacks keep supply in focus",
-  "what": "Reuters reported Brent futures settled Wednesday at $86.18 a barrel, up $3.01 (3.62%) from Tuesday’s four-month low. WTI settled at $78.34, up 2.97%. Reuters reported Brent futures at $87.99 (+2.1%) and WTI at $79.90 (+2%) at 09:09 IST on Thursday. The February NYMEX Brent contract traded at $88.08 (+2.20%) at 16:52:44 IST. Reports linked Tuesday’s fall to weaker demand and an expected 2027 surplus, which outweighed a Saudi output cut in November and tanker fires near the Strait of Hormuz. US government figures released on Wednesday evening showed crude stocks fell about 2.1 million barrels in the week to 11 December, the first weekly fall in six weeks, while petrol stocks rose 3.1 million. Bloomberg reported, via Newsquawk on Wednesday, that the US Treasury has discussed with at least five companies the possible purchase of sanctioned tankers to help oil move through Hormuz; no deal has been announced. Iran’s Revolutionary Guards claimed on Wednesday that four tankers were on fire in the strait after explosions; Reuters said it could not verify this. Off Djibouti, in the Gulf of Aden, a tanker sank after an attack on Wednesday; 19 of its 23 crew were rescued and four were missing, gCaptain reported. UK maritime security agency UKMTO has not named who was responsible; a Vanguard Tech analyst told AFP the Houthis were the likely attackers. Saudi Arabia’s energy ministry said a Houthi attack on Wednesday hit a power plant in Jazan, causing limited outages and no casualties. The Saudi-led coalition said it destroyed a Houthi cruise missile fired towards the Riyadh region on Wednesday; AP and Reuters reported no damage. Houthi claims of strikes on Jeddah port and a pumping station on the East–West oil pipeline are unconfirmed. UKMTO also logged falling debris that caused minor damage to several ships anchored off Fujairah in the UAE. Drones also hit two tankers loading near Basra in Iraq, and other tankers were struck in the region. Petronet LNG closed down 4.90% at ₹330.90 on Tuesday after saying QatarEnergy’s 2027 delivery plan cuts annual volumes by one-third; it has not quantified the financial impact. GAIL closed down 7.08% at ₹186.65 on Tuesday after a JPMorgan downgrade.",
+  "what": "Reuters reported Brent futures settled Wednesday at $86.18 a barrel, up $3.01 (3.62%) from Tuesday’s four-month low. WTI settled at $78.34, up 2.97%. Reuters reported Brent futures at $87.99 (+2.1%) and WTI at $79.90 (+2%) at 09:09 IST on Thursday. The February NYMEX Brent contract traded at $88.32 (+2.48%) at 17:54:40 IST. Reports linked Tuesday’s fall to weaker demand and an expected 2027 surplus, which outweighed a Saudi output cut in November and tanker fires near the Strait of Hormuz. US government figures released on Wednesday evening showed crude stocks fell about 2.1 million barrels in the week to 11 December, the first weekly fall in six weeks, while petrol stocks rose 3.1 million. Bloomberg reported, via Newsquawk on Wednesday, that the US Treasury has discussed with at least five companies the possible purchase of sanctioned tankers to help oil move through Hormuz; no deal has been announced. Iran’s Revolutionary Guards claimed on Wednesday that four tankers were on fire in the strait after explosions; Reuters said it could not verify this. Off Djibouti, in the Gulf of Aden, a tanker sank after an attack on Wednesday; 19 of its 23 crew were rescued and four were missing, gCaptain reported. UK maritime security agency UKMTO has not named who was responsible; a Vanguard Tech analyst told AFP the Houthis were the likely attackers. Saudi Arabia’s energy ministry said a Houthi attack on Wednesday hit a power plant in Jazan, causing limited outages and no casualties. The Saudi-led coalition said it destroyed a Houthi cruise missile fired towards the Riyadh region on Wednesday; AP and Reuters reported no damage. Houthi claims of strikes on Jeddah port and a pumping station on the East–West oil pipeline are unconfirmed. UKMTO also logged falling debris that caused minor damage to several ships anchored off Fujairah in the UAE. Drones also hit two tankers loading near Basra in Iraq, and other tankers were struck in the region. Petronet LNG closed down 4.90% at ₹330.90 on Tuesday after saying QatarEnergy’s 2027 delivery plan cuts annual volumes by one-third; it has not quantified the financial impact. GAIL closed down 7.08% at ₹186.65 on Tuesday after a JPMorgan downgrade.",
   "who": "Petronet LNG, its customers GAIL, Indian Oil and BPCL, and other firms exposed to energy prices",
   "why": "The LNG reduction affects contracted supplies to India. Crude prices feed into the import bill and the rupee.",
   "watch": "Replacement LNG supply, any Petronet estimate of the financial impact, and tanker traffic through Hormuz and the Gulf of Aden.",
   "symbols": "PETRONET, GAIL, IOC, BPCL, USDINR",
   "source": "Reuters via Euronext for Wednesday’s price, crude stocks and tanker attacks; FinScans for petrol stocks; Trading Economics for the six-week comparison; Reuters via Yahoo Finance for the settlement; NSE end-of-day file for share prices; Petronet LNG NSE filing; Business Upturn on the downgrade and Yahoo Finance for the later NYMEX quote and Reuters for Wednesday’s benchmark settlement; Reuters via MarketScreener for the Iranian claim; gCaptain, 16 Dec, for the Gulf of Aden sinking and Fujairah; Reuters via Business Recorder for Thursday’s early trade; AFP via Free Malaysia Today on attribution; TASS for the Saudi ministry statement; Reuters via KFGO, AP via ClickOnDetroit and Latin Times for the Riyadh missile and the Houthi claims",
   "source_url": "https://www.reuters.com/business/energy/oil-prices-rise-middle-east-tanker-attacks-revive-supply-concerns-2026-12-17/",
-  "event_time": "Wed 16 Dec (attacks and settlement), Thu 17 Dec, 16:52 IST (February Brent futures)",
-  "updated": "Thu 17 Dec 2026, 17:03 IST"
+  "event_time": "Wed 16 Dec (attacks and settlement), Thu 17 Dec, 17:54 IST (February Brent futures)",
+  "updated": "Thu 17 Dec 2026, 18:06 IST"
  },
  {
   "id": "t-global-dec16",
@@ -53,7 +53,7 @@
   "rank": 4,
   "priority": "High",
   "headline": "Japan and Korea rally, with Micron earnings due overnight",
-  "what": "The Nikkei 225 closed at 59,765.96 (+2.99%) and the Kospi at 5,153.66 (+2.26%). The Hang Seng closed at 21,872.67 (−0.38%) and the Shanghai Composite at 3,616.04 (−0.17%). At about 16:48 IST the DAX rose 1.02%, the CAC 40 0.32% and the FTSE 100 0.35%. On Wednesday, the S&P 500 closed at 6,974.08 (+1.17%), the Nasdaq Composite at 23,448.50 (+1.48%) and the Dow at 47,916.42 (+0.43%). At about 16:53 IST, March S&P 500, Nasdaq-100 and Dow futures were up 1.21%, 1.86% and 0.50%, respectively. Accenture’s results are due ahead of its 18:30 IST call on Thursday. Micron reports after Thursday’s US close and holds its call at 03:00 IST on Friday.",
+  "what": "The Nikkei 225 closed at 59,765.96 (+2.99%) and the Kospi at 5,153.66 (+2.26%). The Hang Seng closed at 21,872.67 (−0.38%) and the Shanghai Composite at 3,616.04 (−0.17%). At about 17:49 IST, after the Bank of England decision, the DAX was up 1.15%, the CAC 40 0.60% and the FTSE 100 0.74%. On Wednesday, the S&P 500 closed at 6,974.08 (+1.17%), the Nasdaq Composite at 23,448.50 (+1.48%) and the Dow at 47,916.42 (+0.43%). At about 17:54 IST, March S&P 500, Nasdaq-100 and Dow futures were up 1.34%, 2.01% and 0.76%, respectively. Accenture’s results are due ahead of its 18:30 IST call on Thursday. Micron reports after Thursday’s US close and holds its call at 03:00 IST on Friday.",
   "who": "Indian IT services, metals and other globally linked stocks.",
   "why": "Accenture’s demand outlook matters for Indian IT services. Micron’s results can affect sentiment across semiconductor and technology shares.",
   "watch": "Accenture and Micron guidance, and the US Senate chip export-controls hearing at 19:30 IST on Thursday.",
@@ -61,7 +61,7 @@
   "source": "Fisco via Diamond ZAi and Etoday for Japanese and Korean closes. Longbridge and Shanghai Stock Exchange for Hong Kong and Shanghai. Associated Press for Wednesday’s US cash close, Yahoo Finance for European indices and March US futures, and Accenture and Micron investor relations for earnings schedules.",
   "source_url": "https://apnews.com/article/06c2cab741b294aee574c10ebe5e6073",
   "event_time": "Thu 17 Dec (Asia close, European trading and US futures), Wed 16 Dec (US cash close)",
-  "updated": "Thu 17 Dec 2026, 17:03 IST"
+  "updated": "Thu 17 Dec 2026, 18:06 IST"
  },
  {
   "id": "t-eu-india-fta",
@@ -112,20 +112,20 @@
   "updated": "Thu 17 Dec 2026, 17:42 IST"
  },
  {
-  "id": "t-cpi",
+  "id": "b-nfl-nangal-dec17",
   "section": "background",
   "rank": 3,
-  "priority": "High",
-  "headline": "Flash PMI rises to 58.2 in December; November CPI was 6.17%",
-  "what": "HSBC’s flash composite PMI for India rose to 58.2 in December from 56.6 in November, the fastest growth in seven months, Business Standard reported at 10:49 IST on Wednesday. The manufacturing PMI rose to 56.5 from 55.7, a 10-month high, and the services index to 57.6 from 56.0. New orders drove the gain. Input costs rose at the fastest pace in three months, selling-price inflation reached a four-month high, and business confidence slipped to a five-month low. India’s provisional November retail inflation rose to 6.17% year over year from 6.09% in October. The reading was below the 6.30% Reuters poll median and above the RBI’s 6% upper tolerance limit. Food inflation increased to 9.04% from 8.94%. Separately, the provisional wholesale inflation rate eased to 11.92% from 12.29%.",
-  "who": "Banks and rate-sensitive stocks, bond yields, the rupee, Nifty options traders",
-  "why": "Activity and price readings inform rate expectations and trading in bonds, the rupee and rate-sensitive stocks.",
-  "watch": "Bond yields, and the minutes of the RBI’s 2–4 December meeting, due on Friday 18 December.",
-  "symbols": "NIFTY, BANKNIFTY",
-  "source": "Business Standard for the flash PMI; MoSPI and a Reuters poll for inflation",
-  "source_url": "https://www.business-standard.com/economy/news/india-s-flash-composite-pmi-rises-to-58-2-in-december-as-orders-pick-up-126121600274_1.html",
-  "event_time": "Wed 16 Dec, 10:49 IST (PMI report); Mon 14 Dec, 16:00 IST (CPI)",
-  "updated": "Wed 16 Dec 2026, 18:59 IST"
+  "priority": "Medium",
+  "headline": "National Fertilizers board approves plan for new Nangal urea plant",
+  "what": "National Fertilizers’ board gave administrative approval for a gas-based urea unit at Nangal, Punjab. The company estimates the investment at ₹10,382 crore. The proposed unit would replace the existing plant and raise annual capacity at the site from 5 lakh tonnes to 12.7 lakh tonnes. The early-stage proposal assumes a 70:30 debt-to-equity mix and an implementation period of about 36 months from the project start.",
+  "who": "National Fertilizers and India’s urea supply chain.",
+  "why": "The proposed unit would increase production capacity in northern India, where the company says regional demand exceeds output.",
+  "watch": "A final investment decision, firm financing arrangements and the project start date.",
+  "symbols": "NFL",
+  "source": "National Fertilizers’ NSE capacity-addition filing, 17 Dec at 17:24:54 IST",
+  "source_url": "https://nsearchives.nseindia.in/corporate/NFL_17122026172425_SignedNSE.pdf",
+  "event_time": "Thu 17 Dec, 17:24 IST (exchange filing)",
+  "updated": "Thu 17 Dec 2026, 18:06 IST"
  },
  {
   "id": "b-us-trade-accenture",
