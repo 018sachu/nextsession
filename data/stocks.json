@@ -29,9 +29,9 @@
   "watch": "The 1 January 2027 fee changes and the start of trading under revised message-rate limits in the week of 4 January.",
   "source": "BSE notices 20261217-21, 20261217-22 and 20261217-23, filed with NSE on 17 Dec at 18:14:51 IST.",
   "source_url": "https://nsearchives.nseindia.in/corporate/BSE1_17122026181430_NSEIntimation.pdf",
-  "last": null,
-  "prev": null,
-  "pct": null
+  "last": 3953.0,
+  "prev": 4038.0,
+  "pct": -2.11
  },
  {
   "symbol": "AMBUJACEM",
