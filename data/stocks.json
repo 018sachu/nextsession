@@ -51,21 +51,21 @@
   "pct": -2.56
  },
  {
-  "symbol": "TVSMOTOR",
-  "name": "TVS Motor Company",
+  "symbol": "JIOFIN",
+  "name": "Jio Financial Services",
   "tags": [
-   "Promoter family",
-   "Legal"
+   "Regulatory approval",
+   "Investment"
   ],
-  "impact": "Medium",
-  "headline": "Court reserves orders in TVS promoter family dispute",
-  "detail": "The Madras High Court on Wednesday reserved orders in Lakshmi Venu’s suit seeking a division of family assets held by the Venu Srinivasan branch, and assured her that her rights would be protected until the next hearing, Business Standard reported. The assets are put at about ₹1 trillion, mostly held through a family trust. NewsBytes says her claim covers parts of TVS Holdings, TVS Motor’s parent, and Sundaram-Clayton. Neither report names TVS Motor shares as directly in dispute.",
-  "watch": "The court’s decision on temporary relief, which NewsBytes expects in January, and any disclosure from TVS group companies.",
-  "source": "Business Standard, 16 Dec at 20:01 IST; NewsBytes, 16 Dec",
-  "source_url": "https://www.business-standard.com/companies/news/tvs-family-feud-madras-hc-assures-protection-of-lakshmi-venu-s-rights-126121601292_1.html",
-  "last": 4340.0,
-  "prev": 4475.2,
-  "pct": -3.02
+  "impact": "High",
+  "headline": "RBI and CCI clear Bank of America’s Jio Credit investment",
+  "detail": "Jio Financial said both regulators cleared the proposed investment in its lending subsidiary, Jio Credit, on 15 December. Bank of America subsidiary NB Holdings would invest up to ₹18,268.22 crore for 49.90% of Jio Credit’s equity after the issue.",
+  "watch": "Transaction closing and Jio Credit’s investment and lending plans.",
+  "source": "Jio Financial Services NSE filing, 16 Dec at 18:05 IST",
+  "source_url": "https://nsearchives.nseindia.in/corporate/JIOFINANCIAL_16122026180501_JFSL.pdf",
+  "last": null,
+  "prev": null,
+  "pct": null
  },
  {
   "symbol": "MOTHERSON",
