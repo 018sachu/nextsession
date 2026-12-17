@@ -11,17 +11,6 @@
   "source_url": "https://newsroom.accenture.com/news/2026/accenture-to-announce-first-quarter-fiscal-2027-results"
  },
  {
-  "id": "e-taiwan-cbc-dec17",
-  "date": "2026-12-17",
-  "day": "Thu 17 Dec",
-  "time_ist": "Announced",
-  "event": "Taiwan raised its discount rate from 2.00% to 2.125%, effective 18 Dec",
-  "affects": "Taiwan dollar and Asian technology shares",
-  "priority": "Background",
-  "source": "Central Bank of the Republic of China (Taiwan)",
-  "source_url": "https://www.cbc.gov.tw/tw/cp-357-197347-b0c83-1.html"
- },
- {
   "id": "e-boe",
   "date": "2026-12-17",
   "day": "Thu 17 Dec",
@@ -64,50 +53,6 @@
   "priority": "Medium",
   "source": "U.S. Senate Banking Committee",
   "source_url": "https://www.banking.senate.gov/hearings/oversight-of-u-s-export-controls/"
- },
- {
-  "id": "e-carlsberg-dec17",
-  "date": "2026-12-17",
-  "day": "Thu 17 Dec",
-  "time_ist": "Subscription opens",
-  "event": "Carlsberg India IPO opens at ₹404–425 (closes 21 Dec)",
-  "affects": "Primary market and listed brewers. Anchor bidding is on 16 Dec. The ₹3,673 crore offer at the upper end is entirely a sale by the parent.",
-  "priority": "Medium",
-  "source": "Carlsberg India red herring prospectus; price band and size reported by Reuters",
-  "source_url": "https://carlsbergindia.com/media/fnhp1h4a/rhp-filing-version-ii-signed.pdf#page=1"
- },
- {
-  "id": "e-ipos-dec17",
-  "date": "2026-12-17",
-  "day": "Thu 17 Dec",
-  "time_ist": "Subscription opens",
-  "event": "Appl Containers (₹307 crore, ₹774–819), Hotel Polo Towers (about ₹418 crore, ₹255–268) and Ujin Pharma (up to ₹293 crore, ₹145–153) IPOs open; all close 21 Dec",
-  "affects": "Primary market",
-  "priority": "Background",
-  "source": "NSE current public issues for price bands and dates",
-  "source_url": "https://www.nseindia.com/api/ipo-current-issue"
- },
- {
-  "id": "e-fibe-list",
-  "date": "2026-12-17",
-  "day": "Thu 17 Dec",
-  "time_ist": "Listed",
-  "event": "Fibe (Social Worth Technologies) listed at ₹177.95 on NSE, 0.59% below its ₹179 issue price, and at ₹175.10 on BSE",
-  "affects": "Primary market, NBFCs and digital lenders",
-  "priority": "Background",
-  "source": "Upstox, 17 Dec at 09:58 IST",
-  "source_url": "https://upstox.com/news/market-news/ipo/social-worth-technologies-shares-list-at-0-6-discount-on-nse-here-s-how-much-investors-lost-per-lot/article-205189/"
- },
- {
-  "id": "e-lalbaba-list",
-  "date": "2026-12-17",
-  "day": "Thu 17 Dec",
-  "time_ist": "Listed",
-  "event": "Lalbaba Engineering listed at ₹530.05 on NSE, 25.6% above its ₹422 issue price, and at ₹530.50 on BSE",
-  "affects": "Primary market",
-  "priority": "Background",
-  "source": "Upstox, 17 Dec at 09:54 IST",
-  "source_url": "https://upstox.com/news/market-news/ipo/lalbaba-engineering-shares-list-at-26-premium-on-nse-here-s-how-much-investors-made-per-lot/article-205184/"
  },
  {
   "id": "e-micron-dec18",
@@ -229,6 +174,17 @@
   "priority": "Background",
   "source": "Saxo Morning Brew, 16 Dec",
   "source_url": "https://www.home.saxo/en-ch/content/articles/morning-brew/morning-brew-december-16-2026-16122026"
+ },
+ {
+  "id": "e-carlsberg-dec21-close",
+  "date": "2026-12-21",
+  "day": "Mon 21 Dec",
+  "time_ist": "Subscription closes",
+  "event": "Carlsberg India IPO closes at ₹404–425",
+  "affects": "Primary market and listed brewers. The ₹3,673 crore offer at the upper end is entirely a sale by the parent.",
+  "priority": "Medium",
+  "source": "Carlsberg India red herring prospectus and Reuters",
+  "source_url": "https://carlsbergindia.com/media/fnhp1h4a/rhp-filing-version-ii-signed.pdf#page=1"
  },
  {
   "id": "e-sebi-board-dec22",

@@ -1,21 +1,20 @@
 [
  {
-  "symbol": "MAHABANK",
-  "name": "Bank of Maharashtra",
+  "symbol": "TMPV",
+  "name": "Tata Motors Passenger Vehicles",
   "tags": [
-   "Farm-loan relief",
-   "Maharashtra",
-   "Pension ruling"
+   "Price increase",
+   "Passenger vehicles"
   ],
   "impact": "High",
-  "headline": "Bank of Maharashtra ends 9% lower after farm relief",
-  "detail": "The shares closed down 9.03% at ₹94.85 on Wednesday, after being down 12.58% at ₹91.33 in a Business Today report updated at 13:00 IST. Maharashtra announced a ₹57,557 crore package for drought-hit farmers on Tuesday, and separately a waiver of farm electricity arrears. The bank’s farm loans across India stood at ₹44,408 crore in the September quarter; ICICI Securities estimates ₹27,400 crore of that is in Maharashtra, including ₹6,300 crore of crop loans. No statement from the bank had been found when this was checked.",
-  "watch": "Any exchange filing from the bank on its farm-loan exposure and asset quality.",
-  "source": "Business Today, 16 Dec at 13:00 IST; NSE end-of-day file for the close",
-  "source_url": "https://www.businesstoday.in/markets/stocks/story/bank-of-maharashtra-boi-central-bank-pnb-union-bank-shares-tumble-up-to-12-heres-why-573664-2026-12-16",
-  "last": 94.85,
-  "prev": 104.26,
-  "pct": -9.03
+  "headline": "Tata Motors Passenger Vehicles to raise prices by up to ₹35,000",
+  "detail": "The company filed after Thursday’s close that it will raise prices of passenger cars and SUVs, including electric vehicles, by up to ₹35,000 from January 2027. The increase varies by model and variant. It cited higher input costs.",
+  "watch": "Model-level price changes and any effect on volumes and margins.",
+  "source": "Tata Motors Passenger Vehicles NSE filing, 17 Dec at 15:57:50 IST",
+  "source_url": "https://nsearchives.nseindia.in/corporate/TATAMOTORSSJS_17122026155446_NSEBSEPriceHike.pdf",
+  "last": null,
+  "prev": null,
+  "pct": null
  },
  {
   "symbol": "APARINDS",
@@ -94,9 +93,9 @@
   ],
   "impact": "High",
   "headline": "Zydus rises after Health Canada accepts its biosimilar filing",
-  "detail": "Zydus and Formycon said Health Canada accepted FYB206, their proposed pembrolizumab biosimilar, for regulatory review. Zydus holds exclusive Canadian commercialization rights. Separately, Zydus reported that the US FDA closed its October Moraiya plant inspection with a Voluntary Action Indicated classification. The shares were up 6.65% on Thursday, Trade Brains reported at 13:11 IST.",
+  "detail": "Zydus and Formycon said Health Canada accepted FYB206, their proposed pembrolizumab biosimilar, for regulatory review. Zydus holds exclusive Canadian commercialization rights. Separately, Zydus reported that the US FDA closed its October Moraiya plant inspection with a Voluntary Action Indicated classification. The shares closed up 6.4% on Thursday, Reuters reported.",
   "watch": "Health Canada’s review decision and any updates on the Moraiya plant.",
-  "source": "Zydus NSE filings, 17 Dec at 13:00 IST and 10:56 IST; Trade Brains, 13:11 IST, for the share move",
+  "source": "Zydus NSE filings, 17 Dec at 13:00 IST and 10:56 IST, and Reuters for the 17 Dec close.",
   "source_url": "https://nsearchives.nseindia.in/corporate/Cadilahc_17122026124917_PressRelease17122026.pdf",
   "last": 1253.2,
   "prev": 1264.5,
@@ -141,12 +140,12 @@
   "name": "Steel Authority of India",
   "tags": [
    "Offer for sale",
-   "In F&O ban (17 Dec)"
+   "17 Dec F&O status"
   ],
   "impact": "High",
-  "headline": "Steel Authority of India remains in Thursday’s F&O ban",
-  "detail": "NSE lists Steel Authority of India in the F&O ban for 17 December. Its futures-equivalent open interest was 111.58% of its market-wide position limit at the 16 December close. Trades during the ban may only reduce existing positions. The government’s offer for sale at a ₹148 floor closed on 11 December.",
-  "watch": "NSE lifts the ban once aggregate open interest falls to 80% or below.",
+  "headline": "Steel Authority of India was on the 17 Dec F&O ban list",
+  "detail": "NSE lists Steel Authority of India in the F&O ban for 17 December. Its futures-equivalent open interest was 111.58% of its market-wide position limit at the 16 December close. During that session, trades in banned contracts could only reduce existing positions. The government’s offer for sale at a ₹148 floor closed on 11 December.",
+  "watch": "Friday’s F&O ban list is pending. NSE lifts a ban once aggregate open interest falls below 80%.",
   "source": "NSE 17 December ban list and NSE Clearing 16 December position limits",
   "source_url": "https://nsearchives.nseindia.in/content/fo/fo_secban.csv",
   "last": 154.49,
@@ -157,13 +156,13 @@
   "symbol": "BANDHANBNK",
   "name": "Bandhan Bank",
   "tags": [
-   "Near F&O ban",
+   "16 Dec position limit",
    "Management change"
   ],
   "impact": "Medium",
-  "headline": "Bandhan Bank uses 94.00% of its market-wide limit",
+  "headline": "Bandhan Bank used 94.00% of its market-wide limit on 16 Dec",
   "detail": "NSE Clearing puts futures-equivalent open interest at 94.00% of the market-wide position limit on 16 December. NSE’s 17 December ban list excludes this stock. Ravindra Gadiyar, head of commercial and retail credit, is due to leave on 10 March 2027.",
-  "watch": "Credit leadership succession and position-limit usage relative to the 95% entry threshold.",
+  "watch": "Credit leadership succession and position-limit usage relative to the 95% entry threshold. Friday’s exchange status is pending.",
   "source": "NSE Clearing 16 December position limits and NSE 17 December ban list",
   "source_url": "https://nsearchives.nseindia.com/archives/nsccl/mwpl/combineoi_16122026.zip",
   "last": 151.06,
@@ -174,12 +173,12 @@
   "symbol": "AMBUJACEM",
   "name": "Ambuja Cements",
   "tags": [
-   "In F&O ban (17 Dec)"
+   "17 Dec F&O status"
   ],
   "impact": "Medium",
-  "headline": "Ambuja Cements remains in Thursday’s F&O ban",
-  "detail": "NSE lists Ambuja Cements in the F&O ban for 17 December. Its futures-equivalent open interest was 92.01% of its market-wide position limit at the 16 December close. Trades during the ban may only reduce existing positions.",
-  "watch": "NSE lifts the ban once aggregate open interest falls to 80% or below.",
+  "headline": "Ambuja Cements was on the 17 Dec F&O ban list",
+  "detail": "NSE lists Ambuja Cements in the F&O ban for 17 December. Its futures-equivalent open interest was 92.01% of its market-wide position limit at the 16 December close. During that session, trades in banned contracts could only reduce existing positions.",
+  "watch": "Friday’s F&O ban list is pending. NSE lifts a ban once aggregate open interest falls below 80%.",
   "source": "NSE 17 December ban list and NSE Clearing 16 December position limits",
   "source_url": "https://nsearchives.nseindia.in/content/fo/fo_secban.csv",
   "last": 351.0,
@@ -190,12 +189,12 @@
   "symbol": "KAYNES",
   "name": "Kaynes Technology",
   "tags": [
-   "In F&O ban (17 Dec)"
+   "17 Dec F&O status"
   ],
   "impact": "Medium",
-  "headline": "Kaynes Technology remains in Thursday’s F&O ban",
-  "detail": "NSE lists Kaynes Technology in the F&O ban for 17 December. Its futures-equivalent open interest was 95.60% of its market-wide position limit at the 16 December close. Trades during the ban may only reduce existing positions.",
-  "watch": "NSE lifts the ban once aggregate open interest falls to 80% or below.",
+  "headline": "Kaynes Technology was on the 17 Dec F&O ban list",
+  "detail": "NSE lists Kaynes Technology in the F&O ban for 17 December. Its futures-equivalent open interest was 95.60% of its market-wide position limit at the 16 December close. During that session, trades in banned contracts could only reduce existing positions.",
+  "watch": "Friday’s F&O ban list is pending. NSE lifts a ban once aggregate open interest falls below 80%.",
   "source": "NSE 17 December ban list and NSE Clearing 16 December position limits",
   "source_url": "https://nsearchives.nseindia.in/content/fo/fo_secban.csv",
   "last": 2605.0,
@@ -206,12 +205,12 @@
   "symbol": "MANAPPURAM",
   "name": "Manappuram Finance",
   "tags": [
-   "In F&O ban (17 Dec)"
+   "17 Dec F&O status"
   ],
   "impact": "Medium",
-  "headline": "Manappuram Finance remains in Thursday’s F&O ban",
-  "detail": "NSE lists Manappuram Finance in the F&O ban for 17 December. Its futures-equivalent open interest was 90.78% of its market-wide position limit at the 16 December close. Trades during the ban may only reduce existing positions.",
-  "watch": "NSE lifts the ban once aggregate open interest falls to 80% or below.",
+  "headline": "Manappuram Finance was on the 17 Dec F&O ban list",
+  "detail": "NSE lists Manappuram Finance in the F&O ban for 17 December. Its futures-equivalent open interest was 90.78% of its market-wide position limit at the 16 December close. During that session, trades in banned contracts could only reduce existing positions.",
+  "watch": "Friday’s F&O ban list is pending. NSE lifts a ban once aggregate open interest falls below 80%.",
   "source": "NSE 17 December ban list and NSE Clearing 16 December position limits",
   "source_url": "https://nsearchives.nseindia.in/content/fo/fo_secban.csv",
   "last": 257.0,
@@ -222,12 +221,12 @@
   "symbol": "LICHSGFIN",
   "name": "LIC Housing Finance",
   "tags": [
-   "Near F&O ban"
+   "16 Dec position limit"
   ],
   "impact": "Medium",
-  "headline": "LIC Housing Finance uses 94.11% of its market-wide limit",
+  "headline": "LIC Housing Finance used 94.11% of its market-wide limit on 16 Dec",
   "detail": "NSE Clearing puts futures-equivalent open interest at 94.11% of the market-wide position limit on 16 December. NSE’s 17 December ban list excludes this stock.",
-  "watch": "Position-limit usage relative to the 95% entry threshold.",
+  "watch": "Position-limit usage relative to the 95% entry threshold. Friday’s exchange status is pending.",
   "source": "NSE Clearing 16 December position limits and NSE 17 December ban list",
   "source_url": "https://nsearchives.nseindia.com/archives/nsccl/mwpl/combineoi_16122026.zip",
   "last": 561.8,
@@ -239,7 +238,7 @@
   "name": "APL Apollo Tubes",
   "tags": [
    "Bulk deal",
-   "Near F&O ban"
+   "16 Dec position limit"
   ],
   "impact": "Medium",
   "headline": "BofA Securities buys 0.54% of APL Apollo in a bulk deal",
