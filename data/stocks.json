@@ -17,6 +17,23 @@
   "pct": 1.05
  },
  {
+  "symbol": "PAYTM",
+  "name": "One 97 Communications",
+  "tags": [
+   "GST litigation",
+   "Court stay"
+  ],
+  "impact": "High",
+  "headline": "Allahabad High Court stays GST demand against Paytm-linked First Games",
+  "detail": "Paytm disclosed that the Allahabad High Court stayed a GST demand order against First Games Technology on 17 December. The order covered ₹703.66 crore of tax for April 2018 to March 2023, plus an equal penalty and applicable interest. First Games is accounted for as a joint venture and has discontinued real-money gaming. Paytm reiterated that the matter has no incremental financial impact on the company.",
+  "watch": "Further proceedings on First Games’ petition and any company update on financial impact.",
+  "source": "One 97 Communications’ NSE filing, 17 Dec at 20:25:45 IST",
+  "source_url": "https://nsearchives.nseindia.in/corporate/PAYTM_17122026202534_SEDisclosureFGfilingStayonGSTDemandOrdersd.pdf",
+  "last": null,
+  "prev": null,
+  "pct": null
+ },
+ {
   "symbol": "GLENMARK",
   "name": "Glenmark Pharmaceuticals",
   "tags": [
@@ -83,22 +100,6 @@
   "last": 254.0,
   "prev": 257.45,
   "pct": -1.34
- },
- {
-  "symbol": "APARINDS",
-  "name": "APAR Industries",
-  "tags": [
-   "Acquisition"
-  ],
-  "impact": "High",
-  "headline": "APAR agrees to buy control of Lamifil’s Belgian parent",
-  "detail": "APAR’s Singapore subsidiary agreed to acquire 50% plus one share of Lessius NV, which owns 97.66% of conductor and cable maker Lamifil. The upfront cash amount is €60 million, subject to a performance adjustment. Closing is expected in Q4 FY27, subject to Belgian investment-screening approval and other conditions.",
-  "watch": "Belgian regulatory approval and transaction closing.",
-  "source": "APAR Industries NSE filing, 16 Dec at 20:36 IST",
-  "source_url": "https://nsearchives.nseindia.in/corporate/APARINDSSM_16122026203538_IntimationofAcquisition.pdf",
-  "last": 15492.0,
-  "prev": 14669.0,
-  "pct": 5.61
  },
  {
   "symbol": "JIOFIN",
