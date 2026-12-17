@@ -1,16 +1,5 @@
 [
  {
-  "id": "e-us-export-controls-dec17",
-  "date": "2026-12-17",
-  "day": "Thu 17 Dec",
-  "time_ist": "19:30 hearing",
-  "event": "US Senate hears Lutnick on chip export controls",
-  "affects": "Semiconductors, AI supply chains and global technology shares",
-  "priority": "Medium",
-  "source": "US Senate Banking Committee and Reuters",
-  "source_url": "https://www.banking.senate.gov/hearings/oversight-of-u-s-export-controls/"
- },
- {
   "id": "e-micron-dec18",
   "date": "2026-12-18",
   "day": "Fri 18 Dec",
