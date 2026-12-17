@@ -52,16 +52,16 @@
   "section": "top",
   "rank": 4,
   "priority": "High",
-  "headline": "Japan and Korea rally, with Micron earnings due overnight",
-  "what": "The Nikkei 225 closed at 59,765.96 (+2.99%) and the Kospi at 5,153.66 (+2.26%). The Hang Seng closed at 21,872.67 (−0.38%) and the Shanghai Composite at 3,616.04 (−0.17%). At about 17:49 IST, after the Bank of England decision, the DAX was up 1.15%, the CAC 40 0.60% and the FTSE 100 0.74%. On Wednesday, the S&P 500 closed at 6,974.08 (+1.17%), the Nasdaq Composite at 23,448.50 (+1.48%) and the Dow at 47,916.42 (+0.43%). At about 17:54 IST, March S&P 500, Nasdaq-100 and Dow futures were up 1.34%, 2.01% and 0.76%, respectively. Accenture’s results are due ahead of its 18:30 IST call on Thursday. Micron reports after Thursday’s US close and holds its call at 03:00 IST on Friday.",
+  "headline": "Accenture beats revenue estimates; Micron reports overnight",
+  "what": "Accenture reported September–November revenue of $19.44 billion, up 5% in local currency and above the $19.33 billion LSEG analyst average cited by Reuters. New bookings rose 4% in local currency to $21.45 billion. It kept its forecast of 3–6% local-currency revenue growth for the year to August 2027, and guided to $17.85–18.50 billion for the current quarter. It lowered its full-year earnings-per-share range to $14.11–14.53 from $14.39–14.81, citing currency effects only. Reuters reported the shares up more than 7% in premarket trading. The Nikkei 225 closed at 59,765.96 (+2.99%) and the Kospi at 5,153.66 (+2.26%). The Hang Seng closed at 21,872.67 (−0.38%) and the Shanghai Composite at 3,616.04 (−0.17%). At about 17:49 IST, after the Bank of England decision, the DAX was up 1.15%, the CAC 40 0.60% and the FTSE 100 0.74%. On Wednesday, the S&P 500 closed at 6,974.08 (+1.17%), the Nasdaq Composite at 23,448.50 (+1.48%) and the Dow at 47,916.42 (+0.43%). At about 17:54 IST, March S&P 500, Nasdaq-100 and Dow futures were up 1.34%, 2.01% and 0.76%, respectively. Micron reports after Thursday’s US close and holds its call at 03:00 IST on Friday.",
   "who": "Indian IT services, metals and other globally linked stocks.",
-  "why": "Accenture’s demand outlook matters for Indian IT services. Micron’s results can affect sentiment across semiconductor and technology shares.",
-  "watch": "Accenture and Micron guidance, and the US Senate chip export-controls hearing at 19:30 IST on Thursday.",
+  "why": "Accenture’s results are a reading on demand for Indian IT services, and they came out after the Indian close. Micron’s results can affect sentiment across semiconductor and technology shares.",
+  "watch": "Comments on demand from Accenture’s 18:30 IST call, the US Senate chip export-controls hearing at 19:30 IST on Thursday, and Micron’s guidance.",
   "symbols": "NIFTY, NIFTY IT",
-  "source": "Fisco via Diamond ZAi and Etoday for Japanese and Korean closes. Longbridge and Shanghai Stock Exchange for Hong Kong and Shanghai. Associated Press for Wednesday’s US cash close, Yahoo Finance for European indices and March US futures, and Accenture and Micron investor relations for earnings schedules.",
-  "source_url": "https://apnews.com/article/06c2cab741b294aee574c10ebe5e6073",
-  "event_time": "Thu 17 Dec (Asia close, European trading and US futures), Wed 16 Dec (US cash close)",
-  "updated": "Thu 17 Dec 2026, 18:06 IST"
+  "source": "Fisco via Diamond ZAi and Etoday for Japanese and Korean closes. Longbridge and Shanghai Stock Exchange for Hong Kong and Shanghai. Associated Press for Wednesday’s US cash close, Yahoo Finance for European indices and March US futures. Accenture’s SEC filing, 17 Dec, for its results, Reuters via Investing.com for estimates and the premarket move, and Micron investor relations for its schedule.",
+  "source_url": "https://www.sec.gov/Archives/edgar/data/1467373/000146737326000056/q1fy27earnings8-kexhibit.htm",
+  "event_time": "Thu 17 Dec (Accenture results, Asia close, European trading and US futures), Wed 16 Dec (US cash close)",
+  "updated": "Thu 17 Dec 2026, 18:10 IST"
  },
  {
   "id": "t-eu-india-fta",
@@ -101,15 +101,15 @@
   "rank": 2,
   "priority": "Medium",
   "headline": "Banks’ cash shortfall widens to ₹2.85 lakh crore",
-  "what": "RBI data put the banking system’s liquidity deficit at ₹2.85 lakh crore on 16 December, up from about ₹42,088 crore a day earlier and the widest since March 2025. Traders estimate that advance tax payments took out about ₹3 lakh crore this week, and GST payments could take out another ₹2 lakh crore. The RBI has injected more than ₹4 lakh crore through four 14-day repo auctions. Wednesday’s auction drew bids of ₹1,83,708 crore, below the ₹2 lakh crore on offer, at a 6.01% cut-off.",
+  "what": "RBI data put the banking system’s liquidity deficit at ₹2.85 lakh crore on 16 December, up from about ₹42,088 crore a day earlier and the widest since March 2025. Traders estimate that advance tax payments took out about ₹3 lakh crore this week, and GST payments could take out another ₹2 lakh crore. The RBI had injected more than ₹4 lakh crore through four 14-day repo auctions. Wednesday’s auction drew bids of ₹1,83,708 crore, below the ₹2 lakh crore on offer, at a 6.01% cut-off. A further 14-day auction on Thursday offered ₹75,000 crore and drew bids of ₹76,777 crore, with ₹75,004 crore allotted at a 6.01% cut-off.",
   "who": "Banks, NBFCs and other short-term borrowers; Bank Nifty.",
   "why": "A cash shortfall can push up overnight and short-term borrowing costs for lenders.",
   "watch": "Further RBI repo auctions, the overnight call rate and the GST payment outflow.",
   "symbols": "BANKNIFTY",
-  "source": "IUX24 and SquawkNews, 17 Dec, citing RBI data; NewsBytes, 16 Dec, for the auction",
+  "source": "IUX24 and SquawkNews, 17 Dec, citing RBI data; NewsBytes, 16 Dec, for Wednesday’s auction; Perivis, 17 Dec, citing the RBI release, for Thursday’s auction",
   "source_url": "https://www.iux24.com/news/indian-banking-system-liquidity-deficit-reaches-near-two-year-high-on-tax-outflows-20261217/",
-  "event_time": "Wed 16 Dec (RBI liquidity data)",
-  "updated": "Thu 17 Dec 2026, 17:42 IST"
+  "event_time": "Wed 16 Dec (RBI liquidity data), Thu 17 Dec (repo auction)",
+  "updated": "Thu 17 Dec 2026, 18:10 IST"
  },
  {
   "id": "b-nfl-nangal-dec17",
@@ -130,17 +130,17 @@
  {
   "id": "b-us-trade-accenture",
   "priority": "Medium",
-  "headline": "Accenture reports on Thursday; India–US trade text still pending",
-  "what": "Accenture publishes quarterly results on Thursday, with a call at 18:30 IST, after the Indian cash market closes. Nifty IT fell 2.71% on Wednesday and 2.10% on Thursday. Friday is the first Indian session after the results. Separately, India and the US said on Monday that talks on a first-phase trade pact are substantially concluded. They signed a joint statement. The agreement’s final text is still pending. An official told PTI that signing and domestic procedures may take two to three months.",
-  "who": "Indian IT services companies and exporters to the US.",
-  "why": "Accenture’s outlook is a reading on global demand for IT services. The final trade text will set tariff rates and product coverage.",
-  "watch": "Accenture’s revenue outlook. US comments on the proposed tariffs close on 5 January.",
-  "symbols": "NIFTY, NIFTY IT",
-  "source": "Accenture newsroom; DSIJ for Nifty IT; PTI via ThePrint on trade terms",
-  "source_url": "https://newsroom.accenture.com/news/2026/accenture-to-announce-first-quarter-fiscal-2027-results",
-  "event_time": "Thu 17 Dec, 18:30 IST (call)",
+  "headline": "India–US trade pact text and signing still pending",
+  "what": "India and the US said early on Tuesday IST that talks on a first-phase trade pact are substantially concluded. They signed a joint statement. The agreement’s final text is still pending. An official told PTI that signing and domestic procedures may take two to three months. The joint statement does not set tariff rates. The US has proposed a 25% duty under an excess-capacity investigation, and its trade office suggested 17% if a deal is reached; neither is final.",
+  "who": "Indian exporters to the US.",
+  "why": "The final trade text will set tariff rates and product coverage.",
+  "watch": "Publication of the final text. US comments on the proposed tariffs close on 5 January.",
+  "symbols": "NIFTY",
+  "source": "PTI via ThePrint on trade terms",
+  "source_url": "https://theprint.in/economy/india-us-interim-trade-deal-an-explainer/3126743/",
+  "event_time": "Tue 15 Dec IST (joint statement)",
   "section": "background",
   "rank": 4,
-  "updated": "Thu 17 Dec 2026, 16:13 IST"
+  "updated": "Thu 17 Dec 2026, 18:10 IST"
  }
 ]
