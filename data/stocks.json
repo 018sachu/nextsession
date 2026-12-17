@@ -85,21 +85,21 @@
   "pct": -0.37
  },
  {
-  "symbol": "HINDALCO",
-  "name": "Hindalco Industries",
+  "symbol": "ZYDUSLIFE",
+  "name": "Zydus Lifesciences",
   "tags": [
-   "Deal",
-   "Joint venture"
+   "US FDA",
+   "Plant inspection"
   ],
   "impact": "Medium",
-  "headline": "Hindalco and Rio Tinto explore a smelter joint venture",
-  "detail": "The companies said on Wednesday they had signed a non-binding agreement to explore a joint venture that would add about 375,000 tonnes a year of primary aluminium smelting at Hindalco’s Mahan plant in Madhya Pradesh. Rio Tinto would take a minority stake and license its smelting technology. The structure and investment amount are still being discussed, and definitive agreements and regulatory approvals are needed.",
-  "watch": "Definitive agreements, the size of the investment and how the stake is split.",
-  "source": "Hindalco and Rio Tinto release, 16 Dec, via Yahoo Finance",
-  "source_url": "https://finance.yahoo.com/energy/articles/hindalco-rio-tinto-sign-mou-104200728.html",
-  "last": 925.0,
-  "prev": 923.95,
-  "pct": 0.11
+  "headline": "US FDA closes inspection of Zydus’s Moraiya plant",
+  "detail": "Zydus said it received the FDA’s establishment inspection report for its Moraiya manufacturing plant in Ahmedabad. The regulator classified the 5–13 October inspection as Voluntary Action Indicated and closed it.",
+  "watch": "Any company update on remedial measures at the plant.",
+  "source": "Zydus NSE filing, 17 Dec at 10:56 IST",
+  "source_url": "https://nsearchives.nseindia.in/corporate/Cadilahc_17122026105450_PressRelease17122026_1.pdf",
+  "last": null,
+  "prev": null,
+  "pct": null
  },
  {
   "symbol": "PATANJALI",
