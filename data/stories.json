@@ -32,9 +32,25 @@
   "updated": "Thu 17 Dec 2026, 07:06 IST"
  },
  {
-  "id": "t-eu-india-fta",
+  "id": "t-oil",
   "section": "top",
   "rank": 3,
+  "priority": "High",
+  "headline": "Brent holds above $86 after tanker attacks from Hormuz to Aden",
+  "what": "Reuters reported Brent futures settled Wednesday at $86.18 a barrel, up $3.01 (3.62%) from Tuesday’s four-month low. WTI settled at $78.34, up 2.97%. Reuters reported the Brent benchmark at $86.68 (+0.6%) at 06:33 IST on Thursday. The February NYMEX Brent contract traded at $86.72 at 06:54:00 IST. Reports linked Tuesday’s fall to weaker demand and an expected 2027 surplus, which outweighed a Saudi output cut in November and tanker fires near the Strait of Hormuz. US government figures released on Wednesday evening showed crude stocks fell about 2.1 million barrels in the week to 11 December, the first weekly fall in six weeks, while petrol stocks rose 3.1 million. Bloomberg reported, via Newsquawk on Wednesday, that the US Treasury has discussed with at least five companies the possible purchase of sanctioned tankers to help oil move through Hormuz; no deal has been announced. Iran’s Revolutionary Guards claimed on Wednesday that four tankers were on fire in the strait after explosions; Reuters said it could not verify this. Off Djibouti, in the Gulf of Aden, a tanker sank after an attack on Wednesday; 19 of its 23 crew were rescued and four were missing, gCaptain reported. UK maritime security agency UKMTO has not named who was responsible. UKMTO also logged falling debris that caused minor damage to several ships anchored off Fujairah in the UAE. Drones also hit two tankers loading near Basra in Iraq, and other tankers were struck in the region. Petronet LNG closed down 4.90% at ₹330.90 on Tuesday after saying QatarEnergy’s 2027 delivery plan cuts annual volumes by one-third; it has not quantified the financial impact. GAIL closed down 7.08% at ₹186.65 on Tuesday after a JPMorgan downgrade.",
+  "who": "Petronet LNG, its customers GAIL, Indian Oil and BPCL, and other firms exposed to energy prices",
+  "why": "The LNG reduction affects contracted supplies to India. Crude prices feed into the import bill and the rupee.",
+  "watch": "Replacement LNG supply, any Petronet estimate of the financial impact, and tanker traffic through Hormuz and the Gulf of Aden.",
+  "symbols": "PETRONET, GAIL, IOC, BPCL, USDINR",
+  "source": "Reuters via Euronext for Wednesday’s price, crude stocks and tanker attacks; FinScans for petrol stocks; Trading Economics for the six-week comparison; Reuters via Yahoo Finance for the settlement; NSE end-of-day file for share prices; Petronet LNG NSE filing; Business Upturn on the downgrade and Yahoo Finance for the later NYMEX quote and Reuters for Wednesday’s benchmark settlement; Reuters via MarketScreener for the Iranian claim; gCaptain, 16 Dec, for the Gulf of Aden sinking and Fujairah; Reuters for Thursday’s early trade",
+  "source_url": "https://www.reuters.com/business/energy/oil-prices-rise-middle-east-tanker-attacks-revive-supply-concerns-2026-12-17/",
+  "event_time": "Wed 16 Dec (attacks, settlement); Thu 17 Dec, 06:54 IST (latest price)",
+  "updated": "Thu 17 Dec 2026, 07:11 IST"
+ },
+ {
+  "id": "t-eu-india-fta",
+  "section": "top",
+  "rank": 4,
   "priority": "High",
   "headline": "India and EU sign free trade agreement in Brussels",
   "what": "Commerce minister Piyush Goyal and EU trade commissioner Maroš Šefčovič signed the agreement in Brussels on Wednesday, with Prime Minister Modi, Ursula von der Leyen and António Costa present. Reports came after the Indian cash close, so Thursday is the first session to follow it. Goyal said India gets preferential access on 96.8% of EU tariff lines, covering 99.5% of its exports by value, and that 90.7% of exports by value become duty-free on the day the pact takes effect. About $33 billion of labour-intensive exports, including textiles, leather, footwear and jewellery, move to zero duty. Dairy, cereals, poultry and soymeal stay protected. India will cut duties on EU cars, machinery, chemicals, pharmaceuticals and farm goods. PTI earlier reported that up to 100,000 EU-made petrol, diesel and hybrid cars a year would enter at reduced duty, rising to 160,000 from the tenth year, and only those priced above €15,000. EUalive says Indian steel gets no exemption from the EU’s carbon border levy.",
@@ -50,7 +66,7 @@
  {
   "id": "t-psu-pension",
   "section": "top",
-  "rank": 4,
+  "rank": 5,
   "priority": "High",
   "headline": "PSU Bank index drops 3.75% on farm relief and pension costs",
   "what": "Nifty PSU Bank closed down 3.75% on Wednesday, the weakest sector, and State Bank of India fell 4.06%, DSIJ reported. Bank of Maharashtra ended 9.03% lower at ₹94.85, NSE’s file shows. Earlier in the day Business Today had Bank of Maharashtra down 12.58% at ₹91.33, Bank of India down 6.53%, Union Bank 5.2%, Bank of Baroda 3.66% and Canara Bank 3.46%. On Tuesday Maharashtra announced a ₹57,557 crore package for drought-hit farmers and, IANS reported, suspended loan recovery; the report gave no scope or duration. Bank of Maharashtra’s farm loans across India stood at ₹44,408 crore in the September quarter, and ICICI Securities estimates ₹27,400 crore of that is in the state. Separately, the Supreme Court ruled on 11 December in MC Singla v. Union of India that banks covered by the 1993 wage settlement must update retirees’ pensions within three months, with arrears from 1 March 2019. Counsel for the pensioners put the extra yearly cost at about ₹3,524 crore before arrears; the banks have not given a figure. ICRA puts the one-time arrears, after tax, at 8–10% of state-run banks’ combined FY26 net profit, before interest. Canara Bank’s chief executive said it is still compiling retiree data and has not decided whether to spread the cost.",
@@ -65,8 +81,8 @@
  },
  {
   "id": "b-central-banks-dec17",
-  "section": "top",
-  "rank": 5,
+  "section": "background",
+  "rank": 1,
   "priority": "High",
   "headline": "Bank of England and ECB decide rates on Thursday, BoJ on Friday",
   "what": "The Bank of England announces at 17:30 IST and the European Central Bank at 18:45 IST on Thursday 17 December, both after the Indian close. The Bank of Japan follows on Friday. Increases are widely expected at all three. Saxo said on Tuesday that markets had almost fully priced an ECB move to 2.75% and fully priced a Bank of Japan move to 1.50%. Traders cut the odds of a quarter-point Bank of England increase to about 80% from 89% on Wednesday, after UK inflation held at 3.6% in November, below the 3.7% forecast. The Federal Reserve raised its range to 4.00–4.25% last week.",
@@ -78,22 +94,6 @@
   "source_url": "https://mlq.ai/news/european-stocks-fall-05-at-the-open-as-the-pound-slides-after-uk-cpi/",
   "event_time": "Thu 17 Dec and Fri 18 Dec",
   "updated": "Wed 16 Dec 2026, 18:59 IST"
- },
- {
-  "id": "t-oil",
-  "section": "background",
-  "rank": 1,
-  "priority": "High",
-  "headline": "Brent settles at $86.18 after a surprise US crude draw",
-  "what": "Reuters reported Brent futures settled Wednesday at $86.18 a barrel, up $3.01 (3.62%) from Tuesday’s four-month low. WTI settled at $78.34, up 2.97%. Reuters reported the Brent benchmark at $86.68 (+0.6%) at 06:33 IST on Thursday. The February NYMEX Brent contract traded at $86.72 at 06:54:00 IST. Reports linked Tuesday’s fall to weaker demand and an expected 2027 surplus, which outweighed a Saudi output cut in November and tanker fires near the Strait of Hormuz. US government figures released on Wednesday evening showed crude stocks fell about 2.1 million barrels in the week to 11 December, the first weekly fall in six weeks, while petrol stocks rose 3.1 million. Bloomberg reported, via Newsquawk on Wednesday, that the US Treasury has discussed with at least five companies the possible purchase of sanctioned tankers to help oil move through Hormuz; no deal has been announced. Iran’s Revolutionary Guards claimed on Wednesday that four tankers were on fire in the strait after explosions; investingLive described the claim as unverified. Drones also hit two tankers loading near Basra in Iraq, and other tankers were struck in the region. Petronet LNG closed down 4.90% at ₹330.90 on Tuesday after saying QatarEnergy’s 2027 delivery plan cuts annual volumes by one-third; it has not quantified the financial impact. GAIL closed down 7.08% at ₹186.65 on Tuesday after a JPMorgan downgrade.",
-  "who": "Petronet LNG, its customers GAIL, Indian Oil and BPCL, and other firms exposed to energy prices",
-  "why": "The LNG reduction affects contracted supplies to India. Crude prices feed into the import bill and the rupee.",
-  "watch": "Replacement LNG supply, any Petronet estimate of the financial impact, and tanker traffic through Hormuz.",
-  "symbols": "PETRONET, GAIL, IOC, BPCL, USDINR",
-  "source": "Reuters via Euronext for Wednesday’s price, crude stocks and tanker attacks; FinScans for petrol stocks; Trading Economics for the six-week comparison; Reuters via Yahoo Finance for the settlement; NSE end-of-day file for share prices; Petronet LNG NSE filing; Business Upturn on the downgrade and Yahoo Finance for the later NYMEX quote and Reuters for Wednesday’s benchmark settlement; investingLive for the Iranian claim; Reuters for Thursday’s early trade",
-  "source_url": "https://www.reuters.com/business/energy/oil-prices-rise-middle-east-tanker-attacks-revive-supply-concerns-2026-12-17/",
-  "event_time": "Wed 16 Dec, evening IST (Brent); Tue 15 Dec (settlement)",
-  "updated": "Thu 17 Dec 2026, 07:06 IST"
  },
  {
   "id": "t-nov-trade-gap",
