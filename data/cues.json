@@ -171,14 +171,14 @@
   "id": "usdinr",
   "group": "Commodities & FX",
   "name": "USD/INR",
-  "level": 92.11,
-  "change": 0.12,
-  "change_pct": 0.13,
+  "level": 92.3,
+  "change": 0.2,
+  "change_pct": 0.22,
   "good_when": "down",
-  "as_of": "16 Dec close (provisional, PTI 16:15 IST)",
-  "note": "Change is versus Tuesday’s close of 91.99, a nine-month high for the rupee. A lower figure means a stronger rupee.",
-  "source": "PTI via The Sen Times",
-  "source_url": "https://thesentimes.com/rupee-sheds-12-paise-to-settle-at-92-11-against-us-dollar/"
+  "as_of": "17 Dec, 09:01 IST (opening rate)",
+  "note": "The rupee opened 20 paise weaker than Wednesday’s close of 92.10, as given by Business Standard. A lower figure means a stronger rupee.",
+  "source": "Business Standard",
+  "source_url": "https://www.business-standard.com/markets/news/stock-market-live-december-17-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-ipo-listing-today-126121700093_1.html"
  },
  {
   "id": "fii",
