@@ -1,5 +1,19 @@
 [
  {
+  "id": "nse-kyc-extension-dec17",
+  "date": "2026-12-17",
+  "type": "Circular",
+  "title": "NSE extends six KYC regularisation deadlines and keeps 19 December block for other covered PANs",
+  "summary": "NSE extended KYC regularisation through 29 January 2027 for six specified categories, including rejected new KYC, CVL MF KYC and certain incomplete, existing or old records. Other PANs covered by the 7 December circular in On-Hold, Not Available or Demise status lose access to trading and square-offs from 19 December until compliance is restored.",
+  "affects": "Affected NSE client PANs and trading members. Open contracts in blocked accounts expire at their scheduled expiry if the validation block persists.",
+  "effective": "19 Dec 2026 for the block on other covered PANs. Extension through 29 Jan 2027 for the six listed categories.",
+  "impact": "High",
+  "source": "NSE circular NSE/ISC/78046, 17 Dec 2026",
+  "source_url": "https://nsearchives.nseindia.in/content/circulars/ISC78046.pdf",
+  "alt_source": "NSE’s original 7 December circular",
+  "alt_url": "https://nsearchives.nseindia.in/content/circulars/ISC77787.pdf"
+ },
+ {
   "id": "bse-fees-dec17",
   "date": "2026-12-17",
   "type": "Circular",
@@ -52,20 +66,6 @@
   "source_url": "https://taxguru.in/sebi/sebis-amc-executive-remuneration-disclosure-rules-compliance-guide-15-december-2026.html",
   "alt_source": "Business Standard",
   "alt_url": "https://www.business-standard.com/markets/news/sebi-eases-executive-pay-disclosure-norms-for-asset-management-companies-126121501021_1.html"
- },
- {
-  "id": "r-dormant-demat-14dec",
-  "date": "2026-12-14",
-  "type": "Consultation paper",
-  "title": "SEBI proposes a 24-month dormancy rule for demat accounts",
-  "summary": "Demat accounts would count as dormant after 24 months without activity, up from 12, and debits would be frozen after five inactive years unless a linked trading account is active. Zero-balance accounts with no linked trading account could be closed after seven years without activity.",
-  "affects": "CDSL, NSDL, brokers and demat account holders",
-  "effective": "Proposal; comments due by 4 Jan 2027",
-  "impact": "Background",
-  "source": "SEBI consultation paper, 14 Dec 2026",
-  "source_url": "https://www.sebi.gov.in/reports-and-statistics/reports/dec-2026/consultation-paper-on-enhanced-safeguards-for-dormant-demat-accounts-and-harmonisation-of-dormancy-criteria-for-demat-and-trading-accounts-_106280.html",
-  "alt_source": "Corplaw Updates",
-  "alt_url": "https://www.corplawupdates.in/updates/sebi-dormant-demat-account-consultation-24-months"
  },
  {
   "id": "nse-suspension-14dec",

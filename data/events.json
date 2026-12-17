@@ -26,11 +26,11 @@
   "date": "2026-12-18",
   "day": "Fri 18 Dec",
   "time_ist": "Subscription opens",
-  "event": "Anjali Labtech ₹1,100 crore IPO opens at ₹512–539 (closes 22 Dec)",
+  "event": "Anjali Labtech ₹1,100 crore IPO opens at ₹512–539 (closes 22 Dec) after 61.22 lakh shares were subscribed by anchor investors at ₹539",
   "affects": "Primary market",
   "priority": "Background",
-  "source": "Business Today",
-  "source_url": "https://www.businesstoday.in/markets/ipo-corner/story/anjali-labtech-ipo-opens-on-december-18-check-price-band-issue-size-key-details-573345-2026-12-15"
+  "source": "BSE anchor notice 20261217-55 and Business Today for the IPO schedule",
+  "source_url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261217-55/20261217-55.pdf"
  },
  {
   "id": "e-rbi-dec-minutes",
@@ -69,23 +69,23 @@
   "id": "e-oyo-list",
   "date": "2026-12-18",
   "day": "Fri 18 Dec",
-  "time_ist": "Listing day (tentative)",
-  "event": "OYO parent PRISM due to list on NSE and BSE after its ₹3,350 crore IPO, priced at ₹12–13",
+  "time_ist": "09:00 special pre-open",
+  "event": "Oravel Stays (OYO) lists on NSE and BSE as PRISMOYO after its ₹3,350 crore IPO (issue price ₹13)",
   "affects": "Primary market, hotels and travel",
   "priority": "Background",
-  "source": "Upstox",
-  "source_url": "https://upstox.com/news/market-news/ipo/oyo-ipo-fully-subscribed-on-day-3-check-allotment-date-and-steps/article-205049/"
+  "source": "NSE/CML/78047 and BSE notice 20261217-52",
+  "source_url": "https://nsearchives.nseindia.in/content/circulars/CML78047.zip"
  },
  {
   "id": "e-atomberg-listing",
   "date": "2026-12-18",
   "day": "Fri 18 Dec",
-  "time_ist": "Listing day (tentative)",
-  "event": "Atomberg Technologies due to list on NSE and BSE after its ₹1,329.57 crore IPO",
+  "time_ist": "09:00 special pre-open",
+  "event": "Atomberg Technologies lists on NSE and BSE as ATOMBERG after its ₹1,329.57 crore IPO (issue price ₹127)",
   "affects": "Primary market",
   "priority": "Background",
-  "source": "Groww",
-  "source_url": "https://groww.in/blog/atomberg-technologies-ipo-day-3-subscription-status-timeline-and-key-issue-details"
+  "source": "NSE/CML/78044 and BSE notice 20261217-48",
+  "source_url": "https://nsearchives.nseindia.in/content/circulars/CML78044.zip"
  },
  {
   "id": "e-svatantra-close",
@@ -97,6 +97,17 @@
   "priority": "Background",
   "source": "IPO Ji",
   "source_url": "https://www.ipoji.com/blog/mainboard-ipos-16-17-december-2026/"
+ },
+ {
+  "id": "e-nse-kyc-dec19",
+  "date": "2026-12-19",
+  "day": "Sat 19 Dec",
+  "time_ist": "Effective date",
+  "event": "NSE trading and square-off block takes effect for covered KYC statuses outside the extension",
+  "affects": "Affected PANs in the On-Hold, Not Available or Demise statuses under NSE’s 7 December circular",
+  "priority": "High",
+  "source": "NSE circular NSE/ISC/78046",
+  "source_url": "https://nsearchives.nseindia.in/content/circulars/ISC78046.pdf"
  },
  {
   "id": "e-sensex-dec21-effective",
@@ -152,6 +163,17 @@
   "priority": "High",
   "source": "NSE index-derivatives expiry trading hours",
   "source_url": "https://nsearchives.nseindia.com/web/mediaattachment/2026-11/FAQs_for_CM_and_FO_FOR_CAS_2.0_20261109152618.pdf#page=5"
+ },
+ {
+  "id": "e-gail-fo-dec22",
+  "date": "2026-12-22",
+  "day": "Tue 22 Dec",
+  "time_ist": "Effective from ex-date",
+  "event": "NSE adjusts GAIL futures and options for the ₹5 interim dividend",
+  "affects": "GAIL equity derivatives. NSE says revised contract details are due on 21 December.",
+  "priority": "Medium",
+  "source": "NSE F&O circular NSE/FAOP/78038",
+  "source_url": "https://nsearchives.nseindia.in/content/circulars/FAOP78038.pdf"
  },
  {
   "id": "e-svatantra-list",
