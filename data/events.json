@@ -11,6 +11,17 @@
   "source_url": "https://newsroom.accenture.com/news/2026/accenture-to-announce-first-quarter-fiscal-2027-results"
  },
  {
+  "id": "e-taiwan-cbc-dec17",
+  "date": "2026-12-17",
+  "day": "Thu 17 Dec",
+  "time_ist": "After the policy meeting",
+  "event": "Taiwan central bank rate decision and press conference",
+  "affects": "Taiwan dollar and Asian technology shares",
+  "priority": "Background",
+  "source": "Central Bank of the Republic of China (Taiwan)",
+  "source_url": "https://www.cbc.gov.tw/en/cp-448-189515-f1342-2.html"
+ },
+ {
   "id": "e-boe",
   "date": "2026-12-17",
   "day": "Thu 17 Dec",
