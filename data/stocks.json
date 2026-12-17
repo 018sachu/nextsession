@@ -1,5 +1,22 @@
 [
  {
+  "symbol": "BANDHANBNK",
+  "name": "Bandhan Bank",
+  "tags": [
+   "Management change",
+   "In F&O ban"
+  ],
+  "impact": "High",
+  "headline": "Bandhan Bank enters Friday’s F&O ban",
+  "detail": "NSE lists Bandhan Bank in the 18 December derivatives ban. Futures-equivalent open interest was 95.89% of its market-wide position limit at Thursday’s close. Trades in its stock derivatives may only reduce existing positions. Ravindra Gadiyar, head of commercial and retail credit, is due to leave on 10 March 2027.",
+  "watch": "The next NSE position-limit report. Normal trading resumes when aggregate open interest falls to 80% or less.",
+  "source": "NSE F&O ban file for 18 Dec and NSE Clearing’s 17 Dec position-limit file.",
+  "source_url": "https://nsearchives.nseindia.com/content/fo/fo_secban.csv",
+  "last": 152.65,
+  "prev": 151.06,
+  "pct": 1.05
+ },
+ {
   "symbol": "GLENMARK",
   "name": "Glenmark Pharmaceuticals",
   "tags": [
@@ -38,13 +55,13 @@
   "name": "Ambuja Cements",
   "tags": [
    "Merger approval",
-   "17 Dec F&O status"
+   "In F&O ban"
   ],
   "impact": "High",
   "headline": "NCLT sanctions Orient Cement merger with Ambuja",
-  "detail": "The NCLT’s Ahmedabad bench approved Orient Cement’s merger into Ambuja Cements on 17 December. The order provides for 33 Ambuja shares per 100 Orient Cement shares held by eligible shareholders. The scheme takes effect once the required steps are complete. Ambuja was on NSE’s 17 December F&O ban list. Its futures-equivalent open interest was 92.01% of the market-wide position limit at the 16 December close.",
-  "watch": "The scheme’s effective date and record date. Friday’s exchange F&O ban list is pending.",
-  "source": "Ambuja NSE filing at 18:47:53 IST on 17 Dec with the NCLT order, NSE 17 Dec ban file and NSE Clearing 16 Dec position limits.",
+  "detail": "The NCLT’s Ahmedabad bench approved Orient Cement’s merger into Ambuja Cements on 17 December. The order provides for 33 Ambuja shares per 100 Orient Cement shares held by eligible shareholders. The scheme takes effect once the required steps are complete. NSE lists Ambuja Cements in the 18 December derivatives ban. Futures-equivalent open interest was 92.01% of its market-wide position limit at Thursday’s close. Trades in its stock derivatives may only reduce existing positions.",
+  "watch": "The merger’s effective date and record date, and the next NSE position-limit report.",
+  "source": "Ambuja NSE filing at 18:47:53 IST on 17 Dec with the NCLT order, NSE 18 Dec ban file and NSE Clearing 17 Dec position limits.",
   "source_url": "https://nsearchives.nseindia.in/corporate/AMBUJACEM_17122026184730_AcL_Disclosure_NCLT_Order_17122026.pdf",
   "last": 344.85,
   "prev": 351.0,
@@ -99,23 +116,6 @@
   "last": 211.2,
   "prev": 210.55,
   "pct": 0.31
- },
- {
-  "symbol": "MOTHERSON",
-  "name": "Samvardhana Motherson",
-  "tags": [
-   "Deal",
-   "Acquisition"
-  ],
-  "impact": "High",
-  "headline": "Motherson agrees to buy control of IMI and Akebono Brake",
-  "detail": "The auto-parts maker said on Wednesday it had signed agreements for two overseas acquisitions. One is a 52.7% stake in Philippines-listed Integrated Micro-Electronics (IMI), followed by a tender offer for the rest, at an equity value of $269–291 million for the whole company. The other is a tender offer for control of Tokyo-listed Akebono Brake, valued at about ¥38.6 billion ($242 million) in total; the seller, a Japanese fund, holds about 50.8% of the votes. Both need approvals, and Trade Brains says they are expected to close by the first half of FY28. The shares rose as much as 2% to ₹172.44.",
-  "watch": "Regulatory approvals, the final tender prices and how the company funds the purchases.",
-  "source": "Upstox, 16 Dec at 12:51 IST, on IMI; Multibagg on Akebono; Upstox for the share price",
-  "source_url": "https://upstox.com/news/market-news/stocks/samvardhana-motherson-to-acquire-imi-in-philippines-akebono-brake-in-japan-shares-in-focus/article-205133/",
-  "last": 169.0,
-  "prev": 168.37,
-  "pct": 0.37
  },
  {
   "symbol": "ZYDUSLIFE",
@@ -174,47 +174,30 @@
   "name": "Steel Authority of India",
   "tags": [
    "Offer for sale",
-   "17 Dec F&O status"
+   "In F&O ban"
   ],
   "impact": "High",
-  "headline": "Steel Authority of India was on the 17 Dec F&O ban list",
-  "detail": "NSE lists Steel Authority of India in the F&O ban for 17 December. Its futures-equivalent open interest was 111.58% of its market-wide position limit at the 16 December close. During that session, trades in banned contracts could only reduce existing positions. The government’s offer for sale at a ₹148 floor closed on 11 December.",
-  "watch": "Friday’s F&O ban list is pending. NSE lifts a ban once aggregate open interest falls to 80% or below.",
-  "source": "NSE 17 December ban list and NSE Clearing 16 December position limits",
-  "source_url": "https://nsearchives.nseindia.in/content/fo/fo_secban.csv",
+  "headline": "Steel Authority of India stays in Friday’s F&O ban",
+  "detail": "NSE lists Steel Authority of India in the 18 December derivatives ban. Futures-equivalent open interest was 110.54% of its market-wide position limit at Thursday’s close. Trades in its stock derivatives may only reduce existing positions. The government’s offer for sale at a ₹148 floor closed on 11 December.",
+  "watch": "The next NSE position-limit report. Normal trading resumes when aggregate open interest falls to 80% or less.",
+  "source": "NSE F&O ban file for 18 Dec and NSE Clearing’s 17 Dec position-limit file.",
+  "source_url": "https://nsearchives.nseindia.com/content/fo/fo_secban.csv",
   "last": 153.95,
   "prev": 154.49,
   "pct": -0.35
  },
  {
-  "symbol": "BANDHANBNK",
-  "name": "Bandhan Bank",
-  "tags": [
-   "16 Dec position limit",
-   "Management change"
-  ],
-  "impact": "Medium",
-  "headline": "Bandhan Bank used 94.00% of its market-wide limit on 16 Dec",
-  "detail": "NSE Clearing puts futures-equivalent open interest at 94.00% of the market-wide position limit on 16 December. NSE’s 17 December ban list excludes this stock. Ravindra Gadiyar, head of commercial and retail credit, is due to leave on 10 March 2027.",
-  "watch": "Credit leadership succession and position-limit usage relative to the 95% entry threshold. Friday’s exchange status is pending.",
-  "source": "NSE Clearing 16 December position limits and NSE 17 December ban list",
-  "source_url": "https://nsearchives.nseindia.com/archives/nsccl/mwpl/combineoi_16122026.zip",
-  "last": 152.65,
-  "prev": 151.06,
-  "pct": 1.05
- },
- {
   "symbol": "KAYNES",
   "name": "Kaynes Technology",
   "tags": [
-   "17 Dec F&O status"
+   "In F&O ban"
   ],
   "impact": "Medium",
-  "headline": "Kaynes Technology was on the 17 Dec F&O ban list",
-  "detail": "NSE lists Kaynes Technology in the F&O ban for 17 December. Its futures-equivalent open interest was 95.60% of its market-wide position limit at the 16 December close. During that session, trades in banned contracts could only reduce existing positions.",
-  "watch": "Friday’s F&O ban list is pending. NSE lifts a ban once aggregate open interest falls to 80% or below.",
-  "source": "NSE 17 December ban list and NSE Clearing 16 December position limits",
-  "source_url": "https://nsearchives.nseindia.in/content/fo/fo_secban.csv",
+  "headline": "Kaynes Technology stays in Friday’s F&O ban",
+  "detail": "NSE lists Kaynes Technology in the 18 December derivatives ban. Futures-equivalent open interest was 94.26% of its market-wide position limit at Thursday’s close. Trades in its stock derivatives may only reduce existing positions.",
+  "watch": "The next NSE position-limit report. Normal trading resumes when aggregate open interest falls to 80% or less.",
+  "source": "NSE F&O ban file for 18 Dec and NSE Clearing’s 17 Dec position-limit file.",
+  "source_url": "https://nsearchives.nseindia.com/content/fo/fo_secban.csv",
   "last": 2595.9,
   "prev": 2605.0,
   "pct": -0.35
@@ -223,14 +206,14 @@
   "symbol": "MANAPPURAM",
   "name": "Manappuram Finance",
   "tags": [
-   "17 Dec F&O status"
+   "In F&O ban"
   ],
   "impact": "Medium",
-  "headline": "Manappuram Finance was on the 17 Dec F&O ban list",
-  "detail": "NSE lists Manappuram Finance in the F&O ban for 17 December. Its futures-equivalent open interest was 90.78% of its market-wide position limit at the 16 December close. During that session, trades in banned contracts could only reduce existing positions.",
-  "watch": "Friday’s F&O ban list is pending. NSE lifts a ban once aggregate open interest falls to 80% or below.",
-  "source": "NSE 17 December ban list and NSE Clearing 16 December position limits",
-  "source_url": "https://nsearchives.nseindia.in/content/fo/fo_secban.csv",
+  "headline": "Manappuram Finance stays in Friday’s F&O ban",
+  "detail": "NSE lists Manappuram Finance in the 18 December derivatives ban. Futures-equivalent open interest was 90.70% of its market-wide position limit at Thursday’s close. Trades in its stock derivatives may only reduce existing positions.",
+  "watch": "The next NSE position-limit report. Normal trading resumes when aggregate open interest falls to 80% or less.",
+  "source": "NSE F&O ban file for 18 Dec and NSE Clearing’s 17 Dec position-limit file.",
+  "source_url": "https://nsearchives.nseindia.com/content/fo/fo_secban.csv",
   "last": 252.5,
   "prev": 257.0,
   "pct": -1.75
@@ -239,16 +222,32 @@
   "symbol": "LICHSGFIN",
   "name": "LIC Housing Finance",
   "tags": [
-   "16 Dec position limit"
+   "Near F&O ban"
   ],
   "impact": "Medium",
-  "headline": "LIC Housing Finance used 94.11% of its market-wide limit on 16 Dec",
-  "detail": "NSE Clearing puts futures-equivalent open interest at 94.11% of the market-wide position limit on 16 December. NSE’s 17 December ban list excludes this stock.",
-  "watch": "Position-limit usage relative to the 95% entry threshold. Friday’s exchange status is pending.",
-  "source": "NSE Clearing 16 December position limits and NSE 17 December ban list",
-  "source_url": "https://nsearchives.nseindia.com/archives/nsccl/mwpl/combineoi_16122026.zip",
+  "headline": "LIC Housing Finance at 93.53% of its position limit",
+  "detail": "NSE Clearing records futures-equivalent open interest at 93.53% of the market-wide position limit as of the 17 December close. The stock is outside the 18 December exchange ban list.",
+  "watch": "Position-limit usage relative to the 95% entry threshold.",
+  "source": "NSE Clearing’s 17 Dec position-limit file and NSE ban list for 18 Dec.",
+  "source_url": "https://nsearchives.nseindia.com/archives/nsccl/mwpl/combineoi_17122026.zip",
   "last": 557.25,
   "prev": 561.8,
   "pct": -0.81
+ },
+ {
+  "symbol": "APLAPOLLO",
+  "name": "APL Apollo Tubes",
+  "tags": [
+   "Near F&O ban"
+  ],
+  "impact": "Medium",
+  "headline": "APL Apollo Tubes at 91.16% of its position limit",
+  "detail": "NSE Clearing records futures-equivalent open interest at 91.16% of its market-wide position limit at the 17 December close. The stock is outside the 18 December exchange ban list.",
+  "watch": "Position-limit usage relative to the 95% entry threshold.",
+  "source": "NSE Clearing’s 17 Dec position-limit file and NSE ban list for 18 Dec.",
+  "source_url": "https://nsearchives.nseindia.com/archives/nsccl/mwpl/combineoi_17122026.zip",
+  "last": null,
+  "prev": null,
+  "pct": null
  }
 ]
