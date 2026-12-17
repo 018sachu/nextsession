@@ -3,15 +3,15 @@
   "id": "gift",
   "group": "India pre-open",
   "name": "GIFT Nifty (Dec futures)",
-  "level": 25657.5,
-  "change": -29.5,
-  "change_pct": -0.11,
+  "level": 25686.5,
+  "change": -0.5,
+  "change_pct": -0.0,
   "good_when": "up",
-  "as_of": "17 Dec, 13:13 IST (NSE IX last trade)",
+  "as_of": "17 Dec, 14:05:53 IST (NSE IX last trade)",
   "note": "Last traded price of the GIFT Nifty Dec 2026 futures contract on NSE IX; change is versus the contract's previous close of 25,687.00. GIFT futures typically trade at a premium to the Nifty cash index.",
   "source": "NSE IX",
   "source_url": "https://www.nseix.com/derivative-watch",
-  "quote_at": "2026-12-17T13:13:16+05:30"
+  "quote_at": "2026-12-17T14:05:53+05:30"
  },
  {
   "id": "spx",
@@ -129,15 +129,15 @@
   "id": "hsi",
   "group": "Asia (Thu morning)",
   "name": "Hang Seng",
-  "level": 21880.28,
-  "change": -76.53,
-  "change_pct": -0.35,
+  "level": 21872.67,
+  "change": -84.14,
+  "change_pct": -0.38,
   "good_when": "up",
-  "as_of": "17 Dec, 13:02:44 IST (Hong Kong afternoon)",
+  "as_of": "17 Dec, 13:39:34 IST (Hong Kong closing-auction reading)",
   "note": "Change is versus Wednesday’s close of 21,956.81.",
   "source": "East Money market data",
   "source_url": "https://quote.eastmoney.com/gb/zsHSI.html",
-  "quote_at": "2026-12-17T13:02:44+05:30"
+  "quote_at": "2026-12-17T13:39:34+05:30"
  },
  {
   "id": "shcomp",
@@ -171,15 +171,15 @@
   "id": "usdinr",
   "group": "Commodities & FX",
   "name": "USD/INR",
-  "level": 92.202,
-  "change": 0.122,
-  "change_pct": 0.13,
+  "level": 92.25,
+  "change": 0.17,
+  "change_pct": 0.18,
   "good_when": "down",
-  "as_of": "17 Dec, 13:02:29 IST (USD/INR spot quote)",
+  "as_of": "17 Dec, 14:05:52 IST (USD/INR spot quote)",
   "note": "Change is versus Yahoo Finance’s prior quote reference of 92.08. A higher USD/INR means a weaker rupee.",
   "source": "Yahoo Finance",
   "source_url": "https://finance.yahoo.com/quote/INR%3DX/",
-  "quote_at": "2026-12-17T13:02:29+05:30"
+  "quote_at": "2026-12-17T14:05:52+05:30"
  },
  {
   "id": "fii",
