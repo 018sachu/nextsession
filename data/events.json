@@ -1,38 +1,5 @@
 [
  {
-  "id": "e-accenture-dec17",
-  "date": "2026-12-17",
-  "day": "Thu 17 Dec",
-  "time_ist": "18:30 call",
-  "event": "Accenture earnings call (results released, see top stories)",
-  "affects": "Indian IT services and global tech sentiment",
-  "priority": "Medium",
-  "source": "Accenture newsroom",
-  "source_url": "https://newsroom.accenture.com/news/2026/accenture-to-announce-first-quarter-fiscal-2027-results"
- },
- {
-  "id": "e-ecb",
-  "date": "2026-12-17",
-  "day": "Thu 17 Dec",
-  "time_ist": "19:15 press conference",
-  "event": "ECB press conference after a 25-basis-point rate increase",
-  "affects": "Global yields, euro, FPI flows",
-  "priority": "Medium",
-  "source": "ECB monetary policy decision, 17 Dec",
-  "source_url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html"
- },
- {
-  "id": "e-us-claims-dec17",
-  "date": "2026-12-17",
-  "day": "Thu 17 Dec",
-  "time_ist": "19:00 released",
-  "event": "US initial claims fall to 181,000 and housing starts run at 1.191 million",
-  "affects": "US yields, dollar",
-  "priority": "Background",
-  "source": "US Department of Labor and Census Bureau/HUD",
-  "source_url": "https://www.dol.gov/ui/data.pdf"
- },
- {
   "id": "e-us-export-controls-dec17",
   "date": "2026-12-17",
   "day": "Thu 17 Dec",
