@@ -11,6 +11,17 @@
   "source_url": "https://investors.micron.com/events-and-presentations/event-details/2026/Microns-First-Quarter-2027-Financial-Call/default.aspx"
  },
  {
+  "id": "e-japan-cpi-dec18",
+  "date": "2026-12-18",
+  "day": "Fri 18 Dec",
+  "time_ist": "05:00 release",
+  "event": "Japan November core CPI rose 2.6% year over year from 2.2% in October",
+  "affects": "Yen, Japanese bonds and the Bank of Japan policy outlook",
+  "priority": "High",
+  "source": "Statistics Bureau of Japan, November national CPI",
+  "source_url": "https://www.stat.go.jp/data/cpi/sokuhou/tsuki/index-z.html"
+ },
+ {
   "id": "e-boj",
   "date": "2026-12-18",
   "day": "Fri 18 Dec",
