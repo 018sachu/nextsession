@@ -11,17 +11,6 @@
   "source_url": "https://newsroom.accenture.com/news/2026/accenture-to-announce-first-quarter-fiscal-2027-results"
  },
  {
-  "id": "e-boe",
-  "date": "2026-12-17",
-  "day": "Thu 17 Dec",
-  "time_ist": "17:30",
-  "event": "Bank of England rate decision",
-  "affects": "Global yields, sterling",
-  "priority": "Medium",
-  "source": "Bank of England",
-  "source_url": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026"
- },
- {
   "id": "e-ecb",
   "date": "2026-12-17",
   "day": "Thu 17 Dec",
