@@ -3,17 +3,17 @@
   "id": "t-close-dec17",
   "priority": "High",
   "headline": "Nifty closes flat as IT slides and banks and pharma rise",
-  "what": "NSE’s 15:40 IST post-close snapshot put the Nifty 50 at 25,660.25, down 6.45 points (0.03%), after a low of 25,455.90 and a high of 25,679.65. Nineteen constituents rose, 30 fell and one was unchanged. Nifty Bank rose 0.52% to 63,579.75, Nifty PSU Bank gained 0.58% and Pharma rose 1.37%. Nifty IT fell 2.10%, with TCS down 2.65% and Infosys 2.48%, Investing.com reported. Midcap 100 rose 0.39%, Smallcap 100 gained 0.92% and India VIX fell 2.84% to 14.16. Reuters reported the Sensex up 0.06% at 83,586.55, with Zydus Lifesciences up 6.4% and Glenmark up 5.3%. The rupee closed at 92.2925 per US dollar, compared with 92.09 on Wednesday, Reuters reported. The latest provisional cash flows available from NSE remained Wednesday’s: foreign institutions bought a net ₹1,984.41 crore and domestic institutions sold a net ₹426.36 crore.",
+  "what": "NSE’s final 17 December index file puts the Nifty 50 at 25,660.25, down 6.45 points (0.03%), after a low of 25,455.90 and a high of 25,679.65. Nineteen constituents rose, 30 fell and one was unchanged. Nifty Bank rose 0.52% to 63,579.75, Nifty PSU Bank gained 0.58% and Pharma rose 1.37%. Nifty IT fell 2.10%, with TCS down 2.65% and Infosys 2.48%, Investing.com reported. Midcap 100 rose 0.39%, Smallcap 100 gained 0.92% and India VIX fell 2.85% to 14.16. Reuters reported the Sensex up 0.06% at 83,586.55. The NSE equity bhavcopy shows Zydus Lifesciences up 6.41% to ₹1,333.50 and Glenmark up 5.31% to ₹3,291. The rupee closed at 92.2925 per US dollar, compared with 92.09 on Wednesday, Reuters reported. The latest provisional cash flows available from NSE remained Wednesday’s: foreign institutions bought a net ₹1,984.41 crore and domestic institutions sold a net ₹426.36 crore.",
   "who": "Nifty 50 and Nifty Bank, IT services, pharma and rate-sensitive shares.",
   "why": "Gains in banks and pharma offset losses in IT. Higher oil prices and a stronger dollar weighed on the rupee, Reuters reported.",
-  "watch": "NSE’s Friday F&O ban list and Thursday’s final derivatives and cash-market files. Thursday’s four stock restrictions apply to the 17 December trading date.",
+  "watch": "NSE’s Friday F&O ban list and Thursday’s final derivatives file. Thursday’s four stock restrictions apply to the 17 December trading date.",
   "symbols": "NIFTY, BANKNIFTY, SENSEX, NIFTY IT, ZYDUSLIFE",
-  "source": "NSE post-close index snapshot, 17 Dec at 15:40 IST, and provisional FII/DII figures dated 16 Dec. Reuters, 17 Dec, for Sensex, pharma shares and the interbank rupee close.",
-  "source_url": "https://www.nseindia.com/market-data/live-market-indices",
-  "event_time": "Thu 17 Dec, 15:40 IST (NSE index snapshot), Wed 16 Dec (institutional flows)",
+  "source": "NSE final index and equity files for 17 Dec, plus NSE’s 15:40 IST market snapshot for breadth and provisional exchange flows dated 16 Dec. Reuters, 17 Dec, for the Sensex and interbank rupee close.",
+  "source_url": "https://nsearchives.nseindia.com/content/indices/ind_close_all_17122026.csv",
+  "event_time": "Thu 17 Dec (NSE cash close), Wed 16 Dec (institutional flows)",
   "section": "top",
   "rank": 1,
-  "updated": "Thu 17 Dec 2026, 16:13 IST"
+  "updated": "Thu 17 Dec 2026, 17:03 IST"
  },
  {
   "id": "b-central-banks-dec17",
@@ -36,16 +36,16 @@
   "section": "top",
   "rank": 3,
   "priority": "High",
-  "headline": "Brent slips below $88 after extending its tanker-attack rally",
-  "what": "Reuters reported Brent futures settled Wednesday at $86.18 a barrel, up $3.01 (3.62%) from Tuesday’s four-month low. WTI settled at $78.34, up 2.97%. Reuters reported Brent futures at $87.99 (+2.1%) and WTI at $79.90 (+2%) at 09:09 IST on Thursday. The February NYMEX Brent contract traded at $87.53 (+1.57%) at 15:56:37 IST, down from $88.11 at 09:45 IST. Reports linked Tuesday’s fall to weaker demand and an expected 2027 surplus, which outweighed a Saudi output cut in November and tanker fires near the Strait of Hormuz. US government figures released on Wednesday evening showed crude stocks fell about 2.1 million barrels in the week to 11 December, the first weekly fall in six weeks, while petrol stocks rose 3.1 million. Bloomberg reported, via Newsquawk on Wednesday, that the US Treasury has discussed with at least five companies the possible purchase of sanctioned tankers to help oil move through Hormuz; no deal has been announced. Iran’s Revolutionary Guards claimed on Wednesday that four tankers were on fire in the strait after explosions; Reuters said it could not verify this. Off Djibouti, in the Gulf of Aden, a tanker sank after an attack on Wednesday; 19 of its 23 crew were rescued and four were missing, gCaptain reported. UK maritime security agency UKMTO has not named who was responsible; a Vanguard Tech analyst told AFP the Houthis were the likely attackers. Saudi Arabia’s energy ministry said a Houthi attack on Wednesday hit a power plant in Jazan, causing limited outages and no casualties. The Saudi-led coalition said it destroyed a Houthi cruise missile fired towards the Riyadh region on Wednesday; AP and Reuters reported no damage. Houthi claims of strikes on Jeddah port and a pumping station on the East–West oil pipeline are unconfirmed. UKMTO also logged falling debris that caused minor damage to several ships anchored off Fujairah in the UAE. Drones also hit two tankers loading near Basra in Iraq, and other tankers were struck in the region. Petronet LNG closed down 4.90% at ₹330.90 on Tuesday after saying QatarEnergy’s 2027 delivery plan cuts annual volumes by one-third; it has not quantified the financial impact. GAIL closed down 7.08% at ₹186.65 on Tuesday after a JPMorgan downgrade.",
+  "headline": "Brent trades near $88 as tanker attacks keep supply in focus",
+  "what": "Reuters reported Brent futures settled Wednesday at $86.18 a barrel, up $3.01 (3.62%) from Tuesday’s four-month low. WTI settled at $78.34, up 2.97%. Reuters reported Brent futures at $87.99 (+2.1%) and WTI at $79.90 (+2%) at 09:09 IST on Thursday. The February NYMEX Brent contract traded at $88.08 (+2.20%) at 16:52:44 IST. Reports linked Tuesday’s fall to weaker demand and an expected 2027 surplus, which outweighed a Saudi output cut in November and tanker fires near the Strait of Hormuz. US government figures released on Wednesday evening showed crude stocks fell about 2.1 million barrels in the week to 11 December, the first weekly fall in six weeks, while petrol stocks rose 3.1 million. Bloomberg reported, via Newsquawk on Wednesday, that the US Treasury has discussed with at least five companies the possible purchase of sanctioned tankers to help oil move through Hormuz; no deal has been announced. Iran’s Revolutionary Guards claimed on Wednesday that four tankers were on fire in the strait after explosions; Reuters said it could not verify this. Off Djibouti, in the Gulf of Aden, a tanker sank after an attack on Wednesday; 19 of its 23 crew were rescued and four were missing, gCaptain reported. UK maritime security agency UKMTO has not named who was responsible; a Vanguard Tech analyst told AFP the Houthis were the likely attackers. Saudi Arabia’s energy ministry said a Houthi attack on Wednesday hit a power plant in Jazan, causing limited outages and no casualties. The Saudi-led coalition said it destroyed a Houthi cruise missile fired towards the Riyadh region on Wednesday; AP and Reuters reported no damage. Houthi claims of strikes on Jeddah port and a pumping station on the East–West oil pipeline are unconfirmed. UKMTO also logged falling debris that caused minor damage to several ships anchored off Fujairah in the UAE. Drones also hit two tankers loading near Basra in Iraq, and other tankers were struck in the region. Petronet LNG closed down 4.90% at ₹330.90 on Tuesday after saying QatarEnergy’s 2027 delivery plan cuts annual volumes by one-third; it has not quantified the financial impact. GAIL closed down 7.08% at ₹186.65 on Tuesday after a JPMorgan downgrade.",
   "who": "Petronet LNG, its customers GAIL, Indian Oil and BPCL, and other firms exposed to energy prices",
   "why": "The LNG reduction affects contracted supplies to India. Crude prices feed into the import bill and the rupee.",
   "watch": "Replacement LNG supply, any Petronet estimate of the financial impact, and tanker traffic through Hormuz and the Gulf of Aden.",
   "symbols": "PETRONET, GAIL, IOC, BPCL, USDINR",
   "source": "Reuters via Euronext for Wednesday’s price, crude stocks and tanker attacks; FinScans for petrol stocks; Trading Economics for the six-week comparison; Reuters via Yahoo Finance for the settlement; NSE end-of-day file for share prices; Petronet LNG NSE filing; Business Upturn on the downgrade and Yahoo Finance for the later NYMEX quote and Reuters for Wednesday’s benchmark settlement; Reuters via MarketScreener for the Iranian claim; gCaptain, 16 Dec, for the Gulf of Aden sinking and Fujairah; Reuters via Business Recorder for Thursday’s early trade; AFP via Free Malaysia Today on attribution; TASS for the Saudi ministry statement; Reuters via KFGO, AP via ClickOnDetroit and Latin Times for the Riyadh missile and the Houthi claims",
   "source_url": "https://www.reuters.com/business/energy/oil-prices-rise-middle-east-tanker-attacks-revive-supply-concerns-2026-12-17/",
-  "event_time": "Wed 16 Dec (attacks and settlement), Thu 17 Dec, 15:56 IST (February Brent futures)",
-  "updated": "Thu 17 Dec 2026, 16:09 IST"
+  "event_time": "Wed 16 Dec (attacks and settlement), Thu 17 Dec, 16:52 IST (February Brent futures)",
+  "updated": "Thu 17 Dec 2026, 17:03 IST"
  },
  {
   "id": "t-global-dec16",
@@ -53,7 +53,7 @@
   "rank": 4,
   "priority": "High",
   "headline": "Japan and Korea rally, with Micron earnings due overnight",
-  "what": "The Nikkei 225 closed at 59,765.96 (+2.99%) and the Kospi at 5,153.66 (+2.26%). The Hang Seng closed at 21,872.67 (−0.38%) and the Shanghai Composite at 3,616.04 (−0.17%). At about 15:51 IST the DAX rose 1.07%, the CAC 40 0.26% and the FTSE 100 0.25%. On Wednesday, the S&P 500 closed at 6,974.08 (+1.17%), the Nasdaq Composite at 23,448.50 (+1.48%) and the Dow at 47,916.42 (+0.43%). At about 15:56 IST, March S&P 500, Nasdaq-100 and Dow futures were up 1.21%, 1.84% and 0.51%, respectively. Accenture’s results are due ahead of its 18:30 IST call on Thursday. Micron reports after Thursday’s US close and holds its call at 03:00 IST on Friday.",
+  "what": "The Nikkei 225 closed at 59,765.96 (+2.99%) and the Kospi at 5,153.66 (+2.26%). The Hang Seng closed at 21,872.67 (−0.38%) and the Shanghai Composite at 3,616.04 (−0.17%). At about 16:48 IST the DAX rose 1.02%, the CAC 40 0.32% and the FTSE 100 0.35%. On Wednesday, the S&P 500 closed at 6,974.08 (+1.17%), the Nasdaq Composite at 23,448.50 (+1.48%) and the Dow at 47,916.42 (+0.43%). At about 16:53 IST, March S&P 500, Nasdaq-100 and Dow futures were up 1.21%, 1.86% and 0.50%, respectively. Accenture’s results are due ahead of its 18:30 IST call on Thursday. Micron reports after Thursday’s US close and holds its call at 03:00 IST on Friday.",
   "who": "Indian IT services, metals and other globally linked stocks.",
   "why": "Accenture’s demand outlook matters for Indian IT services. Micron’s results can affect sentiment across semiconductor and technology shares.",
   "watch": "Accenture and Micron guidance, and the US Senate chip export-controls hearing at 19:30 IST on Thursday.",
@@ -61,7 +61,7 @@
   "source": "Fisco via Diamond ZAi and Etoday for Japanese and Korean closes. Longbridge and Shanghai Stock Exchange for Hong Kong and Shanghai. Associated Press for Wednesday’s US cash close, Yahoo Finance for European indices and March US futures, and Accenture and Micron investor relations for earnings schedules.",
   "source_url": "https://apnews.com/article/06c2cab741b294aee574c10ebe5e6073",
   "event_time": "Thu 17 Dec (Asia close, European trading and US futures), Wed 16 Dec (US cash close)",
-  "updated": "Thu 17 Dec 2026, 16:09 IST"
+  "updated": "Thu 17 Dec 2026, 17:03 IST"
  },
  {
   "id": "t-eu-india-fta",
