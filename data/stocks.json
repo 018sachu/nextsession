@@ -131,9 +131,9 @@
   "watch": "The investment timetable and production ramp-up.",
   "source": "Repsol release, 17 Dec at 00:12 IST",
   "source_url": "https://www.repsol.com/en/press-room/press-releases/2026/repsol-ramp-up-carabobo-operations-partnership-reliance-ongc-videsh/index.cshtml",
-  "last": null,
-  "prev": null,
-  "pct": null
+  "last": 1240.0,
+  "prev": 1271.0,
+  "pct": -2.44
  },
  {
   "symbol": "SAIL",
