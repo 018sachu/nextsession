@@ -14,12 +14,12 @@
   "id": "e-boj",
   "date": "2026-12-18",
   "day": "Fri 18 Dec",
-  "time_ist": "After about 08:00",
-  "event": "Bank of Japan rate decision (no fixed time; governor’s press conference at 12:00 IST)",
+  "time_ist": "08:30–10:30 expected",
+  "event": "Bank of Japan rate decision (time unconfirmed) and governor’s press conference at 12:00 IST",
   "affects": "Yen, Asian markets, global yields",
   "priority": "High",
-  "source": "Newsquawk preview, 17 Dec",
-  "source_url": "https://www.newsquawk.com/headlines/preview-boj-rate-decision-scheduled-for-friday-18th-december-2026-anytime-after-0230gmt2130est"
+  "source": "Bank of Japan release schedule and Reuters’ 18 Dec timing estimate",
+  "source_url": "https://www.boj.or.jp/en/about/calendar/"
  },
  {
   "id": "e-anjali",
