@@ -17,6 +17,40 @@
   "pct": 5.31
  },
  {
+  "symbol": "BSE",
+  "name": "BSE Limited",
+  "tags": [
+   "Transaction charges",
+   "Trading limits"
+  ],
+  "impact": "High",
+  "headline": "BSE revises cash and index options transaction charges from January",
+  "detail": "BSE’s notices set charges for Sensex and Bankex options at ₹3,550 per crore of premium turnover across expiries from 1 January 2027. The exchange also set a ₹300-per-crore cash charge per side for specified equity groups, excluding taxes, and revised charges for trading-member message-rate limits.",
+  "watch": "The 1 January 2027 fee changes and the start of trading under revised message-rate limits in the week of 4 January.",
+  "source": "BSE notices 20261217-21, 20261217-22 and 20261217-23, filed with NSE on 17 Dec at 18:14:51 IST.",
+  "source_url": "https://nsearchives.nseindia.in/corporate/BSE1_17122026181430_NSEIntimation.pdf",
+  "last": null,
+  "prev": null,
+  "pct": null
+ },
+ {
+  "symbol": "AMBUJACEM",
+  "name": "Ambuja Cements",
+  "tags": [
+   "Merger approval",
+   "17 Dec F&O status"
+  ],
+  "impact": "High",
+  "headline": "NCLT sanctions Orient Cement merger with Ambuja",
+  "detail": "The NCLT’s Ahmedabad bench approved Orient Cement’s merger into Ambuja Cements on 17 December. The order provides for 33 Ambuja shares per 100 Orient Cement shares held by eligible shareholders. The scheme takes effect once the required steps are complete. Ambuja was on NSE’s 17 December F&O ban list. Its futures-equivalent open interest was 92.01% of the market-wide position limit at the 16 December close.",
+  "watch": "The scheme’s effective date and record date. Friday’s exchange F&O ban list is pending.",
+  "source": "Ambuja NSE filing at 18:47:53 IST on 17 Dec with the NCLT order, NSE 17 Dec ban file and NSE Clearing 16 Dec position limits.",
+  "source_url": "https://nsearchives.nseindia.in/corporate/AMBUJACEM_17122026184730_AcL_Disclosure_NCLT_Order_17122026.pdf",
+  "last": 344.85,
+  "prev": 351.0,
+  "pct": -1.75
+ },
+ {
   "symbol": "TMPV",
   "name": "Tata Motors Passenger Vehicles",
   "tags": [
@@ -58,9 +92,9 @@
   ],
   "impact": "High",
   "headline": "RBI and CCI clear Bank of America’s Jio Credit investment",
-  "detail": "Jio Financial said both regulators cleared the proposed investment in its lending subsidiary, Jio Credit, on 15 December. Bank of America subsidiary NB Holdings would invest up to ₹18,268.22 crore for 49.90% of Jio Credit’s equity after the issue.",
+  "detail": "Jio Financial said both regulators cleared the proposed investment in its lending subsidiary, Jio Credit, on 15 December. Bank of America subsidiary NB Holdings would invest up to ₹18,268.22 crore for 49.90% of Jio Credit’s equity after the issue. In a separate 17 December filing, Jio Financial said it and BlackRock each invested ₹101 crore in their investment-advisory joint venture through a rights issue. Jio Financial’s total investment in that venture is now ₹334 crore.",
   "watch": "Transaction closing and Jio Credit’s investment and lending plans.",
-  "source": "Jio Financial Services NSE filing, 16 Dec at 18:05 IST",
+  "source": "Jio Financial Services NSE filing, 16 Dec at 18:05 IST Separate NSE filing on the BlackRock joint venture, 17 Dec at 18:27:53 IST.",
   "source_url": "https://nsearchives.nseindia.in/corporate/JIOFINANCIAL_16122026180501_JFSL.pdf",
   "last": 211.2,
   "prev": 210.55,
@@ -170,22 +204,6 @@
   "pct": 1.05
  },
  {
-  "symbol": "AMBUJACEM",
-  "name": "Ambuja Cements",
-  "tags": [
-   "17 Dec F&O status"
-  ],
-  "impact": "Medium",
-  "headline": "Ambuja Cements was on the 17 Dec F&O ban list",
-  "detail": "NSE lists Ambuja Cements in the F&O ban for 17 December. Its futures-equivalent open interest was 92.01% of its market-wide position limit at the 16 December close. During that session, trades in banned contracts could only reduce existing positions.",
-  "watch": "Friday’s F&O ban list is pending. NSE lifts a ban once aggregate open interest falls to 80% or below.",
-  "source": "NSE 17 December ban list and NSE Clearing 16 December position limits",
-  "source_url": "https://nsearchives.nseindia.in/content/fo/fo_secban.csv",
-  "last": 344.85,
-  "prev": 351.0,
-  "pct": -1.75
- },
- {
   "symbol": "KAYNES",
   "name": "Kaynes Technology",
   "tags": [
@@ -232,22 +250,5 @@
   "last": 557.25,
   "prev": 561.8,
   "pct": -0.81
- },
- {
-  "symbol": "APLAPOLLO",
-  "name": "APL Apollo Tubes",
-  "tags": [
-   "Bulk deal",
-   "16 Dec position limit"
-  ],
-  "impact": "Medium",
-  "headline": "BofA Securities buys 0.54% of APL Apollo in a bulk deal",
-  "detail": "BofA Securities Europe bought 14.92 lakh shares on NSE at an average of ₹1,581.66, about ₹236 crore, DSIJ reported on Thursday. NSE Clearing’s 16 December file puts futures-equivalent open interest at 91.06% of the market-wide position limit. APL Apollo remains outside the 17 December F&O ban.",
-  "watch": "Position-limit usage relative to the 95% entry threshold.",
-  "source": "DSIJ, 17 Dec, for the bulk deal; NSE Clearing 16 December position limits and NSE 17 December ban list",
-  "source_url": "https://insights.dsij.in/dsijarticledetail/pre-market-update-gift-nifty-signals-muted-start-india-eu-fta-pmi-at-7-month-high-and-global-tech-rally-in-focus-61039",
-  "last": 1670.0,
-  "prev": 1589.7,
-  "pct": 5.05
  }
 ]

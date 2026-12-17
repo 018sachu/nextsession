@@ -1,5 +1,17 @@
 [
  {
+  "id": "bse-fees-dec17",
+  "date": "2026-12-17",
+  "type": "Circular",
+  "title": "BSE revises cash and index options fees and trading-member message limits",
+  "summary": "BSE set a ₹3,550-per-crore charge on premium turnover for Sensex and Bankex options and a ₹300-per-crore charge per side on gross turnover for specified equity groups. It also revised annual charges for trading-member message-rate limits in equity derivatives.",
+  "affects": "BSE cash and equity derivatives members and their clients",
+  "effective": "1 Jan 2027. Revised member message limits apply for trading in the week of 4 Jan 2027.",
+  "impact": "Medium",
+  "source": "BSE’s three notices as filed with NSE on 17 Dec",
+  "source_url": "https://nsearchives.nseindia.in/corporate/BSE1_17122026181430_NSEIntimation.pdf"
+ },
+ {
   "id": "r-bullion-vault-15dec",
   "date": "2026-12-16",
   "type": "Circular",
@@ -146,19 +158,5 @@
   "impact": "Medium",
   "source": "Corplaw Updates",
   "source_url": "https://www.corplawupdates.in/updates/sebi-consultation-paper-mii-governance-tenure-caps"
- },
- {
-  "id": "r4",
-  "date": "2026-11-17",
-  "type": "Circular",
-  "title": "Revised margin framework for commodity derivatives",
-  "summary": "Replaces the minimum initial-margin and margin-period-of-risk table, removing the higher floors that applied to agricultural commodities. Takes effect on 1 Dec 2026.",
-  "affects": "MCX, NCDEX, agri commodity traders",
-  "effective": "1 Dec 2026",
-  "impact": "Medium",
-  "source": "SEBI",
-  "source_url": "https://www.sebi.gov.in/legal/circulars/nov-2026/review-of-margin-framework-for-commodity-derivatives-segment_105799.html",
-  "alt_source": "TaxGuru explainer",
-  "alt_url": "https://taxguru.in/sebi/sebi-commodity-derivatives-margins-1-december-2026-clearing-corporation-implementation-guide.html"
  }
 ]
