@@ -119,21 +119,21 @@
   "pct": 0.15
  },
  {
-  "symbol": "HINDALCO",
-  "name": "Hindalco Industries",
+  "symbol": "RELIANCE",
+  "name": "Reliance Industries",
   "tags": [
-   "Joint venture",
-   "Preliminary agreement"
+   "Oil & gas",
+   "Venezuela"
   ],
-  "impact": "Medium",
-  "headline": "Hindalco and Rio Tinto explore aluminium smelter venture",
-  "detail": "The two companies signed a non-binding agreement on Wednesday to explore a joint venture adding about 375,000 tonnes a year of primary aluminium capacity at Hindalco’s Mahan site in Madhya Pradesh. Rio Tinto would license its smelting technology and hold a minority stake. The investment and shareholding have not been settled, and definitive agreements and approvals are still needed.",
-  "watch": "The investment size, ownership split and a definitive agreement.",
-  "source": "Autocar Professional, 16 Dec",
-  "source_url": "https://www.autocarpro.in/news/hindalco-rio-tinto-plan-aluminium-smelting-jv-in-india-136614",
-  "last": 925.0,
-  "prev": 923.95,
-  "pct": 0.11
+  "impact": "High",
+  "headline": "Reliance signs Venezuelan heavy-oil production deal",
+  "detail": "Repsol said Reliance Industries, ONGC Videsh and Repsol signed an agreement with Venezuela’s state oil company PDVSA to operate the Carabobo 1 Centro y Norte block in the Orinoco Belt. The three partners will each hold a one-third working interest. They aim to raise output to 210,000 barrels a day.",
+  "watch": "The investment timetable and production ramp-up.",
+  "source": "Repsol release, 17 Dec at 00:12 IST",
+  "source_url": "https://www.repsol.com/en/press-room/press-releases/2026/repsol-ramp-up-carabobo-operations-partnership-reliance-ongc-videsh/index.cshtml",
+  "last": null,
+  "prev": null,
+  "pct": null
  },
  {
   "symbol": "SAIL",
