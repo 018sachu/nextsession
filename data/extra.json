@@ -766,15 +766,15 @@
    "id": "gold",
    "group": "Global macro",
    "name": "Gold spot ($/oz)",
-   "level": 3638.45,
+   "level": 3658.73,
    "change": null,
-   "change_pct": -1.8,
+   "change_pct": -1.2,
    "good_when": "none",
-   "as_of": "17 Dec, 00:54 IST (spot quote)",
-   "note": "Reuters reported spot gold down 1.8% at 14:24 New York time as the dollar and Treasury yields strengthened.",
-   "source": "Reuters",
-   "source_url": "https://www.reuters.com/world/india/gold-slips-fed-rate-hike-bets-2026-12-16/",
-   "quote_at": "2026-12-17T00:54:00+05:30"
+   "as_of": "17 Dec, 02:57 IST (spot quote)",
+   "note": "Investing.com reported spot gold down 1.2% at 16:27 New York time. FXStreet put it at a two-week low near $3,665 early in Thursday’s Asian session.",
+   "source": "Investing.com",
+   "source_url": "https://au.investing.com/news/commodities-news/gold-prices-slip-as-dollar-strengthens-on-fed-hike-expectations-4836886",
+   "quote_at": "2026-12-17T02:57:00+05:30"
   },
   {
    "id": "usvix",
