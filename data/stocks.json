@@ -17,6 +17,23 @@
   "pct": 1.13
  },
  {
+  "symbol": "INDUSINDBK",
+  "name": "IndusInd Bank",
+  "tags": [
+   "Regulatory approval",
+   "Ownership"
+  ],
+  "impact": "High",
+  "headline": "RBI clears Kotak to acquire up to 9.99% of IndusInd Bank",
+  "detail": "IndusInd Bank said the RBI approved Kotak Mahindra Bank to acquire an aggregate holding of up to 9.99% of its paid-up share capital or voting rights. The approval lapses if major shareholding is not acquired within one year of the 18 December letter. The filing confirms regulatory approval. It gives no completed purchase or current holding.",
+  "watch": "Any subsequent Kotak or IndusInd shareholding disclosure.",
+  "source": "IndusInd Bank filing posted to NSE at 19:49:20 IST on 18 Dec",
+  "source_url": "https://archives.nseindia.com/corporate/INDUSINDBK3_18122026194854_SE_RBIapproval_Kotak18122026_signed.pdf",
+  "last": null,
+  "prev": null,
+  "pct": null
+ },
+ {
   "symbol": "SBIN",
   "name": "State Bank of India",
   "tags": [
@@ -66,34 +83,19 @@
   "pct": 2.0
  },
  {
-  "symbol": "LUPIN",
-  "name": "Lupin",
-  "tags": [
-   "Divestment"
-  ],
-  "impact": "Medium",
-  "headline": "Lupin agrees $40 million Brazil divestment",
-  "detail": "Lupin signed a deal to sell its Brazilian subsidiary MedQuímica to a Biolab subsidiary for $40 million on a cash-free, debt-free basis. MedQuímica accounted for 2.54% of FY26 consolidated turnover. Closing is expected by 30 June 2027, subject to competition approval and customary conditions.",
-  "watch": "Competition approval and completion updates.",
-  "source": "Lupin NSE filing, 18 Dec at 15:38:27 IST",
-  "source_url": "https://archives.nseindia.com/corporate/Lupin2_18122026153711_SE_Intimation_with_PR_Sale_of_Subsidiary.pdf",
-  "last": 2285.0,
-  "prev": 2202.1,
-  "pct": 3.76
- },
- {
   "symbol": "SUNPHARMA",
   "name": "Sun Pharmaceutical Industries",
   "tags": [
-   "Record high",
-   "Acquisition"
+   "Credit rating",
+   "Acquisition",
+   "Record high"
   ],
   "impact": "High",
-  "headline": "Sun Pharma rises 5% to a record and passes Hindustan Unilever in value",
-  "detail": "Sun Pharma rose as much as 5% to ₹2,176.65 on BSE on Friday, a new high, Business Standard reported. The stock has gained 14% in six sessions since the company said on 11 December that it had completed its purchase of Organon, at an enterprise value of $11.75 billion. Its market value was ₹5.2 trillion at 12:28 IST. ICICI Securities puts net debt at 2.3 times EBITDA after the deal.",
+  "headline": "Moody’s assigns Organon a Baa2 issuer rating with stable outlook",
+  "detail": "Sun Pharma rose as much as 5% to ₹2,176.65 on BSE on Friday, a new high, Business Standard reported. The stock has gained 14% in six sessions since the company said on 11 December that it had completed its purchase of Organon, at an enterprise value of $11.75 billion. Its market value was ₹5.2 trillion at 12:28 IST. ICICI Securities puts net debt at 2.3 times EBITDA after the deal. After the close, Sun Pharma disclosed that Moody’s assigned a Baa2 long-term issuer rating with a stable outlook to Organon and withdrew its previous Ba3 corporate family rating. Moody’s cited integration into Sun Pharma, repayment of Organon debt and expected parent support.",
   "watch": "Refinancing of the bridge loan due in October 2027 and disclosures on integrating Organon.",
-  "source": "Business Standard, 18 Dec, updated 13:07 IST",
-  "source_url": "https://www.business-standard.com/markets/news/sun-pharma-surges-5-hits-new-high-market-cap-crosses-5-trn-beats-hul-126121800389_1.html",
+  "source": "Sun Pharma’s NSE filing at 19:51:08 IST on 18 Dec and Moody’s announcement attached to the filing. Business Standard, 18 Dec at 13:07 IST, for the earlier share move.",
+  "source_url": "https://archives.nseindia.com/corporate/SUNSEC_18122026194647_Intimation_to_SE_SPIL_Organon_Moody_Credit_Rating.pdf",
   "last": 2170.8,
   "prev": 2075.0,
   "pct": 4.62
@@ -106,11 +108,11 @@
    "Stock split"
   ],
   "impact": "Medium",
-  "headline": "Bosch gets exchange go-ahead in principle for 3-for-1 bonus",
-  "detail": "Bosch reported at 14:45 IST that NSE and BSE granted conditional in-principle approval for the issue of up to 442,441,500 bonus shares, three for each post-split share. Shareholders approved the 5-for-1 split and 3-for-1 bonus in the 17 December postal ballot. The record date for both actions is 23 December.",
-  "watch": "The 23 December record date and the exchanges’ final listing notices.",
-  "source": "Bosch NSE filing, 18 Dec at 14:45:51 IST, and earlier record-date and voting-results filings.",
-  "source_url": "https://archives.nseindia.com/corporate/BOSCHLTD2025_18122026144527_letter2SE18122026sign.pdf",
+  "headline": "NSE sets Bosch derivatives adjustment for 23 December",
+  "detail": "Bosch reported at 14:45 IST that NSE and BSE granted conditional in-principle approval for the issue of up to 442,441,500 bonus shares, three for each post-split share. Shareholders approved the 5-for-1 split and 3-for-1 bonus in the 17 December postal ballot. The record date for both actions is 23 December. NSE set a combined adjustment factor of 20 and revised lots of 500 for December and 300 from January 2027.",
+  "watch": "NSE’s revised strike file due one day before the 23 December effective date.",
+  "source": "NSE circular FAOP78078, 18 Dec, and Bosch’s same-day exchange filing.",
+  "source_url": "https://nsearchives.nseindia.com/content/circulars/FAOP78078.pdf",
   "last": 59100.0,
   "prev": 57950.0,
   "pct": 1.98
@@ -158,10 +160,10 @@
   ],
   "impact": "High",
   "headline": "NCLT sanctions ACC merger and Ambuja remains in F&O ban",
-  "detail": "NSE’s 21 December ban list restricts this stock’s derivatives to trades that reduce existing positions on Monday. At the 18 December close, futures-equivalent open interest was 91.79% of its market-wide position limit. The NCLT’s Ahmedabad bench sanctioned ACC’s merger into Ambuja on Friday. The order provides for 328 Ambuja shares per 100 ACC shares held by eligible shareholders. The earlier Orient Cement order provides for 33 shares per 100 Orient shares. Both schemes take effect after the required steps are complete.",
+  "detail": "NSE’s 21 December ban list restricts this stock’s derivatives to trades that reduce existing positions on Monday. At the 18 December close, futures-equivalent open interest was 91.79% of its market-wide position limit. The NCLT’s Ahmedabad bench sanctioned ACC’s merger into Ambuja on Friday. The order provides for 328 Ambuja shares per 100 ACC shares held by eligible shareholders. The earlier Orient Cement order provides for 33 shares per 100 Orient shares. Both schemes take effect after the required steps are complete. Ambuja separately disclosed a GST order for about ₹5.03 crore of tax and ₹5.03 crore of penalty plus interest. It plans to appeal.",
   "watch": "The effective dates of the ACC and Orient schemes and the next dated NSE ban list.",
-  "source": "NSE’s 21 Dec securities-in-ban list and NSE Clearing’s 18 Dec position-limit file. Ambuja’s 18 Dec NSE filing at 18:27 IST and its 17 Dec Orient filing.",
-  "source_url": "https://archives.nseindia.com/corporate/AMBUJACEM_18122026182529_ACL_Disclosure_NCLT_Order.pdf",
+  "source": "NSE’s 21 Dec ban list and NSE Clearing’s 18 Dec position-limit file. Ambuja’s NSE merger filing at 18:27 and GST order filing at 19:17:48 IST on 18 Dec.",
+  "source_url": "https://archives.nseindia.com/corporate/AMBUJACEM_18122026191608_ACL_Penalty_Order_Disclosure_18122026.pdf",
   "last": 341.0,
   "prev": 344.85,
   "pct": -1.12

@@ -99,6 +99,17 @@
   "source_url": "https://www.eaindustry.nic.in/uploaded_files/Advance_Release_Calander_ICI.pdf"
  },
  {
+  "id": "e-tender-interop-dec21",
+  "date": "2026-12-21",
+  "day": "Mon 21 Dec",
+  "time_ist": "Effective date",
+  "event": "NSE starts interoperable bidding for new takeover, buyback and delisting tender offers",
+  "affects": "Offers starting 21 December or later use E-IPO 2.0. The open Alldigi Tech, TBZ and Consolidated Finvest offers continue on E-IPO 1.0 through their respective closing dates.",
+  "priority": "Medium",
+  "source": "NSE circular CMTR78072, 18 Dec",
+  "source_url": "https://nsearchives.nseindia.com/content/circulars/CMTR78072.pdf"
+ },
+ {
   "id": "e-sebi-board-dec22",
   "date": "2026-12-22",
   "day": "Tue 22 Dec",
@@ -143,6 +154,17 @@
   "source_url": "https://nsearchives.nseindia.in/corporate/VAML_17122026214854_VAMLPriorIntimationofBoardMeetingsigned.pdf"
  },
  {
+  "id": "e-sammaancap-ncd-dec22",
+  "date": "2026-12-22",
+  "day": "Tue 22 Dec",
+  "time_ist": "Effective date",
+  "event": "NSE suspends four Sammaan Capital debentures at maturity",
+  "affects": "Only ISINs INE148I07LE8, INE148I07LD0, INE148I07LB4 and INE148I07LC2 are covered by this circular.",
+  "priority": "Medium",
+  "source": "NSE circular CML78061, 18 Dec",
+  "source_url": "https://nsearchives.nseindia.com/content/circulars/CML78061.pdf"
+ },
+ {
   "id": "e-svatantra-list",
   "date": "2026-12-23",
   "day": "Wed 23 Dec",
@@ -169,11 +191,11 @@
   "date": "2026-12-23",
   "day": "Wed 23 Dec",
   "time_ist": "Record date",
-  "event": "Bosch record date for the 5-for-1 split and 3-for-1 bonus",
-  "affects": "Bosch equity shares. Check the exchange circular for any derivatives adjustments.",
+  "event": "Bosch 5-for-1 split and 3-for-1 bonus take effect with NSE F&O adjustments",
+  "affects": "NSE applies a combined adjustment factor of 20. Revised lots are 500 for December expiry and 300 from January 2027. NSE plans to publish revised strikes the preceding day.",
   "priority": "Medium",
-  "source": "Bosch’s record-date notice dated 27 Nov and 18 Dec exchange approval filing",
-  "source_url": "https://www.bosch.in/media/our_company/shareholder_information/2026/l2serecorddateintimationupdated.pdf"
+  "source": "NSE circular FAOP78078, 18 Dec",
+  "source_url": "https://nsearchives.nseindia.com/content/circulars/FAOP78078.pdf"
  },
  {
   "id": "e-us-pce-gdp-dec23",
