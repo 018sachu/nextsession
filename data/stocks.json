@@ -17,6 +17,23 @@
   "pct": 1.05
  },
  {
+  "symbol": "ADANIENSOL",
+  "name": "Adani Energy Solutions",
+  "tags": [
+   "Deal",
+   "Renewable power"
+  ],
+  "impact": "High",
+  "headline": "Adani Energy signs 2,500 MW West Bengal power agreement",
+  "detail": "Adani Energy Solutions said wholly owned Powerpulse Trading Solutions signed a 25-year agreement with West Bengal State Electricity Distribution Company at about 12:21 IST on Friday. The agreement covers 2,500 MW of round-the-clock renewable power, including a 750 MW greenshoe option. The exchange posted the filing at 12:47 IST. The company announced the award on 21 November.",
+  "watch": "Company disclosures on the scheduled supply start and capacity rollout.",
+  "source": "Adani Energy Solutions NSE filing, 18 Dec at 12:47:01 IST",
+  "source_url": "https://archives.nseindia.com/corporate/ADANITRANS_18122026124650_AESL_-_SE_Intimation.pdf",
+  "last": null,
+  "prev": null,
+  "pct": null
+ },
+ {
   "symbol": "PREMIERENE",
   "name": "Premier Energies",
   "tags": [
@@ -150,23 +167,6 @@
   "last": 344.85,
   "prev": 351.0,
   "pct": -1.75
- },
- {
-  "symbol": "TMPV",
-  "name": "Tata Motors Passenger Vehicles",
-  "tags": [
-   "Price increase",
-   "Passenger vehicles"
-  ],
-  "impact": "High",
-  "headline": "Tata Motors Passenger Vehicles to raise prices by up to ₹35,000",
-  "detail": "The company filed after Thursday’s close that it will raise prices of passenger cars and SUVs, including electric vehicles, by up to ₹35,000 from January 2027. The increase varies by model and variant. It cited higher input costs.",
-  "watch": "Model-level price changes and any effect on volumes and margins.",
-  "source": "Tata Motors Passenger Vehicles NSE filing, 17 Dec at 15:57:50 IST",
-  "source_url": "https://nsearchives.nseindia.in/corporate/TATAMOTORSSJS_17122026155446_NSEBSEPriceHike.pdf",
-  "last": 254.0,
-  "prev": 257.45,
-  "pct": -1.34
  },
  {
   "symbol": "TVSMOTOR",
