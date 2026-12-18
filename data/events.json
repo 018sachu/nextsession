@@ -110,6 +110,28 @@
   "source_url": "https://www.ipoji.com/blog/mainboard-ipos-16-17-december-2026/"
  },
  {
+  "id": "e-ndr-invit-dec18",
+  "date": "2026-12-18",
+  "day": "Fri 18 Dec",
+  "time_ist": "Subscription opens",
+  "event": "NDR InvIT Trust opens its ₹750 crore public offer at ₹144–145 per unit, with bidding scheduled to close on 22 December",
+  "affects": "Logistics and warehousing trusts, and primary-market flows.",
+  "priority": "Background",
+  "source": "NDR InvIT Trust offer document and Moneycontrol, 15 December",
+  "source_url": "https://invtrade.choiceindia.com/IPO/IPOReport/INE0Q7Q23015-ipo-report.pdf#page=30"
+ },
+ {
+  "id": "e-michigan-final-dec18",
+  "date": "2026-12-18",
+  "day": "Fri 18 Dec",
+  "time_ist": "20:30",
+  "event": "University of Michigan publishes final December US consumer sentiment and inflation expectations",
+  "affects": "US Treasury yields, the dollar and global equity futures after the Indian close.",
+  "priority": "Medium",
+  "source": "University of Michigan Surveys of Consumers",
+  "source_url": "https://www.sca.isr.umich.edu/"
+ },
+ {
   "id": "e-nse-kyc-dec19",
   "date": "2026-12-19",
   "day": "Sat 19 Dec",
