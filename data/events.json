@@ -71,10 +71,10 @@
   "day": "Mon 21 Dec",
   "time_ist": "Subscription closes",
   "event": "Carlsberg India IPO closes at ₹404–425",
-  "affects": "Primary market and listed brewers. The ₹3,673 crore offer at the upper end is entirely a sale by the parent.",
+  "affects": "Primary market and listed brewers. The ₹3,673 crore offer at the upper end is entirely a sale by the parent. Bids covered about 1.6 times the shares on offer by 13:12 IST on Friday, Reuters reported.",
   "priority": "Medium",
-  "source": "Carlsberg India red herring prospectus and Reuters",
-  "source_url": "https://carlsbergindia.com/media/fnhp1h4a/rhp-filing-version-ii-signed.pdf#page=1"
+  "source": "Reuters via MarketScreener, 18 Dec, and the Carlsberg India prospectus",
+  "source_url": "https://www.marketscreener.com/news/carlsberg-s-india-unit-ipo-fully-subscribed-on-second-day-of-bidding-ce7850ddde88f222"
  },
  {
   "id": "e-india-core-dec21",
@@ -103,11 +103,11 @@
   "date": "2026-12-22",
   "day": "Tue 22 Dec",
   "time_ist": "Reported date",
-  "event": "SEBI board meeting (reported, not confirmed by SEBI): extra FPI disclosure rules, SME IPO framework and exchange governance likely on the agenda",
+  "event": "SEBI board meeting (reported, not confirmed by SEBI): FPI disclosure relief, SME IPO reforms, tighter tracking of issue proceeds and exchange governance may be taken up",
   "affects": "FPI flows, SME IPOs, BSE, MCX and CDSL",
   "priority": "Medium",
-  "source": "Business Today, 15 Dec, citing Informist",
-  "source_url": "https://www.businesstoday.in/markets/trending-stocks/story/sebi-board-to-meet-on-december-22-fpi-disclosures-sme-ipo-rules-among-key-proposals-573268-2026-12-15"
+  "source": "Business Standard, 18 Dec at 19:26 IST, citing unnamed people",
+  "source_url": "https://www.business-standard.com/markets/news/sebi-board-to-take-up-fpi-relief-sme-ipo-reforms-fund-use-norms-on-dec-22-126121801126_1.html"
  },
  {
   "id": "e-nifty-dec22",
