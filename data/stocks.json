@@ -63,9 +63,9 @@
   "watch": "The 23 December record date and the exchanges’ final listing notices.",
   "source": "Bosch NSE filing, 18 Dec at 14:45:51 IST, and earlier record-date and voting-results filings.",
   "source_url": "https://archives.nseindia.com/corporate/BOSCHLTD2025_18122026144527_letter2SE18122026sign.pdf",
-  "last": null,
-  "prev": null,
-  "pct": null
+  "last": 57950.0,
+  "prev": 58100.0,
+  "pct": -0.26
  },
  {
   "symbol": "ADANIENSOL",
