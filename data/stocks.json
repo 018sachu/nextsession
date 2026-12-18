@@ -29,9 +29,9 @@
   "watch": "The next board meeting date and any revised buyback terms.",
   "source": "Patanjali Foods NSE filings of 16 Dec and 18 Dec at 22:37:24 IST",
   "source_url": "https://archives.nseindia.com/corporate/RUCHI_18122026223651_Outcome.pdf",
-  "last": null,
-  "prev": null,
-  "pct": null
+  "last": 311.4,
+  "prev": 313.0,
+  "pct": -0.51
  },
  {
   "symbol": "INDUSINDBK",
