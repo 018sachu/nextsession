@@ -756,15 +756,15 @@
    "id": "dxy",
    "group": "Global macro",
    "name": "US dollar index",
-   "level": 106.112,
-   "change": 0.067,
-   "change_pct": 0.06,
+   "level": 106.126,
+   "change": 0.081,
+   "change_pct": 0.08,
    "good_when": "down",
-   "as_of": "18 Dec, 15:48 IST (Friday session quote)",
+   "as_of": "18 Dec, 17:53 IST (Friday session quote)",
    "note": "Yahoo Finance dollar index quote versus its previous close.",
    "source": "Yahoo Finance",
    "source_url": "https://finance.yahoo.com/quote/DX-Y.NYB/",
-   "quote_at": "2026-12-18T15:48:13+05:30"
+   "quote_at": "2026-12-18T17:53:18+05:30"
   },
   {
    "id": "gold",
@@ -783,15 +783,15 @@
    "id": "usvix",
    "group": "Global macro",
    "name": "US VIX",
-   "level": 20.89,
-   "change": 0.51,
-   "change_pct": 2.5,
+   "level": 20.7,
+   "change": 0.32,
+   "change_pct": 1.57,
    "good_when": "down",
-   "as_of": "18 Dec, 15:43 IST (Friday session quote)",
+   "as_of": "18 Dec, 17:48 IST (Friday session quote)",
    "note": "Change versus Thursday’s 20.38 reading.",
    "source": "Yahoo Finance",
    "source_url": "https://finance.yahoo.com/quote/%5EVIX/",
-   "quote_at": "2026-12-18T15:43:01+05:30"
+   "quote_at": "2026-12-18T17:48:16+05:30"
   },
   {
    "id": "es-dec",
