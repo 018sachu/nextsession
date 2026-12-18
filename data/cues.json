@@ -3,15 +3,15 @@
   "id": "gift",
   "group": "India pre-open",
   "name": "GIFT Nifty (Dec futures)",
-  "level": 25761.5,
-  "change": -46.5,
-  "change_pct": -0.18,
+  "level": 25778.5,
+  "change": -29.5,
+  "change_pct": -0.11,
   "good_when": "up",
-  "as_of": "18 Dec, 13:01 IST (NSE IX last trade)",
+  "as_of": "18 Dec, 13:04 IST (NSE IX last trade)",
   "note": "Last traded price of the GIFT Nifty Dec 2026 futures contract on NSE IX; change is versus the contract's previous close of 25,808.00. GIFT futures typically trade at a premium to the Nifty cash index.",
   "source": "NSE IX",
   "source_url": "https://www.nseix.com/derivative-watch",
-  "quote_at": "2026-12-18T13:01:18+05:30"
+  "quote_at": "2026-12-18T13:04:41+05:30"
  },
  {
   "id": "spx",
@@ -105,11 +105,11 @@
   "change": -3.18,
   "change_pct": -0.06,
   "good_when": "up",
-  "as_of": "18 Dec, 12:02 IST (session reading)",
-  "note": "Change is versus Thursday’s close of 5,153.66.",
+  "as_of": "18 Dec, 12:02 IST (close)",
+  "note": "Regular-session index reading. Change is versus the previous close.",
   "source": "Yahoo Finance",
   "source_url": "https://finance.yahoo.com/quote/%5EKS11/",
-  "quote_at": "2026-12-18T12:02:30+05:30"
+  "quote_at": "2026-12-18T06:32:30+00:00"
  },
  {
   "id": "nikkei",
@@ -119,11 +119,11 @@
   "change": 716.39,
   "change_pct": 1.2,
   "good_when": "up",
-  "as_of": "18 Dec, 12:15 IST (session reading)",
-  "note": "Change is versus Thursday’s close of 59,765.96.",
+  "as_of": "18 Dec, 12:15 IST (close)",
+  "note": "Regular-session index reading. Change is versus the previous close.",
   "source": "Yahoo Finance",
   "source_url": "https://finance.yahoo.com/quote/%5EN225/",
-  "quote_at": "2026-12-18T12:15:03+05:30"
+  "quote_at": "2026-12-18T06:45:03+00:00"
  },
  {
   "id": "shcomp",
@@ -143,15 +143,15 @@
   "id": "hsi",
   "group": "Asia (Fri morning)",
   "name": "Hang Seng",
-  "level": 21978.37,
-  "change": 105.7,
-  "change_pct": 0.48,
+  "level": 21975.74,
+  "change": 103.07,
+  "change_pct": 0.47,
   "good_when": "up",
-  "as_of": "18 Dec, 12:46 IST (session reading)",
-  "note": "Change is versus Thursday’s close of 21,872.67.",
+  "as_of": "18 Dec, 12:49 IST (session quote)",
+  "note": "Regular-session index reading. Change is versus the previous close.",
   "source": "Yahoo Finance",
   "source_url": "https://finance.yahoo.com/quote/%5EHSI/",
-  "quote_at": "2026-12-18T12:46:32+05:30"
+  "quote_at": "2026-12-18T07:19:48+00:00"
  },
  {
   "id": "brent",

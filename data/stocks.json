@@ -29,9 +29,9 @@
   "watch": "Company disclosures on the scheduled supply start and capacity rollout.",
   "source": "Adani Energy Solutions NSE filing, 18 Dec at 12:47:01 IST",
   "source_url": "https://archives.nseindia.com/corporate/ADANITRANS_18122026124650_AESL_-_SE_Intimation.pdf",
-  "last": null,
-  "prev": null,
-  "pct": null
+  "last": 1313.0,
+  "prev": 1327.1,
+  "pct": -1.06
  },
  {
   "symbol": "PREMIERENE",
