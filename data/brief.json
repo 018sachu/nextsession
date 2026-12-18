@@ -5,10 +5,10 @@
   "run": "Evening brief",
   "prepared_at": "Fri 18 Dec 2026, 16:10 IST",
   "next_refresh": "Refreshed every hour, 24/7, weekends included",
-  "calendar_note": "The next NSE trading session is Monday 21 December. The lead story uses Friday’s post-close exchange readings. The snapshot, option positioning and institutional flows each show their last verified date. As of this update, NSE’s securities-in-ban file still covers Friday 18 December. Monday’s list and Friday’s market-wide position-limit file are pending. GIFT Nifty and overseas rows carry their own quote times. NSE is closed on Friday 25 December.",
+  "calendar_note": "The next NSE trading session is Monday 21 December. The lead story uses Friday’s post-close exchange readings. Until NSE publishes Friday’s end-of-day files, the summary line and charts show Thursday 17 December. The snapshot, option positioning and institutional flows each show their last verified date. As of this update, NSE’s securities-in-ban file still covers Friday 18 December. Monday’s list and Friday’s market-wide position-limit file are pending. GIFT Nifty and overseas rows carry their own quote times. NSE is closed on Friday 25 December.",
   "calendar_source": "NSE trading holidays 2026 (circular FAOP71777)",
   "calendar_url": "https://archives.nseindia.com/content/circulars/FAOP71777.pdf",
-  "headline": "Nifty ends 0.27% higher as PSU banks jump on foreign-cap report",
+  "headline": "PSU banks lead Friday’s Nifty rise on foreign-cap report",
   "stock_news_updated_at": "Fri 18 Dec 2026, 16:10 IST"
  }
 ]
