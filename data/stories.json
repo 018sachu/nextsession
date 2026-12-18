@@ -3,17 +3,17 @@
   "id": "t-close-dec17",
   "priority": "High",
   "headline": "Five stocks stay in Monday’s F&O ban as foreign buying rises",
-  "what": "Friday’s final NSE files show the Nifty 50 at 25,728.55 (+0.27%) and Nifty Bank at 63,909.60 (+0.52%). The Nifty traded between 25,543.30 and 25,819.60 and fell 0.75% over the week. Nifty PSU Bank rose 3.13%, Pharma 1.48% and IT 1.35%. Midcap 100 rose 0.57%, Smallcap 100 rose 0.83%, and India VIX fell 5.44% to 13.39. The index gave up ground in the closing auction, which starts at 15:30 IST: Kotak Neo put the Nifty at 25,796.50 at the end of regular trading, about 68 points above its final close. It reported an auction low of 25,513, which is under the 25,543.30 day low in NSE’s final file. The Sensex dropped more than 780 points from 83,956 during the auction and then recovered part of that. The report gave no cause. The Sensex closed at 83,654.40 (+0.08%), Reuters reported. NSE’s equity file shows SBI +2.70%, Sun Pharma +4.62%, IndiGo −2.24%, Axis Bank −1.70% and ICICI Bank −1.40%. Shriram Finance replaces Trent in the Sensex at Monday’s open. FTSE Russell’s quarterly India index changes take effect after Friday’s close. NSE’s dated 21 December list restricts Ambuja Cements, Bandhan Bank, Kaynes Technology, Manappuram Finance and SAIL to trades that reduce existing stock-derivative positions on Monday. LIC Housing Finance (93.90%) and APL Apollo Tubes (90.33%) were above 90% of their market-wide position limits at Friday’s close and were outside Monday’s ban. Friday’s provisional cash data show foreign institutions bought a net ₹4,126.17 crore and domestic institutions sold a net ₹150.79 crore.",
+  "what": "Friday’s final NSE files show the Nifty 50 at 25,728.55 (+0.27%) and Nifty Bank at 63,909.60 (+0.52%). The Nifty traded between 25,543.30 and 25,819.60 and fell 0.75% over the week. Nifty PSU Bank rose 3.13%, Pharma 1.48% and IT 1.35%. Midcap 100 rose 0.57%, Smallcap 100 rose 0.83%, and India VIX fell 5.44% to 13.39. The index gave up ground in the closing auction, which starts at 15:30 IST: Kotak Neo put the Nifty at 25,796.50 at the end of regular trading, about 68 points above its final close. It reported an auction low of 25,513, which is under the 25,543.30 day low in NSE’s final file. The Sensex dropped more than 780 points from 83,956 during the auction and then recovered part of that. The report gave no cause. The Sensex closed at 83,654.40 (+0.08%), Reuters reported. NSE’s equity file shows BSE +9.21% after it raised index options charges from January, Sun Pharma +4.62% and Cipla +4.54%, SBI +2.70%, IndiGo −2.24%, Axis Bank −1.70% and ICICI Bank −1.40%. Kotak Neo linked the pharma gains to the India–US interim trade pact, which keeps duty-free US access for Indian generics. Nation Press said the pact still awaits final signing and domestic procedures. Shriram Finance replaces Trent in the Sensex at Monday’s open. FTSE Russell’s quarterly India index changes take effect after Friday’s close. NSE’s dated 21 December list restricts Ambuja Cements, Bandhan Bank, Kaynes Technology, Manappuram Finance and SAIL to trades that reduce existing stock-derivative positions on Monday. LIC Housing Finance (93.90%) and APL Apollo Tubes (90.33%) were above 90% of their market-wide position limits at Friday’s close and were outside Monday’s ban. Friday’s provisional cash data show foreign institutions bought a net ₹4,126.17 crore and domestic institutions sold a net ₹150.79 crore.",
   "who": "Nifty 50, Nifty Bank, Shriram Finance, Trent and index-tracking funds.",
   "why": "The Nifty recovered on Friday but finished below the prior week’s level. The Sensex and FTSE changes take effect before Monday’s trading.",
   "watch": "Monday’s opening volumes after index changes and updated position-limit readings for LIC Housing Finance and APL Apollo Tubes.",
-  "symbols": "NIFTY, BANKNIFTY, SENSEX, SHRIRAMFIN, TRENT",
-  "source": "NSE’s 21 Dec ban list, 18 Dec final index, equity and position-limit files, and Friday’s provisional cash data. Reuters for the Sensex close. BSE Index Services and FTSE Russell for index changes. Kotak Neo, 18 Dec at 18:03 IST, for the closing auction.",
+  "symbols": "NIFTY, BANKNIFTY, SENSEX, SHRIRAMFIN, TRENT, BSE, SUNPHARMA, CIPLA",
+  "source": "NSE’s 21 Dec ban list, 18 Dec final index, equity and position-limit files, and Friday’s provisional cash data. Reuters for the Sensex close. BSE Index Services and FTSE Russell for index changes. Kotak Neo, 18 Dec at 18:03 IST, for the closing auction. Business Standard, 18 Dec, for BSE. Kotak Neo, 18 Dec at 17:52 IST, and Nation Press, 15 Dec, for the trade pact and pharma shares.",
   "source_url": "https://nsearchives.nseindia.com/content/fo/fo_secban.csv",
   "event_time": "Fri 18 Dec (NSE close and provisional cash data); Mon 21 Dec (ban and index changes in effect)",
   "section": "top",
   "rank": 1,
-  "updated": "Fri 18 Dec 2026, 20:10 IST"
+  "updated": "Fri 18 Dec 2026, 23:10 IST"
  },
  {
   "id": "t-psb-fdi-dec18",
@@ -85,15 +85,15 @@
   "rank": 2,
   "priority": "High",
   "headline": "Solar makers drop as rooftop scheme portal stops new applications",
-  "what": "Premier Energies was down 8.49% at ₹720 and Waaree Energies 6.55% at ₹2,158.90 on NSE, Upstox reported; it timed the Waaree price at 10:45 IST. A notice on the PM Surya Ghar rooftop solar website says it is closed to new applications until slots become available, with no reopening date. Separately, JM Financial cut Premier’s target price to ₹710 from ₹1,050 and its rating to Reduce from Buy, and trimmed Waaree’s target to ₹2,449 from ₹2,554, Business Today reported. The broker said leading makers are quoting FY28 modules made with domestic cells at ₹15–16 per watt-peak, against about ₹17–17.5 now. It expects domestic cell capacity to rise to 90 GW by June 2027 from 50 GW, compared with yearly module demand of 45–50 GW.",
+  "what": "Premier Energies was down 10.3% at ₹705.80 and Waaree Energies about 8% at ₹2,116 at 15:20 IST, Angel One reported. Waaree’s futures open interest rose 25.39%, the largest rise among F&O stocks whose futures fell, Wright Research’s closing data show. A notice on the PM Surya Ghar rooftop solar website says it is closed to new applications until slots become available, with no reopening date. Angel One cited an official who called the halt temporary and said the scheme had reached its target of one crore households. Separately, JM Financial cut Premier’s target price to ₹710 from ₹1,050 and its rating to Reduce from Buy, and trimmed Waaree’s target to ₹2,449 from ₹2,554, Business Today reported. The broker said leading makers are quoting FY28 modules made with domestic cells at ₹15–16 per watt-peak, against about ₹17–17.5 now. It expects domestic cell capacity to rise to 90 GW by June 2027 from 50 GW, compared with yearly module demand of 45–50 GW.",
   "who": "Premier Energies and Waaree Energies, both in the F&O segment, and other solar module and cell makers.",
   "why": "The rooftop scheme is a large source of demand for Indian-made solar cells, and the broker’s figures point to supply growing faster than demand.",
   "watch": "Any ministry statement on when applications reopen, and company comments on orders and pricing.",
   "symbols": "PREMIERENE, WAAREEENER",
-  "source": "Upstox, updated 18 Dec at 11:08 IST, for prices and the portal notice. Business Today, 18 Dec at 09:42 IST, for JM Financial’s changes.",
-  "source_url": "https://upstox.com/news/market-news/stocks/waaree-energies-premier-energies-decline-after-pm-surya-ghar-muft-bijli-yojana-scheme-halts-fresh-applications/article-205265/",
-  "event_time": "Fri 18 Dec, 10:45 IST (Waaree price)",
-  "updated": "Fri 18 Dec 2026, 11:12 IST"
+  "source": "Angel One, 18 Dec, for 15:20 IST prices and the official’s remarks. Upstox, 18 Dec at 11:08 IST, for the portal notice. Wright Research, 18 Dec closing data, for open interest. Business Today, 18 Dec at 09:42 IST, for JM Financial’s changes.",
+  "source_url": "https://www.angelone.in/news/market-updates/premier-energies-falls-10-3-waaree-energies-drops-over-8-as-pm-surya-ghar-yojana-halts-registrations",
+  "event_time": "Fri 18 Dec, 15:20 IST (share prices)",
+  "updated": "Fri 18 Dec 2026, 23:10 IST"
  },
  {
   "id": "b-capacite-juniper-dec18",

@@ -32,12 +32,14 @@
   "date": "2026-12-17",
   "type": "Circular",
   "title": "BSE revises cash and index options fees and trading-member message limits",
-  "summary": "BSE set a ₹3,550-per-crore charge on premium turnover for Sensex and Bankex options and a ₹300-per-crore charge per side on gross turnover for specified equity groups. It also revised annual charges for trading-member message-rate limits in equity derivatives.",
+  "summary": "BSE set a ₹3,550-per-crore charge on premium turnover for Sensex and Bankex options, up from ₹3,250, and a ₹300-per-crore charge per side on gross turnover for specified equity groups, down from ₹375. It also revised annual charges for trading-member message-rate limits in equity derivatives.",
   "affects": "BSE cash and equity derivatives members and their clients",
   "effective": "1 Jan 2027. Revised member message limits apply for trading in the week of 4 Jan 2027.",
   "impact": "Medium",
   "source": "BSE’s three notices as filed with NSE on 17 Dec",
-  "source_url": "https://nsearchives.nseindia.in/corporate/BSE1_17122026181430_NSEIntimation.pdf"
+  "source_url": "https://nsearchives.nseindia.in/corporate/BSE1_17122026181430_NSEIntimation.pdf",
+  "alt_source": "Business Standard",
+  "alt_url": "https://www.business-standard.com/amp/markets/news/bse-shares-surge-over-9-as-brokerages-raise-targets-after-fee-hike-126121800733_1.html"
  },
  {
   "id": "r-bullion-vault-15dec",
