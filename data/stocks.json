@@ -17,6 +17,40 @@
   "pct": 1.05
  },
  {
+  "symbol": "PREMIERENE",
+  "name": "Premier Energies",
+  "tags": [
+   "Policy",
+   "Broker downgrade"
+  ],
+  "impact": "High",
+  "headline": "Premier Energies falls over 8% as rooftop solar applications pause",
+  "detail": "Premier Energies was down 8.49% at ₹720 on NSE, Upstox reported at 11:08 IST. The PM Surya Ghar website has stopped taking new applications until slots open. JM Financial cut its rating to Reduce from Buy and its target to ₹710 from ₹1,050, citing lower module prices and fast-growing cell capacity, Business Today reported.",
+  "watch": "Any date for reopening applications and company comments on orders and pricing.",
+  "source": "Upstox, 18 Dec at 11:08 IST, and Business Today, 18 Dec at 09:42 IST",
+  "source_url": "https://upstox.com/news/market-news/stocks/waaree-energies-premier-energies-decline-after-pm-surya-ghar-muft-bijli-yojana-scheme-halts-fresh-applications/article-205265/",
+  "last": null,
+  "prev": null,
+  "pct": null
+ },
+ {
+  "symbol": "WAAREEENER",
+  "name": "Waaree Energies",
+  "tags": [
+   "Policy",
+   "Broker target cut"
+  ],
+  "impact": "High",
+  "headline": "Waaree Energies falls over 6% as rooftop solar applications pause",
+  "detail": "Waaree Energies was down 6.55% at ₹2,158.90 on NSE at 10:45 IST, Upstox reported, after the PM Surya Ghar website stopped taking new applications. JM Financial kept its Add rating and cut its target to ₹2,449 from ₹2,554, citing diversification risk and ongoing litigation, Business Today reported.",
+  "watch": "Any date for reopening applications and company comments on orders and pricing.",
+  "source": "Upstox, 18 Dec at 11:08 IST, and Business Today, 18 Dec at 09:42 IST",
+  "source_url": "https://upstox.com/news/market-news/stocks/waaree-energies-premier-energies-decline-after-pm-surya-ghar-muft-bijli-yojana-scheme-halts-fresh-applications/article-205265/",
+  "last": null,
+  "prev": null,
+  "pct": null
+ },
+ {
   "symbol": "INDIGO",
   "name": "InterGlobe Aviation (IndiGo)",
   "tags": [
@@ -24,10 +58,10 @@
    "Media report"
   ],
   "headline": "IndiGo co-founder in talks with Adani on a rival airline, Reuters reports",
-  "detail": "Reuters reported on Thursday evening that Rakesh Gangwal is in exploratory talks with Adani Group about a new Indian airline. He could take an equity stake, with Adani keeping a majority. Nothing is final. Business Today puts his IndiGo holding at 4.53%. IndiGo fell as much as 4.15% to ₹5,472.50 on NSE in early deals on Friday, Upstox reported at 09:35 IST, also citing higher crude.",
+  "detail": "Reuters reported on Thursday evening that Rakesh Gangwal is in exploratory talks with Adani Group about a new Indian airline. He could take an equity stake, with Adani keeping a majority. Nothing is final. Business Today puts his IndiGo holding at 4.53%. IndiGo fell as much as 4.4% to ₹5,454 on NSE on Friday and was at ₹5,480 at 10:23 IST, Business Standard reported, also citing higher crude.",
   "watch": "Any exchange clarification and disclosures on Gangwal’s remaining stake.",
   "impact": "High",
-  "source": "Business Today, 17 Dec at 19:55 IST, citing Reuters; Upstox, 18 Dec at 09:35 IST, for early trade",
+  "source": "Business Today, 17 Dec at 19:55 IST, citing Reuters; Business Standard, 18 Dec at 10:44 IST, for Friday’s trade",
   "source_url": "https://www.businesstoday.in/latest/corporate/story/adani-in-talks-with-indigo-co-founder-rakesh-gangwal-to-launch-new-airline-report-574137-2026-12-17",
   "last": 5710.0,
   "prev": 5800.0,
@@ -82,22 +116,6 @@
   "last": 1660.8,
   "prev": 1650.4,
   "pct": 0.63
- },
- {
-  "symbol": "HDFCAMC",
-  "name": "HDFC Asset Management Company",
-  "tags": [
-   "Fund close"
-  ],
-  "impact": "Medium",
-  "headline": "HDFC AMC’s first private credit fund closes above ₹1,800 crore",
-  "detail": "HDFC AMC disclosed that its first structured credit fund reached its final close on 30 November with more than ₹1,800 crore of commitments, about 20% above its ₹1,500 crore target. IFC anchored the fund and seven insurers participated. The fund had deployed about ₹600 crore as of 30 September.",
-  "watch": "Further disclosures on capital deployment and the alternatives business.",
-  "source": "HDFC AMC NSE filing, 18 December at 08:03:21 IST",
-  "source_url": "https://archives.nseindia.com/corporate/DEEPTI_18122026080102_NSEBSE_64.pdf",
-  "last": 2701.0,
-  "prev": 2691.9,
-  "pct": 0.34
  },
  {
   "symbol": "BSE",
@@ -167,23 +185,6 @@
   "last": 313.0,
   "prev": 330.0,
   "pct": -5.15
- },
- {
-  "symbol": "RELIANCE",
-  "name": "Reliance Industries",
-  "tags": [
-   "Oil & gas",
-   "Venezuela"
-  ],
-  "impact": "High",
-  "headline": "Indian Oil and Oil India expand stakes in Reliance-linked Venezuela project",
-  "detail": "Indian Oil said it and Oil India will each hold about 6.48% of Venezuela’s Carabobo 1 Centro Norte project, up from 3.5% each, via a consortium with ONGC Videsh. The consortium, Reliance and Repsol will each hold about a third of the project. Reliance’s earlier filing said the partners aim to raise production from about 7,000 to 210,000 barrels a day in phases.",
-  "watch": "Regulatory approvals, the investment timetable and production ramp-up.",
-  "source": "Indian Oil NSE filing, 17 Dec at 13:32 IST, and Reliance filing at 08:20 IST",
-  "source_url": "https://nsearchives.nseindia.in/corporate/IOC_17122026133157_2026_12_17_PR_IOC_Repsol_RIL_Agreement_S.pdf",
-  "last": 1244.0,
-  "prev": 1240.0,
-  "pct": 0.32
  },
  {
   "symbol": "SAIL",

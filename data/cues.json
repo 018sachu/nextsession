@@ -157,15 +157,15 @@
   "id": "brent",
   "group": "Commodities & FX",
   "name": "Brent crude",
-  "level": 89.56,
-  "change": -0.1,
-  "change_pct": -0.11,
+  "level": 89.49,
+  "change": -0.17,
+  "change_pct": -0.19,
   "good_when": "down",
-  "as_of": "18 Dec, 09:16 IST",
+  "as_of": "18 Dec, 09:50 IST",
   "note": "Friday Brent futures reading. Change is versus Thursday’s settlement of $89.66.",
-  "source": "ABC News (Australia) live blog",
-  "source_url": "https://www.abc.net.au/news/2026-12-18/asx-markets-business-news-live-updates/107514924",
-  "quote_at": "2026-12-18T09:16:00+05:30"
+  "source": "Reuters via Business Recorder",
+  "source_url": "https://www.brecorder.com/news/40454232/oil-heads-for-5-weekly-gain-as-middle-east-tanker-attacks-reboot-risk-premium",
+  "quote_at": "2026-12-18T09:50:00+05:30"
  },
  {
   "id": "usdinr",
