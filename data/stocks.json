@@ -180,9 +180,9 @@
   "watch": "Any TVS Motor disclosure on how it will account for the stake.",
   "source": "TVS Motor NSE filing, 18 Dec at 11:15:24 IST",
   "source_url": "https://archives.nseindia.com/corporate/TVSMOTOR_18122026111448_TVSM_Completion_SD.pdf",
-  "last": null,
-  "prev": null,
-  "pct": null
+  "last": 4345.0,
+  "prev": 4340.0,
+  "pct": 0.12
  },
  {
   "symbol": "SAIL",
