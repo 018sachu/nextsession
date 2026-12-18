@@ -1,5 +1,19 @@
 [
  {
+  "id": "r-ad-code-dec18",
+  "date": "2026-12-18",
+  "type": "Circular",
+  "title": "SEBI sets one advertising code for brokers, funds and advisers",
+  "summary": "A common code will apply to advertising by stock brokers, depository participants, investment advisers, research analysts, online bond platforms, portfolio managers and mutual funds. Celebrity advertisements need prior approval from the supervisory body, and other advertisements must be reported to it within three working days of issue.",
+  "affects": "Listed brokers and asset managers, depositories and exchanges, which supervise broker advertising",
+  "effective": "8 Apr 2027",
+  "impact": "Background",
+  "source": "TaxGuru, circular HO/38/14/(8)2026-MIRSD-POD/I/28230/2026",
+  "source_url": "https://taxguru.in/sebi/common-advertisement-code-sebi-regulated-entities.html",
+  "alt_source": "TheReader summary of a Moneycontrol report",
+  "alt_url": "https://thereader.ai/news/market/sebi-introduces-common-ad-code-for-market-intermediaries-celebrity-endorsements-to-need-prior-approval-6b2552b427a2652e9753b0e4"
+ },
+ {
   "id": "nse-kyc-extension-dec17",
   "date": "2026-12-17",
   "type": "Circular",
@@ -52,20 +66,6 @@
   "source_url": "https://www.sebi.gov.in/legal/advisory-guidance/dec-2026/advisory-on-publication-and-dissemination-of-information-relating-to-grey-market-premium_106308.html",
   "alt_source": "CAalley copy of SEBI advisory",
   "alt_url": "https://www.caalley.com/sebi26/1797420314167.pdf"
- },
- {
-  "id": "r-amc-pay-15dec",
-  "date": "2026-12-15",
-  "type": "Circular",
-  "title": "SEBI replaces name-wise AMC pay disclosure with combined figures",
-  "summary": "Asset managers will publish the combined pay of the CEO, CIO and COO, the pay of the ten highest earners and the CEO-to-median pay ratio, instead of naming individuals. Investors can ask for the combined pay of their scheme’s fund managers.",
-  "affects": "Listed asset managers and mutual fund investors",
-  "effective": "15 Dec 2026; yearly disclosure due within one month of each financial year-end",
-  "impact": "Background",
-  "source": "TaxGuru, circular HO/24/13/15(6)2026-IMD-POD-1 I/27906/2026",
-  "source_url": "https://taxguru.in/sebi/sebis-amc-executive-remuneration-disclosure-rules-compliance-guide-15-december-2026.html",
-  "alt_source": "Business Standard",
-  "alt_url": "https://www.business-standard.com/markets/news/sebi-eases-executive-pay-disclosure-norms-for-asset-management-companies-126121501021_1.html"
  },
  {
   "id": "nse-suspension-14dec",

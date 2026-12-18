@@ -37,7 +37,7 @@
   "rank": 4,
   "priority": "High",
   "headline": "Brent rebounds to $89.93 and rupee ends at 92.3050",
-  "what": "At 19:25 IST on Friday, Brent futures were $89.93, up $0.27, and WTI was $81.35, down $0.16, Reuters reported. Thursday’s settlements were $89.66 and $81.51. Traders continued to track tanker attacks and Gulf supply. The rupee ended at 92.3050 per dollar against Thursday’s 92.2925, after weakening to 92.4875 intraday. Reuters reported dollar demand linked to debt repayments. RBI data on Friday put foreign exchange reserves at $702.04 billion on 11 December, up $3.45 billion in a week and the first increase after four weekly declines. India cut the export levy on diesel to ₹0.50 per litre from ₹8 and on jet fuel to nil from ₹7.50 for the fortnight starting 17 December. Petronet LNG has said QatarEnergy’s 2027 plan reduces annual deliveries by one-third and has yet to quantify the financial impact. Adani Energy Solutions also disclosed a 25-year, 2,500 MW round-the-clock renewable power agreement with West Bengal’s state distributor, including a 750 MW greenshoe option. The award had been announced in November.",
+  "what": "At 19:25 IST on Friday, Brent futures were $89.93, up $0.27, and WTI was $81.35, down $0.16, Reuters reported. Thursday’s settlements were $89.66 and $81.51. Brent was on course for a weekly gain of more than 6%. Maritime security sources told Reuters that Iran hit at least eight oil tankers across the Middle East on Thursday, the most in one day since the war began in February. The rupee ended at 92.3050 per dollar against Thursday’s 92.2925, after weakening to 92.4875 intraday. Reuters reported dollar demand linked to debt repayments. RBI data on Friday put foreign exchange reserves at $702.04 billion on 11 December, up $3.45 billion in a week and the first increase after four weekly declines. India cut the export levy on diesel to ₹0.50 per litre from ₹8 and on jet fuel to nil from ₹7.50 for the fortnight starting 17 December. Petronet LNG has said QatarEnergy’s 2027 plan reduces annual deliveries by one-third and has yet to quantify the financial impact. Adani Energy Solutions also disclosed a 25-year, 2,500 MW round-the-clock renewable power agreement with West Bengal’s state distributor, including a 750 MW greenshoe option. The award had been announced in November.",
   "who": "Petronet LNG, its customers GAIL, Indian Oil and BPCL, fuel exporters such as Reliance, and other firms exposed to energy prices",
   "why": "A sustained rise in crude can raise India’s import costs and affect the rupee. Lower fuel export levies change what refiners keep on exports.",
   "watch": "Brent and interbank rupee quotes, any further disruption to Gulf supply and Petronet’s update on replacement volumes.",
@@ -45,7 +45,7 @@
   "source": "Reuters for the 19:25 IST Brent and WTI quotes, prior settlements and interbank rupee close. RBI for weekly reserves, Business Today for export levies, and exchange filings from Petronet LNG and Adani Energy Solutions.",
   "source_url": "https://www.reuters.com/business/energy/oil-slips-middle-east-tanker-attacks-reboot-risk-premium-2026-12-18/",
   "event_time": "Fri 18 Dec, 19:25 IST (Reuters oil quotes) and Friday interbank close. Thu 17 Dec (export levies effective)",
-  "updated": "Fri 18 Dec 2026, 20:05 IST"
+  "updated": "Fri 18 Dec 2026, 22:09 IST"
  },
  {
   "id": "t-global-dec16",
@@ -62,22 +62,6 @@
   "source_url": "https://rbidocs.rbi.org.in/rdocs/PressRelease/PDFs/PR17437BDA26C4FBF24156900344C567F53B9F.PDF",
   "event_time": "Fri 18 Dec, 20:30 IST (US sentiment), 21:44 IST (Europe), 21:59 IST (US cash quotes). Mon 21 Dec (BOJ rate and China LPR)",
   "updated": "Fri 18 Dec 2026, 21:59 IST"
- },
- {
-  "id": "t-trade-dec18",
-  "section": "top",
-  "rank": 5,
-  "priority": "High",
-  "headline": "India says Canada pledged $250 billion of investment",
-  "what": "Commerce Minister Piyush Goyal told reporters Friday that Canada agreed to $250 billion of direct investment in India over 15 years under the proposed bilateral agreement. The two governments confirmed that negotiations had concluded and said they would work towards signing in 2027. Their published joint statement does not specify the investment figure. Goyal cited infrastructure, critical minerals and nuclear energy among sectors of interest.",
-  "who": "Infrastructure, critical minerals, energy and companies with Canada–India trade exposure.",
-  "why": "The announcement outlines a long-term investment commitment. The agreement is awaiting signature and the published statement does not set out an investment timetable.",
-  "watch": "Publication of the agreement text and project-level commitments.",
-  "symbols": "",
-  "source": "Reuters, 18 Dec at 14:24 IST, citing Commerce Minister Piyush Goyal. India–Canada joint statement, 12 Dec, for the negotiation and signing status.",
-  "source_url": "https://www.reuters.com/world/india-says-canada-has-agreed-invest-250-billion-india-over-15-years-2026-12-18/",
-  "event_time": "Fri 18 Dec, 14:24 IST (Reuters report of the minister’s remarks)",
-  "updated": "Fri 18 Dec 2026, 16:02 IST"
  },
  {
   "id": "t-adani-airline-dec17",
@@ -158,5 +142,21 @@
   "source_url": "https://archives.nseindia.com/corporate/BELRISE_18122026182456_Belrise_Intimation_of_CG_To_Audeline_Shareholders_18122026.pdf",
   "event_time": "Fri 18 Dec, 16:35–21:45 IST (NSE filing timestamps)",
   "updated": "Fri 18 Dec 2026, 21:59 IST"
+ },
+ {
+  "id": "t-liquidity-dec18",
+  "section": "top",
+  "rank": 5,
+  "priority": "Medium",
+  "headline": "Banking system cash shortfall widens to about ₹2.5 lakh crore",
+  "what": "India’s banking system was short of about ₹2.5 lakh crore on 16 December, the widest gap since March 2025, Business Today reported, citing a Bloomberg Economics index. Quarter-end advance tax payments are draining cash. Kotak Mahindra Bank economists put advance tax and GST outflows at ₹5–5.6 lakh crore. The weighted average overnight call rate was 6.21%, against the 6% repo rate. The RBI announced a 14-day variable rate repo auction of ₹75,000 crore. Credit grew 19.3% and deposits 16.4% as of 15 November.",
+  "who": "Banks and non-bank lenders that depend on short-term funding.",
+  "why": "A cash shortfall keeps overnight borrowing costs above the policy rate and adds to funding costs while credit is growing faster than deposits.",
+  "watch": "Further RBI repo auctions and the overnight call rate on Monday.",
+  "symbols": "BANKNIFTY",
+  "source": "Business Today, 18 Dec at 12:14 IST, citing Bloomberg Economics, Kotak Mahindra Bank economists and Uniqus Consultech",
+  "source_url": "https://www.businesstoday.in/industry/banks/story/why-indias-banks-are-facing-their-biggest-liquidity-deficit-since-march-2025-574218-2026-12-18",
+  "event_time": "Wed 16 Dec (liquidity reading); Fri 18 Dec, 12:14 IST (report)",
+  "updated": "Fri 18 Dec 2026, 22:09 IST"
  }
 ]
