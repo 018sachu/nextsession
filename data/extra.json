@@ -776,14 +776,14 @@
    "id": "gold",
    "group": "Global macro",
    "name": "Gold spot ($/oz)",
-   "level": 3652.12,
-   "change": -38.42,
-   "change_pct": -1.04,
+   "level": 3638.74,
+   "change": -55.1,
+   "change_pct": -1.49,
    "good_when": "none",
-   "as_of": "18 Dec, 16:30 IST",
-   "note": "Spot price at 06:00 New York time. Change is versus the previous close of $3,690.54.",
-   "source": "USA Today via Yahoo Finance",
-   "source_url": "https://finance.yahoo.com/markets/commodities/articles/gold-price-today-december-18-110926001.html"
+   "as_of": "18 Dec, read about 20:08 IST",
+   "note": "Spot price on a page dated 18 December that shows no clock time. Change is versus the previous day, as shown by Trading Economics.",
+   "source": "Trading Economics",
+   "source_url": "https://tradingeconomics.com/united-states/government-bond-yield"
   },
   {
    "id": "usvix",

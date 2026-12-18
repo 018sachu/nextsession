@@ -3,17 +3,17 @@
   "id": "t-close-dec17",
   "priority": "High",
   "headline": "Five stocks stay in Monday’s F&O ban as foreign buying rises",
-  "what": "Friday’s final NSE files show the Nifty 50 at 25,728.55 (+0.27%) and Nifty Bank at 63,909.60 (+0.52%). The Nifty traded between 25,543.30 and 25,819.60 and fell 0.75% over the week. Nifty PSU Bank rose 3.13%, Pharma 1.48% and IT 1.35%. Midcap 100 rose 0.57%, Smallcap 100 rose 0.83%, and India VIX fell 5.44% to 13.39. The Sensex closed at 83,654.40 (+0.08%), Reuters reported. NSE’s equity file shows SBI +2.70%, Sun Pharma +4.62%, IndiGo −2.24%, Axis Bank −1.70% and ICICI Bank −1.40%. Shriram Finance replaces Trent in the Sensex at Monday’s open. FTSE Russell’s quarterly India index changes take effect after Friday’s close. NSE’s dated 21 December list restricts Ambuja Cements, Bandhan Bank, Kaynes Technology, Manappuram Finance and SAIL to trades that reduce existing stock-derivative positions on Monday. LIC Housing Finance (93.90%) and APL Apollo Tubes (90.33%) were above 90% of their market-wide position limits at Friday’s close and were outside Monday’s ban. Friday’s provisional cash data show foreign institutions bought a net ₹4,126.17 crore and domestic institutions sold a net ₹150.79 crore.",
+  "what": "Friday’s final NSE files show the Nifty 50 at 25,728.55 (+0.27%) and Nifty Bank at 63,909.60 (+0.52%). The Nifty traded between 25,543.30 and 25,819.60 and fell 0.75% over the week. Nifty PSU Bank rose 3.13%, Pharma 1.48% and IT 1.35%. Midcap 100 rose 0.57%, Smallcap 100 rose 0.83%, and India VIX fell 5.44% to 13.39. The index gave up ground in the closing auction, which starts at 15:30 IST: Kotak Neo put the Nifty at 25,796.50 at the end of regular trading, about 68 points above its final close. It reported an auction low of 25,513, which is under the 25,543.30 day low in NSE’s final file. The Sensex dropped more than 780 points from 83,956 during the auction and then recovered part of that. The report gave no cause. The Sensex closed at 83,654.40 (+0.08%), Reuters reported. NSE’s equity file shows SBI +2.70%, Sun Pharma +4.62%, IndiGo −2.24%, Axis Bank −1.70% and ICICI Bank −1.40%. Shriram Finance replaces Trent in the Sensex at Monday’s open. FTSE Russell’s quarterly India index changes take effect after Friday’s close. NSE’s dated 21 December list restricts Ambuja Cements, Bandhan Bank, Kaynes Technology, Manappuram Finance and SAIL to trades that reduce existing stock-derivative positions on Monday. LIC Housing Finance (93.90%) and APL Apollo Tubes (90.33%) were above 90% of their market-wide position limits at Friday’s close and were outside Monday’s ban. Friday’s provisional cash data show foreign institutions bought a net ₹4,126.17 crore and domestic institutions sold a net ₹150.79 crore.",
   "who": "Nifty 50, Nifty Bank, Shriram Finance, Trent and index-tracking funds.",
   "why": "The Nifty recovered on Friday but finished below the prior week’s level. The Sensex and FTSE changes take effect before Monday’s trading.",
   "watch": "Monday’s opening volumes after index changes and updated position-limit readings for LIC Housing Finance and APL Apollo Tubes.",
   "symbols": "NIFTY, BANKNIFTY, SENSEX, SHRIRAMFIN, TRENT",
-  "source": "NSE’s 21 Dec ban list, 18 Dec final index, equity and position-limit files, and Friday’s provisional cash data. Reuters for the Sensex close. BSE Index Services and FTSE Russell for index changes.",
+  "source": "NSE’s 21 Dec ban list, 18 Dec final index, equity and position-limit files, and Friday’s provisional cash data. Reuters for the Sensex close. BSE Index Services and FTSE Russell for index changes. Kotak Neo, 18 Dec at 18:03 IST, for the closing auction.",
   "source_url": "https://nsearchives.nseindia.com/content/fo/fo_secban.csv",
   "event_time": "Fri 18 Dec (NSE close and provisional cash data); Mon 21 Dec (ban and index changes in effect)",
   "section": "top",
   "rank": 1,
-  "updated": "Fri 18 Dec 2026, 18:58 IST"
+  "updated": "Fri 18 Dec 2026, 20:10 IST"
  },
  {
   "id": "t-psb-fdi-dec18",
