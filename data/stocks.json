@@ -4,12 +4,12 @@
   "name": "Bandhan Bank",
   "tags": [
    "Management change",
-   "In F&O ban"
+   "Friday restriction"
   ],
   "impact": "High",
-  "headline": "Bandhan Bank enters Friday’s F&O ban",
-  "detail": "NSE lists Bandhan Bank in the 18 December derivatives ban. Futures-equivalent open interest was 95.89% of its market-wide position limit at Thursday’s close. Trades in its stock derivatives may only reduce existing positions. Ravindra Gadiyar, head of commercial and retail credit, is due to leave on 10 March 2027.",
-  "watch": "The next NSE position-limit report. Normal trading resumes when aggregate open interest falls to 80% or less.",
+  "headline": "Bandhan Bank was on Friday’s restriction list",
+  "detail": "NSE listed Bandhan Bank in the 18 December derivatives ban. Futures-equivalent open interest was 95.89% of its market-wide position limit at the 17 December close. On Friday, trades in its stock derivatives could only reduce existing positions. Ravindra Gadiyar, head of commercial and retail credit, is due to leave on 10 March 2027. The exchange file for Monday 21 December was pending at publication.",
+  "watch": "Check the dated 21 December NSE securities-in-ban file.",
   "source": "NSE F&O ban file for 18 Dec and NSE Clearing’s 17 Dec position-limit file.",
   "source_url": "https://nsearchives.nseindia.com/content/fo/fo_secban.csv",
   "last": 152.65,
@@ -32,6 +32,70 @@
   "last": 1082.8,
   "prev": 1074.0,
   "pct": 0.82
+ },
+ {
+  "symbol": "SHRIRAMFIN",
+  "name": "Shriram Finance",
+  "tags": [
+   "Index inclusion"
+  ],
+  "impact": "Medium",
+  "headline": "Shriram Finance joins the Sensex on Monday",
+  "detail": "BSE Index Services announced that Shriram Finance enters the Sensex at the 21 December open.",
+  "watch": "Volume and index-tracker activity around the opening.",
+  "source": "BSE Index Services notice, 20 Nov",
+  "source_url": "https://www.bseindices.com/Downloads/MediaRelease/Reconstitutionofindices20112026_20262011.pdf",
+  "last": null,
+  "prev": null,
+  "pct": null
+ },
+ {
+  "symbol": "TRENT",
+  "name": "Trent",
+  "tags": [
+   "Index exclusion"
+  ],
+  "impact": "Medium",
+  "headline": "Trent leaves the Sensex on Monday",
+  "detail": "BSE Index Services announced that Trent leaves the Sensex and enters the Sensex Next 30 at the 21 December open.",
+  "watch": "Volume and index-tracker activity around the opening.",
+  "source": "BSE Index Services notice, 20 Nov",
+  "source_url": "https://www.bseindices.com/Downloads/MediaRelease/Reconstitutionofindices20112026_20262011.pdf",
+  "last": null,
+  "prev": null,
+  "pct": null
+ },
+ {
+  "symbol": "LUPIN",
+  "name": "Lupin",
+  "tags": [
+   "Divestment"
+  ],
+  "impact": "Medium",
+  "headline": "Lupin agrees $40 million Brazil divestment",
+  "detail": "Lupin signed a deal to sell its Brazilian subsidiary MedQuímica to a Biolab subsidiary for $40 million on a cash-free, debt-free basis. MedQuímica accounted for 2.54% of FY26 consolidated turnover. Closing is expected by 30 June 2027, subject to competition approval and customary conditions.",
+  "watch": "Competition approval and completion updates.",
+  "source": "Lupin NSE filing, 18 Dec at 15:38:27 IST",
+  "source_url": "https://archives.nseindia.com/corporate/Lupin2_18122026153711_SE_Intimation_with_PR_Sale_of_Subsidiary.pdf",
+  "last": null,
+  "prev": null,
+  "pct": null
+ },
+ {
+  "symbol": "INDHOTEL",
+  "name": "Indian Hotels",
+  "tags": [
+   "Litigation"
+  ],
+  "impact": "Medium",
+  "headline": "Indian Hotels discloses interim ₹36.08 crore tax deposit order",
+  "detail": "Indian Hotels said the Bombay High Court ordered an interim ₹36.08 crore deposit towards Mumbai property-tax arrears and payment of current-year tax. The court also restrained coercive steps by the municipal corporation. The deposit is subject to the case outcome.",
+  "watch": "Further proceedings on the property-tax challenge.",
+  "source": "Indian Hotels NSE filing, 18 Dec at 15:56:39 IST",
+  "source_url": "https://archives.nseindia.com/corporate/bakhtawar_irani_tajhotels_com_18122026155619_Reg_30_Disclosure_Litigation.pdf",
+  "last": null,
+  "prev": null,
+  "pct": null
  },
  {
   "symbol": "SUNPHARMA",
@@ -85,72 +149,21 @@
   "pct": -1.06
  },
  {
-  "symbol": "PREMIERENE",
-  "name": "Premier Energies",
-  "tags": [
-   "Policy",
-   "Broker downgrade"
-  ],
-  "impact": "High",
-  "headline": "Premier Energies falls over 8% as rooftop solar applications pause",
-  "detail": "Premier Energies was down 8.49% at ₹720 on NSE, Upstox reported at 11:08 IST. The PM Surya Ghar website has stopped taking new applications until slots open. JM Financial cut its rating to Reduce from Buy and its target to ₹710 from ₹1,050, citing lower module prices and fast-growing cell capacity, Business Today reported.",
-  "watch": "Any date for reopening applications and company comments on orders and pricing.",
-  "source": "Upstox, 18 Dec at 11:08 IST, and Business Today, 18 Dec at 09:42 IST",
-  "source_url": "https://upstox.com/news/market-news/stocks/waaree-energies-premier-energies-decline-after-pm-surya-ghar-muft-bijli-yojana-scheme-halts-fresh-applications/article-205265/",
-  "last": 786.8,
-  "prev": 775.1,
-  "pct": 1.51
- },
- {
-  "symbol": "WAAREEENER",
-  "name": "Waaree Energies",
-  "tags": [
-   "Policy",
-   "Broker target cut"
-  ],
-  "impact": "High",
-  "headline": "Waaree Energies falls over 6% as rooftop solar applications pause",
-  "detail": "Waaree Energies was down 6.55% at ₹2,158.90 on NSE at 10:45 IST, Upstox reported, after the PM Surya Ghar website stopped taking new applications. JM Financial kept its Add rating and cut its target to ₹2,449 from ₹2,554, citing diversification risk and ongoing litigation, Business Today reported.",
-  "watch": "Any date for reopening applications and company comments on orders and pricing.",
-  "source": "Upstox, 18 Dec at 11:08 IST, and Business Today, 18 Dec at 09:42 IST",
-  "source_url": "https://upstox.com/news/market-news/stocks/waaree-energies-premier-energies-decline-after-pm-surya-ghar-muft-bijli-yojana-scheme-halts-fresh-applications/article-205265/",
-  "last": 2310.2,
-  "prev": 2319.0,
-  "pct": -0.38
- },
- {
   "symbol": "INDIGO",
   "name": "InterGlobe Aviation (IndiGo)",
   "tags": [
    "Competition",
    "Media report"
   ],
-  "headline": "IndiGo co-founder in talks with Adani on a rival airline, Reuters reports",
-  "detail": "Reuters reported on Thursday evening that Rakesh Gangwal is in exploratory talks with Adani Group about a new Indian airline. He could take an equity stake, with Adani keeping a majority. Nothing is final. Business Today puts his IndiGo holding at 4.53%. IndiGo fell as much as 4.4% to ₹5,454 on NSE on Friday and was at ₹5,480 at 10:23 IST, Business Standard reported, also citing higher crude. NSE requested clarification at 11:22 IST. Business Today’s 14:28 IST update put the largest fall of the day at 4.52% and said the company’s reply was awaited.",
-  "watch": "Any exchange clarification and disclosures on Gangwal’s remaining stake.",
+  "headline": "Airport slot proposal adds to the IndiGo–Adani watch",
+  "detail": "Reuters reported on Friday that a 14 December aviation ministry proposal would reserve up to 5% of slots at busy airports for new airlines and could reduce incumbents’ peak-time slots if needed. The proposal has yet to take effect. Reuters separately reported preliminary talks between Adani Group and IndiGo co-founder Rakesh Gangwal about a possible new airline. NSE sought clarification from Adani Enterprises at 11:18 IST and InterGlobe Aviation at 11:22 IST on Friday. The exchange announcements reviewed showed the requests without company replies.",
+  "watch": "Company replies and any final civil aviation ministry decision on the slot proposal.",
   "impact": "High",
-  "source": "Business Today, 18 Dec, updated 14:28 IST, and 17 Dec at 19:55 IST, citing Reuters; Business Standard, 18 Dec at 10:44 IST; NSE corporate announcements, 18 Dec at 11:22 IST.",
-  "source_url": "https://www.businesstoday.in/markets/stocks/story/indigo-shares-fall-5-on-rakesh-gangwal-adani-talk-report-nse-bse-seek-clarification-574326-2026-12-18",
+  "source": "Reuters, 18 Dec, citing a civil aviation ministry letter dated 14 Dec, and NSE news verification notices at 11:18 and 11:22 IST on 18 Dec.",
+  "source_url": "https://www.reuters.com/world/india/india-mulls-easing-airport-slot-rules-new-airlines-document-shows-2026-12-18/",
   "last": 5710.0,
   "prev": 5800.0,
   "pct": -1.55
- },
- {
-  "symbol": "PAYTM",
-  "name": "One 97 Communications",
-  "tags": [
-   "GST litigation",
-   "Court stay"
-  ],
-  "impact": "High",
-  "headline": "Allahabad High Court stays GST demand against Paytm-linked First Games",
-  "detail": "Paytm disclosed that the Allahabad High Court stayed a GST demand order against First Games Technology on 17 December. The order covered ₹703.66 crore of tax for April 2018 to March 2023, plus an equal penalty and applicable interest. First Games is accounted for as a joint venture and has discontinued real-money gaming. Paytm reiterated that the matter has no incremental financial impact on the company.",
-  "watch": "Further proceedings on First Games’ petition and any company update on financial impact.",
-  "source": "One 97 Communications’ NSE filing, 17 Dec at 20:25:45 IST",
-  "source_url": "https://nsearchives.nseindia.in/corporate/PAYTM_17122026202534_SEDisclosureFGfilingStayonGSTDemandOrdersd.pdf",
-  "last": 1660.8,
-  "prev": 1650.4,
-  "pct": 0.63
  },
  {
   "symbol": "BSE",
@@ -174,12 +187,12 @@
   "name": "Ambuja Cements",
   "tags": [
    "Merger approval",
-   "In F&O ban"
+   "Friday restriction"
   ],
   "impact": "High",
   "headline": "NCLT sanctions Orient Cement merger with Ambuja",
-  "detail": "The NCLT’s Ahmedabad bench approved Orient Cement’s merger into Ambuja Cements on 17 December. The order provides for 33 Ambuja shares per 100 Orient Cement shares held by eligible shareholders. The scheme takes effect once the required steps are complete. NSE lists Ambuja Cements in the 18 December derivatives ban. Futures-equivalent open interest was 92.01% of its market-wide position limit at Thursday’s close. Trades in its stock derivatives may only reduce existing positions.",
-  "watch": "The merger’s effective date and record date, and the next NSE position-limit report.",
+  "detail": "The NCLT’s Ahmedabad bench approved Orient Cement’s merger into Ambuja Cements on 17 December. The order provides for 33 Ambuja shares per 100 Orient Cement shares held by eligible shareholders. The scheme takes effect once the required steps are complete. NSE listed Ambuja Cements in the 18 December derivatives ban. Futures-equivalent open interest was 92.01% of its market-wide position limit at the 17 December close. On Friday, trades in its stock derivatives could only reduce existing positions. The exchange file for Monday 21 December was pending at publication.",
+  "watch": "Check the dated 21 December NSE securities-in-ban file.",
   "source": "Ambuja NSE filing at 18:47:53 IST on 17 Dec with the NCLT order, NSE 18 Dec ban file and NSE Clearing 17 Dec position limits.",
   "source_url": "https://nsearchives.nseindia.in/corporate/AMBUJACEM_17122026184730_AcL_Disclosure_NCLT_Order_17122026.pdf",
   "last": 344.85,
@@ -191,12 +204,12 @@
   "name": "Steel Authority of India",
   "tags": [
    "Offer for sale",
-   "In F&O ban"
+   "Friday restriction"
   ],
   "impact": "High",
-  "headline": "Steel Authority of India stays in Friday’s F&O ban",
-  "detail": "NSE lists Steel Authority of India in the 18 December derivatives ban. Futures-equivalent open interest was 110.54% of its market-wide position limit at Thursday’s close. Trades in its stock derivatives may only reduce existing positions. The government’s offer for sale at a ₹148 floor closed on 11 December.",
-  "watch": "The next NSE position-limit report. Normal trading resumes when aggregate open interest falls to 80% or less.",
+  "headline": "Steel Authority of India was on Friday’s restriction list",
+  "detail": "NSE listed Steel Authority of India in the 18 December derivatives ban. Futures-equivalent open interest was 110.54% of its market-wide position limit at the 17 December close. On Friday, trades in its stock derivatives could only reduce existing positions. The government’s offer for sale at a ₹148 floor closed on 11 December. The exchange file for Monday 21 December was pending at publication.",
+  "watch": "Check the dated 21 December NSE securities-in-ban file.",
   "source": "NSE F&O ban file for 18 Dec and NSE Clearing’s 17 Dec position-limit file.",
   "source_url": "https://nsearchives.nseindia.com/content/fo/fo_secban.csv",
   "last": 153.95,
@@ -207,12 +220,12 @@
   "symbol": "KAYNES",
   "name": "Kaynes Technology",
   "tags": [
-   "In F&O ban"
+   "Friday restriction"
   ],
   "impact": "Medium",
-  "headline": "Kaynes Technology stays in Friday’s F&O ban",
-  "detail": "NSE lists Kaynes Technology in the 18 December derivatives ban. Futures-equivalent open interest was 94.26% of its market-wide position limit at Thursday’s close. Trades in its stock derivatives may only reduce existing positions.",
-  "watch": "The next NSE position-limit report. Normal trading resumes when aggregate open interest falls to 80% or less.",
+  "headline": "Kaynes Technology was on Friday’s restriction list",
+  "detail": "NSE listed Kaynes Technology in the 18 December derivatives ban. Futures-equivalent open interest was 94.26% of its market-wide position limit at the 17 December close. On Friday, trades in its stock derivatives could only reduce existing positions. The exchange file for Monday 21 December was pending at publication.",
+  "watch": "Check the dated 21 December NSE securities-in-ban file.",
   "source": "NSE F&O ban file for 18 Dec and NSE Clearing’s 17 Dec position-limit file.",
   "source_url": "https://nsearchives.nseindia.com/content/fo/fo_secban.csv",
   "last": 2595.9,
@@ -223,32 +236,16 @@
   "symbol": "MANAPPURAM",
   "name": "Manappuram Finance",
   "tags": [
-   "In F&O ban"
+   "Friday restriction"
   ],
   "impact": "Medium",
-  "headline": "Manappuram Finance stays in Friday’s F&O ban",
-  "detail": "NSE lists Manappuram Finance in the 18 December derivatives ban. Futures-equivalent open interest was 90.70% of its market-wide position limit at Thursday’s close. Trades in its stock derivatives may only reduce existing positions.",
-  "watch": "The next NSE position-limit report. Normal trading resumes when aggregate open interest falls to 80% or less.",
+  "headline": "Manappuram Finance was on Friday’s restriction list",
+  "detail": "NSE listed Manappuram Finance in the 18 December derivatives ban. Futures-equivalent open interest was 90.70% of its market-wide position limit at the 17 December close. On Friday, trades in its stock derivatives could only reduce existing positions. The exchange file for Monday 21 December was pending at publication.",
+  "watch": "Check the dated 21 December NSE securities-in-ban file.",
   "source": "NSE F&O ban file for 18 Dec and NSE Clearing’s 17 Dec position-limit file.",
   "source_url": "https://nsearchives.nseindia.com/content/fo/fo_secban.csv",
   "last": 252.5,
   "prev": 257.0,
   "pct": -1.75
- },
- {
-  "symbol": "LICHSGFIN",
-  "name": "LIC Housing Finance",
-  "tags": [
-   "Near F&O ban"
-  ],
-  "impact": "Medium",
-  "headline": "LIC Housing Finance at 93.53% of its position limit",
-  "detail": "NSE Clearing records futures-equivalent open interest at 93.53% of the market-wide position limit as of the 17 December close. The stock is outside the 18 December exchange ban list.",
-  "watch": "Position-limit usage relative to the 95% entry threshold.",
-  "source": "NSE Clearing’s 17 Dec position-limit file and NSE ban list for 18 Dec.",
-  "source_url": "https://nsearchives.nseindia.com/archives/nsccl/mwpl/combineoi_17122026.zip",
-  "last": 557.25,
-  "prev": 561.8,
-  "pct": -0.81
  }
 ]

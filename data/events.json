@@ -1,49 +1,5 @@
 [
  {
-  "id": "e-micron-dec18",
-  "date": "2026-12-18",
-  "day": "Fri 18 Dec",
-  "time_ist": "03:00 call",
-  "event": "Micron earnings call, after results released at 02:31 IST",
-  "affects": "Memory chips, AI infrastructure and global technology sentiment",
-  "priority": "Medium",
-  "source": "Micron Investor Relations",
-  "source_url": "https://investors.micron.com/events-and-presentations/event-details/2026/Microns-First-Quarter-2027-Financial-Call/default.aspx"
- },
- {
-  "id": "e-japan-cpi-dec18",
-  "date": "2026-12-18",
-  "day": "Fri 18 Dec",
-  "time_ist": "05:00 release",
-  "event": "Japan November core CPI rose 2.6% year over year from 2.2% in October",
-  "affects": "Yen, Japanese bonds and the Bank of Japan policy outlook",
-  "priority": "High",
-  "source": "Statistics Bureau of Japan, November national CPI",
-  "source_url": "https://www.stat.go.jp/data/cpi/sokuhou/tsuki/index-z.html"
- },
- {
-  "id": "e-boj",
-  "date": "2026-12-18",
-  "day": "Fri 18 Dec",
-  "time_ist": "08:30 reported",
-  "event": "Bank of Japan raises its policy rate to 1.50% from 1.25% in a 7–2 vote, effective 21 December",
-  "affects": "Yen, Asian markets, global yields",
-  "priority": "High",
-  "source": "Bank of Japan policy statement and Reuters report at 08:30 IST",
-  "source_url": "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218a.pdf"
- },
- {
-  "id": "e-anjali",
-  "date": "2026-12-18",
-  "day": "Fri 18 Dec",
-  "time_ist": "Subscription opens",
-  "event": "Anjali Labtech ₹1,100 crore IPO opens at ₹512–539 (closes 22 Dec) after 61.22 lakh shares were subscribed by anchor investors at ₹539",
-  "affects": "Primary market",
-  "priority": "Background",
-  "source": "BSE anchor notice 20261217-55 and Business Today for the IPO schedule",
-  "source_url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261217-55/20261217-55.pdf"
- },
- {
   "id": "e-rbi-dec-minutes",
   "date": "2026-12-18",
   "day": "Fri 18 Dec",
@@ -55,72 +11,6 @@
   "source_url": "https://www.rbi.org.in/Scripts/FS_Overview.aspx?fn=2752"
  },
  {
-  "id": "e-bse-sensex-dec-rebalance",
-  "date": "2026-12-18",
-  "day": "Fri 18 Dec",
-  "time_ist": "Into the close",
-  "event": "Sensex rebalance watch ahead of the 21 Dec open",
-  "affects": "Index-tracking flows. Shriram Finance enters the Sensex and Trent exits on 21 Dec.",
-  "priority": "Medium",
-  "source": "BSE Index Services, 20 Nov",
-  "source_url": "https://www.bseindices.com/Downloads/MediaRelease/Reconstitutionofindices20112026_20262011.pdf#page=1"
- },
- {
-  "id": "e-ftse-india-dec-rebalance",
-  "date": "2026-12-18",
-  "day": "Fri 18 Dec",
-  "time_ist": "After market close",
-  "event": "FTSE India Equity Index Series rebalance (effective Monday 21 Dec)",
-  "affects": "Index-tracking flows and affected constituents",
-  "priority": "Medium",
-  "source": "FTSE Russell quarterly review, 11 Dec",
-  "source_url": "https://research.ftserussell.com/products/index-notices/home/getnotice/?id=2622906"
- },
- {
-  "id": "e-oyo-list",
-  "date": "2026-12-18",
-  "day": "Fri 18 Dec",
-  "time_ist": "09:54 reported",
-  "event": "OYO parent Oravel Stays (PRISMOYO) debuts on NSE at ₹13.50, up 3.85% from the ₹13 issue price",
-  "affects": "Primary market, hotels and travel",
-  "priority": "Background",
-  "source": "NSE listing circular CML78047 and Reuters, 09:54 IST",
-  "source_url": "https://www.reuters.com/world/india/softbank-backed-oyo-hotels-parent-lists-385-premium-2026-12-18/"
- },
- {
-  "id": "e-atomberg-listing",
-  "date": "2026-12-18",
-  "day": "Fri 18 Dec",
-  "time_ist": "09:55 reported",
-  "event": "Atomberg Technologies (ATOMBERG) debuts on NSE at ₹166, up 30.71% from the ₹127 issue price",
-  "affects": "Primary market",
-  "priority": "Background",
-  "source": "NSE listing circular CML78044 and Reuters, 09:55 IST",
-  "source_url": "https://www.reuters.com/world/india/indian-consumer-appliance-maker-atomberg-rises-31-trading-debut-2026-12-18/"
- },
- {
-  "id": "e-svatantra-close",
-  "date": "2026-12-18",
-  "day": "Fri 18 Dec",
-  "time_ist": "Subscription closes",
-  "event": "Svatantra Microfin (₹2,116 crore) and Sillverton Industries (₹425 crore) IPOs close",
-  "affects": "Primary market, NBFCs",
-  "priority": "Background",
-  "source": "IPO Ji",
-  "source_url": "https://www.ipoji.com/blog/mainboard-ipos-16-17-december-2026/"
- },
- {
-  "id": "e-ndr-invit-dec18",
-  "date": "2026-12-18",
-  "day": "Fri 18 Dec",
-  "time_ist": "Subscription opens",
-  "event": "NDR InvIT Trust opens its ₹750 crore public offer at ₹144–145 per unit, with bidding scheduled to close on 22 December",
-  "affects": "Logistics and warehousing trusts, and primary-market flows.",
-  "priority": "Background",
-  "source": "NDR InvIT Trust offer document and Moneycontrol, 15 December",
-  "source_url": "https://invtrade.choiceindia.com/IPO/IPOReport/INE0Q7Q23015-ipo-report.pdf#page=30"
- },
- {
   "id": "e-michigan-final-dec18",
   "date": "2026-12-18",
   "day": "Fri 18 Dec",
@@ -130,17 +20,6 @@
   "priority": "Medium",
   "source": "University of Michigan Surveys of Consumers",
   "source_url": "https://www.sca.isr.umich.edu/"
- },
- {
-  "id": "e-boj-press-dec18",
-  "date": "2026-12-18",
-  "day": "Fri 18 Dec",
-  "time_ist": "12:00",
-  "event": "Governor Ueda says the Bank of Japan will set the pace of further rate increases meeting by meeting",
-  "affects": "Yen, Asian markets and global yields",
-  "priority": "High",
-  "source": "Reuters, 18 Dec at 12:28 IST",
-  "source_url": "https://www.reuters.com/markets/asia/bank-japan-governor-uedas-comments-news-conference-2026-12-18/"
  },
  {
   "id": "e-us-witching-dec18",
@@ -165,15 +44,15 @@
   "source_url": "https://nsearchives.nseindia.in/content/circulars/ISC78046.pdf"
  },
  {
-  "id": "e-winter-session-dec21",
+  "id": "e-china-lpr-dec21",
   "date": "2026-12-21",
   "day": "Mon 21 Dec",
-  "time_ist": "11:00 scheduled",
-  "event": "Parliament’s Winter Session opens, with the Banking Corporate Governance Reforms Bill listed",
-  "affects": "Public sector banks and Nifty Bank. A higher foreign investment ceiling is reported and awaits published bill text.",
-  "priority": "Medium",
-  "source": "Government of India circular, 7 Dec, for the sitting dates and times. PTI, citing the Rajya Sabha bulletin, for the bills listed.",
-  "source_url": "https://mowr.nic.in/core/Circulars/2026/Parliament_07-12-2026_9.pdf"
+  "time_ist": "06:30 scheduled",
+  "event": "China publishes one- and five-year loan prime rates",
+  "affects": "Asian markets, metals and exporters. Previous rates were 3.00% and 3.50%.",
+  "priority": "Background",
+  "source": "CFETS National Interbank Funding Center publication schedule",
+  "source_url": "https://www.chinamoney.org.cn/english/bmklpr/"
  },
  {
   "id": "e-sensex-dec21-effective",
@@ -187,15 +66,26 @@
   "source_url": "https://www.bseindices.com/Downloads/MediaRelease/Reconstitutionofindices20112026_20262011.pdf#page=1"
  },
  {
-  "id": "e-china-lpr-dec21",
+  "id": "e-winter-session-dec21",
   "date": "2026-12-21",
   "day": "Mon 21 Dec",
-  "time_ist": "Time to be confirmed",
-  "event": "China rate decision",
-  "affects": "Asian markets, metals",
-  "priority": "Background",
-  "source": "Saxo Morning Brew, 16 Dec",
-  "source_url": "https://www.home.saxo/en-ch/content/articles/morning-brew/morning-brew-december-16-2026-16122026"
+  "time_ist": "11:00 scheduled",
+  "event": "Parliament’s Winter Session opens, with the Banking Corporate Governance Reforms Bill listed",
+  "affects": "Public sector banks and Nifty Bank. A higher foreign investment ceiling is reported and awaits published bill text.",
+  "priority": "Medium",
+  "source": "Government of India circular, 7 Dec, for the sitting dates and times. PTI, citing the Rajya Sabha bulletin, for the bills listed.",
+  "source_url": "https://mowr.nic.in/core/Circulars/2026/Parliament_07-12-2026_9.pdf"
+ },
+ {
+  "id": "e-boj-effective-dec21",
+  "date": "2026-12-21",
+  "day": "Mon 21 Dec",
+  "time_ist": "Effective date",
+  "event": "Bank of Japan’s 1.50% policy rate takes effect",
+  "affects": "Yen, global funding and Asian markets",
+  "priority": "High",
+  "source": "Bank of Japan, 18 Dec",
+  "source_url": "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218a.pdf"
  },
  {
   "id": "e-carlsberg-dec21-close",
@@ -286,6 +176,28 @@
   "source_url": "https://www.bosch.in/media/our_company/shareholder_information/2026/l2serecorddateintimationupdated.pdf"
  },
  {
+  "id": "e-us-pce-gdp-dec23",
+  "date": "2026-12-23",
+  "day": "Wed 23 Dec",
+  "time_ist": "19:00",
+  "event": "US November PCE inflation and third estimate of Q3 GDP",
+  "affects": "Dollar, US Treasury yields and global risk appetite",
+  "priority": "High",
+  "source": "US Bureau of Economic Analysis release schedule",
+  "source_url": "https://www.bea.gov/news/schedule"
+ },
+ {
+  "id": "e-us-halfday-dec24",
+  "date": "2026-12-24",
+  "day": "Thu 24 Dec",
+  "time_ist": "23:30 close",
+  "event": "NYSE and Nasdaq equity markets close early for Christmas Eve",
+  "affects": "US cash market liquidity and volumes",
+  "priority": "Medium",
+  "source": "NYSE and Nasdaq trading calendars",
+  "source_url": "https://www.nyse.com/trade/hours-calendars"
+ },
+ {
   "id": "e-christmas",
   "date": "2026-12-25",
   "day": "Fri 25 Dec",
@@ -295,5 +207,16 @@
   "priority": "Medium",
   "source": "NSE circular FAOP71777",
   "source_url": "https://nsearchives.nseindia.com/content/circulars/FAOP71777.pdf"
+ },
+ {
+  "id": "e-india-iip-dec28",
+  "date": "2026-12-28",
+  "day": "Mon 28 Dec",
+  "time_ist": "Release day",
+  "event": "India publishes the November Index of Industrial Production",
+  "affects": "Industrials, banks and domestic growth expectations",
+  "priority": "Medium",
+  "source": "MoSPI advance release calendar",
+  "source_url": "https://mospi.gov.in/uploads/documents/releaseCalender/1796812454321-ARC%202026-27%20updated%20till%20November%202026.pdf"
  }
 ]
