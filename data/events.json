@@ -80,23 +80,23 @@
   "id": "e-oyo-list",
   "date": "2026-12-18",
   "day": "Fri 18 Dec",
-  "time_ist": "09:00 special pre-open",
-  "event": "Oravel Stays (OYO) lists on NSE and BSE as PRISMOYO after its ₹3,350 crore IPO (issue price ₹13)",
+  "time_ist": "09:54 reported",
+  "event": "OYO parent Oravel Stays (PRISMOYO) debuts on NSE at ₹13.50, up 3.85% from the ₹13 issue price",
   "affects": "Primary market, hotels and travel",
   "priority": "Background",
-  "source": "NSE/CML/78047 and BSE notice 20261217-52",
-  "source_url": "https://nsearchives.nseindia.in/content/circulars/CML78047.zip"
+  "source": "NSE listing circular CML78047 and Reuters, 09:54 IST",
+  "source_url": "https://www.reuters.com/world/india/softbank-backed-oyo-hotels-parent-lists-385-premium-2026-12-18/"
  },
  {
   "id": "e-atomberg-listing",
   "date": "2026-12-18",
   "day": "Fri 18 Dec",
-  "time_ist": "09:00 special pre-open",
-  "event": "Atomberg Technologies lists on NSE and BSE as ATOMBERG after its ₹1,329.57 crore IPO (issue price ₹127)",
+  "time_ist": "09:55 reported",
+  "event": "Atomberg Technologies (ATOMBERG) debuts on NSE at ₹166, up 30.71% from the ₹127 issue price",
   "affects": "Primary market",
   "priority": "Background",
-  "source": "NSE/CML/78044 and BSE notice 20261217-48",
-  "source_url": "https://nsearchives.nseindia.in/content/circulars/CML78044.zip"
+  "source": "NSE listing circular CML78044 and Reuters, 09:55 IST",
+  "source_url": "https://www.reuters.com/world/india/indian-consumer-appliance-maker-atomberg-rises-31-trading-debut-2026-12-18/"
  },
  {
   "id": "e-svatantra-close",
