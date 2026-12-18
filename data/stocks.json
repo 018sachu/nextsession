@@ -17,6 +17,23 @@
   "pct": 1.13
  },
  {
+  "symbol": "PATANJALI",
+  "name": "Patanjali Foods",
+  "tags": [
+   "Buyback",
+   "Board decision"
+  ],
+  "impact": "High",
+  "headline": "Patanjali Foods pauses action on ₹965 crore buyback",
+  "detail": "Patanjali Foods’ board directed that no further action be taken under its 16 December open-market buyback approval, which covered up to ₹965 crore at up to ₹400 a share. The board plans to reconsider the terms and disclose the next meeting date. The company cited share-price volatility and the minimum utilisation requirement.",
+  "watch": "The next board meeting date and any revised buyback terms.",
+  "source": "Patanjali Foods NSE filings of 16 Dec and 18 Dec at 22:37:24 IST",
+  "source_url": "https://archives.nseindia.com/corporate/RUCHI_18122026223651_Outcome.pdf",
+  "last": null,
+  "prev": null,
+  "pct": null
+ },
+ {
   "symbol": "INDUSINDBK",
   "name": "IndusInd Bank",
   "tags": [
@@ -134,23 +151,6 @@
   "last": 59100.0,
   "prev": 57950.0,
   "pct": 1.98
- },
- {
-  "symbol": "INDIGO",
-  "name": "InterGlobe Aviation (IndiGo)",
-  "tags": [
-   "Competition",
-   "Media report"
-  ],
-  "headline": "IndiGo says it had no role in the reported Adani–Gangwal talks",
-  "detail": "Reuters reported on Friday that a 14 December aviation ministry proposal would reserve up to 5% of slots at busy airports for new airlines and could reduce incumbents’ peak-time slots if needed. The proposal has yet to take effect. Reuters separately reported preliminary talks between Adani Group and IndiGo co-founder Rakesh Gangwal about a possible new airline. In its reply posted by NSE at 17:46:53 IST, IndiGo said it had no involvement or knowledge of the reported talks and that the report concerned Gangwal in his personal capacity as an independent shareholder. IndiGo closed at ₹5,582.00 (−2.24%) on NSE.",
-  "watch": "Any Adani Enterprises response and any final civil aviation ministry decision on the slot proposal.",
-  "impact": "High",
-  "source": "InterGlobe Aviation’s NSE reply at 17:46:53 IST on 18 Dec. Reuters for the airport slot proposal. NSE’s Friday equity file for the close.",
-  "source_url": "https://archives.nseindia.com/corporate/Indigo1_18122026173935_NSE_response_signed.pdf",
-  "last": 5582.0,
-  "prev": 5710.0,
-  "pct": -2.24
  },
  {
   "symbol": "AMBUJACEM",

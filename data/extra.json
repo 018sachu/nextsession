@@ -748,29 +748,29 @@
    "id": "us10y",
    "group": "Global macro",
    "name": "US 10-year yield (%)",
-   "level": 4.979,
+   "level": 4.983,
    "change": null,
    "change_pct": null,
    "good_when": "none",
-   "as_of": "18 Dec, 21:44 IST (session quote)",
+   "as_of": "18 Dec, 22:42 IST (session quote)",
    "note": "Friday intraday yield. Sources used different previous references, so the change is omitted.",
    "source": "Yahoo Finance Treasury yield feed",
    "source_url": "https://finance.yahoo.com/quote/%5ETNX/",
-   "quote_at": "2026-12-18T21:44:24+05:30"
+   "quote_at": "2026-12-18T22:42:24+05:30"
   },
   {
    "id": "dxy",
    "group": "Global macro",
    "name": "US dollar index",
-   "level": 106.355,
-   "change": 0.31,
-   "change_pct": 0.29,
+   "level": 106.284,
+   "change": 0.239,
+   "change_pct": 0.23,
    "good_when": "down",
-   "as_of": "18 Dec, 21:49 IST (session quote)",
+   "as_of": "18 Dec, 22:47 IST (session quote)",
    "note": "Yahoo Finance dollar index quote versus its previous close.",
    "source": "Yahoo Finance",
    "source_url": "https://finance.yahoo.com/quote/DX-Y.NYB/",
-   "quote_at": "2026-12-18T21:49:25+05:30"
+   "quote_at": "2026-12-18T22:47:24+05:30"
   },
   {
    "id": "gold",
@@ -789,15 +789,15 @@
    "id": "usvix",
    "group": "Global macro",
    "name": "US VIX",
-   "level": 18.33,
-   "change": -2.05,
-   "change_pct": -10.06,
+   "level": 17.93,
+   "change": -2.45,
+   "change_pct": -12.02,
    "good_when": "down",
-   "as_of": "18 Dec, 21:44 IST (session quote)",
+   "as_of": "18 Dec, 22:42 IST (session quote)",
    "note": "Change versus Thursday’s 20.38 reading.",
    "source": "Yahoo Finance",
    "source_url": "https://finance.yahoo.com/quote/%5EVIX/",
-   "quote_at": "2026-12-18T21:44:16+05:30"
+   "quote_at": "2026-12-18T22:42:16+05:30"
   },
   {
    "id": "es-dec",
