@@ -157,15 +157,15 @@
   "id": "brent",
   "group": "Commodities & FX",
   "name": "Brent crude",
-  "level": 88.47,
-  "change": -1.19,
-  "change_pct": -1.33,
+  "level": 89.04,
+  "change": -0.62,
+  "change_pct": -0.69,
   "good_when": "down",
-  "as_of": "18 Dec, 14:59 IST",
-  "note": "February Brent futures on ICE. Change is versus Thursday’s settlement of $89.66.",
-  "source": "Reuters",
-  "source_url": "https://www.reuters.com/business/energy/oil-slips-middle-east-tanker-attacks-reboot-risk-premium-2026-12-18/",
-  "quote_at": "2026-12-18T14:59:00+05:30"
+  "as_of": "18 Dec, about 15:33 IST",
+  "note": "February Brent futures. Change is versus Thursday’s settlement of $89.66 reported by Reuters.",
+  "source": "Kotak Neo market wrap",
+  "source_url": "https://www.kotakneo.com/news/market-news/closing-bell-18-december-2026-bse-sensex-and-nifty-50-end-in-the-positive-territory-after-a-volatile-session/",
+  "quote_at": "2026-12-18T15:33:00+05:30"
  },
  {
   "id": "usdinr",
