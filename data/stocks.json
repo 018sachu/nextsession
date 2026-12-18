@@ -29,9 +29,9 @@
   "watch": "Any subsequent Kotak or IndusInd shareholding disclosure.",
   "source": "IndusInd Bank filing posted to NSE at 19:49:20 IST on 18 Dec",
   "source_url": "https://archives.nseindia.com/corporate/INDUSINDBK3_18122026194854_SE_RBIapproval_Kotak18122026_signed.pdf",
-  "last": null,
-  "prev": null,
-  "pct": null
+  "last": 1015.45,
+  "prev": 985.7,
+  "pct": 3.02
  },
  {
   "symbol": "SBIN",
