@@ -227,9 +227,9 @@
   "watch": "The next dated NSE ban list and position-limit file.",
   "source": "NSE Clearing 18 Dec market-wide position-limit file and NSE 21 Dec ban list.",
   "source_url": "https://nsearchives.nseindia.com/archives/nsccl/mwpl/combineoi_18122026.zip",
-  "last": null,
-  "prev": null,
-  "pct": null
+  "last": 569.9,
+  "prev": 557.25,
+  "pct": 2.27
  },
  {
   "symbol": "APLAPOLLO",
@@ -243,8 +243,8 @@
   "watch": "The next dated NSE ban list and position-limit file.",
   "source": "NSE Clearing 18 Dec market-wide position-limit file and NSE 21 Dec ban list.",
   "source_url": "https://nsearchives.nseindia.com/archives/nsccl/mwpl/combineoi_18122026.zip",
-  "last": null,
-  "prev": null,
-  "pct": null
+  "last": 1650.7,
+  "prev": 1670.0,
+  "pct": -1.16
  }
 ]
