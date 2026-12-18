@@ -17,6 +17,23 @@
   "pct": 1.05
  },
  {
+  "symbol": "SUNPHARMA",
+  "name": "Sun Pharmaceutical Industries",
+  "tags": [
+   "Record high",
+   "Acquisition"
+  ],
+  "impact": "High",
+  "headline": "Sun Pharma rises 5% to a record and passes Hindustan Unilever in value",
+  "detail": "Sun Pharma rose as much as 5% to ₹2,176.65 on BSE on Friday, a new high, Business Standard reported. The stock has gained 14% in six sessions since the company said on 11 December that it had completed its purchase of Organon, at an enterprise value of $11.75 billion. Its market value was ₹5.2 trillion at 12:28 IST. ICICI Securities puts net debt at 2.3 times EBITDA after the deal.",
+  "watch": "Refinancing of the bridge loan due in October 2027 and disclosures on integrating Organon.",
+  "source": "Business Standard, 18 Dec, updated 13:07 IST",
+  "source_url": "https://www.business-standard.com/markets/news/sun-pharma-surges-5-hits-new-high-market-cap-crosses-5-trn-beats-hul-126121800389_1.html",
+  "last": null,
+  "prev": null,
+  "pct": null
+ },
+ {
   "symbol": "ADANIENSOL",
   "name": "Adani Energy Solutions",
   "tags": [
@@ -142,10 +159,10 @@
    "Trading limits"
   ],
   "impact": "High",
-  "headline": "BSE rises over 6% in early trade after revising transaction charges",
-  "detail": "BSE rose as much as 6.2% to ₹4,197.30 on Friday morning. Its notices raise charges for Sensex and Bankex options by 9.2% to ₹3,550 per crore of premium turnover from ₹3,250, effective 1 January 2027. The cash-market charge falls 20% to ₹300 per crore per side from ₹375 for specified equity groups, excluding taxes. BSE also revised charges for trading-member message-rate limits.",
+  "headline": "BSE trades about 7% higher after revising transaction charges",
+  "detail": "BSE was up 7% at 12:30 IST on Friday, Business Standard reported. Its notices raise charges for Sensex and Bankex options by 9.2% to ₹3,550 per crore of premium turnover from ₹3,250, effective 1 January 2027. The cash-market charge falls 20% to ₹300 per crore per side from ₹375 for specified equity groups, excluding taxes. BSE also revised charges for trading-member message-rate limits.",
   "watch": "The 1 January 2027 fee changes and the start of trading under revised message-rate limits in the week of 4 January.",
-  "source": "BSE notices 20261217-21, 20261217-22 and 20261217-23, filed with NSE on 17 Dec at 18:14:51 IST. Upstox, 18 Dec at 09:54 IST, for the old charges and share price.",
+  "source": "BSE notices 20261217-21, 20261217-22 and 20261217-23, filed with NSE on 17 Dec at 18:14:51 IST. Upstox, 18 Dec at 09:54 IST, for the old charges. Business Standard live blog, 18 Dec, for the 12:30 IST share move.",
   "source_url": "https://nsearchives.nseindia.in/corporate/BSE1_17122026181430_NSEIntimation.pdf",
   "last": 3953.0,
   "prev": 4038.0,
@@ -167,22 +184,6 @@
   "last": 344.85,
   "prev": 351.0,
   "pct": -1.75
- },
- {
-  "symbol": "TVSMOTOR",
-  "name": "TVS Motor Company",
-  "tags": [
-   "Deal"
-  ],
-  "impact": "Medium",
-  "headline": "TVS Motor closes its 44.64% stake purchase in Times Cricket",
-  "detail": "TVS Motor says its 44.64% purchase in Times Cricket LLP closed on 17 December. Times Cricket and its consortium partners completed their acquisition of Royal Challengers Sports on the same date.",
-  "watch": "Any TVS Motor disclosure on how it will account for the stake.",
-  "source": "TVS Motor NSE filing, 18 Dec at 11:15:24 IST",
-  "source_url": "https://archives.nseindia.com/corporate/TVSMOTOR_18122026111448_TVSM_Completion_SD.pdf",
-  "last": 4345.0,
-  "prev": 4340.0,
-  "pct": 0.12
  },
  {
   "symbol": "SAIL",

@@ -769,14 +769,14 @@
    "id": "gold",
    "group": "Global macro",
    "name": "Gold spot ($/oz)",
-   "level": 3677,
+   "level": 3671.9,
    "change": null,
    "change_pct": null,
    "good_when": "none",
-   "as_of": "18 Dec, 09:16 IST",
-   "note": "Spot price. The source shows a 0.5% fall without stating the comparison, so no change is given here.",
-   "source": "ABC News (Australia) live blog",
-   "source_url": "https://www.abc.net.au/news/2026-12-18/asx-markets-business-news-live-updates/107514924"
+   "as_of": "18 Dec, 10:38 IST",
+   "note": "Spot price. The source shows a 0.6% fall without stating the comparison, so no change is given here.",
+   "source": "Investing.com",
+   "source_url": "https://in.investing.com/news/commodities-news/gold-heads-for-second-weekly-loss-as-fed-rate-hike-bets-weigh-on-bullion-5764470"
   },
   {
    "id": "usvix",
