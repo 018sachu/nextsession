@@ -143,6 +143,17 @@
   "source_url": "https://www.reuters.com/markets/asia/bank-japan-governor-uedas-comments-news-conference-2026-12-18/"
  },
  {
+  "id": "e-us-witching-dec18",
+  "date": "2026-12-18",
+  "day": "Fri 18 Dec",
+  "time_ist": "During the US session",
+  "event": "US triple witching: stock options, index options and index futures expire together",
+  "affects": "US equities and overnight global cues",
+  "priority": "Medium",
+  "source": "GoTrade, 18 Dec 2026",
+  "source_url": "https://www.heygotrade.com/en/news/triple-witching-tonight-after-the-dows-1057-point-jump/"
+ },
+ {
   "id": "e-nse-kyc-dec19",
   "date": "2026-12-19",
   "day": "Sat 19 Dec",
