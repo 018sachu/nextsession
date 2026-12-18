@@ -769,14 +769,14 @@
    "id": "gold",
    "group": "Global macro",
    "name": "Gold spot ($/oz)",
-   "level": 3693.84,
-   "change": 37.28,
-   "change_pct": 1.02,
+   "level": 3695,
+   "change": null,
+   "change_pct": null,
    "good_when": "none",
-   "as_of": "17 Dec US session, latest reading (spot)",
-   "note": "Spot reference price from the source’s commodity table, which shows no exact quote time. Change is versus its previous value of $3,656.56.",
-   "source": "Trading Economics",
-   "source_url": "https://tradingeconomics.com/united-states/government-bond-yield"
+   "as_of": "18 Dec, early Asian trade (reported 04:50 IST)",
+   "note": "Approximate spot price reported by FXStreet. The source gives no comparison for the change.",
+   "source": "FXStreet via TMGM",
+   "source_url": "https://www.tmgm.com/en/analysis/market-news/article/gold-rebounds-to-near-3-700-on-weaker-us-dollar-hawkish-fed-expectations-cap-gains-202612172320"
   },
   {
    "id": "usvix",
