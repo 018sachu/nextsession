@@ -2,18 +2,18 @@
  {
   "id": "t-close-dec17",
   "priority": "High",
-  "headline": "Nifty rises 0.27% on Friday ahead of Monday’s rebalances",
-  "what": "NSE’s 15:40 IST post-close snapshot on Friday put the Nifty 50 at 25,728.55 (+0.27%) and Nifty Bank at 63,909.60 (+0.52%). The Nifty traded between 25,543.30 and 25,819.60, with 32 stocks up and 18 down, and was 0.75% below its 11 December close. Nifty PSU Bank rose 3.13%, Pharma 1.48% and IT 1.35%. Midcap 100 rose 0.57%, Smallcap 100 rose 0.83%, and India VIX fell 5.43% to 13.39. The Sensex was at 83,912.12 (+0.39%) in Yahoo Finance’s 15:42 IST post-close update. Shriram Finance replaces Trent in the Sensex from Monday’s open. FTSE Russell’s quarterly India index changes take effect after Friday’s close. The exchange’s latest dated F&O ban file still covers Friday, when Ambuja Cements, Bandhan Bank, Kaynes Technology, Manappuram Finance and SAIL were restricted to reducing existing derivatives positions. Monday’s list and the 18 December position-limit file are pending. The last provisional cash figures available, for Thursday 17 December, showed foreign buying of ₹1,472.66 crore and domestic buying of ₹1,350.49 crore.",
+  "headline": "Nifty ends up 0.27% on Friday as PSU banks jump",
+  "what": "NSE’s 15:40 IST post-close snapshot on Friday put the Nifty 50 at 25,728.55 (+0.27%) and Nifty Bank at 63,909.60 (+0.52%). The Nifty traded between 25,543.30 and 25,819.60, with 32 stocks up and 18 down, and was 0.75% below its 11 December close. Nifty PSU Bank rose 3.13%, Pharma 1.48% and IT 1.35%. Midcap 100 rose 0.57%, Smallcap 100 rose 0.83%, and India VIX fell 5.43% to 13.39. The Sensex closed at 83,654.40 (+0.08%) after the closing auction, down from 83,956 at 15:30 IST, Upstox and Business Standard reported. SBI gained 2.47% and Sun Pharma 4.41%, while IndiGo fell 2.30%, Axis Bank 1.68% and ICICI Bank 1.36%. Shriram Finance replaces Trent in the Sensex from Monday’s open. FTSE Russell’s quarterly India index changes take effect after Friday’s close. The exchange’s latest dated F&O ban file still covers Friday, when Ambuja Cements, Bandhan Bank, Kaynes Technology, Manappuram Finance and SAIL were restricted to reducing existing derivatives positions. Monday’s list and the 18 December position-limit file are pending. The last provisional cash figures available, for Thursday 17 December, showed foreign buying of ₹1,472.66 crore and domestic buying of ₹1,350.49 crore.",
   "who": "Nifty 50, Nifty Bank, Shriram Finance, Trent and index-tracking funds.",
   "why": "The Nifty recovered on Friday but finished below the prior week’s level. The Sensex and FTSE changes take effect before Monday’s trading.",
   "watch": "Monday’s dated NSE F&O restriction file, Friday’s provisional cash flows, and volumes in stocks affected by index changes.",
   "symbols": "NIFTY, BANKNIFTY, SENSEX, SHRIRAMFIN, TRENT",
-  "source": "NSE’s 18 Dec 15:40 IST post-close index snapshot and dated ban file, Yahoo Finance’s 15:42 IST Sensex reading, BSE Index Services and FTSE Russell notices.",
+  "source": "NSE’s 18 Dec 15:40 IST post-close index snapshot and dated ban file, Business Standard (16:01 IST) and Upstox (15:50 IST) for the Sensex close, India Today via KhanList for share moves, BSE Index Services and FTSE Russell notices.",
   "source_url": "https://www.nseindia.in/api/allIndices",
-  "event_time": "Fri 18 Dec, 15:40–15:42 IST (post-close quotes); Mon 21 Dec (index changes in effect)",
+  "event_time": "Fri 18 Dec, 15:40 IST (post-close index snapshot); Mon 21 Dec (index changes in effect)",
   "section": "top",
   "rank": 1,
-  "updated": "Fri 18 Dec 2026, 16:02 IST"
+  "updated": "Fri 18 Dec 2026, 16:10 IST"
  },
  {
   "id": "t-psb-fdi-dec18",
@@ -53,7 +53,7 @@
   "rank": 3,
   "priority": "High",
   "headline": "Bank of Japan hikes as Europe rises and US futures slip",
-  "what": "The Bank of Japan raised its policy rate by 25 basis points to 1.50% in a 7–2 vote, effective Monday. Governor Kazuo Ueda said further moves would be decided meeting by meeting. The ECB raised its deposit rate to 2.75%, effective 23 December, while the Bank of England held at 4%. On Friday, the Nikkei closed at 60,482.35 (+1.20%) and the Kospi at 5,150.48 (−0.06%). Shanghai closed at 3,619.74 (+0.10%) and the Hang Seng was at 22,006.64 (+0.61%) on its 13:39 IST reading. At about 15:43 IST, European quotes were FTSE 100 10,641.84 (+0.43%), DAX 25,292.70 (+0.47%), CAC 40 8,104.68 (+0.37%). The S&P 500 gained 3.19%, the Nasdaq Composite 4.14% and the Dow 2.21% on Thursday. US equity futures were lower during Friday’s European session after Micron’s stock fell in extended trading. Accenture’s quarterly revenue was $19.44 billion and it retained its 3–6% annual local-currency revenue growth range. China’s December one- and five-year loan prime rates are due Monday. The previous readings were 3.00% and 3.50%.",
+  "what": "The Bank of Japan raised its policy rate by 25 basis points to 1.50% in a 7–2 vote, effective Monday. Governor Kazuo Ueda said further moves would be decided meeting by meeting. The ECB raised its deposit rate to 2.75%, effective 23 December, while the Bank of England held at 4%. On Friday, the Nikkei closed at 60,482.35 (+1.20%) and the Kospi at 5,150.48 (−0.06%). Shanghai closed at 3,619.74 (+0.10%) and the Hang Seng at 22,006.64 (+0.61%). At about 15:43 IST, European quotes were FTSE 100 10,641.84 (+0.43%), DAX 25,292.70 (+0.47%), CAC 40 8,104.68 (+0.37%). The S&P 500 gained 3.19%, the Nasdaq Composite 4.14% and the Dow 2.21% on Thursday. US equity futures were lower during Friday’s European session after Micron’s stock fell in extended trading. Accenture’s quarterly revenue was $19.44 billion and it retained its 3–6% annual local-currency revenue growth range. China’s December one- and five-year loan prime rates are due Monday. The previous readings were 3.00% and 3.50%.",
   "who": "Indian IT, rate-sensitive stocks and sectors exposed to Asian demand.",
   "why": "Friday’s European and US readings were from different parts of the trading day. Monday’s Chinese rate decision and the next Asian session will provide fresher signals.",
   "watch": "Monday’s China loan prime rates at the usual 06:30 IST release time and Friday’s US cash close when available.",
@@ -61,7 +61,7 @@
   "source": "Bank of Japan policy statement and Reuters coverage of Ueda’s news conference. Yahoo Finance and Shanghai Stock Exchange for index readings, KGI for the Hang Seng prior close, Reuters for US futures and China’s rate review, and Accenture’s filing for earnings.",
   "source_url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-18/",
   "event_time": "Fri 18 Dec, 08:30–15:43 IST (decision and market readings); Mon 21 Dec (BOJ rate change and China LPR)",
-  "updated": "Fri 18 Dec 2026, 16:02 IST"
+  "updated": "Fri 18 Dec 2026, 16:10 IST"
  },
  {
   "id": "t-trade-dec18",

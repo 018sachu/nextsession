@@ -99,7 +99,7 @@
  },
  {
   "id": "kospi",
-  "group": "Asia (Fri morning)",
+  "group": "Asia (Fri close)",
   "name": "Kospi",
   "level": 5150.48,
   "change": -3.18,
@@ -113,7 +113,7 @@
  },
  {
   "id": "nikkei",
-  "group": "Asia (Fri morning)",
+  "group": "Asia (Fri close)",
   "name": "Nikkei 225",
   "level": 60482.35,
   "change": 716.39,
@@ -127,7 +127,7 @@
  },
  {
   "id": "shcomp",
-  "group": "Asia (Fri morning)",
+  "group": "Asia (Fri close)",
   "name": "Shanghai Composite",
   "level": 3619.74,
   "change": 3.7,
@@ -141,14 +141,14 @@
  },
  {
   "id": "hsi",
-  "group": "Asia (Fri morning)",
+  "group": "Asia (Fri close)",
   "name": "Hang Seng",
   "level": 22006.64,
   "change": 133.97,
   "change_pct": 0.61,
   "good_when": "up",
-  "as_of": "18 Dec, 13:39 IST (session quote)",
-  "note": "Regular-session index reading. Change is versus the previous close.",
+  "as_of": "18 Dec, 13:39 IST (close)",
+  "note": "Closing level, confirmed by RTHK’s market report. Change is versus Thursday’s close.",
   "source": "Yahoo Finance",
   "source_url": "https://finance.yahoo.com/quote/%5EHSI/",
   "quote_at": "2026-12-18T08:09:08+00:00"
