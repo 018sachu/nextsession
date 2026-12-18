@@ -25,12 +25,12 @@
   "id": "e-boj",
   "date": "2026-12-18",
   "day": "Fri 18 Dec",
-  "time_ist": "08:30–10:30 expected",
-  "event": "Bank of Japan rate decision (time unconfirmed) and governor’s press conference at 12:00 IST",
+  "time_ist": "08:30 reported",
+  "event": "Bank of Japan raises its policy rate to 1.50% from 1.25% in a 7–2 vote, effective 21 December",
   "affects": "Yen, Asian markets, global yields",
   "priority": "High",
-  "source": "Bank of Japan release schedule and Reuters’ 18 Dec timing estimate",
-  "source_url": "https://www.boj.or.jp/en/about/calendar/"
+  "source": "Bank of Japan policy statement and Reuters report at 08:30 IST",
+  "source_url": "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218a.pdf"
  },
  {
   "id": "e-anjali",
@@ -130,6 +130,17 @@
   "priority": "Medium",
   "source": "University of Michigan Surveys of Consumers",
   "source_url": "https://www.sca.isr.umich.edu/"
+ },
+ {
+  "id": "e-boj-press-dec18",
+  "date": "2026-12-18",
+  "day": "Fri 18 Dec",
+  "time_ist": "12:00",
+  "event": "Bank of Japan Governor Kazuo Ueda’s post-decision press conference",
+  "affects": "Yen, Asian markets and global yields",
+  "priority": "High",
+  "source": "Bank of Japan release schedule",
+  "source_url": "https://www.boj.or.jp/about/calendar/"
  },
  {
   "id": "e-nse-kyc-dec19",

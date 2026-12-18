@@ -84,6 +84,22 @@
   "pct": 0.63
  },
  {
+  "symbol": "HDFCAMC",
+  "name": "HDFC Asset Management Company",
+  "tags": [
+   "Fund close"
+  ],
+  "impact": "Medium",
+  "headline": "HDFC AMC’s first private credit fund closes above ₹1,800 crore",
+  "detail": "HDFC AMC disclosed that its first structured credit fund reached its final close on 30 November with more than ₹1,800 crore of commitments, about 20% above its ₹1,500 crore target. IFC anchored the fund and seven insurers participated. The fund had deployed about ₹600 crore as of 30 September.",
+  "watch": "Further disclosures on capital deployment and the alternatives business.",
+  "source": "HDFC AMC NSE filing, 18 December at 08:03:21 IST",
+  "source_url": "https://archives.nseindia.com/corporate/DEEPTI_18122026080102_NSEBSE_64.pdf",
+  "last": null,
+  "prev": null,
+  "pct": null
+ },
+ {
   "symbol": "BSE",
   "name": "BSE Limited",
   "tags": [
@@ -151,22 +167,6 @@
   "last": 313.0,
   "prev": 330.0,
   "pct": -5.15
- },
- {
-  "symbol": "SWIGGY",
-  "name": "Swiggy",
-  "tags": [
-   "Short build-up"
-  ],
-  "impact": "Medium",
-  "headline": "Swiggy falls as open interest jumps 29%",
-  "detail": "Swiggy closed down 4.67% at ₹209.04 on Thursday while its open interest rose 29.02%, NiftyTrader’s scan shows. The scan gives no company-specific cause. HDFC Sky linked the fall to concerns about Instamart’s growth and profitability, after two sessions of gains on reports that Instamart would leave about 10 smaller cities.",
-  "watch": "Company statements on Instamart’s city footprint and any new rules for delivery platforms.",
-  "source": "NiftyTrader, 17 Dec at 17:38 IST, for price and open interest; HDFC Sky, 17 Dec at 13:02 IST, for context",
-  "source_url": "https://www.niftytrader.in/markets/fo-buildup-report-dec-17-77-short-signals/",
-  "last": 209.04,
-  "prev": 219.28,
-  "pct": -4.67
  },
  {
   "symbol": "RELIANCE",
