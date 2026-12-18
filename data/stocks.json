@@ -17,6 +17,40 @@
   "pct": 1.05
  },
  {
+  "symbol": "INDIGO",
+  "name": "InterGlobe Aviation (IndiGo)",
+  "tags": [
+   "Competition",
+   "Media report"
+  ],
+  "headline": "IndiGo co-founder in talks with Adani on a rival airline, Reuters reports",
+  "detail": "Reuters reported on Thursday evening that Rakesh Gangwal is in exploratory talks with Adani Group about a new Indian airline. He could take an equity stake, with Adani keeping a majority. Nothing is final. Business Today puts his IndiGo holding at 4.53%.",
+  "watch": "Any exchange clarification and disclosures on Gangwal’s remaining stake.",
+  "impact": "High",
+  "source": "Business Today, 17 Dec at 19:55 IST, citing Reuters",
+  "source_url": "https://www.businesstoday.in/latest/corporate/story/adani-in-talks-with-indigo-co-founder-rakesh-gangwal-to-launch-new-airline-report-574137-2026-12-17",
+  "last": null,
+  "prev": null,
+  "pct": null
+ },
+ {
+  "symbol": "ADANIENT",
+  "name": "Adani Enterprises",
+  "tags": [
+   "Aviation",
+   "Media report"
+  ],
+  "headline": "Adani Group explores an airline with IndiGo’s co-founder, Reuters reports",
+  "detail": "Reuters reported on Thursday evening that Adani Group is in exploratory talks with Rakesh Gangwal and intends to keep a majority of any airline venture. Adani Enterprises runs Mumbai airport, and limits on airport operators owning airlines are a hurdle.",
+  "watch": "Any company clarification and the government’s decision on airport and airline cross-ownership.",
+  "impact": "High",
+  "source": "Business Today, 17 Dec at 19:55 IST, citing Reuters",
+  "source_url": "https://www.businesstoday.in/latest/corporate/story/adani-in-talks-with-indigo-co-founder-rakesh-gangwal-to-launch-new-airline-report-574137-2026-12-17",
+  "last": null,
+  "prev": null,
+  "pct": null
+ },
+ {
   "symbol": "UNITDSPR",
   "name": "United Spirits",
   "tags": [
@@ -48,23 +82,6 @@
   "last": 1660.8,
   "prev": 1650.4,
   "pct": 0.63
- },
- {
-  "symbol": "GLENMARK",
-  "name": "Glenmark Pharmaceuticals",
-  "tags": [
-   "US FDA",
-   "Record high"
-  ],
-  "impact": "High",
-  "headline": "Glenmark hits a record as US FDA clears a cancer-drug trial",
-  "detail": "Glenmark said on Thursday that its subsidiary Ichnos Glenmark Innovation received US FDA clearance to begin a human study of ISB 2301, an experimental treatment for solid tumours. The first-phase trial is planned for the first half of 2027. NSE’s Thursday bhavcopy shows the shares reached ₹3,309 and closed at ₹3,291, up 5.31%. They were up 24% in a month at the time of Business Standard’s 13:21 IST report.",
-  "watch": "The start of the trial and further data from the company’s cancer-drug pipeline.",
-  "source": "Business Standard, 17 Dec at 13:21 IST, for the trial, and NSE final equity bhavcopy for the 17 Dec close.",
-  "source_url": "https://business-standard.com/amp/markets/news/glenmark-hits-new-peak-soars-24-in-1-month-what-s-driving-pharma-stock-126121700485_1.html",
-  "last": 3291.0,
-  "prev": 3125.2,
-  "pct": 5.31
  },
  {
   "symbol": "BSE",
@@ -116,24 +133,6 @@
   "last": 254.0,
   "prev": 257.45,
   "pct": -1.34
- },
- {
-  "symbol": "ZYDUSLIFE",
-  "name": "Zydus Lifesciences",
-  "tags": [
-   "Health Canada",
-   "US FDA",
-   "Biosimilar"
-  ],
-  "impact": "High",
-  "headline": "Zydus rises after Health Canada accepts its biosimilar filing",
-  "detail": "Zydus and Formycon said Health Canada accepted FYB206, their proposed pembrolizumab biosimilar, for regulatory review. Zydus holds exclusive Canadian commercialization rights. Separately, Zydus reported that the US FDA closed its October Moraiya plant inspection with a Voluntary Action Indicated classification. The shares closed up 6.4% on Thursday, Reuters reported.",
-  "watch": "Health Canada’s review decision and any updates on the Moraiya plant.",
-  "source": "Zydus NSE filings, 17 Dec at 13:00 IST and 10:56 IST, and Reuters for the 17 Dec close.",
-  "source_url": "https://nsearchives.nseindia.in/corporate/Cadilahc_17122026124917_PressRelease17122026.pdf",
-  "last": 1333.5,
-  "prev": 1253.2,
-  "pct": 6.41
  },
  {
   "symbol": "PATANJALI",
