@@ -147,8 +147,8 @@
   "change": 133.97,
   "change_pct": 0.61,
   "good_when": "up",
-  "as_of": "18 Dec, 13:39 IST (session quote)",
-  "note": "Regular-session index reading. Change is versus the previous close.",
+  "as_of": "18 Dec, 13:39 IST (close)",
+  "note": "Regular-session close; RTHK’s end-of-day report gives the same level. Change is versus the previous close.",
   "source": "Yahoo Finance",
   "source_url": "https://finance.yahoo.com/quote/%5EHSI/",
   "quote_at": "2026-12-18T08:09:08+00:00"

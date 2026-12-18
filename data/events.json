@@ -1,16 +1,5 @@
 [
  {
-  "id": "e-rbi-dec-minutes",
-  "date": "2026-12-18",
-  "day": "Fri 18 Dec",
-  "time_ist": "17:00",
-  "event": "RBI publishes minutes of the 2–4 December policy meeting",
-  "affects": "Indian yields, the rupee and rate-sensitive stocks. Five members backed the 50-basis-point increase to 6%, while one favoured a 25-basis-point move.",
-  "priority": "Medium",
-  "source": "Reserve Bank of India, minutes published 18 Dec",
-  "source_url": "https://rbidocs.rbi.org.in/rdocs/PressRelease/PDFs/PR17437BDA26C4FBF24156900344C567F53B9F.PDF"
- },
- {
   "id": "e-michigan-final-dec18",
   "date": "2026-12-18",
   "day": "Fri 18 Dec",
