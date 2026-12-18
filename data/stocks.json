@@ -46,9 +46,9 @@
   "watch": "Any Kotak or Ujjivan shareholding disclosure.",
   "source": "Ujjivan Small Finance Bank’s NSE filing on 18 Dec at 20:54:33 IST",
   "source_url": "https://archives.nseindia.com/corporate/UJJIVANBANK_18122026205153_130_Intimation_RBI_Approval_Kotak_18122026.pdf",
-  "last": null,
-  "prev": null,
-  "pct": null
+  "last": 51.91,
+  "prev": 52.09,
+  "pct": -0.35
  },
  {
   "symbol": "SBIN",
@@ -80,9 +80,9 @@
   "watch": "Port authority approval and planned investment to complete the terminal.",
   "source": "Adani Ports’ NSE filing on 18 Dec at 20:43:55 IST",
   "source_url": "https://archives.nseindia.com/corporate/rkbhagia_18122026204340_TuticorinSEIntimation.pdf",
-  "last": null,
-  "prev": null,
-  "pct": null
+  "last": 1825.4,
+  "prev": 1832.2,
+  "pct": -0.37
  },
  {
   "symbol": "BPCL",
