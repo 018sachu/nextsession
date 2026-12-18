@@ -3,17 +3,17 @@
   "id": "t-close-dec17",
   "priority": "High",
   "headline": "Nifty ends up 0.27% on Friday as PSU banks jump",
-  "what": "NSE’s 15:40 IST post-close snapshot on Friday put the Nifty 50 at 25,728.55 (+0.27%) and Nifty Bank at 63,909.60 (+0.52%). The Nifty traded between 25,543.30 and 25,819.60, with 32 stocks up and 18 down, and was 0.75% below its 11 December close. Nifty PSU Bank rose 3.13%, Pharma 1.48% and IT 1.35%. Midcap 100 rose 0.57%, Smallcap 100 rose 0.83%, and India VIX fell 5.43% to 13.39. The Sensex closed at 83,654.40 (+0.08%) after the closing auction, down from 83,956 at 15:30 IST, Upstox and Business Standard reported. SBI gained 2.47% and Sun Pharma 4.41%, while IndiGo fell 2.30%, Axis Bank 1.68% and ICICI Bank 1.36%. Shriram Finance replaces Trent in the Sensex from Monday’s open. FTSE Russell’s quarterly India index changes take effect after Friday’s close. The exchange’s latest dated F&O ban file still covers Friday, when Ambuja Cements, Bandhan Bank, Kaynes Technology, Manappuram Finance and SAIL were restricted to reducing existing derivatives positions. Monday’s list and the 18 December position-limit file are pending. The last provisional cash figures available, for Thursday 17 December, showed foreign buying of ₹1,472.66 crore and domestic buying of ₹1,350.49 crore.",
+  "what": "Friday’s final NSE files show the Nifty 50 at 25,728.55 (+0.27%) and Nifty Bank at 63,909.60 (+0.52%). The Nifty traded between 25,543.30 and 25,819.60 and fell 0.75% over the week. Nifty PSU Bank rose 3.13%, Pharma 1.48% and IT 1.35%. Midcap 100 rose 0.57%, Smallcap 100 rose 0.83%, and India VIX fell 5.44% to 13.39. The Sensex closed at 83,654.40 (+0.08%), Reuters reported. NSE’s equity file shows SBI +2.70%, Sun Pharma +4.62%, IndiGo −2.24%, Axis Bank −1.70% and ICICI Bank −1.40%. Shriram Finance replaces Trent in the Sensex at Monday’s open. FTSE Russell’s quarterly India index changes take effect after Friday’s close. NSE’s dated 18 December file restricted Ambuja Cements, Bandhan Bank, Kaynes Technology, Manappuram Finance and SAIL to trades that reduced existing derivatives positions on Friday. Monday’s list and Friday’s position-limit file are pending. Provisional cash flows still cover Thursday 17 December, with foreign buying of ₹1,472.66 crore and domestic buying of ₹1,350.49 crore.",
   "who": "Nifty 50, Nifty Bank, Shriram Finance, Trent and index-tracking funds.",
   "why": "The Nifty recovered on Friday but finished below the prior week’s level. The Sensex and FTSE changes take effect before Monday’s trading.",
   "watch": "Monday’s dated NSE F&O restriction file, Friday’s provisional cash flows, and volumes in stocks affected by index changes.",
   "symbols": "NIFTY, BANKNIFTY, SENSEX, SHRIRAMFIN, TRENT",
-  "source": "NSE’s 18 Dec 15:40 IST post-close index snapshot and dated ban file, Business Standard (16:01 IST) and Upstox (15:50 IST) for the Sensex close, India Today via KhanList for share moves, BSE Index Services and FTSE Russell notices.",
-  "source_url": "https://www.nseindia.in/api/allIndices",
-  "event_time": "Fri 18 Dec, 15:40 IST (post-close index snapshot); Mon 21 Dec (index changes in effect)",
+  "source": "NSE’s 18 Dec final index and equity files and dated ban list. Reuters for the Sensex close. BSE Index Services and FTSE Russell for index changes.",
+  "source_url": "https://nsearchives.nseindia.com/content/indices/ind_close_all_18122026.csv",
+  "event_time": "Fri 18 Dec (NSE close); Mon 21 Dec (index changes in effect)",
   "section": "top",
   "rank": 1,
-  "updated": "Fri 18 Dec 2026, 16:10 IST"
+  "updated": "Fri 18 Dec 2026, 17:07 IST"
  },
  {
   "id": "t-psb-fdi-dec18",
@@ -21,15 +21,15 @@
   "rank": 2,
   "priority": "High",
   "headline": "PSU banks rise on report of a 49% foreign investment cap",
-  "what": "PTI reported that a Rajya Sabha bulletin lists the Banking Corporate Governance Reforms Bill for the Winter Session. A government circular confirms Parliament sits from 21 to 30 December. CNBC-TV18 and NDTV Profit reported that a draft could raise the foreign investment cap on public sector banks to 49% from 20% while keeping the voting cap at 10%. The proposed percentages still await published bill text. NSE’s post-close reading put Nifty PSU Bank at 9,575.10 (+3.13%) at 15:40 IST, with 11 of its 12 members higher. Bank of India gained as much as 3.46% to ₹171.65, PNB 2.73% to ₹147.79 and Union Bank 2.13% to ₹203.17, while State Bank of India rose 1.46%, Business Today reported. In December 2025 the finance ministry told Parliament it had no proposal to raise the 20% cap.",
+  "what": "PTI reported that a Rajya Sabha bulletin lists the Banking Corporate Governance Reforms Bill for the Winter Session. A government circular confirms Parliament sits from 21 to 30 December. CNBC-TV18 and NDTV Profit reported that a draft could raise the foreign investment cap on public sector banks to 49% from 20% while keeping the voting cap at 10%. The proposed percentages still await published bill text. Nifty PSU Bank closed at 9,575.10 (+3.13%). Final NSE equity closes show Bank of India +4.35%, PNB +3.36%, Union Bank +3.80% and SBI +2.70%. In December 2025 the finance ministry told Parliament it had no proposal to raise the 20% cap.",
   "who": "State Bank of India and other public sector banks, Nifty Bank and Nifty PSU Bank.",
   "why": "Foreign holdings were well under the current cap at the end of September, at 11.07% in State Bank of India and 12.27% in Canara Bank. A higher cap would widen the room for overseas investors, and it needs Parliament’s approval.",
   "watch": "Any finance ministry response, a Cabinet decision and the text of the bill once the session opens on 21 December.",
   "symbols": "BANKNIFTY, SBIN, BANKINDIA, PNB, UNIONBANK, CANBK, INDIANB",
-  "source": "PTI, citing the Rajya Sabha bulletin, and the Ministry of Jal Shakti’s 7 Dec session circular. CNBC-TV18 and NDTV Profit for the reported 49% investment and 10% voting caps. NSE for the 15:40 IST index quote and Business Today at 13:15 IST for earlier stock moves and holdings.",
+  "source": "PTI, citing the Rajya Sabha bulletin, and the Ministry of Jal Shakti’s 7 Dec session circular. CNBC-TV18 and NDTV Profit for the reported caps. NSE’s 18 Dec final index and equity files for the closing values.",
   "source_url": "https://cfo.economictimes.indiatimes.com/news/tax-legal-accounting/govt-to-introduce-bill-to-align-psu-banks-governance-with-modern-global-standards/136838898",
-  "event_time": "Fri 18 Dec, 15:40 IST (NSE PSU Bank index); Mon 21 Dec (Winter Session opens)",
-  "updated": "Fri 18 Dec 2026, 16:02 IST"
+  "event_time": "Fri 18 Dec (NSE close); Mon 21 Dec (Winter Session opens)",
+  "updated": "Fri 18 Dec 2026, 17:07 IST"
  },
  {
   "id": "t-oil",
@@ -37,15 +37,15 @@
   "rank": 4,
   "priority": "High",
   "headline": "Brent slips to $88.47 and rupee ends at 92.3050",
-  "what": "At 14:59 IST on Friday, Brent was down $1.19 to $88.47 and WTI was down $1.15 to $80.36, Reuters reported. Thursday’s settlements were $89.66 and $81.51. Traders continued to track tanker attacks and Gulf supply. The rupee ended at 92.3050 per dollar against Thursday’s 92.2925, after weakening to 92.4875 intraday. Reuters reported dollar demand linked to debt repayments. India cut the export levy on diesel to ₹0.50 per litre from ₹8 and on jet fuel to nil from ₹7.50 for the fortnight starting 17 December. Petronet LNG has said QatarEnergy’s 2027 plan reduces annual deliveries by one-third and has yet to quantify the financial impact.",
+  "what": "At 14:59 IST on Friday, Brent was down $1.19 to $88.47 and WTI was down $1.15 to $80.36, Reuters reported. Thursday’s settlements were $89.66 and $81.51. Traders continued to track tanker attacks and Gulf supply. The rupee ended at 92.3050 per dollar against Thursday’s 92.2925, after weakening to 92.4875 intraday. Reuters reported dollar demand linked to debt repayments. India cut the export levy on diesel to ₹0.50 per litre from ₹8 and on jet fuel to nil from ₹7.50 for the fortnight starting 17 December. Petronet LNG has said QatarEnergy’s 2027 plan reduces annual deliveries by one-third and has yet to quantify the financial impact. Adani Energy Solutions also disclosed a 25-year, 2,500 MW round-the-clock renewable power agreement with West Bengal’s state distributor, including a 750 MW greenshoe option. The award had been announced in November.",
   "who": "Petronet LNG, its customers GAIL, Indian Oil and BPCL, fuel exporters such as Reliance, and other firms exposed to energy prices",
   "why": "A sustained rise in crude can raise India’s import costs and affect the rupee. Lower fuel export levies change what refiners keep on exports.",
   "watch": "Brent and interbank rupee quotes, any further disruption to Gulf supply and Petronet’s update on replacement volumes.",
   "symbols": "RELIANCE, PETRONET, GAIL, IOC, BPCL, USDINR",
-  "source": "Reuters for Brent and WTI at 14:59 IST, the prior settlements and the interbank close. Business Today for the export levies and Petronet’s exchange filing for the LNG volumes.",
+  "source": "Reuters for Brent and WTI at 14:59 IST, the prior settlements and the interbank close. Business Today for the export levies and Petronet’s exchange filing for the LNG volumes. Adani Energy Solutions’ NSE filing at 12:47 IST for the power agreement.",
   "source_url": "https://www.reuters.com/business/energy/oil-slips-middle-east-tanker-attacks-reboot-risk-premium-2026-12-18/",
   "event_time": "Fri 18 Dec, 14:59 IST (oil quotes) and Friday interbank close; Thu 17 Dec (export levies effective)",
-  "updated": "Fri 18 Dec 2026, 16:02 IST"
+  "updated": "Fri 18 Dec 2026, 17:07 IST"
  },
  {
   "id": "t-global-dec16",
@@ -53,15 +53,15 @@
   "rank": 3,
   "priority": "High",
   "headline": "Bank of Japan hikes as Europe rises and US futures slip",
-  "what": "The Bank of Japan raised its policy rate by 25 basis points to 1.50% in a 7–2 vote, effective Monday. Governor Kazuo Ueda said further moves would be decided meeting by meeting. The ECB raised its deposit rate to 2.75%, effective 23 December, while the Bank of England held at 4%. On Friday, the Nikkei closed at 60,482.35 (+1.20%) and the Kospi at 5,150.48 (−0.06%). Shanghai closed at 3,619.74 (+0.10%) and the Hang Seng at 22,006.64 (+0.61%). At about 15:43 IST, European quotes were FTSE 100 10,641.84 (+0.43%), DAX 25,292.70 (+0.47%), CAC 40 8,104.68 (+0.37%). The S&P 500 gained 3.19%, the Nasdaq Composite 4.14% and the Dow 2.21% on Thursday. US equity futures were lower during Friday’s European session after Micron’s stock fell in extended trading. Accenture’s quarterly revenue was $19.44 billion and it retained its 3–6% annual local-currency revenue growth range. China’s December one- and five-year loan prime rates are due Monday. The previous readings were 3.00% and 3.50%.",
+  "what": "The Bank of Japan raised its policy rate by 25 basis points to 1.50% in a 7–2 vote, effective Monday. Governor Kazuo Ueda said further moves would be decided meeting by meeting. The ECB raised its deposit rate to 2.75%, effective 23 December, while the Bank of England held at 4%. On Friday, the Nikkei closed at 60,482.35 (+1.20%) and the Kospi at 5,150.48 (−0.06%). Shanghai closed at 3,619.74 (+0.10%) and the Hang Seng at 22,006.64 (+0.61%). At 16:47 IST, European indices were FTSE 100 10,633.81 (+0.35%), DAX 25,336.20 (+0.64%), CAC 40 8,116.04 (+0.52%). The S&P 500 gained 3.19%, the Nasdaq Composite 4.14% and the Dow 2.21% on Thursday. US equity futures were lower during Friday’s European session after Micron’s stock fell in extended trading. Accenture’s quarterly revenue was $19.44 billion and it retained its 3–6% annual local-currency revenue growth range. China’s December one- and five-year loan prime rates are due Monday. The previous readings were 3.00% and 3.50%.",
   "who": "Indian IT, rate-sensitive stocks and sectors exposed to Asian demand.",
   "why": "Friday’s European and US readings were from different parts of the trading day. Monday’s Chinese rate decision and the next Asian session will provide fresher signals.",
   "watch": "Monday’s China loan prime rates at the usual 06:30 IST release time and Friday’s US cash close when available.",
   "symbols": "NIFTY, NIFTY IT",
   "source": "Bank of Japan policy statement and Reuters coverage of Ueda’s news conference. Yahoo Finance and Shanghai Stock Exchange for index readings, KGI for the Hang Seng prior close, Reuters for US futures and China’s rate review, and Accenture’s filing for earnings.",
   "source_url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-18/",
-  "event_time": "Fri 18 Dec, 08:30–15:43 IST (decision and market readings); Mon 21 Dec (BOJ rate change and China LPR)",
-  "updated": "Fri 18 Dec 2026, 16:10 IST"
+  "event_time": "Fri 18 Dec, 08:30–16:47 IST (decision and market readings); Mon 21 Dec (BOJ rate change and China LPR)",
+  "updated": "Fri 18 Dec 2026, 17:07 IST"
  },
  {
   "id": "t-trade-dec18",
@@ -142,5 +142,21 @@
   "source_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/4f07f19f-4d6d-41e8-a71d-66393bf72672.pdf",
   "event_time": "Thu 17 Dec, 17:15 IST (BSE filing); Fri 18 Dec, 10:45 IST (share quote)",
   "updated": "Fri 18 Dec 2026, 14:03 IST"
+ },
+ {
+  "id": "b-late-filings-dec18",
+  "section": "background",
+  "rank": 4,
+  "priority": "High",
+  "headline": "BPCL discloses tax notices and Belrise agrees acquisition",
+  "what": "BPCL disclosed five Tamil Nadu VAT show-cause notices proposing ₹3,306.03 crore in penalties over petrol and diesel sales to other oil companies in FY21–FY25. It plans to file objections by 29 December, with a hearing on 30 December at 15:00 IST. Belrise agreed to acquire Audeline, the parent of Spain’s AE Group, from CAPZA through its UK subsidiary. Completion is subject to closing conditions and approvals. Cohance said the US FDA classified its September inspection of the Jaggaiahpet API plant as Official Action Indicated. The company said the plant remains operating and that US sales attributable to it represented less than 2% of FY26 consolidated revenue.",
+  "who": "BPCL, Belrise Industries and Cohance Lifesciences.",
+  "why": "The notices propose a penalty that remains under adjudication. The acquisition would expand Belrise’s aerospace business, and the inspection finding raises regulatory scrutiny at one Cohance plant.",
+  "watch": "BPCL’s 30 December hearing, Belrise’s closing conditions and any follow-up from the US FDA.",
+  "symbols": "BPCL, BELRISE, COHANCE",
+  "source": "NSE filings from BPCL (16:37:59 IST), Belrise (16:35:43 IST) and Cohance (16:43:09 IST), 18 Dec.",
+  "source_url": "https://archives.nseindia.com/corporate/BPCL26_18122026163714_stexinimationtaxscn181226sd.pdf",
+  "event_time": "Fri 18 Dec, 16:35–16:43 IST (NSE filing timestamps)",
+  "updated": "Fri 18 Dec 2026, 17:07 IST"
  }
 ]

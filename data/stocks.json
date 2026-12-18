@@ -25,13 +25,29 @@
   ],
   "impact": "High",
   "headline": "PSU banks rise on report of a higher foreign investment cap",
-  "detail": "CNBC-TV18 reported that the government plans to propose a 49% foreign investment limit for public sector banks, up from 20%, through a bill in the Winter Session starting 21 December. The government has not confirmed it. State Bank of India rose as much as 1.46% on Friday, Bank of India 3.46% and PNB 2.73%, Business Today reported. Foreign institutions held 11.07% of State Bank of India at the end of September. It ended 2.47% higher, India Today reported.",
+  "detail": "CNBC-TV18 reported that the government plans to propose a 49% foreign investment limit for public sector banks, up from 20%, through a bill in the Winter Session starting 21 December. The government has not confirmed it. State Bank of India rose as much as 1.46% on Friday, Bank of India 3.46% and PNB 2.73%, Business Today reported. Foreign institutions held 11.07% of State Bank of India at the end of September. The stock closed at ₹1,112.00 (+2.70%) on NSE.",
   "watch": "Any finance ministry response, a Cabinet decision and the text of the bill.",
-  "source": "Business Today, updated 18 Dec at 13:15 IST, and Upstox, 18 Dec at 12:49 IST, citing CNBC-TV18. India Today via KhanList for the close.",
+  "source": "Business Today, updated 18 Dec at 13:15 IST, and Upstox, 18 Dec at 12:49 IST, citing CNBC-TV18. NSE’s Friday equity file for the close.",
   "source_url": "https://www.businesstoday.in/markets/stocks/story/boi-pnb-union-bank-indian-bank-sbi-shares-surge-on-fdi-limit-hike-report-key-details-574293-2026-12-18",
   "last": 1082.8,
   "prev": 1074.0,
   "pct": 0.82
+ },
+ {
+  "symbol": "BPCL",
+  "name": "Bharat Petroleum Corporation",
+  "tags": [
+   "Tax dispute"
+  ],
+  "impact": "High",
+  "headline": "BPCL discloses notices proposing ₹3,306.03 crore in penalties",
+  "detail": "BPCL said it received five Tamil Nadu VAT show-cause notices dated 8 December over petrol and diesel sales to other oil companies in FY21–FY25. The company intends to object to the proposed penalties by 29 December. The adjudicating authority scheduled a hearing for 30 December at 15:00 IST.",
+  "watch": "BPCL’s response, the 30 December hearing and any adjudication order.",
+  "source": "BPCL NSE filing, 18 Dec at 16:37:59 IST",
+  "source_url": "https://archives.nseindia.com/corporate/BPCL26_18122026163714_stexinimationtaxscn181226sd.pdf",
+  "last": null,
+  "prev": null,
+  "pct": null
  },
  {
   "symbol": "SHRIRAMFIN",
@@ -132,23 +148,6 @@
   "pct": -0.26
  },
  {
-  "symbol": "ADANIENSOL",
-  "name": "Adani Energy Solutions",
-  "tags": [
-   "Deal",
-   "Renewable power"
-  ],
-  "impact": "High",
-  "headline": "Adani Energy signs 2,500 MW West Bengal power agreement",
-  "detail": "Adani Energy Solutions said wholly owned Powerpulse Trading Solutions signed a 25-year agreement with West Bengal State Electricity Distribution Company at about 12:21 IST on Friday. The agreement covers 2,500 MW of round-the-clock renewable power, including a 750 MW greenshoe option. The exchange posted the filing at 12:47 IST. The company announced the award on 21 November.",
-  "watch": "Company disclosures on the scheduled supply start and capacity rollout.",
-  "source": "Adani Energy Solutions NSE filing, 18 Dec at 12:47:01 IST",
-  "source_url": "https://archives.nseindia.com/corporate/ADANITRANS_18122026124650_AESL_-_SE_Intimation.pdf",
-  "last": 1313.0,
-  "prev": 1327.1,
-  "pct": -1.06
- },
- {
   "symbol": "INDIGO",
   "name": "InterGlobe Aviation (IndiGo)",
   "tags": [
@@ -156,10 +155,10 @@
    "Media report"
   ],
   "headline": "Airport slot proposal adds to the IndiGo–Adani watch",
-  "detail": "Reuters reported on Friday that a 14 December aviation ministry proposal would reserve up to 5% of slots at busy airports for new airlines and could reduce incumbents’ peak-time slots if needed. The proposal has yet to take effect. Reuters separately reported preliminary talks between Adani Group and IndiGo co-founder Rakesh Gangwal about a possible new airline. NSE sought clarification from Adani Enterprises at 11:18 IST and InterGlobe Aviation at 11:22 IST on Friday. The exchange announcements reviewed showed the requests without company replies. IndiGo ended 2.30% lower, India Today reported.",
+  "detail": "Reuters reported on Friday that a 14 December aviation ministry proposal would reserve up to 5% of slots at busy airports for new airlines and could reduce incumbents’ peak-time slots if needed. The proposal has yet to take effect. Reuters separately reported preliminary talks between Adani Group and IndiGo co-founder Rakesh Gangwal about a possible new airline. NSE sought clarification from Adani Enterprises at 11:18 IST and InterGlobe Aviation at 11:22 IST on Friday. The exchange announcements reviewed showed the requests without company replies. IndiGo closed at ₹5,582.00 (−2.24%) on NSE.",
   "watch": "Company replies and any final civil aviation ministry decision on the slot proposal.",
   "impact": "High",
-  "source": "Reuters, 18 Dec, citing a civil aviation ministry letter dated 14 Dec, and NSE news verification notices at 11:18 and 11:22 IST on 18 Dec. India Today via KhanList for the close.",
+  "source": "Reuters, 18 Dec, citing a civil aviation ministry letter dated 14 Dec, and NSE news verification notices at 11:18 and 11:22 IST on 18 Dec. NSE’s Friday equity file for the close.",
   "source_url": "https://www.reuters.com/world/india/india-mulls-easing-airport-slot-rules-new-airlines-document-shows-2026-12-18/",
   "last": 5710.0,
   "prev": 5800.0,
@@ -173,10 +172,10 @@
    "Trading limits"
   ],
   "impact": "High",
-  "headline": "BSE trades about 7% higher after revising transaction charges",
-  "detail": "BSE was up 7% at 12:30 IST on Friday, Business Standard reported. Its notices raise charges for Sensex and Bankex options by 9.2% to ₹3,550 per crore of premium turnover from ₹3,250, effective 1 January 2027. The cash-market charge falls 20% to ₹300 per crore per side from ₹375 for specified equity groups, excluding taxes. BSE also revised charges for trading-member message-rate limits.",
+  "headline": "BSE rises 9.21% after revising transaction charges",
+  "detail": "BSE closed at ₹4,317.10 (+9.21%) on NSE on Friday. Its notices raise charges for Sensex and Bankex options by 9.2% to ₹3,550 per crore of premium turnover from ₹3,250, effective 1 January 2027. The cash-market charge falls 20% to ₹300 per crore per side from ₹375 for specified equity groups, excluding taxes. BSE also revised charges for trading-member message-rate limits.",
   "watch": "The 1 January 2027 fee changes and the start of trading under revised message-rate limits in the week of 4 January.",
-  "source": "BSE notices 20261217-21, 20261217-22 and 20261217-23, filed with NSE on 17 Dec at 18:14:51 IST. Upstox, 18 Dec at 09:54 IST, for the old charges. Business Standard live blog, 18 Dec, for the 12:30 IST share move.",
+  "source": "BSE notices 20261217-21, 20261217-22 and 20261217-23, filed with NSE on 17 Dec at 18:14:51 IST. Upstox, 18 Dec at 09:54 IST, for the old charges. NSE’s Friday equity file for the close.",
   "source_url": "https://nsearchives.nseindia.in/corporate/BSE1_17122026181430_NSEIntimation.pdf",
   "last": 3953.0,
   "prev": 4038.0,
