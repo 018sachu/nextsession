@@ -1,16 +1,5 @@
 [
  {
-  "id": "e-michigan-final-dec18",
-  "date": "2026-12-18",
-  "day": "Fri 18 Dec",
-  "time_ist": "20:30",
-  "event": "University of Michigan publishes final December US consumer sentiment and inflation expectations",
-  "affects": "US Treasury yields, the dollar and global equity futures after the Indian close.",
-  "priority": "Medium",
-  "source": "University of Michigan Surveys of Consumers",
-  "source_url": "https://www.sca.isr.umich.edu/"
- },
- {
   "id": "e-us-witching-dec18",
   "date": "2026-12-18",
   "day": "Fri 18 Dec",
