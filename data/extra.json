@@ -428,13 +428,18 @@
    "date": "2026-12-17",
    "dii": 1350.49,
    "fii": 1472.66
+  },
+  {
+   "date": "2026-12-18",
+   "fii": 4126.17,
+   "dii": -150.79
   }
  ],
  "flows_src": {
-  "name": "December totals through 17 Dec (provisional; 17 Dec and 14 Dec from NSE; prior dates from CNBC-TV18, Quantsapp and Tapetide)",
-  "url": "https://www.nseindia.com/api/fiidiiTradeReact",
-  "mtd_fii": 5013.94,
-  "mtd_dii": 24957.0
+  "name": "December totals through 18 Dec (provisional; 18, 17 and 14 Dec from NSE; prior dates from CNBC-TV18, Quantsapp and Tapetide)",
+  "url": "https://www.nseindia.in/api/fiidiiTradeReact",
+  "mtd_fii": 9140.11,
+  "mtd_dii": 24806.21
  },
  "movers": [
   {
@@ -756,15 +761,15 @@
    "id": "dxy",
    "group": "Global macro",
    "name": "US dollar index",
-   "level": 106.126,
-   "change": 0.081,
-   "change_pct": 0.08,
+   "level": 106.138,
+   "change": 0.093,
+   "change_pct": 0.09,
    "good_when": "down",
-   "as_of": "18 Dec, 17:53 IST (Friday session quote)",
+   "as_of": "18 Dec, 18:46 IST (Friday session quote)",
    "note": "Yahoo Finance dollar index quote versus its previous close.",
    "source": "Yahoo Finance",
    "source_url": "https://finance.yahoo.com/quote/DX-Y.NYB/",
-   "quote_at": "2026-12-18T17:53:18+05:30"
+   "quote_at": "2026-12-18T18:46:08+05:30"
   },
   {
    "id": "gold",
@@ -783,15 +788,15 @@
    "id": "usvix",
    "group": "Global macro",
    "name": "US VIX",
-   "level": 20.7,
-   "change": 0.32,
-   "change_pct": 1.57,
+   "level": 20.77,
+   "change": 0.39,
+   "change_pct": 1.91,
    "good_when": "down",
-   "as_of": "18 Dec, 17:48 IST (Friday session quote)",
+   "as_of": "18 Dec, 18:41 IST (Friday session quote)",
    "note": "Change versus Thursday’s 20.38 reading.",
    "source": "Yahoo Finance",
    "source_url": "https://finance.yahoo.com/quote/%5EVIX/",
-   "quote_at": "2026-12-18T17:48:16+05:30"
+   "quote_at": "2026-12-18T18:41:01+05:30"
   },
   {
    "id": "es-dec",

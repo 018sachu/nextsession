@@ -2,18 +2,18 @@
  {
   "id": "t-close-dec17",
   "priority": "High",
-  "headline": "Nifty ends up 0.27% on Friday as PSU banks jump",
-  "what": "Friday’s final NSE files show the Nifty 50 at 25,728.55 (+0.27%) and Nifty Bank at 63,909.60 (+0.52%). The Nifty traded between 25,543.30 and 25,819.60 and fell 0.75% over the week. Nifty PSU Bank rose 3.13%, Pharma 1.48% and IT 1.35%. Midcap 100 rose 0.57%, Smallcap 100 rose 0.83%, and India VIX fell 5.44% to 13.39. The Sensex closed at 83,654.40 (+0.08%), Reuters reported. NSE’s equity file shows SBI +2.70%, Sun Pharma +4.62%, IndiGo −2.24%, Axis Bank −1.70% and ICICI Bank −1.40%. Shriram Finance replaces Trent in the Sensex at Monday’s open. FTSE Russell’s quarterly India index changes take effect after Friday’s close. NSE’s dated 18 December file restricted Ambuja Cements, Bandhan Bank, Kaynes Technology, Manappuram Finance and SAIL to trades that reduced existing derivatives positions on Friday. Monday’s list and Friday’s position-limit file are pending. Provisional cash flows still cover Thursday 17 December, with foreign buying of ₹1,472.66 crore and domestic buying of ₹1,350.49 crore.",
+  "headline": "Five stocks stay in Monday’s F&O ban as foreign buying rises",
+  "what": "Friday’s final NSE files show the Nifty 50 at 25,728.55 (+0.27%) and Nifty Bank at 63,909.60 (+0.52%). The Nifty traded between 25,543.30 and 25,819.60 and fell 0.75% over the week. Nifty PSU Bank rose 3.13%, Pharma 1.48% and IT 1.35%. Midcap 100 rose 0.57%, Smallcap 100 rose 0.83%, and India VIX fell 5.44% to 13.39. The Sensex closed at 83,654.40 (+0.08%), Reuters reported. NSE’s equity file shows SBI +2.70%, Sun Pharma +4.62%, IndiGo −2.24%, Axis Bank −1.70% and ICICI Bank −1.40%. Shriram Finance replaces Trent in the Sensex at Monday’s open. FTSE Russell’s quarterly India index changes take effect after Friday’s close. NSE’s dated 21 December list restricts Ambuja Cements, Bandhan Bank, Kaynes Technology, Manappuram Finance and SAIL to trades that reduce existing stock-derivative positions on Monday. LIC Housing Finance (93.90%) and APL Apollo Tubes (90.33%) were above 90% of their market-wide position limits at Friday’s close and were outside Monday’s ban. Friday’s provisional cash data show foreign institutions bought a net ₹4,126.17 crore and domestic institutions sold a net ₹150.79 crore.",
   "who": "Nifty 50, Nifty Bank, Shriram Finance, Trent and index-tracking funds.",
   "why": "The Nifty recovered on Friday but finished below the prior week’s level. The Sensex and FTSE changes take effect before Monday’s trading.",
-  "watch": "Monday’s dated NSE F&O restriction file, Friday’s provisional cash flows, and volumes in stocks affected by index changes.",
+  "watch": "Monday’s opening volumes after index changes and updated position-limit readings for LIC Housing Finance and APL Apollo Tubes.",
   "symbols": "NIFTY, BANKNIFTY, SENSEX, SHRIRAMFIN, TRENT",
-  "source": "NSE’s 18 Dec final index and equity files and dated ban list. Reuters for the Sensex close. BSE Index Services and FTSE Russell for index changes.",
-  "source_url": "https://nsearchives.nseindia.com/content/indices/ind_close_all_18122026.csv",
-  "event_time": "Fri 18 Dec (NSE close); Mon 21 Dec (index changes in effect)",
+  "source": "NSE’s 21 Dec ban list, 18 Dec final index, equity and position-limit files, and Friday’s provisional cash data. Reuters for the Sensex close. BSE Index Services and FTSE Russell for index changes.",
+  "source_url": "https://nsearchives.nseindia.com/content/fo/fo_secban.csv",
+  "event_time": "Fri 18 Dec (NSE close and provisional cash data); Mon 21 Dec (ban and index changes in effect)",
   "section": "top",
   "rank": 1,
-  "updated": "Fri 18 Dec 2026, 17:07 IST"
+  "updated": "Fri 18 Dec 2026, 18:58 IST"
  },
  {
   "id": "t-psb-fdi-dec18",
@@ -53,15 +53,15 @@
   "rank": 3,
   "priority": "High",
   "headline": "RBI minutes explain the 6% rate decision as BOJ hikes",
-  "what": "RBI minutes released on Friday explain the December 4 decision to raise the repo rate by 50 basis points to 6%. Five members backed that increase. Nagesh Kumar preferred 25 basis points to give October’s increase time to work through the economy and protect the recovery in private investment. Ram Singh backed the larger hike but favoured a neutral stance so the committee could assess the cumulative 75 basis points of tightening since October. Governor Sanjay Malhotra cited widening price pressures and a resilient economy, and said future decisions would depend on incoming data. The next MPC meeting is scheduled for 3–5 February 2027. The Bank of Japan raised its policy rate by 25 basis points to 1.50% in a 7–2 vote, effective Monday. Governor Kazuo Ueda said further moves would be decided meeting by meeting. The ECB raised its deposit rate to 2.75%, effective 23 December, while the Bank of England held at 4%. At 17:48 IST, European indices were FTSE 100 10,641.49 (+0.43%), DAX 25,364.94 (+0.75%), CAC 40 8,124.43 (+0.62%). At about 15:56 IST, S&P 500 futures were down 0.23% and Nasdaq-100 futures 0.51%, with Micron 5.4% lower in premarket trading after its quarterly update, Reuters reported. Friday’s US options expiry covers about $7.6 trillion of notional value, the largest so far, Bloomberg reported, citing Citigroup. Accenture’s quarterly revenue was $19.44 billion and it retained its 3–6% annual local-currency revenue growth range. China’s December one- and five-year loan prime rates are due Monday. The previous readings were 3.00% and 3.50%.",
+  "what": "RBI minutes released on Friday explain the December 4 decision to raise the repo rate by 50 basis points to 6%. Five members backed that increase. Nagesh Kumar preferred 25 basis points to give October’s increase time to work through the economy and protect the recovery in private investment. Ram Singh backed the larger hike but favoured a neutral stance so the committee could assess the cumulative 75 basis points of tightening since October. Governor Sanjay Malhotra cited widening price pressures and a resilient economy, and said future decisions would depend on incoming data. The next MPC meeting is scheduled for 3–5 February 2027. The Bank of Japan raised its policy rate by 25 basis points to 1.50% in a 7–2 vote, effective Monday. Governor Kazuo Ueda said further moves would be decided meeting by meeting. The ECB raised its deposit rate to 2.75%, effective 23 December, while the Bank of England held at 4%. At 18:41 IST, European indices were FTSE 100 10,626.02 (+0.28%), DAX 25,308.40 (+0.53%), CAC 40 8,110.88 (+0.45%). At 18:45 IST, The Wall Street Journal reported Nasdaq futures down 0.4%, S&P 500 futures down 0.1% and Dow futures up 0.1%, after Micron’s quarterly update. Friday’s US options expiry covers about $7.6 trillion of notional value, the largest so far, Bloomberg reported, citing Citigroup. Accenture’s quarterly revenue was $19.44 billion and it retained its 3–6% annual local-currency revenue growth range. China’s December one- and five-year loan prime rates are due Monday. The previous readings were 3.00% and 3.50%.",
   "who": "Indian banks, rate-sensitive shares, the rupee and Indian IT.",
   "why": "The RBI minutes give the rationale for December’s larger increase and show how members differ on future policy guidance. Japan’s increase and China’s Monday rate review add context for Asian markets.",
   "watch": "Indian yields and the rupee at Monday’s open, China’s 06:30 IST loan prime rate release and Friday’s US cash close.",
   "symbols": "BANKNIFTY, NIFTY, NIFTY IT, USDINR",
-  "source": "RBI MPC minutes, 18 Dec. Bank of Japan policy statement and Reuters for overseas decisions and US futures. Yahoo Finance for Europe. Bloomberg via Swissinfo for US options expiry and Accenture’s filing for earnings.",
+  "source": "RBI MPC minutes, 18 Dec. Bank of Japan policy statement and Reuters for overseas decisions. The Wall Street Journal for US futures at 18:45 IST. Yahoo Finance for Europe. Bloomberg via Swissinfo for US options expiry and Accenture’s filing for earnings.",
   "source_url": "https://rbidocs.rbi.org.in/rdocs/PressRelease/PDFs/PR17437BDA26C4FBF24156900344C567F53B9F.PDF",
   "event_time": "Fri 18 Dec, 17:00 IST (RBI minutes). Mon 21 Dec (BOJ rate change and China LPR)",
-  "updated": "Fri 18 Dec 2026, 18:05 IST"
+  "updated": "Fri 18 Dec 2026, 18:58 IST"
  },
  {
   "id": "t-trade-dec18",
@@ -149,14 +149,14 @@
   "rank": 3,
   "priority": "High",
   "headline": "BPCL discloses tax notices and Belrise agrees acquisition",
-  "what": "BPCL disclosed five Tamil Nadu VAT show-cause notices proposing ₹3,306.03 crore in penalties over petrol and diesel sales to other oil companies in FY21–FY25. It plans to file objections by 29 December, with a hearing on 30 December at 15:00 IST. Belrise agreed to acquire Audeline, the parent of Spain’s AE Group, from CAPZA through its UK subsidiary. Completion is subject to closing conditions and approvals. Cohance said the US FDA classified its September inspection of the Jaggaiahpet API plant as Official Action Indicated. The company said the plant remains operating and that US sales attributable to it represented less than 2% of FY26 consolidated revenue. Alembic Pharmaceuticals disclosed final US FDA approval for generic riociguat tablets for certain forms of pulmonary hypertension. Jubilant Pharmova’s subsidiary Jubilant Biosys named Marcel Velterop as chief executive.",
+  "what": "BPCL disclosed five Tamil Nadu VAT show-cause notices proposing ₹3,306.03 crore in penalties over petrol and diesel sales to other oil companies in FY21–FY25. It plans to file objections by 29 December, with a hearing on 30 December at 15:00 IST. Belrise agreed to acquire Audeline, the parent of Spain’s AE Group, from CAPZA through its UK subsidiary. Completion is subject to closing conditions and approvals. Cohance said the US FDA classified its September inspection of the Jaggaiahpet API plant as Official Action Indicated. The company said the plant remains operating and that US sales attributable to it represented less than 2% of FY26 consolidated revenue. Alembic Pharmaceuticals disclosed final US FDA approval for generic riociguat tablets for certain forms of pulmonary hypertension. Jubilant Pharmova’s subsidiary Jubilant Biosys named Marcel Velterop as chief executive. Belrise later disclosed a corporate guarantee covering payment obligations of up to €90.82 million for the Audeline acquisition. It describes the guarantee as a contingent liability.",
   "who": "BPCL, Belrise Industries, Cohance Lifesciences, Alembic Pharmaceuticals and Jubilant Pharmova.",
   "why": "The notices propose a penalty that remains under adjudication. The acquisition would expand Belrise’s aerospace business, and the inspection finding raises regulatory scrutiny at one Cohance plant.",
   "watch": "BPCL’s 30 December hearing, Belrise’s closing conditions and any follow-up from the US FDA.",
   "symbols": "BPCL, BELRISE, COHANCE, APLLTD, JUBLPHARMA",
-  "source": "NSE filings from BPCL (16:37:59 IST), Belrise (16:35:43 IST) and Cohance (16:43:09 IST), 18 Dec. Alembic and Jubilant NSE filings at 17:06:55 and 17:56:08 IST.",
-  "source_url": "https://archives.nseindia.com/corporate/BPCL26_18122026163714_stexinimationtaxscn181226sd.pdf",
-  "event_time": "Fri 18 Dec, 16:35–17:56 IST (NSE filing timestamps)",
-  "updated": "Fri 18 Dec 2026, 18:05 IST"
+  "source": "NSE filings from BPCL (16:37:59 IST), Belrise (16:35:43 IST) and Cohance (16:43:09 IST), 18 Dec. Alembic and Jubilant NSE filings at 17:06:55 and 17:56:08 IST. Belrise’s separate NSE guarantee filing at 18:25:06 IST.",
+  "source_url": "https://archives.nseindia.com/corporate/BELRISE_18122026182456_Belrise_Intimation_of_CG_To_Audeline_Shareholders_18122026.pdf",
+  "event_time": "Fri 18 Dec, 16:35–18:25 IST (NSE filing timestamps)",
+  "updated": "Fri 18 Dec 2026, 18:58 IST"
  }
 ]
