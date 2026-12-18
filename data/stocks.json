@@ -51,6 +51,23 @@
   "pct": -0.45
  },
  {
+  "symbol": "BOSCHLTD",
+  "name": "Bosch Limited",
+  "tags": [
+   "Bonus issue",
+   "Stock split"
+  ],
+  "impact": "Medium",
+  "headline": "Bosch gets exchange go-ahead in principle for 3-for-1 bonus",
+  "detail": "Bosch reported at 14:45 IST that NSE and BSE granted conditional in-principle approval for the issue of up to 442,441,500 bonus shares, three for each post-split share. Shareholders approved the 5-for-1 split and 3-for-1 bonus in the 17 December postal ballot. The record date for both actions is 23 December.",
+  "watch": "The 23 December record date and the exchanges’ final listing notices.",
+  "source": "Bosch NSE filing, 18 Dec at 14:45:51 IST, and earlier record-date and voting-results filings.",
+  "source_url": "https://archives.nseindia.com/corporate/BOSCHLTD2025_18122026144527_letter2SE18122026sign.pdf",
+  "last": null,
+  "prev": null,
+  "pct": null
+ },
+ {
   "symbol": "ADANIENSOL",
   "name": "Adani Energy Solutions",
   "tags": [
@@ -117,23 +134,6 @@
   "last": 5710.0,
   "prev": 5800.0,
   "pct": -1.55
- },
- {
-  "symbol": "ADANIENT",
-  "name": "Adani Enterprises",
-  "tags": [
-   "Aviation",
-   "Media report"
-  ],
-  "headline": "Adani Group explores an airline with IndiGo’s co-founder, Reuters reports",
-  "detail": "Reuters reported on Thursday evening that Adani Group is in exploratory talks with Rakesh Gangwal and intends to keep a majority of any airline venture. Adani Enterprises runs Mumbai airport, and limits on airport operators owning airlines are a hurdle. BSE has also asked for a response, Business Standard reported. NSE requested clarification at 11:18 IST and showed the reply as pending at noon.",
-  "watch": "Any company clarification and the government’s decision on airport and airline cross-ownership.",
-  "impact": "High",
-  "source": "Business Today, 17 Dec at 19:55 IST, citing Reuters. Business Standard, 18 Dec at 11:50 IST, for the BSE request. NSE corporate announcements, 18 Dec at 11:18 IST.",
-  "source_url": "https://www.businesstoday.in/latest/corporate/story/adani-in-talks-with-indigo-co-founder-rakesh-gangwal-to-launch-new-airline-report-574137-2026-12-17",
-  "last": 2401.7,
-  "prev": 2423.9,
-  "pct": -0.92
  },
  {
   "symbol": "PAYTM",

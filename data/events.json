@@ -157,12 +157,12 @@
   "id": "e-winter-session-dec21",
   "date": "2026-12-21",
   "day": "Mon 21 Dec",
-  "time_ist": "Session starts",
-  "event": "Parliament’s two-week Winter Session opens, with a banking governance bill reported to raise the PSU bank foreign investment cap",
-  "affects": "Public sector banks and Nifty Bank",
+  "time_ist": "11:00 scheduled",
+  "event": "Parliament’s Winter Session opens, with the Banking Corporate Governance Reforms Bill listed",
+  "affects": "Public sector banks and Nifty Bank. A higher foreign investment ceiling is reported and awaits published bill text.",
   "priority": "Medium",
-  "source": "Upstox, 18 Dec, citing CNBC-TV18",
-  "source_url": "https://upstox.com/news/market-news/stocks/sbi-union-bank-shares-jump-as-report-on-higher-foreign-investment-limit-lifts-psu-bank-stocks/article-205273/"
+  "source": "Government of India circular, 7 Dec, for the sitting dates and times. PTI, citing the Rajya Sabha bulletin, for the bills listed.",
+  "source_url": "https://mowr.nic.in/core/Circulars/2026/Parliament_07-12-2026_9.pdf"
  },
  {
   "id": "e-sensex-dec21-effective",
@@ -262,6 +262,17 @@
   "priority": "Medium",
   "source": "Indian Oil NSE filing, 17 Dec at 12:14 IST",
   "source_url": "https://nsearchives.nseindia.in/corporate/IOC_17122026121407_2026_12_17_Reg_29_Intimation_of_Board_Meeting_Int_Div_26_27_S.pdf"
+ },
+ {
+  "id": "e-bosch-record-dec23",
+  "date": "2026-12-23",
+  "day": "Wed 23 Dec",
+  "time_ist": "Record date",
+  "event": "Bosch record date for the 5-for-1 split and 3-for-1 bonus",
+  "affects": "Bosch equity shares. Check the exchange circular for any derivatives adjustments.",
+  "priority": "Medium",
+  "source": "Bosch’s record-date notice dated 27 Nov and 18 Dec exchange approval filing",
+  "source_url": "https://www.bosch.in/media/our_company/shareholder_information/2026/l2serecorddateintimationupdated.pdf"
  },
  {
   "id": "e-christmas",
