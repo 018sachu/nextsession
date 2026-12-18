@@ -58,10 +58,10 @@
    "Media report"
   ],
   "headline": "IndiGo co-founder in talks with Adani on a rival airline, Reuters reports",
-  "detail": "Reuters reported on Thursday evening that Rakesh Gangwal is in exploratory talks with Adani Group about a new Indian airline. He could take an equity stake, with Adani keeping a majority. Nothing is final. Business Today puts his IndiGo holding at 4.53%. IndiGo fell as much as 4.4% to ₹5,454 on NSE on Friday and was at ₹5,480 at 10:23 IST, Business Standard reported, also citing higher crude.",
+  "detail": "Reuters reported on Thursday evening that Rakesh Gangwal is in exploratory talks with Adani Group about a new Indian airline. He could take an equity stake, with Adani keeping a majority. Nothing is final. Business Today puts his IndiGo holding at 4.53%. IndiGo fell as much as 4.4% to ₹5,454 on NSE on Friday and was at ₹5,480 at 10:23 IST, Business Standard reported, also citing higher crude. NSE requested clarification at 11:22 IST and showed the reply as pending at noon.",
   "watch": "Any exchange clarification and disclosures on Gangwal’s remaining stake.",
   "impact": "High",
-  "source": "Business Today, 17 Dec at 19:55 IST, citing Reuters; Business Standard, 18 Dec at 10:44 IST, for Friday’s trade",
+  "source": "Business Today, 17 Dec at 19:55 IST, citing Reuters; Business Standard, 18 Dec at 10:44 IST, for Friday’s trade NSE corporate announcements, 18 Dec at 11:22 IST.",
   "source_url": "https://www.businesstoday.in/latest/corporate/story/adani-in-talks-with-indigo-co-founder-rakesh-gangwal-to-launch-new-airline-report-574137-2026-12-17",
   "last": 5710.0,
   "prev": 5800.0,
@@ -75,10 +75,10 @@
    "Media report"
   ],
   "headline": "Adani Group explores an airline with IndiGo’s co-founder, Reuters reports",
-  "detail": "Reuters reported on Thursday evening that Adani Group is in exploratory talks with Rakesh Gangwal and intends to keep a majority of any airline venture. Adani Enterprises runs Mumbai airport, and limits on airport operators owning airlines are a hurdle.",
+  "detail": "Reuters reported on Thursday evening that Adani Group is in exploratory talks with Rakesh Gangwal and intends to keep a majority of any airline venture. Adani Enterprises runs Mumbai airport, and limits on airport operators owning airlines are a hurdle. NSE requested clarification at 11:18 IST and showed the reply as pending at noon.",
   "watch": "Any company clarification and the government’s decision on airport and airline cross-ownership.",
   "impact": "High",
-  "source": "Business Today, 17 Dec at 19:55 IST, citing Reuters",
+  "source": "Business Today, 17 Dec at 19:55 IST, citing Reuters NSE corporate announcements, 18 Dec at 11:18 IST.",
   "source_url": "https://www.businesstoday.in/latest/corporate/story/adani-in-talks-with-indigo-co-founder-rakesh-gangwal-to-launch-new-airline-report-574137-2026-12-17",
   "last": 2401.7,
   "prev": 2423.9,
@@ -169,22 +169,20 @@
   "pct": -1.34
  },
  {
-  "symbol": "PATANJALI",
-  "name": "Patanjali Foods",
+  "symbol": "TVSMOTOR",
+  "name": "TVS Motor Company",
   "tags": [
-   "Buyback",
-   "Board meeting",
-   "Short build-up"
+   "Deal"
   ],
-  "impact": "High",
-  "headline": "Patanjali Foods hits a 52-week low after ₹965 crore buyback plan",
-  "detail": "Patanjali Foods reached ₹299.20 and closed at ₹313.00, down 5.15%, in NSE’s final 17 December equity bhavcopy. The board approved an open-market buyback on 16 December of up to ₹965 crore at a maximum ₹400 per share. At those limits, it would cover about 2.41 crore shares, or 2.22% of paid-up capital. The company’s filing excludes promoters and people in control. It says the company must use at least 75% of the buyback amount, with at least 40% of the maximum in the first half of the 66-working-day window. NiftyTrader’s scan shows its open interest rose 12.88% on Thursday.",
-  "watch": "The public announcement with the buyback’s start date, due within two working days of the board’s decision.",
-  "source": "Patanjali Foods’ 16 Dec NSE buyback filing at 21:13 IST and final NSE equity bhavcopy for 17 Dec. NiftyTrader, 17 Dec, for the open-interest change.",
-  "source_url": "https://nsearchives.nseindia.in/corporate/RUCHI_16122026211313_Outcome.pdf",
-  "last": 313.0,
-  "prev": 330.0,
-  "pct": -5.15
+  "impact": "Medium",
+  "headline": "TVS Motor closes its 44.64% stake purchase in Times Cricket",
+  "detail": "TVS Motor says its 44.64% purchase in Times Cricket LLP closed on 17 December. Times Cricket and its consortium partners completed their acquisition of Royal Challengers Sports on the same date.",
+  "watch": "Any TVS Motor disclosure on how it will account for the stake.",
+  "source": "TVS Motor NSE filing, 18 Dec at 11:15:24 IST",
+  "source_url": "https://archives.nseindia.com/corporate/TVSMOTOR_18122026111448_TVSM_Completion_SD.pdf",
+  "last": null,
+  "prev": null,
+  "pct": null
  },
  {
   "symbol": "SAIL",
