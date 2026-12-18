@@ -12,9 +12,9 @@
   "watch": "Check the dated 21 December NSE securities-in-ban file.",
   "source": "NSE F&O ban file for 18 Dec and NSE Clearing’s 17 Dec position-limit file.",
   "source_url": "https://nsearchives.nseindia.com/content/fo/fo_secban.csv",
-  "last": 152.65,
-  "prev": 151.06,
-  "pct": 1.05
+  "last": 154.38,
+  "prev": 152.65,
+  "pct": 1.13
  },
  {
   "symbol": "SBIN",
@@ -29,9 +29,9 @@
   "watch": "Any finance ministry response, a Cabinet decision and the text of the bill.",
   "source": "Business Today, updated 18 Dec at 13:15 IST, and Upstox, 18 Dec at 12:49 IST, citing CNBC-TV18. NSE’s Friday equity file for the close.",
   "source_url": "https://www.businesstoday.in/markets/stocks/story/boi-pnb-union-bank-indian-bank-sbi-shares-surge-on-fdi-limit-hike-report-key-details-574293-2026-12-18",
-  "last": 1082.8,
-  "prev": 1074.0,
-  "pct": 0.82
+  "last": 1112.0,
+  "prev": 1082.8,
+  "pct": 2.7
  },
  {
   "symbol": "BPCL",
@@ -45,9 +45,9 @@
   "watch": "BPCL’s response, the 30 December hearing and any adjudication order.",
   "source": "BPCL NSE filing, 18 Dec at 16:37:59 IST",
   "source_url": "https://archives.nseindia.com/corporate/BPCL26_18122026163714_stexinimationtaxscn181226sd.pdf",
-  "last": null,
-  "prev": null,
-  "pct": null
+  "last": 297.2,
+  "prev": 295.3,
+  "pct": 0.64
  },
  {
   "symbol": "SHRIRAMFIN",
@@ -61,9 +61,9 @@
   "watch": "Volume and index-tracker activity around the opening.",
   "source": "BSE Index Services notice, 20 Nov",
   "source_url": "https://www.bseindices.com/Downloads/MediaRelease/Reconstitutionofindices20112026_20262011.pdf",
-  "last": 871.6,
-  "prev": 887.9,
-  "pct": -1.84
+  "last": 889.0,
+  "prev": 871.6,
+  "pct": 2.0
  },
  {
   "symbol": "TRENT",
@@ -77,9 +77,9 @@
   "watch": "Volume and index-tracker activity around the opening.",
   "source": "BSE Index Services notice, 20 Nov",
   "source_url": "https://www.bseindices.com/Downloads/MediaRelease/Reconstitutionofindices20112026_20262011.pdf",
-  "last": 3221.0,
-  "prev": 3155.3,
-  "pct": 2.08
+  "last": 3195.9,
+  "prev": 3221.0,
+  "pct": -0.78
  },
  {
   "symbol": "LUPIN",
@@ -93,9 +93,9 @@
   "watch": "Competition approval and completion updates.",
   "source": "Lupin NSE filing, 18 Dec at 15:38:27 IST",
   "source_url": "https://archives.nseindia.com/corporate/Lupin2_18122026153711_SE_Intimation_with_PR_Sale_of_Subsidiary.pdf",
-  "last": 2202.1,
-  "prev": 2151.0,
-  "pct": 2.38
+  "last": 2285.0,
+  "prev": 2202.1,
+  "pct": 3.76
  },
  {
   "symbol": "INDHOTEL",
@@ -109,9 +109,9 @@
   "watch": "Further proceedings on the property-tax challenge.",
   "source": "Indian Hotels NSE filing, 18 Dec at 15:56:39 IST",
   "source_url": "https://archives.nseindia.com/corporate/bakhtawar_irani_tajhotels_com_18122026155619_Reg_30_Disclosure_Litigation.pdf",
-  "last": 892.3,
-  "prev": 907.0,
-  "pct": -1.62
+  "last": 904.7,
+  "prev": 892.3,
+  "pct": 1.39
  },
  {
   "symbol": "SUNPHARMA",
@@ -126,9 +126,9 @@
   "watch": "Refinancing of the bridge loan due in October 2027 and disclosures on integrating Organon.",
   "source": "Business Standard, 18 Dec, updated 13:07 IST",
   "source_url": "https://www.business-standard.com/markets/news/sun-pharma-surges-5-hits-new-high-market-cap-crosses-5-trn-beats-hul-126121800389_1.html",
-  "last": 2075.0,
-  "prev": 2084.3,
-  "pct": -0.45
+  "last": 2170.8,
+  "prev": 2075.0,
+  "pct": 4.62
  },
  {
   "symbol": "BOSCHLTD",
@@ -143,9 +143,9 @@
   "watch": "The 23 December record date and the exchanges’ final listing notices.",
   "source": "Bosch NSE filing, 18 Dec at 14:45:51 IST, and earlier record-date and voting-results filings.",
   "source_url": "https://archives.nseindia.com/corporate/BOSCHLTD2025_18122026144527_letter2SE18122026sign.pdf",
-  "last": 57950.0,
-  "prev": 58100.0,
-  "pct": -0.26
+  "last": 59100.0,
+  "prev": 57950.0,
+  "pct": 1.98
  },
  {
   "symbol": "INDIGO",
@@ -160,9 +160,9 @@
   "impact": "High",
   "source": "Reuters, 18 Dec, citing a civil aviation ministry letter dated 14 Dec, and NSE news verification notices at 11:18 and 11:22 IST on 18 Dec. NSE’s Friday equity file for the close.",
   "source_url": "https://www.reuters.com/world/india/india-mulls-easing-airport-slot-rules-new-airlines-document-shows-2026-12-18/",
-  "last": 5710.0,
-  "prev": 5800.0,
-  "pct": -1.55
+  "last": 5582.0,
+  "prev": 5710.0,
+  "pct": -2.24
  },
  {
   "symbol": "BSE",
@@ -177,9 +177,9 @@
   "watch": "The 1 January 2027 fee changes and the start of trading under revised message-rate limits in the week of 4 January.",
   "source": "BSE notices 20261217-21, 20261217-22 and 20261217-23, filed with NSE on 17 Dec at 18:14:51 IST. Upstox, 18 Dec at 09:54 IST, for the old charges. NSE’s Friday equity file for the close.",
   "source_url": "https://nsearchives.nseindia.in/corporate/BSE1_17122026181430_NSEIntimation.pdf",
-  "last": 3953.0,
-  "prev": 4038.0,
-  "pct": -2.11
+  "last": 4317.1,
+  "prev": 3953.0,
+  "pct": 9.21
  },
  {
   "symbol": "AMBUJACEM",
@@ -194,9 +194,9 @@
   "watch": "Check the dated 21 December NSE securities-in-ban file.",
   "source": "Ambuja NSE filing at 18:47:53 IST on 17 Dec with the NCLT order, NSE 18 Dec ban file and NSE Clearing 17 Dec position limits.",
   "source_url": "https://nsearchives.nseindia.in/corporate/AMBUJACEM_17122026184730_AcL_Disclosure_NCLT_Order_17122026.pdf",
-  "last": 344.85,
-  "prev": 351.0,
-  "pct": -1.75
+  "last": 341.0,
+  "prev": 344.85,
+  "pct": -1.12
  },
  {
   "symbol": "SAIL",
@@ -211,9 +211,9 @@
   "watch": "Check the dated 21 December NSE securities-in-ban file.",
   "source": "NSE F&O ban file for 18 Dec and NSE Clearing’s 17 Dec position-limit file.",
   "source_url": "https://nsearchives.nseindia.com/content/fo/fo_secban.csv",
-  "last": 153.95,
-  "prev": 154.49,
-  "pct": -0.35
+  "last": 157.17,
+  "prev": 153.95,
+  "pct": 2.09
  },
  {
   "symbol": "KAYNES",
@@ -227,9 +227,9 @@
   "watch": "Check the dated 21 December NSE securities-in-ban file.",
   "source": "NSE F&O ban file for 18 Dec and NSE Clearing’s 17 Dec position-limit file.",
   "source_url": "https://nsearchives.nseindia.com/content/fo/fo_secban.csv",
-  "last": 2595.9,
-  "prev": 2605.0,
-  "pct": -0.35
+  "last": 2624.9,
+  "prev": 2595.9,
+  "pct": 1.12
  },
  {
   "symbol": "MANAPPURAM",
@@ -243,8 +243,8 @@
   "watch": "Check the dated 21 December NSE securities-in-ban file.",
   "source": "NSE F&O ban file for 18 Dec and NSE Clearing’s 17 Dec position-limit file.",
   "source_url": "https://nsearchives.nseindia.com/content/fo/fo_secban.csv",
-  "last": 252.5,
-  "prev": 257.0,
-  "pct": -1.75
+  "last": 255.0,
+  "prev": 252.5,
+  "pct": 0.99
  }
 ]
