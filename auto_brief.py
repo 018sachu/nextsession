@@ -47,7 +47,7 @@ UA = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.3
       "Accept": "*/*", "Accept-Language": "en-IN,en;q=0.9"}
 MAX_BYTES = 8_000_000
 
-SLOTS_TRADING = ["06:30", "08:30", "12:30", "17:30", "20:45"]
+SLOTS_TRADING = ["06:30", "08:30", "12:30", "14:30", "17:30", "20:45", "22:45"]
 SLOTS_CLOSED = ["10:00", "19:00"]
 OTHER_WRITER_HOURS = 18   # leave stories written by a person or another tool alone for this long
 STORY_MAX_HOURS = 80      # hide stories older than this (covers Friday evening to Monday's close)
@@ -870,7 +870,7 @@ def main() -> int:
         sebi = safely("SEBI", update_sebi, load("regulatory.json"), now)
         if sebi:
             save("regulatory.json", sebi)
-        b["next_refresh"] = "Prices several times a day; news about five times on trading days"
+        b["next_refresh"] = "Prices several times a day; news about seven times on trading days"
         b["calendar_note"] = f"The next NSE trading session is {session:%A} {session.day} {session:%B}."
 
     if b.get("news_at") and (force or not other):   # every run, so it follows the closing prices as soon as NSE publishes them

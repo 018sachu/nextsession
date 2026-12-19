@@ -6,7 +6,7 @@
 <meta name="description" content="NextSession: a pre-open briefing for NIFTY and BANK NIFTY traders. Overnight cues, key levels, F&amp;O positioning, flows and the week's events.">
 <link rel="canonical" href="https://brief.nextsession.in/">
 <meta name="referrer" content="no-referrer">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-vfTTmtS/ZoxmnM8qQIiNv/UESK5cOYIEoYsjgwFNIEk='; style-src 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'none'; base-uri 'none'; form-action 'none'; object-src 'none'; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-nur8KILP0CI6UQyVSAOJoU5ruzus8VVJ05NTsp+1OHQ='; style-src 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'none'; base-uri 'none'; form-action 'none'; object-src 'none'; upgrade-insecure-requests">
 <title>NextSession · Pre-open briefing</title>
 <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%2230%22%20height%3D%2230%22%20viewBox%3D%220%200%2030%2030%22%3E%3Crect%20width%3D%2230%22%20height%3D%2230%22%20rx%3D%228%22%20fill%3D%22%23e6f5c8%22/%3E%3Cpath%20d%3D%22M6%2020l6-6%204%204%208-9%22%20fill%3D%22none%22%20stroke%3D%22%2300463c%22%20stroke-width%3D%223%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22/%3E%3Ccircle%20cx%3D%2224%22%20cy%3D%229%22%20r%3D%222.6%22%20fill%3D%22%23ff6f59%22/%3E%3C/svg%3E">
 <style>
@@ -521,7 +521,7 @@ footer a:hover{color:var(--g)}
       <p><b>Medium</b>: a meaningful overnight move or a sector update worth monitoring.</p>
       <p><b>Background</b>: repeat coverage or items with little direct bearing. Several reports of one event are merged into one card.</p>
       <h2 style="margin-top:36px">When it's published</h2>
-      <p>News is refreshed about five times on trading days, from early morning to evening, and twice a day otherwise. Prices refresh more often. On weekends and holidays the brief targets the next session on the NSE calendar.</p>
+      <p>News is refreshed about seven times on trading days, from early morning to late evening, and twice a day otherwise. Prices refresh more often. On weekends and holidays the brief targets the next session on the NSE calendar.</p>
     </div>
     <div>
       <h2>Where the numbers come from</h2>
@@ -568,7 +568,7 @@ const cls = (v, inv) => v == null || v === 0 ? '' : ((v > 0) !== !!inv ? 'up' : 
 
 const b = D.brief[0];
 const evs = D.events.slice().sort((a, c) => a.date.localeCompare(c.date));
-const pageUpdated = "Sat 19 Dec 2026, 13:32 IST"; // 2b274a86efe96eb5449f206de3a2ba2071d2e4329b64513e2b66bd4564f451d7
+const pageUpdated = "Sat 19 Dec 2026, 17:05 IST"; // bef5d38ecfe377f764746e7af173c128aee143bdb7be7478bef01e37c04938dc
 $('prep').textContent = pageUpdated;
 const newsAt = b.news_updated_at || D.stories.map((s) => s.updated).sort((a, c) => (Date.parse(String(c).replace(' IST', '')) || 0) - (Date.parse(String(a).replace(' IST', '')) || 0))[0];
 if (newsAt) $('newsat').textContent = 'News as of ' + newsAt + '.';
