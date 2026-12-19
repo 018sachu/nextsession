@@ -1,3 +1,5 @@
+# Runs the whole NextSession brief without Claude or ChatGPT. auto_brief.py adds news (summaries by Gemini's free
+# tier, using the GEMINI_API_KEY secret), the F&O ban list, flows, commodities and the calendar.
 # Fills NextSession's market data (indices, charts, VIX, options, futures, movers, stock prices) from NSE's
 # public end-of-day files, rebuilds index.html and pushes. Replaces the Kite connector, whose login expired daily.
 #
@@ -15,18 +17,23 @@ on:
     - cron: "17 13 * * 1-5" # 18:47 IST, after NSE's bhavcopies are out
     - cron: "17 15 * * 1-5" # 20:47 IST, in case they were late
   workflow_dispatch:
+    inputs:
+      news:
+        description: Refresh the news now, even if it was updated recently
+        type: boolean
+        default: false
 
 permissions:
   contents: write
 
 concurrency:
   group: market
-  cancel-in-progress: true
+  cancel-in-progress: false
 
 jobs:
   market:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 25
     steps:
       - uses: actions/checkout@v4
         with:
@@ -37,16 +44,20 @@ jobs:
           python-version: "3.12"
 
       - name: Update market data and publish
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          NEWS: ${{ inputs.news && '--news' || '' }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           for attempt in 1 2 3; do
             git fetch -q origin main && git reset -q --hard origin/main   # start from the latest briefing
-            python3 market_data.py
-            python3 global_cues.py
-            python3 brief_meta.py
+            # one source failing must not stop the others; health.yml reports anything that stays stale
+            python3 market_data.py || echo "::warning::NSE end-of-day data not refreshed"
+            python3 global_cues.py || echo "::warning::global cues not refreshed"
+            python3 auto_brief.py $NEWS || echo "::warning::news and flows not refreshed"
             python3 build.py
-            git add data/brief.json data/cues.json data/market.json data/extra.json data/stocks.json fo_symbols.txt index.html _headers
+            git add data/*.json fo_symbols.txt index.html _headers
             if git diff --cached --quiet; then echo "market data unchanged"; exit 0; fi
             git commit -q -m "Market data: $(python3 -c "import json;print(json.load(open('data/market.json'))['snapshot'])")"
             if git push -q origin HEAD:main; then echo "published"; exit 0; fi

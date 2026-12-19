@@ -388,13 +388,13 @@ footer a:hover{color:var(--g)}
   </div></div>
   <div class="band" style="padding-bottom:0"><div class="wrap">
     <h2>Positioning at a glance</h2>
-    <p class="sub">What derivatives, flows and breadth said at Friday's close.</p>
+    <p class="sub">What derivatives, flows and breadth said at the last close.</p>
     <div class="glance" id="glance"></div>
   </div></div>
   <div class="band"><div class="wrap two">
     <div>
       <h2>Top 5 things to know</h2>
-      <p class="sub">Ranked by likely impact on NIFTY and BANK NIFTY, then by timing.</p>
+      <p class="sub">Ranked by likely impact on NIFTY and BANK NIFTY, then by timing. <span id="newsat"></span></p>
       <ol class="top" id="toplist"></ol>
     </div>
     <div>
@@ -403,7 +403,7 @@ footer a:hover{color:var(--g)}
       <div class="cards" id="soon" style="grid-template-columns:minmax(0,1fr)"></div>
       <p><a href="#calendar">Full calendar →</a></p>
       <h2 style="margin-top:36px">F&amp;O stocks in focus</h2>
-      <p class="sub">Stock-specific moves to watch at the open.</p>
+      <p class="sub">Stock-specific moves to watch at the open. <span class="stkat"></span></p>
       <ul class="mini" id="stkmini"></ul>
       <p><a href="#stocks">All stocks in focus →</a></p>
     </div>
@@ -424,7 +424,7 @@ footer a:hover{color:var(--g)}
           <dt>Provisional</dt><dd>A same-day figure reported right after trading ends. The final number can differ a little: a few paise for the rupee, sometimes more for FII/DII flows, whose final figures come later.</dd>
           <dt>Half-day</dt><dd>The market closed early, as US markets do the day after Thanksgiving. Fewer traders take part, so a big move on a half-day is a weaker signal than the same move on a full day.</dd>
           <dt>Close</dt><dd>The last price of that market's most recent session, in its own time zone.</dd>
-          <dt>GIFT Nifty (Dec futures)</dt><dd>NIFTY futures traded in GIFT City almost round the clock. It normally sits 85–105 points above the NIFTY index, so compare it with that gap, not with the index alone, to judge the likely open.</dd>
+          <dt>GIFT Nifty futures</dt><dd>NIFTY futures traded in GIFT City almost round the clock. It normally sits 85–105 points above the NIFTY index, so compare it with that gap, not with the index alone, to judge the likely open.</dd>
           <dt>— in Level</dt><dd>Only the percentage change was available from the source.</dd>
           <dt>Colours</dt><dd>Green means good for Indian markets, red means bad. A fall in crude, the dollar or the rupee rate (USD/INR) shows green; a rise shows red.</dd>
           <dt>Max pain</dt><dd>The strike price where option buyers as a group would lose the most at expiry. The index sometimes drifts towards it near expiry, but that's a tendency, not a rule.</dd>
@@ -448,7 +448,7 @@ footer a:hover{color:var(--g)}
       <div class="mv" id="movers"></div>
     </div>
     <div>
-      <h2>FII and DII flows, November</h2>
+      <h2>FII and DII flows, <span id="flowmon"></span></h2>
       <p class="sub">Daily net buying (+) or selling (−) in the cash market, ₹ crore, NSE provisional.</p>
       <div class="legend"><span><i style="background:var(--g)"></i>FII/FPI</span><span><i style="background:var(--coral)"></i>DII</span></div>
       <div class="fig2" id="flowfig" role="img"></div>
@@ -467,7 +467,7 @@ footer a:hover{color:var(--g)}
   <div class="phead band"><div class="wrap"><h1>F&amp;O positioning</h1><p>Open interest by strike shows where option writers have built positions: heavy call OI above spot often acts as resistance, heavy put OI below as support. Max pain is the strike where option buyers as a group would lose the most at expiry.</p></div></div>
   <div class="band" id="stocks"><div class="wrap">
     <h2>F&amp;O stocks in focus</h2>
-    <p class="sub">Stocks in the F&amp;O segment with news, positioning or index events that could drive a bigger move in the next session. Prices are the last close.</p>
+    <p class="sub">Stocks in the F&amp;O segment with news, positioning or index events that could drive a bigger move in the next session. Prices are the last close. <span class="stkat"></span></p>
     <div class="regf" role="group" aria-label="Filter stocks"><button type="button" data-s="all" aria-pressed="true">All</button><button type="button" data-s="High" aria-pressed="false">High impact</button><button type="button" data-s="ban" aria-pressed="false">F&amp;O ban</button><button type="button" data-s="news" aria-pressed="false">News &amp; events</button><button type="button" data-s="oi" aria-pressed="false">OI build-up</button></div>
     <div class="stk" id="stklist"></div>
   </div></div>
@@ -483,7 +483,7 @@ footer a:hover{color:var(--g)}
     </div>
     <div>
       <h2>Index futures</h2>
-      <p class="sub">Premium over spot and open interest for the December contracts.</p>
+      <p class="sub">Premium over spot and open interest for the near-month contracts.</p>
       <div class="scroll"><table><thead><tr><th>Contract</th><th class="num">Last</th><th class="num">Change</th><th class="num">Premium</th><th class="num">OI</th></tr></thead><tbody id="futbody"></tbody></table></div>
       <p class="sub" style="margin-top:14px" id="fnoasof"></p>
     </div>
@@ -521,12 +521,12 @@ footer a:hover{color:var(--g)}
       <p><b>Medium</b>: a meaningful overnight move or a sector update worth monitoring.</p>
       <p><b>Background</b>: repeat coverage or items with little direct bearing. Several reports of one event are merged into one card.</p>
       <h2 style="margin-top:36px">When it's published</h2>
-      <p>An evening brief after the Indian close, and a pre-open refresh that adds overnight and early-morning updates. On weekends and holidays it targets the next session on the NSE calendar.</p>
+      <p>News is refreshed about five times on trading days, from early morning to evening, and twice a day otherwise. Prices refresh more often. On weekends and holidays the brief targets the next session on the NSE calendar.</p>
     </div>
     <div>
       <h2>Where the numbers come from</h2>
       <p id="foot"></p>
-      <p>Every news item and cue links to its source with the time of the event and of the last update. Figures are a snapshot and don't update between briefs.</p>
+      <p>Every news item and cue links to its source with the time of the event and of the last update. Prices and figures come straight from the source. News summaries are written by an AI model from the linked item, so check the source before relying on them.</p>
       <p class="sub">This is market information, not investment advice.</p>
     </div>
   </div></div>
@@ -570,6 +570,9 @@ const b = D.brief[0];
 const evs = D.events.slice().sort((a, c) => a.date.localeCompare(c.date));
 const pageUpdated = "__PAGE_UPDATED__";
 $('prep').textContent = pageUpdated;
+const newsAt = b.news_updated_at || D.stories.map((s) => s.updated).sort((a, c) => (Date.parse(String(c).replace(' IST', '')) || 0) - (Date.parse(String(a).replace(' IST', '')) || 0))[0];
+if (newsAt) $('newsat').textContent = 'News as of ' + newsAt + '.';
+if (b.stock_news_updated_at) document.querySelectorAll('.stkat').forEach((e) => { e.textContent = 'List as of ' + b.stock_news_updated_at + '. ' + (b.ban_note || ''); });
 if (b.headline) $('hero').textContent = b.headline; // written by each briefing run (RUNBOOK section 4)
 
 const idx = Object.fromEntries(D.indices.map((r) => [r.symbol, r]));
@@ -590,7 +593,7 @@ $('figs').innerHTML = [
   ['NIFTY 50', f2(n.last), n.pct, false, 'vs prev close'],
   ['BANK NIFTY', f2(idx['NIFTY BANK'].last), idx['NIFTY BANK'].pct, false],
   ['India VIX', f2(idx['INDIA VIX'].last), idx['INDIA VIX'].pct, true],
-  ['GIFT Nifty (Dec)', f2(cue.gift.level), cue.gift.change_pct, false],
+  ['GIFT Nifty', f2(cue.gift.level), cue.gift.change_pct, false],
   ['Brent, $/bbl', f2(cue.brent.level), cue.brent.change_pct, true],
   ['USD/INR', f2(cue.usdinr.level), cue.usdinr.change_pct, true]
 ].map(([k, v, c, inv]) => `<div><span class="k">${k}</span><span class="v">${v}</span><br><span class="c ${cls(c, inv)}">${pct(c)}</span></div>`).join('');
@@ -624,7 +627,7 @@ const ro = new ResizeObserver(() => { chart(figN, D.nifty.slice(-30), LN, true);
 ro.observe(figN); ro.observe(figB);
 
 const card = (s, i, num) => `<li id="story-${esc(s.id)}">${num ? `<span class="n">${i + 1}</span>` : '<span></span>'}<div><h3>${esc(s.headline)}<span class="chip ${esc(s.priority)}">${esc(s.priority)}</span></h3><dl class="w">${[['What happened', s.what], ['Who is affected', s.who], ['Why it matters', s.why], ['When to watch', s.watch]].filter((x) => x[1]).map(([k, v]) => `<dt>${k}</dt><dd>${esc(v)}</dd>`).join('')}</dl><div class="src">Source: ${link(s.source_url, s.source)} · Event: ${esc(s.event_time)} · Updated: ${esc(s.updated)}</div></div></li>`;
-$('toplist').innerHTML = D.stories.filter((s) => s.section === 'top').sort((a, c) => a.rank - c.rank).map((s, i) => card(s, i, true)).join('');
+$('toplist').innerHTML = D.stories.filter((s) => s.section === 'top').sort((a, c) => a.rank - c.rank).map((s, i) => card(s, i, true)).join('') || '<li><span></span><p class="sub">No fresh headlines right now. Prices and positioning on this page are still current.</p></li>';
 $('bglist').innerHTML = D.stories.filter((s) => s.section === 'background').sort((a, c) => a.rank - c.rank).map((s, i) => card(s, i, false)).join('');
 
 let grp = null;
@@ -673,7 +676,7 @@ const oiBlock = (el, o) => {
   <p class="sub" style="margin-top:10px">OI in lakh units (contracts × lot size). PCR covers ${esc(o.pcr_note)}.</p>`;
 };
 oiBlock($('oi-nifty'), X2.deriv.nifty); oiBlock($('oi-bank'), X2.deriv.bank);
-$('futbody').innerHTML = [X2.deriv.nifty, X2.deriv.bank].map((o) => { const c = (o.fut.last - o.fut.prev) / o.fut.prev * 100; return `<tr><td>${esc(o.fut.label)}</td><td class="num">${f2(o.fut.last)}</td><td class="num ${cls(c)}">${pct(c)}</td><td class="num">+${f2(o.fut.last - o.spot)}</td><td class="num">${lakh(o.fut.oi)}</td></tr>`; }).join('');
+$('futbody').innerHTML = [X2.deriv.nifty, X2.deriv.bank].map((o) => { const c = (o.fut.last - o.fut.prev) / o.fut.prev * 100; return `<tr><td>${esc(o.fut.label)}</td><td class="num">${f2(o.fut.last)}</td><td class="num ${cls(c)}">${pct(c)}</td><td class="num">${o.fut.last >= o.spot ? '+' : ''}${f2(o.fut.last - o.spot)}</td><td class="num">${lakh(o.fut.oi)}</td></tr>`; }).join('');
 $('fnoasof').textContent = 'NSE F&O bhavcopy: ' + X2.deriv.as_of + '. Premium = futures last price − index close.';
 
 const mv = X2.movers.slice().sort((a, c) => c.pct - a.pct), adv = mv.filter((m) => m.pct > 0).length, dec = mv.filter((m) => m.pct < 0).length, unch = mv.length - adv - dec;
@@ -682,8 +685,10 @@ const mvt = (title, rows) => `<div><h3 style="font:600 16px 'Inter Tight',sans-s
 $('movers').innerHTML = mvt('Top gainers', mv.slice(0, 5)) + mvt('Top losers', mv.slice(-5).reverse());
 
 const fl = X2.flows, fx = $('flowfig');
-$('flowstat').innerHTML = `<div><span class="k">FII, November to date</span><span class="v up">${crore(X2.flows_src.mtd_fii)}</span></div><div><span class="k">DII, November to date</span><span class="v dn">${crore(X2.flows_src.mtd_dii)}</span></div><div><span class="k">FII net-buying days</span><span class="v">${fl.filter((r) => r.date !== '2026-11-08' && r.fii > 0).length} of ${fl.filter((r) => r.date !== '2026-11-08').length}</span><small style="color:var(--mute);font-size:12px">Regular November sessions (excludes the 8 Nov Muhurat hour).</small></div>`;
-fx.setAttribute('aria-label', 'Daily FII and DII net flows in November');
+const flowMon = new Date(fl[fl.length - 1].date + 'T00:00:00Z').toLocaleDateString('en-IN', {month: 'long', timeZone: 'UTC'});
+$('flowmon').textContent = flowMon;
+$('flowstat').innerHTML = `<div><span class="k">FII, ${flowMon} to date</span><span class="v ${cls(X2.flows_src.mtd_fii)}">${crore(X2.flows_src.mtd_fii)}</span></div><div><span class="k">DII, ${flowMon} to date</span><span class="v ${cls(X2.flows_src.mtd_dii)}">${crore(X2.flows_src.mtd_dii)}</span></div><div><span class="k">FII net-buying days</span><span class="v">${fl.filter((r) => r.fii > 0).length} of ${fl.length}</span><small style="color:var(--mute);font-size:12px">${flowMon} sessions so far.</small></div>`;
+fx.setAttribute('aria-label', 'Daily FII and DII net flows in ' + flowMon);
 const drawFlows = () => { const W = fx.clientWidth, H = fx.clientHeight; if (!W) return; const m = {t: 10, r: 6, b: 24, l: 52};
   const mxv = Math.max(...fl.map((r) => Math.max(Math.abs(r.fii), Math.abs(r.dii)))), lim = Math.ceil(mxv / 5000) * 5000;
   const Y = (v) => m.t + (lim - v) * (H - m.t - m.b) / (2 * lim), bw = (W - m.l - m.r) / fl.length, w = Math.max(2, bw * 0.36);
@@ -711,9 +716,9 @@ const N = X2.deriv.nifty, tn = otm(N);
 $('glance').innerHTML = [
   ['NIFTY put-call ratio', N.pcr.toFixed(2), 'Weekly expiry, ' + N.expiry.split(' (')[0] + '. Below 0.7 means call writing dominates.'],
   ['NIFTY max pain', f0(N.max_pain), 'Spot ' + f2(N.spot) + '; call wall ' + f0(tn.call.strike) + ', put base ' + f0(tn.put.strike) + '.'],
-  ['NIFTY futures premium', '+' + f2(N.fut.last - N.spot), 'Dec contract over spot.'],
+  ['NIFTY futures premium', (N.fut.last >= N.spot ? '+' : '') + f2(N.fut.last - N.spot), 'Near-month contract over spot.'],
   ['India VIX', X2.vix[X2.vix.length - 1].close.toFixed(2), '30-session range ' + Math.min(...X2.vix.map((r) => r.close)).toFixed(1) + '–' + Math.max(...X2.vix.map((r) => r.close)).toFixed(1) + '.'],
-  ['FII, November to date', crore(X2.flows_src.mtd_fii), 'DII ' + crore(X2.flows_src.mtd_dii) + '.'],
+  ['FII, ' + flowMon + ' to date', crore(X2.flows_src.mtd_fii), 'DII ' + crore(X2.flows_src.mtd_dii) + '.'],
   ['NIFTY 50 breadth', adv + ' / ' + dec, 'Stocks up / down in the last session.']
 ].map(([k, v, n]) => `<div><span class="k">${k}</span><span class="v">${v}</span><small>${esc(n)}</small></div>`).join('') + `<div style="grid-column:1/-1;border-right:0"><a href="#fno">Open the F&amp;O page →</a> &nbsp;·&nbsp; <a href="#stocks">${(D.stocks || []).length} F&amp;O stocks in focus →</a> &nbsp;·&nbsp; <a href="#sebi">${(D.regulatory || []).filter((r) => r.impact === 'High').length} high-impact SEBI updates →</a></div>`;
 
