@@ -3,12 +3,17 @@
   "session": "Mon 21 Dec 2026",
   "session_date": "2026-12-21",
   "run": "Weekend brief",
-  "prepared_at": "Sat 19 Dec 2026, 11:36 IST",
-  "next_refresh": "Refreshed every hour, 24/7, weekends included",
-  "calendar_note": "The next NSE trading session is Monday 21 December. NSE’s dated ban file restricts Ambuja Cements, Bandhan Bank, Kaynes Technology, Manappuram Finance and SAIL to reducing existing stock-derivative positions on Monday. The exchange has published Friday’s final derivatives and position-limit files and its provisional cash figures. GIFT Nifty and overseas rows show their source quote times. NSE is closed on Friday 25 December.",
+  "prepared_at": "Sat 19 Dec 2026, 13:31 IST",
+  "next_refresh": "Prices several times a day; news about five times on trading days",
+  "calendar_note": "The next NSE trading session is Monday 21 December.",
   "calendar_source": "NSE trading holidays 2026 (circular FAOP71777)",
   "calendar_url": "https://archives.nseindia.com/content/circulars/FAOP71777.pdf",
-  "headline": "PSU banks lead Nifty higher as foreign funds buy ₹4,126 crore",
-  "stock_news_updated_at": "Fri 18 Dec 2026, 23:10 IST"
+  "headline": "Nifty gains 0.27% with PSU banks strongest; foreign funds buy ₹4,126 crore",
+  "stock_news_updated_at": "Sat 19 Dec 2026, 13:31 IST",
+  "news_tried_at": "2026-12-19T08:01:45+00:00",
+  "news_at": "2026-12-19T08:01:45+00:00",
+  "news_by": "gemini",
+  "news_updated_at": "Sat 19 Dec 2026, 13:31 IST",
+  "ban_note": ""
  }
 ]

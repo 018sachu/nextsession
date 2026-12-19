@@ -1,207 +1,105 @@
 [
  {
-  "symbol": "BANDHANBNK",
-  "name": "Bandhan Bank",
+  "symbol": "ASHOKLEY",
+  "name": "Ashok Leyland",
   "tags": [
-   "Management change",
-   "In F&O ban"
+   "Deal"
   ],
   "impact": "High",
-  "headline": "Bandhan Bank remains in Monday’s F&O ban",
-  "detail": "NSE’s 21 December ban list restricts this stock’s derivatives to trades that reduce existing positions on Monday. At the 18 December close, futures-equivalent open interest was 94.11% of its market-wide position limit. Ravindra Gadiyar, head of commercial and retail credit, is due to leave on 10 March 2027.",
-  "watch": "The next dated NSE ban list and position-limit file.",
-  "source": "NSE’s 21 Dec securities-in-ban list and NSE Clearing’s 18 Dec position-limit file.",
-  "source_url": "https://nsearchives.nseindia.com/content/fo/fo_secban.csv",
-  "last": 154.38,
-  "prev": 152.65,
-  "pct": 1.13
+  "headline": "Ashok Leyland: new exchange filing (Deal)",
+  "detail": "Filed with NSE on Sat 19 Dec at 11:09 IST. Subject: Acquisition of 'to be incorporated companies'-XBRL.",
+  "watch": "The filing itself, for the terms and dates.",
+  "source": "NSE corporate filing",
+  "source_url": "https://nsearchives.nseindia.in/corporate/xbrl/REG30_Restructuring_228_WebXMLFile_20261219_110958741.xml",
+  "last": 146.57,
+  "prev": 147.68,
+  "pct": -0.75,
+  "auto": true
  },
  {
-  "symbol": "BSE",
-  "name": "BSE Limited",
+  "symbol": "AUROPHARMA",
+  "name": "Aurobindo Pharma",
   "tags": [
-   "Transaction charges",
-   "Long build-up"
+   "Deal"
   ],
   "impact": "High",
-  "headline": "BSE jumps 9% after raising index options charges",
-  "detail": "BSE will charge ₹3,550 per crore of premium turnover on Sensex and Bankex options from 1 January 2027, up from ₹3,250, and cut its cash charge for specified equity groups to ₹300 per crore from ₹375. Options bring in roughly two-thirds of its revenue, and brokerages put the annualised revenue gain at about 6%, Business Standard reported. Futures open interest rose 7.14% on Friday, Wright Research’s closing data show.",
-  "watch": "Options volumes once the new charges start, and the SEBI board meeting reported for 22 December, where exchange governance may come up.",
-  "source": "Business Standard, 18 Dec at 20:25 IST, for charges and broker estimates. Wright Research, 18 Dec closing data, for open interest.",
-  "source_url": "https://www.business-standard.com/amp/markets/news/bse-shares-surge-over-9-as-brokerages-raise-targets-after-fee-hike-126121800733_1.html",
-  "last": 4317.1,
-  "prev": 3953.0,
-  "pct": 9.21
+  "headline": "Aurobindo Pharma: new exchange filing (Deal)",
+  "detail": "Filed with NSE on Sat 19 Dec at 09:15 IST. Subject: Acquisition.",
+  "watch": "The filing itself, for the terms and dates.",
+  "source": "NSE corporate filing",
+  "source_url": "https://nsearchives.nseindia.in/corporate/AUROPHARMA_19122026091425_LtrToSEsUSAcquisiiton19122026.pdf",
+  "last": 1929.4,
+  "prev": 1916.1,
+  "pct": 0.69,
+  "auto": true
  },
  {
-  "symbol": "PATANJALI",
-  "name": "Patanjali Foods",
+  "symbol": "TECHM",
+  "name": "Tech Mahindra",
   "tags": [
-   "Buyback",
-   "Board decision"
+   "Deal"
   ],
   "impact": "High",
-  "headline": "Patanjali Foods pauses action on ₹965 crore buyback",
-  "detail": "Patanjali Foods’ board directed that no further action be taken under its 16 December open-market buyback approval, which covered up to ₹965 crore at up to ₹400 a share. The board plans to reconsider the terms and disclose the next meeting date. The company cited share-price volatility and the minimum utilisation requirement.",
-  "watch": "The next board meeting date and any revised buyback terms.",
-  "source": "Patanjali Foods NSE filings of 16 Dec and 18 Dec at 22:37:24 IST",
-  "source_url": "https://archives.nseindia.com/corporate/RUCHI_18122026223651_Outcome.pdf",
-  "last": 311.4,
-  "prev": 313.0,
-  "pct": -0.51
- },
- {
-  "symbol": "INDUSINDBK",
-  "name": "IndusInd Bank",
-  "tags": [
-   "Regulatory approval",
-   "Ownership"
-  ],
-  "impact": "High",
-  "headline": "RBI clears Kotak to acquire up to 9.99% of IndusInd Bank",
-  "detail": "IndusInd Bank said the RBI approved Kotak Mahindra Bank to acquire an aggregate holding of up to 9.99% of its paid-up share capital or voting rights. The approval lapses if major shareholding is not acquired within one year of the 18 December letter. The filing confirms regulatory approval. It gives no completed purchase or current holding. Ujjivan Small Finance Bank separately reported RBI approval for Kotak to acquire up to 9.99% in Ujjivan. IndusInd shareholders also approved Priyanka Sinha’s appointment as a non-executive independent director by postal ballot.",
-  "watch": "Any Kotak, IndusInd or Ujjivan shareholding disclosure.",
-  "source": "IndusInd Bank filing posted to NSE at 19:49:20 IST on 18 Dec IndusInd’s separate NSE postal-ballot results at 21:14:51 IST.",
-  "source_url": "https://archives.nseindia.com/corporate/INDUSINDBK3_18122026194854_SE_RBIapproval_Kotak18122026_signed.pdf",
-  "last": 1015.45,
-  "prev": 985.7,
-  "pct": 3.02
- },
- {
-  "symbol": "SBIN",
-  "name": "State Bank of India",
-  "tags": [
-   "Policy",
-   "Media report"
-  ],
-  "impact": "High",
-  "headline": "PSU banks rise on report of a higher foreign investment cap",
-  "detail": "CNBC-TV18 reported that the government plans to propose a 49% foreign investment limit for public sector banks, up from 20%, through a bill in the Winter Session starting 21 December. The government has not confirmed it. State Bank of India rose as much as 1.46% on Friday, Bank of India 3.46% and PNB 2.73%, Business Today reported. Foreign institutions held 11.07% of State Bank of India at the end of September. The stock closed at ₹1,112.00 (+2.70%) on NSE.",
-  "watch": "Any finance ministry response, a Cabinet decision and the text of the bill.",
-  "source": "Business Today, updated 18 Dec at 13:15 IST, and Upstox, 18 Dec at 12:49 IST, citing CNBC-TV18. NSE’s Friday equity file for the close.",
-  "source_url": "https://www.businesstoday.in/markets/stocks/story/boi-pnb-union-bank-indian-bank-sbi-shares-surge-on-fdi-limit-hike-report-key-details-574293-2026-12-18",
-  "last": 1112.0,
-  "prev": 1082.8,
-  "pct": 2.7
- },
- {
-  "symbol": "WAAREEENER",
-  "name": "Waaree Energies",
-  "tags": [
-   "Policy",
-   "Short build-up"
-  ],
-  "impact": "High",
-  "headline": "Waaree drops as rooftop solar scheme stops new applications",
-  "detail": "Waaree Energies’ near-month futures fell 9.39% on Friday while open interest rose 25.39%, Wright Research’s closing data show. The PM Surya Ghar rooftop solar portal stopped taking new applications until slots become available. Angel One cited an official who called the halt temporary. JM Financial also trimmed its target price for the stock.",
-  "watch": "Any ministry statement on when applications reopen, and company comments on orders and pricing.",
-  "source": "Wright Research, 18 Dec closing data, for futures price and open interest. Angel One, 18 Dec, for the portal halt. Business Today, 18 Dec, for JM Financial.",
-  "source_url": "https://www.wrightresearch.in/stocks/fno-oi-analysis/",
-  "last": 2119.0,
-  "prev": 2310.2,
-  "pct": -8.28
- },
- {
-  "symbol": "BPCL",
-  "name": "Bharat Petroleum Corporation",
-  "tags": [
-   "Tax dispute"
-  ],
-  "impact": "High",
-  "headline": "BPCL discloses notices proposing ₹3,306.03 crore in penalties",
-  "detail": "BPCL said it received five Tamil Nadu VAT show-cause notices dated 8 December over petrol and diesel sales to other oil companies in FY21–FY25. The company intends to object to the proposed penalties by 29 December. The adjudicating authority scheduled a hearing for 30 December at 15:00 IST.",
-  "watch": "BPCL’s response, the 30 December hearing and any adjudication order.",
-  "source": "BPCL NSE filing, 18 Dec at 16:37:59 IST",
-  "source_url": "https://archives.nseindia.com/corporate/BPCL26_18122026163714_stexinimationtaxscn181226sd.pdf",
-  "last": 297.2,
-  "prev": 295.3,
-  "pct": 0.64
- },
- {
-  "symbol": "SUNPHARMA",
-  "name": "Sun Pharmaceutical Industries",
-  "tags": [
-   "Credit rating",
-   "Acquisition",
-   "Record high"
-  ],
-  "impact": "High",
-  "headline": "Moody’s assigns Organon a Baa2 issuer rating with stable outlook",
-  "detail": "Sun Pharma rose as much as 5% to ₹2,176.65 on BSE on Friday, a new high, Business Standard reported. The stock has gained 14% in six sessions since the company said on 11 December that it had completed its purchase of Organon, at an enterprise value of $11.75 billion. Its market value was ₹5.2 trillion at 12:28 IST. ICICI Securities puts net debt at 2.3 times EBITDA after the deal. After the close, Sun Pharma disclosed that Moody’s assigned a Baa2 long-term issuer rating with a stable outlook to Organon and withdrew its previous Ba3 corporate family rating. Moody’s cited integration into Sun Pharma, repayment of Organon debt and expected parent support. Kotak Neo also linked Friday’s gains in Sun Pharma and Cipla (+4.54%) to the India–US interim trade pact, which keeps duty-free US access for Indian generics and awaits final signing.",
-  "watch": "Refinancing of the bridge loan due in October 2027 and disclosures on integrating Organon.",
-  "source": "Sun Pharma’s NSE filing at 19:51:08 IST on 18 Dec and Moody’s announcement attached to the filing. Business Standard, 18 Dec at 13:07 IST, for the earlier share move. Kotak Neo, 18 Dec at 17:52 IST, for the trade pact.",
-  "source_url": "https://archives.nseindia.com/corporate/SUNSEC_18122026194647_Intimation_to_SE_SPIL_Organon_Moody_Credit_Rating.pdf",
-  "last": 2170.8,
-  "prev": 2075.0,
-  "pct": 4.62
- },
- {
-  "symbol": "BOSCHLTD",
-  "name": "Bosch Limited",
-  "tags": [
-   "Bonus issue",
-   "Stock split",
-   "Long build-up"
-  ],
-  "impact": "Medium",
-  "headline": "NSE sets Bosch derivatives adjustment for 23 December",
-  "detail": "Bosch reported at 14:45 IST that NSE and BSE granted conditional in-principle approval for the issue of up to 442,441,500 bonus shares, three for each post-split share. Shareholders approved the 5-for-1 split and 3-for-1 bonus in the 17 December postal ballot. The record date for both actions is 23 December. NSE set a combined adjustment factor of 20 and revised lots of 500 for December and 300 from January 2027. Its futures rose 1.11% on Friday with open interest up 9.15%, Wright Research’s closing data show.",
-  "watch": "NSE’s revised strike file due one day before the 23 December effective date.",
-  "source": "NSE circular FAOP78078, 18 Dec, and Bosch’s same-day exchange filing. Wright Research for open interest.",
-  "source_url": "https://nsearchives.nseindia.com/content/circulars/FAOP78078.pdf",
-  "last": 59100.0,
-  "prev": 57950.0,
-  "pct": 1.98
+  "headline": "Tech Mahindra: new exchange filing (Deal)",
+  "detail": "Filed with NSE on Sat 19 Dec at 08:45 IST. Subject: Acquisition.",
+  "watch": "The filing itself, for the terms and dates.",
+  "source": "NSE corporate filing",
+  "source_url": "https://nsearchives.nseindia.in/corporate/TECHM_19122026084445_Pininfarina__SE_Intimation_TenderCompletion_S.pdf",
+  "last": 960.8,
+  "prev": 931.5,
+  "pct": 3.15,
+  "auto": true
  },
  {
   "symbol": "AMBUJACEM",
   "name": "Ambuja Cements",
   "tags": [
-   "Merger approval",
    "In F&O ban"
   ],
-  "impact": "High",
-  "headline": "NCLT sanctions ACC merger and Ambuja remains in F&O ban",
-  "detail": "NSE’s 21 December ban list restricts this stock’s derivatives to trades that reduce existing positions on Monday. At the 18 December close, futures-equivalent open interest was 91.79% of its market-wide position limit. The NCLT’s Ahmedabad bench sanctioned ACC’s merger into Ambuja on Friday. The order provides for 328 Ambuja shares per 100 ACC shares held by eligible shareholders. The earlier Orient Cement order provides for 33 shares per 100 Orient shares. Both schemes take effect after the required steps are complete. Ambuja separately disclosed a GST order for about ₹5.03 crore of tax and ₹5.03 crore of penalty plus interest. It plans to appeal.",
-  "watch": "The effective dates of the ACC and Orient schemes and the next dated NSE ban list.",
-  "source": "NSE’s 21 Dec ban list and NSE Clearing’s 18 Dec position-limit file. Ambuja’s NSE merger filing at 18:27 and GST order filing at 19:17:48 IST on 18 Dec.",
-  "source_url": "https://archives.nseindia.com/corporate/AMBUJACEM_18122026191608_ACL_Penalty_Order_Disclosure_18122026.pdf",
+  "impact": "Medium",
+  "headline": "Ambuja Cements: in the F&O ban for Mon 21 Dec",
+  "detail": "NSE's list for 21 Dec 2026 allows only trades that reduce existing positions in this stock's futures and options.",
+  "watch": "Whether open interest falls below 80% of the market-wide limit, which ends the ban.",
+  "source": "NSE securities-in-ban list",
+  "source_url": "https://nsearchives.nseindia.com/content/fo/fo_secban.csv",
   "last": 341.0,
   "prev": 344.85,
-  "pct": -1.12
+  "pct": -1.12,
+  "auto": true
  },
  {
-  "symbol": "SAIL",
-  "name": "Steel Authority of India",
-  "tags": [
-   "Offer for sale",
-   "In F&O ban"
-  ],
-  "impact": "High",
-  "headline": "Steel Authority of India remains in Monday’s F&O ban",
-  "detail": "NSE’s 21 December ban list restricts this stock’s derivatives to trades that reduce existing positions on Monday. At the 18 December close, futures-equivalent open interest was 109.71% of its market-wide position limit. The government’s offer for sale at a ₹148 floor closed on 11 December.",
-  "watch": "The next dated NSE ban list and position-limit file.",
-  "source": "NSE’s 21 Dec securities-in-ban list and NSE Clearing’s 18 Dec position-limit file.",
-  "source_url": "https://nsearchives.nseindia.com/content/fo/fo_secban.csv",
-  "last": 157.17,
-  "prev": 153.95,
-  "pct": 2.09
- },
- {
-  "symbol": "KAYNES",
-  "name": "Kaynes Technology",
+  "symbol": "BANDHANBNK",
+  "name": "Bandhan Bank",
   "tags": [
    "In F&O ban"
   ],
   "impact": "Medium",
-  "headline": "Kaynes Technology remains in Monday’s F&O ban",
-  "detail": "NSE’s 21 December ban list restricts this stock’s derivatives to trades that reduce existing positions on Monday. At the 18 December close, futures-equivalent open interest was 91.17% of its market-wide position limit.",
-  "watch": "The next dated NSE ban list and position-limit file.",
-  "source": "NSE’s 21 Dec securities-in-ban list and NSE Clearing’s 18 Dec position-limit file.",
+  "headline": "Bandhan Bank: in the F&O ban for Mon 21 Dec",
+  "detail": "NSE's list for 21 Dec 2026 allows only trades that reduce existing positions in this stock's futures and options.",
+  "watch": "Whether open interest falls below 80% of the market-wide limit, which ends the ban.",
+  "source": "NSE securities-in-ban list",
+  "source_url": "https://nsearchives.nseindia.com/content/fo/fo_secban.csv",
+  "last": 154.38,
+  "prev": 152.65,
+  "pct": 1.13,
+  "auto": true
+ },
+ {
+  "symbol": "KAYNES",
+  "name": "Kaynes Technology India",
+  "tags": [
+   "In F&O ban"
+  ],
+  "impact": "Medium",
+  "headline": "Kaynes Technology India: in the F&O ban for Mon 21 Dec",
+  "detail": "NSE's list for 21 Dec 2026 allows only trades that reduce existing positions in this stock's futures and options.",
+  "watch": "Whether open interest falls below 80% of the market-wide limit, which ends the ban.",
+  "source": "NSE securities-in-ban list",
   "source_url": "https://nsearchives.nseindia.com/content/fo/fo_secban.csv",
   "last": 2624.9,
   "prev": 2595.9,
-  "pct": 1.12
+  "pct": 1.12,
+  "auto": true
  },
  {
   "symbol": "MANAPPURAM",
@@ -210,45 +108,133 @@
    "In F&O ban"
   ],
   "impact": "Medium",
-  "headline": "Manappuram Finance remains in Monday’s F&O ban",
-  "detail": "NSE’s 21 December ban list restricts this stock’s derivatives to trades that reduce existing positions on Monday. At the 18 December close, futures-equivalent open interest was 89.32% of its market-wide position limit.",
-  "watch": "The next dated NSE ban list and position-limit file.",
-  "source": "NSE’s 21 Dec securities-in-ban list and NSE Clearing’s 18 Dec position-limit file.",
+  "headline": "Manappuram Finance: in the F&O ban for Mon 21 Dec",
+  "detail": "NSE's list for 21 Dec 2026 allows only trades that reduce existing positions in this stock's futures and options.",
+  "watch": "Whether open interest falls below 80% of the market-wide limit, which ends the ban.",
+  "source": "NSE securities-in-ban list",
   "source_url": "https://nsearchives.nseindia.com/content/fo/fo_secban.csv",
   "last": 255.0,
   "prev": 252.5,
-  "pct": 0.99
+  "pct": 0.99,
+  "auto": true
  },
  {
-  "symbol": "LICHSGFIN",
-  "name": "LIC Housing Finance",
+  "symbol": "SAIL",
+  "name": "Steel Authority of India",
   "tags": [
-   "Near F&O ban"
+   "In F&O ban"
   ],
   "impact": "Medium",
-  "headline": "LIC Housing Finance exceeds 90% of its market-wide limit",
-  "detail": "At the 18 December close, futures-equivalent open interest reached 93.90% of the market-wide position limit. NSE’s dated 21 December ban list excludes LIC Housing Finance.",
-  "watch": "The next dated NSE ban list and position-limit file.",
-  "source": "NSE Clearing 18 Dec market-wide position-limit file and NSE 21 Dec ban list.",
-  "source_url": "https://nsearchives.nseindia.com/archives/nsccl/mwpl/combineoi_18122026.zip",
-  "last": 569.9,
-  "prev": 557.25,
-  "pct": 2.27
+  "headline": "Steel Authority of India: in the F&O ban for Mon 21 Dec",
+  "detail": "NSE's list for 21 Dec 2026 allows only trades that reduce existing positions in this stock's futures and options.",
+  "watch": "Whether open interest falls below 80% of the market-wide limit, which ends the ban.",
+  "source": "NSE securities-in-ban list",
+  "source_url": "https://nsearchives.nseindia.com/content/fo/fo_secban.csv",
+  "last": 157.17,
+  "prev": 153.95,
+  "pct": 2.09,
+  "auto": true
  },
  {
-  "symbol": "APLAPOLLO",
-  "name": "APL Apollo Tubes",
+  "symbol": "ACUTAAS",
+  "name": "Acutaas Chemicals",
   "tags": [
-   "Near F&O ban"
+   "Long build-up"
   ],
   "impact": "Medium",
-  "headline": "APL Apollo Tubes exceeds 90% of its market-wide limit",
-  "detail": "At the 18 December close, futures-equivalent open interest reached 90.33% of the market-wide position limit. NSE’s dated 21 December ban list excludes APL Apollo Tubes.",
-  "watch": "The next dated NSE ban list and position-limit file.",
-  "source": "NSE Clearing 18 Dec market-wide position-limit file and NSE 21 Dec ban list.",
-  "source_url": "https://nsearchives.nseindia.com/archives/nsccl/mwpl/combineoi_18122026.zip",
-  "last": 1650.7,
-  "prev": 1670.0,
-  "pct": -1.16
+  "headline": "Acutaas Chemicals: long build-up as open interest rises 14%",
+  "detail": "On Fri 18 Dec the near-month futures rose 1.8% while futures open interest grew 14.1%.",
+  "watch": "Whether open interest keeps rising in the same direction.",
+  "source": "NSE F&O bhavcopy",
+  "source_url": "https://www.nseindia.com/all-reports-derivatives",
+  "last": 4253.6,
+  "prev": 4208.0,
+  "pct": 1.08,
+  "auto": true
+ },
+ {
+  "symbol": "BSE",
+  "name": "BSE",
+  "tags": [
+   "Long build-up"
+  ],
+  "impact": "Medium",
+  "headline": "BSE: long build-up as open interest rises 7%",
+  "detail": "On Fri 18 Dec the near-month futures rose 9.3% while futures open interest grew 7.1%.",
+  "watch": "Whether open interest keeps rising in the same direction.",
+  "source": "NSE F&O bhavcopy",
+  "source_url": "https://www.nseindia.com/all-reports-derivatives",
+  "last": 4317.1,
+  "prev": 3953.0,
+  "pct": 9.21,
+  "auto": true
+ },
+ {
+  "symbol": "COFORGE",
+  "name": "Coforge",
+  "tags": [
+   "Long build-up"
+  ],
+  "impact": "Medium",
+  "headline": "Coforge: long build-up as open interest rises 7%",
+  "detail": "On Fri 18 Dec the near-month futures rose 2.0% while futures open interest grew 6.5%.",
+  "watch": "Whether open interest keeps rising in the same direction.",
+  "source": "NSE F&O bhavcopy",
+  "source_url": "https://www.nseindia.com/all-reports-derivatives",
+  "last": 2330.0,
+  "prev": 2258.0,
+  "pct": 3.19,
+  "auto": true
+ },
+ {
+  "symbol": "WAAREEENER",
+  "name": "Waaree Energies",
+  "tags": [
+   "Short build-up"
+  ],
+  "impact": "Medium",
+  "headline": "Waaree Energies: short build-up as open interest rises 25%",
+  "detail": "On Fri 18 Dec the near-month futures fell 9.4% while futures open interest grew 25.4%.",
+  "watch": "Whether open interest keeps rising in the same direction.",
+  "source": "NSE F&O bhavcopy",
+  "source_url": "https://www.nseindia.com/all-reports-derivatives",
+  "last": 2119.0,
+  "prev": 2310.2,
+  "pct": -8.28,
+  "auto": true
+ },
+ {
+  "symbol": "RADICO",
+  "name": "Radico Khaitan",
+  "tags": [
+   "Short build-up"
+  ],
+  "impact": "Medium",
+  "headline": "Radico Khaitan: short build-up as open interest rises 13%",
+  "detail": "On Fri 18 Dec the near-month futures fell 3.2% while futures open interest grew 13.2%.",
+  "watch": "Whether open interest keeps rising in the same direction.",
+  "source": "NSE F&O bhavcopy",
+  "source_url": "https://www.nseindia.com/all-reports-derivatives",
+  "last": 4270.0,
+  "prev": 4422.4,
+  "pct": -3.45,
+  "auto": true
+ },
+ {
+  "symbol": "TATAELXSI",
+  "name": "Tata Elxsi",
+  "tags": [
+   "Short build-up"
+  ],
+  "impact": "Medium",
+  "headline": "Tata Elxsi: short build-up as open interest rises 9%",
+  "detail": "On Fri 18 Dec the near-month futures fell 2.0% while futures open interest grew 9.2%.",
+  "watch": "Whether open interest keeps rising in the same direction.",
+  "source": "NSE F&O bhavcopy",
+  "source_url": "https://www.nseindia.com/all-reports-derivatives",
+  "last": 3760.0,
+  "prev": 3798.3,
+  "pct": -1.01,
+  "auto": true
  }
 ]
