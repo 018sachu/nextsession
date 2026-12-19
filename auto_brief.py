@@ -374,8 +374,16 @@ def feed(label, address, sites):
     try:
         root = ET.fromstring(raw.strip())
     except ET.ParseError as e:
-        log(f"{label}: feed not readable: {e}")
-        return None
+        # NSE's feed is sometimes cut off part-way: keep the complete items
+        end = raw.rfind(b"</item>")
+        try:
+            root = ET.fromstring(raw[:end + 7].strip() + b"</channel></rss>") if end > 0 else None
+        except ET.ParseError:
+            root = None
+        if root is None:
+            log(f"{label}: feed not readable: {e}")
+            return None
+        log(f"{label}: feed was cut off, using its complete items")
     out = []
     for it in root.iter("item"):
         title, when = clean(it.findtext("title"), 180), parse_when(it.findtext("pubDate"))

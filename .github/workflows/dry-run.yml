@@ -27,6 +27,27 @@ jobs:
           python3 build.py
           git diff --stat
           python3 health.py || echo "::warning::something is stale, see above"
+      - name: Show the result
+        run: |
+          cat > /tmp/show.py <<'PY'
+          import json, re, sys
+          sys.path.insert(0, ".")
+          import auto_brief as a
+          L = a.load
+          print("BRIEF", json.dumps(L("brief.json")[0], ensure_ascii=False))
+          for s in L("stories.json"): print("STORY", json.dumps(s, ensure_ascii=False))
+          for s in L("stocks.json"): print("STOCK", json.dumps(s, ensure_ascii=False))
+          for r in L("cues.json") + L("extra.json")["extra_cues"]: print("CUE", r["id"], r["level"], r["change"], r["change_pct"], r["as_of"], r["source"])
+          print("FLOWS", L("extra.json")["flows"][-2:], L("extra.json")["flows_src"])
+          print("HOL", L("holidays.json"))
+          for e in L("events.json"): print("EVENT", e["id"], e["date"], e["time_ist"], e["event"])
+          for r in L("regulatory.json")[:4]: print("REG", r["date"], r["title"], r["impact"], r.get("auto"))
+          for f in a.NEWS_FEEDS + [("SEBI", a.SEBI_FEED, ("sebi.gov.in",)), ("NSE", a.NSE_FILINGS, ("nseindia.com",))]:
+              got = a.feed(*f)
+              print("FEED", f[0], f[1][-30:], None if got is None else len(got))
+              for g in (got or [])[:3]: print("   ITEM", g["when"], g["title"][:90], "|", g["text"][:160], "|", g["url"][-90:])
+          PY
+          python3 /tmp/show.py
       - uses: actions/upload-artifact@v4
         with:
           name: preview
