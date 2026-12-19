@@ -1,16 +1,5 @@
 [
  {
-  "id": "e-nse-kyc-dec19",
-  "date": "2026-12-19",
-  "day": "Sat 19 Dec",
-  "time_ist": "Effective date",
-  "event": "NSE trading and square-off block takes effect for covered KYC statuses outside the extension",
-  "affects": "Affected PANs in the On-Hold, Not Available or Demise statuses under NSE’s 7 December circular",
-  "priority": "High",
-  "source": "NSE circular NSE/ISC/78046",
-  "source_url": "https://nsearchives.nseindia.in/content/circulars/ISC78046.pdf"
- },
- {
   "id": "e-china-lpr-dec21",
   "date": "2026-12-21",
   "day": "Mon 21 Dec",
