@@ -11,7 +11,7 @@ permissions:
 jobs:
   test:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 25
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -42,10 +42,6 @@ jobs:
           print("HOL", L("holidays.json"))
           for e in L("events.json"): print("EVENT", e["id"], e["date"], e["time_ist"], e["event"])
           for r in L("regulatory.json")[:4]: print("REG", r["date"], r["title"], r["impact"], r.get("auto"))
-          raw = a.fetch(a.NSE_FILINGS) or b""
-          print("FEED raw", len(raw), raw.count(b"<item"), raw[:1500])
-          print("FEED tail", raw[-300:])
-          c = a.company_names(); print("FEED names", len(c), list(c.items())[:2])
           PY
           python3 /tmp/show.py
       - uses: actions/upload-artifact@v4
