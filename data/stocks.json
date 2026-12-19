@@ -1,5 +1,39 @@
 [
  {
+  "symbol": "PATANJALI",
+  "name": "Patanjali Foods",
+  "tags": [
+   "Results"
+  ],
+  "impact": "High",
+  "headline": "Patanjali Foods: new exchange filing (Results)",
+  "detail": "Filed with NSE on Sat 19 Dec at 18:06 IST. Subject: Outcome of Board Meeting-XBRL.",
+  "watch": "The filing itself, for the terms and dates.",
+  "source": "NSE corporate filing",
+  "source_url": "https://nsearchives.nseindia.in/corporate/xbrl/OUTCOME_17681_WebXMLFile_20261219_180628581.xml",
+  "last": 311.4,
+  "prev": 313.0,
+  "pct": -0.51,
+  "auto": true
+ },
+ {
+  "symbol": "KOTAKBANK",
+  "name": "Kotak Mahindra Bank",
+  "tags": [
+   "Results"
+  ],
+  "impact": "High",
+  "headline": "Kotak Mahindra Bank: new exchange filing (Results)",
+  "detail": "Filed with NSE on Sat 19 Dec at 14:08 IST. Subject: Outcome of Board Meeting.",
+  "watch": "The filing itself, for the terms and dates.",
+  "source": "NSE corporate filing",
+  "source_url": "https://nsearchives.nseindia.in/corporate/KMBLTAB_19122026140648_KMBLBMOutcomeDec2026.pdf",
+  "last": 520.85,
+  "prev": 518.9,
+  "pct": 0.38,
+  "auto": true
+ },
+ {
   "symbol": "ASHOKLEY",
   "name": "Ashok Leyland",
   "tags": [
@@ -31,23 +65,6 @@
   "last": 1929.4,
   "prev": 1916.1,
   "pct": 0.69,
-  "auto": true
- },
- {
-  "symbol": "TECHM",
-  "name": "Tech Mahindra",
-  "tags": [
-   "Deal"
-  ],
-  "impact": "High",
-  "headline": "Tech Mahindra: new exchange filing (Deal)",
-  "detail": "Filed with NSE on Sat 19 Dec at 08:45 IST. Subject: Acquisition.",
-  "watch": "The filing itself, for the terms and dates.",
-  "source": "NSE corporate filing",
-  "source_url": "https://nsearchives.nseindia.in/corporate/TECHM_19122026084445_Pininfarina__SE_Intimation_TenderCompletion_S.pdf",
-  "last": 960.8,
-  "prev": 931.5,
-  "pct": 3.15,
   "auto": true
  },
  {
@@ -136,6 +153,74 @@
   "auto": true
  },
  {
+  "symbol": "BANKBARODA",
+  "name": "Bank of Baroda",
+  "tags": [
+   "Management change"
+  ],
+  "impact": "Medium",
+  "headline": "Bank of Baroda: new exchange filing (Management change)",
+  "detail": "Filed with NSE on Sat 19 Dec at 19:07 IST. Subject: Change in Directors/KMP/SMP/Auditor/RTA.",
+  "watch": "The filing itself, for the terms and dates.",
+  "source": "NSE corporate filing",
+  "source_url": "https://nsearchives.nseindia.in/corporate/xbrl/CIM_1583_WebXMLFile_20261219_190749581.xml",
+  "last": 303.0,
+  "prev": 291.15,
+  "pct": 4.07,
+  "auto": true
+ },
+ {
+  "symbol": "BANKINDIA",
+  "name": "Bank of India",
+  "tags": [
+   "Management change"
+  ],
+  "impact": "Medium",
+  "headline": "Bank of India: new exchange filing (Management change)",
+  "detail": "Filed with NSE on Sat 19 Dec at 18:31 IST. Subject: Change in Directors/KMP/SMP/Auditor/RTA.",
+  "watch": "The filing itself, for the terms and dates.",
+  "source": "NSE corporate filing",
+  "source_url": "https://nsearchives.nseindia.in/corporate/xbrl/CIM_1600_WebXMLFile_20261219_183149252.xml",
+  "last": 171.99,
+  "prev": 164.82,
+  "pct": 4.35,
+  "auto": true
+ },
+ {
+  "symbol": "MAZDOCK",
+  "name": "Mazagon Dock Shipbuilders",
+  "tags": [
+   "Management change"
+  ],
+  "impact": "Medium",
+  "headline": "Mazagon Dock Shipbuilders: new exchange filing (Management change)",
+  "detail": "Filed with NSE on Sat 19 Dec at 15:00 IST. Subject: Change in Directors/KMP/SMP/Auditor/RTA.",
+  "watch": "The filing itself, for the terms and dates.",
+  "source": "NSE corporate filing",
+  "source_url": "https://nsearchives.nseindia.in/corporate/xbrl/CIM_17585_WebXMLFile_20261219_150029218.xml",
+  "last": 1850.0,
+  "prev": 1865.0,
+  "pct": -0.8,
+  "auto": true
+ },
+ {
+  "symbol": "SBIN",
+  "name": "State Bank of India",
+  "tags": [
+   "Credit rating"
+  ],
+  "impact": "Medium",
+  "headline": "State Bank of India: new exchange filing (Credit rating)",
+  "detail": "Filed with NSE on Sat 19 Dec at 14:56 IST. Subject: Credit Rating.",
+  "watch": "The filing itself, for the terms and dates.",
+  "source": "NSE corporate filing",
+  "source_url": "https://nsearchives.nseindia.in/corporate/SBIN1_19122026145548_NSE_BSE_RATINGS_18122026_dsc.pdf",
+  "last": 1112.0,
+  "prev": 1082.8,
+  "pct": 2.7,
+  "auto": true
+ },
+ {
   "symbol": "ACUTAAS",
   "name": "Acutaas Chemicals",
   "tags": [
@@ -218,23 +303,6 @@
   "last": 4270.0,
   "prev": 4422.4,
   "pct": -3.45,
-  "auto": true
- },
- {
-  "symbol": "TATAELXSI",
-  "name": "Tata Elxsi",
-  "tags": [
-   "Short build-up"
-  ],
-  "impact": "Medium",
-  "headline": "Tata Elxsi: short build-up as open interest rises 9%",
-  "detail": "On Fri 18 Dec the near-month futures fell 2.0% while futures open interest grew 9.2%.",
-  "watch": "Whether open interest keeps rising in the same direction.",
-  "source": "NSE F&O bhavcopy",
-  "source_url": "https://www.nseindia.com/all-reports-derivatives",
-  "last": 3760.0,
-  "prev": 3798.3,
-  "pct": -1.01,
   "auto": true
  }
 ]
