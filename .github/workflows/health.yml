@@ -1,0 +1,19 @@
+# Checks twice on weekdays that the brief is fresh. GitHub emails the owner when this fails.
+name: health check
+
+on:
+  schedule:
+    - cron: "43 2 * * 1-5" # 08:13 IST, before the open
+    - cron: "43 15 * * 1-5" # 21:13 IST, after the evening update
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  health:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 health.py

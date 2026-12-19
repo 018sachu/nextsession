@@ -5,7 +5,7 @@ Pre-open Brief for NIFTY and BANK NIFTY, live at https://brief.nextsession.in (C
 Part of https://nextsession.in, the homepage for three tools: this Brief, SPAN Margins (018sachu/span-margins)
 and the Pump & Dump Scanner (018sachu/pump-dump-scanner).
 
-**Scheduled update runs follow RUNBOOK.md, and its rules win over this file.** This file is for conversations
+**The brief updates itself on GitHub; no Claude or ChatGPT schedule is needed.** This file is for conversations
 with the owner (design, fixes, questions).
 
 ## Rules
@@ -21,7 +21,9 @@ with the owner (design, fixes, questions).
 - `build.py`: template + `data/*.json` -> `index.html`, and `_headers` with the CSP hash of that script.
 - `data/`: brief.json, stories.json, cues.json, events.json, regulatory.json, stocks.json, market.json, extra.json.
 - `market_data.py` + `.github/workflows/market.yml`: NSE end-of-day numbers, every 15 min and after the close.
-- `brief_meta.py`: hourly restamp. `global_cues.py`: overnight cues.
+- `auto_brief.py`: everything else (news via Gemini's free tier, ban list, flows, SEBI, calendar, headline). It leaves
+  stories alone for 18 hours after a person or another tool edits them. `health.py`: stale-data check.
+  `global_cues.py`: overnight cues.
 
 ## Working
 - `git pull --rebase` first: bots commit to `main` several times an hour, so `index.html` conflicts are common.

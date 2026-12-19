@@ -1,5 +1,7 @@
 # NextSession update runbook
 
+**Retired as a schedule (Dec 2026):** `auto_brief.py` now updates the brief on GitHub. Use this only for a manual update.
+
 This repository is the NextSession pre-open briefing site, served from the `main`
 branch at https://brief.nextsession.in (Cloudflare Pages, the main address; also
 https://next-session.pages.dev) and
@@ -12,7 +14,7 @@ then commit `data/` and `index.html` together.** Change `template.html` only
 when the owner asks for a design or layout change.
 
 Runs are hourly, 24/7, weekends and holidays included (the schedule itself is set
-in the scheduler, not in this repo; `brief_meta.py` restamps the page hourly regardless):
+in the scheduler, not in this repo):
 
 - **Pre-open refresh** — 01:00, 04:00, 07:00, 10:00 and 13:00 IST: the brief for that day's session
   (the 10:00 and 13:00 runs refresh it during market hours).

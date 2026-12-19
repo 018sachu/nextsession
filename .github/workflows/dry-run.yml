@@ -1,0 +1,35 @@
+# Test only: runs the whole update with real sources and the Gemini key, and publishes nothing.
+name: dry run
+
+on:
+  push:
+    branches: [gemini-updater]
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Update everything
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: |
+          python3 market_data.py || echo "::warning::NSE end-of-day data failed"
+          python3 global_cues.py || echo "::warning::global cues failed"
+          python3 auto_brief.py --news
+          python3 build.py
+          git diff --stat
+          python3 health.py || echo "::warning::something is stale, see above"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: preview
+          path: |
+            index.html
+            data/
