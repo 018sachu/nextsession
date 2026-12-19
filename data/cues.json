@@ -99,7 +99,7 @@
  },
  {
   "id": "kospi",
-  "group": "Asia (Fri close)",
+  "group": "Asia markets",
   "name": "Kospi",
   "level": 5150.48,
   "change": -3.18,
@@ -113,7 +113,7 @@
  },
  {
   "id": "nikkei",
-  "group": "Asia (Fri close)",
+  "group": "Asia markets",
   "name": "Nikkei 225",
   "level": 60482.35,
   "change": 716.39,
@@ -127,7 +127,7 @@
  },
  {
   "id": "shcomp",
-  "group": "Asia (Fri close)",
+  "group": "Asia markets",
   "name": "Shanghai Composite",
   "level": 3619.74,
   "change": 3.7,
@@ -141,7 +141,7 @@
  },
  {
   "id": "hsi",
-  "group": "Asia (Fri close)",
+  "group": "Asia markets",
   "name": "Hang Seng",
   "level": 22006.64,
   "change": 133.97,
@@ -157,28 +157,29 @@
   "id": "brent",
   "group": "Commodities & FX",
   "name": "Brent crude",
-  "level": 89.87,
-  "change": 0.21,
-  "change_pct": 0.23,
+  "level": 87.8,
+  "change": 0.09,
+  "change_pct": 0.1,
   "good_when": "down",
-  "as_of": "18 Dec, 22:47 IST (session quote)",
-  "note": "February 2027 NYMEX Brent financial futures. Change is versus this contract’s previous close of $89.66.",
-  "source": "Yahoo Finance, NYMEX February 2027 Brent financial futures",
-  "source_url": "https://finance.yahoo.com/quote/BZG27.NYM/",
-  "quote_at": "2026-12-18T22:47:14+05:30"
+  "as_of": "19 Dec, 03:29 IST",
+  "note": "Latest quote from Yahoo Finance. Change is versus the previous close.",
+  "source": "Yahoo Finance",
+  "source_url": "https://finance.yahoo.com/quote/BZ%3DF/",
+  "quote_at": "2026-12-18T21:59:30+00:00"
  },
  {
   "id": "usdinr",
   "group": "Commodities & FX",
   "name": "USD/INR",
-  "level": 92.305,
-  "change": 0.0125,
-  "change_pct": 0.01,
+  "level": 92.31,
+  "change": 0.027,
+  "change_pct": 0.03,
   "good_when": "down",
-  "as_of": "18 Dec (Reuters interbank close)",
-  "note": "Friday’s interbank close compared with Thursday’s 92.2925. Reuters reported an intraday low for the rupee of 92.4875 per dollar.",
-  "source": "Reuters",
-  "source_url": "https://www.reuters.com/world/india/oil-surge-ai-trade-rally-cloud-rupee-outlook-2026-12-18/"
+  "as_of": "19 Dec, 09:00 IST",
+  "note": "Latest quote from Yahoo Finance. Change is versus the previous close.",
+  "source": "Yahoo Finance",
+  "source_url": "https://finance.yahoo.com/quote/INR%3DX/",
+  "quote_at": "2026-12-19T03:30:20+00:00"
  },
  {
   "id": "fii",
@@ -189,9 +190,9 @@
   "change_pct": null,
   "good_when": "up",
   "as_of": "18 Dec cash session (provisional)",
-  "note": "Exchange provisional data show purchases of ₹34,773.36 crore and sales of ₹30,647.19 crore.",
+  "note": "NSE provisional data: purchases of ₹34,773 crore and sales of ₹30,647 crore.",
   "source": "NSE provisional cash-market activity",
-  "source_url": "https://www.nseindia.in/api/fiidiiTradeReact"
+  "source_url": "https://www.nseindia.com/reports/fii-dii"
  },
  {
   "id": "dii",
@@ -202,9 +203,9 @@
   "change_pct": null,
   "good_when": "up",
   "as_of": "18 Dec cash session (provisional)",
-  "note": "Exchange provisional data show purchases of ₹22,763.41 crore and sales of ₹22,914.20 crore.",
+  "note": "NSE provisional data: purchases of ₹22,763 crore and sales of ₹22,914 crore.",
   "source": "NSE provisional cash-market activity",
-  "source_url": "https://www.nseindia.in/api/fiidiiTradeReact"
+  "source_url": "https://www.nseindia.com/reports/fii-dii"
  },
  {
   "id": "maxpain",
@@ -217,6 +218,6 @@
   "as_of": "18 Dec 2026 close (NSE F&O bhavcopy)",
   "note": "Max pain for the Tue 22 Dec 2026 (weekly) Nifty expiry, calculated from exchange open interest. Put-call ratio 0.89 for strikes 24,200–27,300.",
   "source": "NSE F&O bhavcopy",
-  "source_url": "https://nsearchives.nseindia.com/content/fo/BhavCopy_NSE_FO_0_0_0_20261218_F_0000.csv.zip"
+  "source_url": "https://www.nseindia.com/all-reports-derivatives"
  }
 ]

@@ -1,16 +1,5 @@
 [
  {
-  "id": "e-us-witching-dec18",
-  "date": "2026-12-18",
-  "day": "Fri 18 Dec",
-  "time_ist": "During the US session",
-  "event": "US triple witching: stock options, index options and index futures expire together",
-  "affects": "US equities and overnight global cues",
-  "priority": "Medium",
-  "source": "GoTrade, 18 Dec 2026",
-  "source_url": "https://www.heygotrade.com/en/news/triple-witching-tonight-after-the-dows-1057-point-jump/"
- },
- {
   "id": "e-nse-kyc-dec19",
   "date": "2026-12-19",
   "day": "Sat 19 Dec",
@@ -33,17 +22,6 @@
   "source_url": "https://www.chinamoney.org.cn/english/bmklpr/"
  },
  {
-  "id": "e-sensex-dec21-effective",
-  "date": "2026-12-21",
-  "day": "Mon 21 Dec",
-  "time_ist": "At the open",
-  "event": "Sensex and FTSE India index changes take effect",
-  "affects": "Index-tracking flows. Shriram Finance joins the Sensex and Trent leaves.",
-  "priority": "Medium",
-  "source": "BSE Index Services reconstitution notice",
-  "source_url": "https://www.bseindices.com/Downloads/MediaRelease/Reconstitutionofindices20112026_20262011.pdf#page=1"
- },
- {
   "id": "e-winter-session-dec21",
   "date": "2026-12-21",
   "day": "Mon 21 Dec",
@@ -53,28 +31,6 @@
   "priority": "Medium",
   "source": "Government of India circular, 7 Dec, for the sitting dates and times. PTI, citing the Rajya Sabha bulletin, for the bills listed.",
   "source_url": "https://mowr.nic.in/core/Circulars/2026/Parliament_07-12-2026_9.pdf"
- },
- {
-  "id": "e-boj-effective-dec21",
-  "date": "2026-12-21",
-  "day": "Mon 21 Dec",
-  "time_ist": "Effective date",
-  "event": "Bank of Japan’s 1.50% policy rate takes effect",
-  "affects": "Yen, global funding and Asian markets",
-  "priority": "High",
-  "source": "Bank of Japan, 18 Dec",
-  "source_url": "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218a.pdf"
- },
- {
-  "id": "e-carlsberg-dec21-close",
-  "date": "2026-12-21",
-  "day": "Mon 21 Dec",
-  "time_ist": "Subscription closes",
-  "event": "Carlsberg India IPO closes at ₹404–425",
-  "affects": "Primary market and listed brewers. The ₹3,673 crore offer at the upper end is entirely a sale by the parent. Bids covered about 1.6 times the shares on offer by 13:12 IST on Friday, Reuters reported.",
-  "priority": "Medium",
-  "source": "Reuters via MarketScreener, 18 Dec, and the Carlsberg India prospectus",
-  "source_url": "https://www.marketscreener.com/news/carlsberg-s-india-unit-ipo-fully-subscribed-on-second-day-of-bidding-ce7850ddde88f222"
  },
  {
   "id": "e-india-core-dec21",
@@ -88,6 +44,28 @@
   "source_url": "https://www.eaindustry.nic.in/uploaded_files/Advance_Release_Calander_ICI.pdf"
  },
  {
+  "id": "e-sensex-dec21-effective",
+  "date": "2026-12-21",
+  "day": "Mon 21 Dec",
+  "time_ist": "At the open",
+  "event": "Sensex and FTSE India index changes take effect",
+  "affects": "Index-tracking flows. Shriram Finance joins the Sensex and Trent leaves.",
+  "priority": "Medium",
+  "source": "BSE Index Services reconstitution notice",
+  "source_url": "https://www.bseindices.com/Downloads/MediaRelease/Reconstitutionofindices20112026_20262011.pdf#page=1"
+ },
+ {
+  "id": "e-boj-effective-dec21",
+  "date": "2026-12-21",
+  "day": "Mon 21 Dec",
+  "time_ist": "Effective date",
+  "event": "Bank of Japan’s 1.50% policy rate takes effect",
+  "affects": "Yen, global funding and Asian markets",
+  "priority": "High",
+  "source": "Bank of Japan, 18 Dec",
+  "source_url": "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218a.pdf"
+ },
+ {
   "id": "e-tender-interop-dec21",
   "date": "2026-12-21",
   "day": "Mon 21 Dec",
@@ -99,15 +77,15 @@
   "source_url": "https://nsearchives.nseindia.com/content/circulars/CMTR78072.pdf"
  },
  {
-  "id": "e-sebi-board-dec22",
-  "date": "2026-12-22",
-  "day": "Tue 22 Dec",
-  "time_ist": "Reported date",
-  "event": "SEBI board meeting (reported, not confirmed by SEBI): FPI disclosure relief, SME IPO reforms, tighter tracking of issue proceeds and exchange governance may be taken up",
-  "affects": "FPI flows, SME IPOs, BSE, MCX and CDSL",
+  "id": "e-carlsberg-dec21-close",
+  "date": "2026-12-21",
+  "day": "Mon 21 Dec",
+  "time_ist": "Subscription closes",
+  "event": "Carlsberg India IPO closes at ₹404–425",
+  "affects": "Primary market and listed brewers. The ₹3,673 crore offer at the upper end is entirely a sale by the parent. Bids covered about 1.6 times the shares on offer by 13:12 IST on Friday, Reuters reported.",
   "priority": "Medium",
-  "source": "Business Standard, 18 Dec at 19:26 IST, citing unnamed people",
-  "source_url": "https://www.business-standard.com/markets/news/sebi-board-to-take-up-fpi-relief-sme-ipo-reforms-fund-use-norms-on-dec-22-126121801126_1.html"
+  "source": "Reuters via MarketScreener, 18 Dec, and the Carlsberg India prospectus",
+  "source_url": "https://www.marketscreener.com/news/carlsberg-s-india-unit-ipo-fully-subscribed-on-second-day-of-bidding-ce7850ddde88f222"
  },
  {
   "id": "e-nifty-dec22",
@@ -119,17 +97,6 @@
   "priority": "High",
   "source": "NSE index-derivatives expiry trading hours",
   "source_url": "https://nsearchives.nseindia.com/web/mediaattachment/2026-11/FAQs_for_CM_and_FO_FOR_CAS_2.0_20261109152618.pdf#page=5"
- },
- {
-  "id": "e-gail-fo-dec22",
-  "date": "2026-12-22",
-  "day": "Tue 22 Dec",
-  "time_ist": "Effective from ex-date",
-  "event": "NSE adjusts GAIL futures and options for the ₹5 interim dividend",
-  "affects": "GAIL equity derivatives. NSE says revised contract details are due on 21 December.",
-  "priority": "Medium",
-  "source": "NSE F&O circular NSE/FAOP/78038",
-  "source_url": "https://nsearchives.nseindia.in/content/circulars/FAOP78038.pdf"
  },
  {
   "id": "e-vaml-buyback-dec22",
@@ -154,15 +121,37 @@
   "source_url": "https://nsearchives.nseindia.com/content/circulars/CML78061.pdf"
  },
  {
-  "id": "e-svatantra-list",
+  "id": "e-gail-fo-dec22",
+  "date": "2026-12-22",
+  "day": "Tue 22 Dec",
+  "time_ist": "Effective from ex-date",
+  "event": "NSE adjusts GAIL futures and options for the ₹5 interim dividend",
+  "affects": "GAIL equity derivatives. NSE says revised contract details are due on 21 December.",
+  "priority": "Medium",
+  "source": "NSE F&O circular NSE/FAOP/78038",
+  "source_url": "https://nsearchives.nseindia.in/content/circulars/FAOP78038.pdf"
+ },
+ {
+  "id": "e-sebi-board-dec22",
+  "date": "2026-12-22",
+  "day": "Tue 22 Dec",
+  "time_ist": "Reported date",
+  "event": "SEBI board meeting (reported, not confirmed by SEBI): FPI disclosure relief, SME IPO reforms, tighter tracking of issue proceeds and exchange governance may be taken up",
+  "affects": "FPI flows, SME IPOs, BSE, MCX and CDSL",
+  "priority": "Medium",
+  "source": "Business Standard, 18 Dec at 19:26 IST, citing unnamed people",
+  "source_url": "https://www.business-standard.com/markets/news/sebi-board-to-take-up-fpi-relief-sme-ipo-reforms-fund-use-norms-on-dec-22-126121801126_1.html"
+ },
+ {
+  "id": "e-us-pce-gdp-dec23",
   "date": "2026-12-23",
   "day": "Wed 23 Dec",
-  "time_ist": "Listing day (tentative)",
-  "event": "Svatantra Microfin due to list on NSE and BSE",
-  "affects": "Primary market, NBFCs",
-  "priority": "Background",
-  "source": "Univest",
-  "source_url": "https://univest.in/blogs/svatantra-microfin-initial-public-offering-day-1-subscription-16-december-2026"
+  "time_ist": "19:00",
+  "event": "US November PCE inflation and third estimate of Q3 GDP",
+  "affects": "Dollar, US Treasury yields and global risk appetite",
+  "priority": "High",
+  "source": "US Bureau of Economic Analysis release schedule",
+  "source_url": "https://www.bea.gov/news/schedule"
  },
  {
   "id": "e-ioc-dividend-dec23",
@@ -176,6 +165,17 @@
   "source_url": "https://nsearchives.nseindia.in/corporate/IOC_17122026121407_2026_12_17_Reg_29_Intimation_of_Board_Meeting_Int_Div_26_27_S.pdf"
  },
  {
+  "id": "e-svatantra-list",
+  "date": "2026-12-23",
+  "day": "Wed 23 Dec",
+  "time_ist": "Listing day (tentative)",
+  "event": "Svatantra Microfin due to list on NSE and BSE",
+  "affects": "Primary market, NBFCs",
+  "priority": "Background",
+  "source": "Univest",
+  "source_url": "https://univest.in/blogs/svatantra-microfin-initial-public-offering-day-1-subscription-16-december-2026"
+ },
+ {
   "id": "e-bosch-record-dec23",
   "date": "2026-12-23",
   "day": "Wed 23 Dec",
@@ -185,17 +185,6 @@
   "priority": "Medium",
   "source": "NSE circular FAOP78078, 18 Dec",
   "source_url": "https://nsearchives.nseindia.com/content/circulars/FAOP78078.pdf"
- },
- {
-  "id": "e-us-pce-gdp-dec23",
-  "date": "2026-12-23",
-  "day": "Wed 23 Dec",
-  "time_ist": "19:00",
-  "event": "US November PCE inflation and third estimate of Q3 GDP",
-  "affects": "Dollar, US Treasury yields and global risk appetite",
-  "priority": "High",
-  "source": "US Bureau of Economic Analysis release schedule",
-  "source_url": "https://www.bea.gov/news/schedule"
  },
  {
   "id": "e-us-halfday-dec24",
@@ -229,5 +218,16 @@
   "priority": "Medium",
   "source": "MoSPI advance release calendar",
   "source_url": "https://mospi.gov.in/uploads/documents/releaseCalender/1796812454321-ARC%202026-27%20updated%20till%20November%202026.pdf"
+ },
+ {
+  "id": "a-exp-bank",
+  "date": "2026-12-29",
+  "day": "Tue 29 Dec",
+  "time_ist": "15:30",
+  "event": "Bank Nifty monthly expiry",
+  "affects": "Index options and futures",
+  "priority": "High",
+  "source": "NSE F&O contract file",
+  "source_url": "https://www.nseindia.com/all-reports-derivatives"
  }
 ]
