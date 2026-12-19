@@ -27,9 +27,11 @@ import math
 import os
 import re
 import sys
+import time
 import urllib.error
 import urllib.parse
 import urllib.request
+import urllib.robotparser
 import xml.etree.ElementTree as ET
 from datetime import date, datetime, timedelta, timezone
 from email.utils import parsedate_to_datetime
@@ -409,7 +411,8 @@ TOPICS = [  # (points, words, who it touches); the first match gives "who"
 ]
 NOISE = re.compile(r"stocks? to buy|buy or sell|target price|multibagger|should you|recommend|top picks?|hot stocks?|"
                    r"penny stock|horoscope|live updates?|photos?|webinar|expert view|brokerage radar|technical (view|call)|"
-                   r"\bhere'?s why you\b|stocks? to watch|trade setup|price prediction", re.I)
+                   r"early trade|opening bell|before the .{0,20}trading session|downgrade|upgrades? to|price target|gainers|laggards|"
+                   r"under ₹|portfolio|buy range|\bhere'?s why you\b|stocks? to watch|trade setup|price prediction", re.I)
 
 
 def score(item, now):
@@ -421,6 +424,41 @@ def score(item, now):
 def who(item):
     return next((w for _, rx, w in TOPICS if re.search(rx, item["title"].lower())),
                 next((w for _, rx, w in TOPICS if re.search(rx, item["text"].lower())), "The wider market"))
+
+
+_robots = {}
+
+
+def may_read(u):
+    """Follow each site's robots.txt."""
+    host = urllib.parse.urlsplit(u).hostname
+    if host not in _robots:
+        rp, raw = urllib.robotparser.RobotFileParser(), fetch(f"https://{host}/robots.txt", timeout=10)
+        rp.parse((raw or b"").decode("utf-8", "replace").splitlines())
+        _robots[host] = rp
+    return _robots[host].can_fetch("*", u)
+
+
+def article_text(u) -> str:
+    """The readable text of a public article page, for Gemini to work from. '' if paywalled, refused or unclear."""
+    if not may_read(u):
+        return ""
+    page = (fetch(u, timeout=15) or b"").decode("utf-8", "replace")
+    if re.search(r'"isAccessibleForFree"\s*:\s*"?false', page, re.I):
+        return ""
+    body = ""
+    for block in re.findall(r"<script[^>]+application/ld\+json[^>]*>(.*?)</script>", page, re.S | re.I):
+        m = re.search(r'"articleBody"\s*:\s*("(?:[^"\\\\]|\\\\.)*")', block, re.S)
+        if m:
+            try:
+                body = max(body, json.loads(m[1], strict=False), key=len)
+            except ValueError:
+                pass
+    if len(body) < 300:
+        page = re.sub(r"<(script|style|nav|header|footer|aside|form)\b.*?</\1>", " ", page, flags=re.S | re.I)
+        paras = [clean(x, 1500) for x in re.findall(r"<p\b[^>]*>(.*?)</p>", page, re.S | re.I)]
+        body = " ".join(x for x in paras if len(x) > 60)
+    return clean(body, 5000)
 
 
 def headlines(now, hours):
@@ -453,13 +491,15 @@ For each pick return:
 - "section": "top" or "background"
 - "priority": "High", "Medium" or "Background"
 - "headline": under 80 characters, sentence case, your own words, no full stop
-- "what": what happened, 1-2 plain sentences in your own words
-- "who": which sectors, stocks or traders are affected
-- "why": why it matters, 1 sentence
-- "watch": what to look for next, 1 sentence
+- "what": 3-5 sentences. What happened, with the key figures, names, dates and the background a reader needs
+- "who": 1-2 sentences. The stocks, sectors or traders affected, and how each is exposed
+- "why": 2-3 sentences. Explain step by step how this could reach share prices, rates, the rupee or index options
+- "watch": 1-2 sentences. The specific next event, date, level or decision to look for, if the item gives one
 
-Rules: use ONLY facts in that item. Never add a number, date, name or cause that isn't there. If the item says little,
-write little. Don't copy its sentences. No predictions, no advice, no buy/sell/target language.
+Write in plain English for a retail trader, and explain any jargon in a few words.
+Rules: take every fact, number, date and name ONLY from that item. In "why" you may explain general market mechanics,
+but never add a new fact or cause. If an item has little text, write less; never pad or repeat yourself.
+Use your own words and sentence order; don't copy phrases. No predictions, no advice, no buy/sell/target language.
 
 ITEMS:
 """
@@ -473,7 +513,7 @@ ADVICE = re.compile(r"\b(should (buy|sell|invest|book)|buy on dips|(buy|sell) (t
 
 
 def gemini_models(key):
-    """Model names to try, cheapest first. Read from the account, because names change and old ones are shut down."""
+    """Model names to try: Flash writes best, Flash-Lite has the larger free allowance. Read from the account, because names change and old ones are shut down."""
     chosen = os.environ.get("GEMINI_MODEL", "").strip()
     if chosen:
         return [chosen]
@@ -485,8 +525,9 @@ def gemini_models(key):
 
     def rank(n):
         v = re.search(r"(\d+(?:\.\d+)?)", n)
-        return (0 if "lite" in n else 1 if "flash" in n else 2, 0 if n.endswith("latest") else 1, -float(v[1]) if v else 0)
-    return sorted(names, key=rank)[:4]
+        return (0 if "flash" in n and "lite" not in n else 1 if "lite" in n else 2, 0 if n.endswith("latest") else 1, -float(v[1]) if v else 0)
+    names = sorted(names, key=rank)
+    return [n for n in names if "lite" not in n][:2] + [n for n in names if "lite" in n][:3]
 
 
 def numbers(s):
@@ -498,20 +539,27 @@ def check_pick(p, items):
     if not isinstance(p, dict) or type(p.get("id")) is not int or not 0 <= p["id"] < len(items):
         return None
     it = items[p["id"]]
-    limits = {"headline": 110, "what": 600, "who": 200, "why": 300, "watch": 300}
+    limits = {"headline": 110, "what": 1300, "who": 450, "why": 800, "watch": 450}
     t = {k: clean(p.get(k), n) for k, n in limits.items()}
     written = " ".join(t.values())
-    source = f"{it['title']} {it['text']}"
+    source = f"{it['title']} {it['text']} {it.get('body', '')}"
     if not t["headline"] or not t["what"] or ADVICE.search(written):
         return None
     extra = numbers(written) - numbers(source)
     if extra:
         log(f"Gemini: dropped an explanation with unsupported numbers {sorted(extra)}")
         return None
-    words = t["what"].split()   # nothing copied: no run of 12 words from the source
-    low = " ".join(source.lower().split())
-    if any(" ".join(words[i:i + 12]).lower() in low for i in range(max(0, len(words) - 11))):
-        t["what"] = ""
+    plain = lambda x: re.findall(r"[a-z0-9]+", x.lower())   # noqa: E731
+    low = " " + " ".join(plain(source)) + " "
+    for k in ("what", "who", "why", "watch"):   # nothing copied: drop any sentence sharing a run of 10 words
+        keep = []
+        for sent in re.split(r"(?<=[.!?])\s+(?=[A-Z₹])", t[k]):
+            w = plain(sent)
+            if not any(" " + " ".join(w[i:i + 10]) + " " in low for i in range(max(0, len(w) - 9))):
+                keep.append(sent)
+        t[k] = " ".join(keep)
+    if not t["what"]:
+        return None
     section = p.get("section") if p.get("section") in ("top", "background") else "background"
     priority = p.get("priority") if p.get("priority") in ("High", "Medium", "Background") else "Medium"
     return {"item": it, "section": section, "priority": priority, "headline": t["headline"].rstrip("."),
@@ -523,12 +571,15 @@ def ask_gemini(items):
     if not key or not items:
         log("Gemini: no key set" if not key else "Gemini: nothing to summarise")
         return None
-    listing = [{"id": i, "title": x["title"], "text": x["text"], "source": x["source"],
+    listing = [{"id": i, "title": x["title"], "text": x.get("body") or x["text"], "source": x["source"],
                 "published": x["when"].astimezone(IST).strftime("%d %b %H:%M IST")} for i, x in enumerate(items)]
     body = json.dumps({"contents": [{"role": "user", "parts": [{"text": PROMPT + json.dumps(listing, ensure_ascii=False)}]}],
                        "generationConfig": {"temperature": 0.2, "responseMimeType": "application/json",
                                             "responseSchema": SCHEMA}}).encode()
-    for model in gemini_models(key):
+    models = gemini_models(key)
+    for n, model in enumerate(models + models):   # a second round, because "busy" errors usually pass quickly
+        if n and n == len(models):
+            time.sleep(30)
         if not re.fullmatch(r"[\w.-]+", model):
             continue
         j = fetch_json(f"{API}/models/{model}:generateContent", body=body, timeout=90,
@@ -553,7 +604,13 @@ def ask_gemini(items):
 
 
 def build_stories(items, now):
-    picks = ask_gemini(items)
+    for it in items[:16]:
+        try:
+            it["body"] = article_text(it["url"])
+        except Exception as e:  # noqa: BLE001
+            log(f"article: {type(e).__name__}: {e}")
+    log(f"articles read in full: {sum(len(i.get('body', '')) > 300 for i in items[:16])} of {len(items[:16])}")
+    picks = ask_gemini(items[:16])
     by_ai = picks is not None
     picks = picks or []
     used = {p["item"]["url"] for p in picks}
@@ -645,6 +702,11 @@ def build_stocks(now, symbols):
             f"On {day_label(day)} the near-month futures {'rose' if p > 0 else 'fell'} {abs(p):.1f}% while futures open interest grew {o:.1f}%.",
             "Whether open interest keeps rising in the same direction.", "NSE F&O bhavcopy", "https://www.nseindia.com/all-reports-derivatives")
 
+    _, cm = md.latest_bhavcopy("CM", today)
+    for q in cm or []:
+        if q["TckrSymb"] in rows and q["SctySrs"] in ("EQ", "BE", "BZ"):
+            last, prev = md.r2(md.num(q["ClsPric"])), md.r2(md.num(q["PrvsClsgPric"]))
+            rows[q["TckrSymb"]].update(last=last, prev=prev, pct=md.pct(last, prev))
     order = {"High": 0, "Medium": 1}
     return (sorted(rows.values(), key=lambda r: (order[r["impact"]], -len(r["tags"])))[:18], bool(ban and ban[0] >= today)) if ok else None
 
@@ -809,7 +871,7 @@ def main() -> int:
         b["next_refresh"] = "Prices several times a day; news about five times on trading days"
         b["calendar_note"] = f"The next NSE trading session is {session:%A} {session.day} {session:%B}."
 
-    if b.get("news_at") and not other:   # every run, so it follows the closing prices as soon as NSE publishes them
+    if b.get("news_at") and (force or not other):   # every run, so it follows the closing prices as soon as NSE publishes them
         b["headline"] = safely("headline", make_headline, load("market.json"), extra["flows"]) or b["headline"]
     listed = parse_stamp(b.get("stock_news_updated_at"))
     if listed and now - listed > timedelta(hours=STORY_MAX_HOURS):
