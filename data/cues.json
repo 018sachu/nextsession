@@ -171,15 +171,15 @@
   "id": "usdinr",
   "group": "Commodities & FX",
   "name": "USD/INR",
-  "level": 92.31,
-  "change": 0.027,
-  "change_pct": 0.03,
+  "level": 92.295,
+  "change": 0.012,
+  "change_pct": 0.01,
   "good_when": "down",
-  "as_of": "20 Dec, 09:00 IST",
+  "as_of": "20 Dec, 21:52 IST",
   "note": "Latest quote from Yahoo Finance. Change is versus the previous close.",
   "source": "Yahoo Finance",
   "source_url": "https://finance.yahoo.com/quote/INR%3DX/",
-  "quote_at": "2026-12-20T03:30:05+00:00"
+  "quote_at": "2026-12-20T16:22:23+00:00"
  },
  {
   "id": "fii",
