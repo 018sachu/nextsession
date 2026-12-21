@@ -1,107 +1,5 @@
 [
  {
-  "symbol": "DABUR",
-  "name": "Dabur India",
-  "tags": [
-   "Deal"
-  ],
-  "impact": "High",
-  "headline": "Dabur India: new exchange filing (Deal)",
-  "detail": "Filed with NSE on Mon 21 Dec at 20:40 IST. Subject: Allotment of Securities.",
-  "watch": "The filing itself, for the terms and dates.",
-  "source": "NSE corporate filing",
-  "source_url": "https://nsearchives.nseindia.in/corporate/DABURA_21122026203841_Intiamtion_for_Allotment_to_Sesa_Shareholders.pdf",
-  "last": 387.25,
-  "prev": 394.05,
-  "pct": -1.73,
-  "auto": true
- },
- {
-  "symbol": "HCLTECH",
-  "name": "HCL Technologies",
-  "tags": [
-   "Results"
-  ],
-  "impact": "High",
-  "headline": "HCL Technologies: new exchange filing (Results)",
-  "detail": "Filed with NSE on Mon 21 Dec at 19:25 IST. Subject: Board Meeting Intimation.",
-  "watch": "The filing itself, for the terms and dates.",
-  "source": "NSE corporate filing",
-  "source_url": "https://nsearchives.nseindia.in/corporate/xbrl/PRIOR_INTIMATION_1828_WebXMLFile_20261221_192502500.xml",
-  "last": 1451.7,
-  "prev": 1446.1,
-  "pct": 0.39,
-  "auto": true
- },
- {
-  "symbol": "OBEROIRLTY",
-  "name": "Oberoi Realty",
-  "tags": [
-   "Deal"
-  ],
-  "impact": "High",
-  "headline": "Oberoi Realty: new exchange filing (Deal)",
-  "detail": "Filed with NSE on Mon 21 Dec at 19:16 IST. Subject: Acquisition.",
-  "watch": "The filing itself, for the terms and dates.",
-  "source": "NSE corporate filing",
-  "source_url": "https://nsearchives.nseindia.in/corporate/OBEROIRLTY_21122026191506_HX_Moveup_21122026.pdf",
-  "last": 1803.0,
-  "prev": 1840.3,
-  "pct": -2.03,
-  "auto": true
- },
- {
-  "symbol": "CIPLA",
-  "name": "Cipla",
-  "tags": [
-   "Results"
-  ],
-  "impact": "High",
-  "headline": "Cipla: new exchange filing (Results)",
-  "detail": "Filed with NSE on Mon 21 Dec at 18:47 IST. Subject: Board Meeting Intimation.",
-  "watch": "The filing itself, for the terms and dates.",
-  "source": "NSE corporate filing",
-  "source_url": "https://nsearchives.nseindia.in/corporate/xbrl/PRIOR_INTIMATION_792_WebXMLFile_20261221_184756928.xml",
-  "last": 1525.6,
-  "prev": 1589.5,
-  "pct": -4.02,
-  "auto": true
- },
- {
-  "symbol": "ZYDUSLIFE",
-  "name": "Zydus Lifesciences",
-  "tags": [
-   "Deal"
-  ],
-  "impact": "High",
-  "headline": "Zydus Lifesciences: new exchange filing (Deal)",
-  "detail": "Filed with NSE on Mon 21 Dec at 17:52 IST. Subject: Acquisition (including agreement to acquire)-XBRL.",
-  "watch": "The filing itself, for the terms and dates.",
-  "source": "NSE corporate filing",
-  "source_url": "https://nsearchives.nseindia.in/corporate/xbrl/REG30_Restructuring_1852_WebXMLFile_20261221_175216551.xml",
-  "last": 1330.0,
-  "prev": 1339.3,
-  "pct": -0.69,
-  "auto": true
- },
- {
-  "symbol": "COALINDIA",
-  "name": "Coal India",
-  "tags": [
-   "Results"
-  ],
-  "impact": "High",
-  "headline": "Coal India: new exchange filing (Results)",
-  "detail": "Filed with NSE on Mon 21 Dec at 17:20 IST. Subject: Reply to Clarification- Financial results.",
-  "watch": "The filing itself, for the terms and dates.",
-  "source": "NSE corporate filing",
-  "source_url": "https://nsearchives.nseindia.in/corporate/COALINDIA_10122026133316_ResultsFinal.pdf",
-  "last": 386.9,
-  "prev": 388.15,
-  "pct": -0.32,
-  "auto": true
- },
- {
   "symbol": "AMBUJACEM",
   "name": "Ambuja Cements",
   "tags": [
@@ -187,40 +85,6 @@
   "auto": true
  },
  {
-  "symbol": "INDIANB",
-  "name": "Indian Bank",
-  "tags": [
-   "Management change"
-  ],
-  "impact": "Medium",
-  "headline": "Indian Bank: new exchange filing (Management change)",
-  "detail": "Filed with NSE on Mon 21 Dec at 19:12 IST. Subject: Change in Directors/KMP/SMP/Auditor/RTA.",
-  "watch": "The filing itself, for the terms and dates.",
-  "source": "NSE corporate filing",
-  "source_url": "https://nsearchives.nseindia.in/corporate/xbrl/CIM_2540_WebXMLFile_20261221_191210649.xml",
-  "last": 873.95,
-  "prev": 927.35,
-  "pct": -5.76,
-  "auto": true
- },
- {
-  "symbol": "RVNL",
-  "name": "Rail Vikas Nigam",
-  "tags": [
-   "Corporate action"
-  ],
-  "impact": "Medium",
-  "headline": "Rail Vikas Nigam: new exchange filing (Corporate action)",
-  "detail": "Filed with NSE on Mon 21 Dec at 17:14 IST. Subject: Board Meeting Intimation.",
-  "watch": "The filing itself, for the terms and dates.",
-  "source": "NSE corporate filing",
-  "source_url": "https://nsearchives.nseindia.in/corporate/xbrl/PRIOR_INTIMATION_17412_WebXMLFile_20261221_171439615.xml",
-  "last": 181.9,
-  "prev": 185.6,
-  "pct": -1.99,
-  "auto": true
- },
- {
   "symbol": "LODHA",
   "name": "Lodha Developers",
   "tags": [
@@ -303,6 +167,23 @@
   "last": 193.0,
   "prev": 209.0,
   "pct": -7.66,
+  "auto": true
+ },
+ {
+  "symbol": "WAAREEENER",
+  "name": "Waaree Energies",
+  "tags": [
+   "Short build-up"
+  ],
+  "impact": "Medium",
+  "headline": "Waaree Energies: short build-up as open interest rises 13%",
+  "detail": "On Mon 21 Dec the near-month futures fell 5.7% while futures open interest grew 13.0%.",
+  "watch": "Whether open interest keeps rising in the same direction.",
+  "source": "NSE F&O bhavcopy",
+  "source_url": "https://www.nseindia.com/all-reports-derivatives",
+  "last": 2000.0,
+  "prev": 2119.0,
+  "pct": -5.62,
   "auto": true
  }
 ]
