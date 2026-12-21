@@ -21,11 +21,11 @@
   "change": 47.83,
   "change_pct": 0.66,
   "good_when": "up",
-  "as_of": "22 Dec, 02:50 IST (close)",
+  "as_of": "22 Dec, 03:13 IST (close)",
   "note": "Regular-session index reading. Change is versus the previous close.",
   "source": "Yahoo Finance",
   "source_url": "https://finance.yahoo.com/quote/%5EGSPC/",
-  "quote_at": "2026-12-21T21:20:01+00:00"
+  "quote_at": "2026-12-21T21:43:54+00:00"
  },
  {
   "id": "ixic",
@@ -35,11 +35,11 @@
   "change": 129.1,
   "change_pct": 0.52,
   "good_when": "up",
-  "as_of": "22 Dec, 03:09 IST (close)",
+  "as_of": "22 Dec, 03:45 IST (close)",
   "note": "Regular-session index reading. Change is versus the previous close.",
   "source": "Yahoo Finance",
   "source_url": "https://finance.yahoo.com/quote/%5EIXIC/",
-  "quote_at": "2026-12-21T21:39:55+00:00"
+  "quote_at": "2026-12-21T22:15:59+00:00"
  },
  {
   "id": "dji",
@@ -49,11 +49,11 @@
   "change": 225.2,
   "change_pct": 0.45,
   "good_when": "up",
-  "as_of": "22 Dec, 02:50 IST (close)",
+  "as_of": "22 Dec, 03:13 IST (close)",
   "note": "Regular-session index reading. Change is versus the previous close.",
   "source": "Yahoo Finance",
   "source_url": "https://finance.yahoo.com/quote/%5EDJI/",
-  "quote_at": "2026-12-21T21:20:01+00:00"
+  "quote_at": "2026-12-21T21:43:59+00:00"
  },
  {
   "id": "ftse",
@@ -157,15 +157,15 @@
   "id": "brent",
   "group": "Commodities & FX",
   "name": "Brent crude",
-  "level": 88.71,
-  "change": 0.91,
-  "change_pct": 1.04,
+  "level": 88.73,
+  "change": 0.93,
+  "change_pct": 1.06,
   "good_when": "down",
-  "as_of": "22 Dec, 02:54 IST",
+  "as_of": "22 Dec, 03:29 IST",
   "note": "Latest quote from Yahoo Finance. Change is versus the previous close.",
   "source": "Yahoo Finance",
   "source_url": "https://finance.yahoo.com/quote/BZ%3DF/",
-  "quote_at": "2026-12-21T21:24:17+00:00"
+  "quote_at": "2026-12-21T21:59:22+00:00"
  },
  {
   "id": "usdinr",
@@ -175,11 +175,11 @@
   "change": 0.065,
   "change_pct": 0.07,
   "good_when": "down",
-  "as_of": "22 Dec, 01:19 IST",
+  "as_of": "22 Dec, 03:37 IST",
   "note": "Latest quote from Yahoo Finance. Change is versus the previous close.",
   "source": "Yahoo Finance",
   "source_url": "https://finance.yahoo.com/quote/INR%3DX/",
-  "quote_at": "2026-12-21T19:49:31+00:00"
+  "quote_at": "2026-12-21T22:07:53+00:00"
  },
  {
   "id": "fii",
