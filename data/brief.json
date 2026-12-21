@@ -1,19 +1,19 @@
 [
  {
-  "session": "Mon 21 Dec 2026",
-  "session_date": "2026-12-21",
-  "run": "Pre-open refresh",
-  "prepared_at": "Mon 21 Dec 2026, 12:54 IST",
+  "session": "Tue 22 Dec 2026",
+  "session_date": "2026-12-22",
+  "run": "Evening brief",
+  "prepared_at": "Mon 21 Dec 2026, 22:40 IST",
   "next_refresh": "Prices several times a day; news about seven times on trading days",
-  "calendar_note": "The next NSE trading session is Monday 21 December.",
+  "calendar_note": "The next NSE trading session is Tuesday 22 December.",
   "calendar_source": "NSE trading holidays 2026 (circular FAOP71777)",
   "calendar_url": "https://archives.nseindia.com/content/circulars/FAOP71777.pdf",
-  "headline": "Nifty gains 0.27% with PSU banks strongest; foreign funds buy ₹4,126 crore",
-  "stock_news_updated_at": "Mon 21 Dec 2026, 06:40 IST",
-  "news_tried_at": "2026-12-21T07:24:22+00:00",
-  "news_at": "2026-12-21T07:24:22+00:00",
-  "news_by": "gemini",
-  "news_updated_at": "Mon 21 Dec 2026, 12:54 IST",
+  "headline": "Nifty slips 0.65% with PSU banks weakest; foreign funds sell ₹9,430 crore",
+  "stock_news_updated_at": "Mon 21 Dec 2026, 22:40 IST",
+  "news_tried_at": "2026-12-21T17:10:37+00:00",
+  "news_at": "2026-12-21T17:10:37+00:00",
+  "news_by": "headlines",
+  "news_updated_at": "Mon 21 Dec 2026, 22:40 IST",
   "ban_note": ""
  }
 ]

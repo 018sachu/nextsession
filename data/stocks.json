@@ -1,19 +1,121 @@
 [
  {
+  "symbol": "DABUR",
+  "name": "Dabur India",
+  "tags": [
+   "Deal"
+  ],
+  "impact": "High",
+  "headline": "Dabur India: new exchange filing (Deal)",
+  "detail": "Filed with NSE on Mon 21 Dec at 20:40 IST. Subject: Allotment of Securities.",
+  "watch": "The filing itself, for the terms and dates.",
+  "source": "NSE corporate filing",
+  "source_url": "https://nsearchives.nseindia.in/corporate/DABURA_21122026203841_Intiamtion_for_Allotment_to_Sesa_Shareholders.pdf",
+  "last": 387.25,
+  "prev": 394.05,
+  "pct": -1.73,
+  "auto": true
+ },
+ {
+  "symbol": "HCLTECH",
+  "name": "HCL Technologies",
+  "tags": [
+   "Results"
+  ],
+  "impact": "High",
+  "headline": "HCL Technologies: new exchange filing (Results)",
+  "detail": "Filed with NSE on Mon 21 Dec at 19:25 IST. Subject: Board Meeting Intimation.",
+  "watch": "The filing itself, for the terms and dates.",
+  "source": "NSE corporate filing",
+  "source_url": "https://nsearchives.nseindia.in/corporate/xbrl/PRIOR_INTIMATION_1828_WebXMLFile_20261221_192502500.xml",
+  "last": 1451.7,
+  "prev": 1446.1,
+  "pct": 0.39,
+  "auto": true
+ },
+ {
+  "symbol": "OBEROIRLTY",
+  "name": "Oberoi Realty",
+  "tags": [
+   "Deal"
+  ],
+  "impact": "High",
+  "headline": "Oberoi Realty: new exchange filing (Deal)",
+  "detail": "Filed with NSE on Mon 21 Dec at 19:16 IST. Subject: Acquisition.",
+  "watch": "The filing itself, for the terms and dates.",
+  "source": "NSE corporate filing",
+  "source_url": "https://nsearchives.nseindia.in/corporate/OBEROIRLTY_21122026191506_HX_Moveup_21122026.pdf",
+  "last": 1803.0,
+  "prev": 1840.3,
+  "pct": -2.03,
+  "auto": true
+ },
+ {
+  "symbol": "CIPLA",
+  "name": "Cipla",
+  "tags": [
+   "Results"
+  ],
+  "impact": "High",
+  "headline": "Cipla: new exchange filing (Results)",
+  "detail": "Filed with NSE on Mon 21 Dec at 18:47 IST. Subject: Board Meeting Intimation.",
+  "watch": "The filing itself, for the terms and dates.",
+  "source": "NSE corporate filing",
+  "source_url": "https://nsearchives.nseindia.in/corporate/xbrl/PRIOR_INTIMATION_792_WebXMLFile_20261221_184756928.xml",
+  "last": 1525.6,
+  "prev": 1589.5,
+  "pct": -4.02,
+  "auto": true
+ },
+ {
+  "symbol": "ZYDUSLIFE",
+  "name": "Zydus Lifesciences",
+  "tags": [
+   "Deal"
+  ],
+  "impact": "High",
+  "headline": "Zydus Lifesciences: new exchange filing (Deal)",
+  "detail": "Filed with NSE on Mon 21 Dec at 17:52 IST. Subject: Acquisition (including agreement to acquire)-XBRL.",
+  "watch": "The filing itself, for the terms and dates.",
+  "source": "NSE corporate filing",
+  "source_url": "https://nsearchives.nseindia.in/corporate/xbrl/REG30_Restructuring_1852_WebXMLFile_20261221_175216551.xml",
+  "last": 1330.0,
+  "prev": 1339.3,
+  "pct": -0.69,
+  "auto": true
+ },
+ {
+  "symbol": "COALINDIA",
+  "name": "Coal India",
+  "tags": [
+   "Results"
+  ],
+  "impact": "High",
+  "headline": "Coal India: new exchange filing (Results)",
+  "detail": "Filed with NSE on Mon 21 Dec at 17:20 IST. Subject: Reply to Clarification- Financial results.",
+  "watch": "The filing itself, for the terms and dates.",
+  "source": "NSE corporate filing",
+  "source_url": "https://nsearchives.nseindia.in/corporate/COALINDIA_10122026133316_ResultsFinal.pdf",
+  "last": 386.9,
+  "prev": 388.15,
+  "pct": -0.32,
+  "auto": true
+ },
+ {
   "symbol": "AMBUJACEM",
   "name": "Ambuja Cements",
   "tags": [
    "In F&O ban"
   ],
   "impact": "Medium",
-  "headline": "Ambuja Cements: in the F&O ban for Mon 21 Dec",
-  "detail": "NSE's list for 21 Dec 2026 allows only trades that reduce existing positions in this stock's futures and options.",
+  "headline": "Ambuja Cements: in the F&O ban for Tue 22 Dec",
+  "detail": "NSE's list for 22 Dec 2026 allows only trades that reduce existing positions in this stock's futures and options.",
   "watch": "Whether open interest falls below 80% of the market-wide limit, which ends the ban.",
   "source": "NSE securities-in-ban list",
   "source_url": "https://nsearchives.nseindia.com/content/fo/fo_secban.csv",
-  "last": 341.0,
-  "prev": 344.85,
-  "pct": -1.12,
+  "last": 324.25,
+  "prev": 341.0,
+  "pct": -4.91,
   "auto": true
  },
  {
@@ -23,14 +125,14 @@
    "In F&O ban"
   ],
   "impact": "Medium",
-  "headline": "Bandhan Bank: in the F&O ban for Mon 21 Dec",
-  "detail": "NSE's list for 21 Dec 2026 allows only trades that reduce existing positions in this stock's futures and options.",
+  "headline": "Bandhan Bank: in the F&O ban for Tue 22 Dec",
+  "detail": "NSE's list for 22 Dec 2026 allows only trades that reduce existing positions in this stock's futures and options.",
   "watch": "Whether open interest falls below 80% of the market-wide limit, which ends the ban.",
   "source": "NSE securities-in-ban list",
   "source_url": "https://nsearchives.nseindia.com/content/fo/fo_secban.csv",
-  "last": 154.38,
-  "prev": 152.65,
-  "pct": 1.13,
+  "last": 152.85,
+  "prev": 154.38,
+  "pct": -0.99,
   "auto": true
  },
  {
@@ -40,14 +142,14 @@
    "In F&O ban"
   ],
   "impact": "Medium",
-  "headline": "Kaynes Technology India: in the F&O ban for Mon 21 Dec",
-  "detail": "NSE's list for 21 Dec 2026 allows only trades that reduce existing positions in this stock's futures and options.",
+  "headline": "Kaynes Technology India: in the F&O ban for Tue 22 Dec",
+  "detail": "NSE's list for 22 Dec 2026 allows only trades that reduce existing positions in this stock's futures and options.",
   "watch": "Whether open interest falls below 80% of the market-wide limit, which ends the ban.",
   "source": "NSE securities-in-ban list",
   "source_url": "https://nsearchives.nseindia.com/content/fo/fo_secban.csv",
-  "last": 2624.9,
-  "prev": 2595.9,
-  "pct": 1.12,
+  "last": 2632.0,
+  "prev": 2624.9,
+  "pct": 0.27,
   "auto": true
  },
  {
@@ -57,14 +159,14 @@
    "In F&O ban"
   ],
   "impact": "Medium",
-  "headline": "Manappuram Finance: in the F&O ban for Mon 21 Dec",
-  "detail": "NSE's list for 21 Dec 2026 allows only trades that reduce existing positions in this stock's futures and options.",
+  "headline": "Manappuram Finance: in the F&O ban for Tue 22 Dec",
+  "detail": "NSE's list for 22 Dec 2026 allows only trades that reduce existing positions in this stock's futures and options.",
   "watch": "Whether open interest falls below 80% of the market-wide limit, which ends the ban.",
   "source": "NSE securities-in-ban list",
   "source_url": "https://nsearchives.nseindia.com/content/fo/fo_secban.csv",
-  "last": 255.0,
-  "prev": 252.5,
-  "pct": 0.99,
+  "last": 246.9,
+  "prev": 255.0,
+  "pct": -3.18,
   "auto": true
  },
  {
@@ -74,14 +176,65 @@
    "In F&O ban"
   ],
   "impact": "Medium",
-  "headline": "Steel Authority of India: in the F&O ban for Mon 21 Dec",
-  "detail": "NSE's list for 21 Dec 2026 allows only trades that reduce existing positions in this stock's futures and options.",
+  "headline": "Steel Authority of India: in the F&O ban for Tue 22 Dec",
+  "detail": "NSE's list for 22 Dec 2026 allows only trades that reduce existing positions in this stock's futures and options.",
   "watch": "Whether open interest falls below 80% of the market-wide limit, which ends the ban.",
   "source": "NSE securities-in-ban list",
   "source_url": "https://nsearchives.nseindia.com/content/fo/fo_secban.csv",
-  "last": 157.17,
-  "prev": 153.95,
-  "pct": 2.09,
+  "last": 153.94,
+  "prev": 157.17,
+  "pct": -2.06,
+  "auto": true
+ },
+ {
+  "symbol": "INDIANB",
+  "name": "Indian Bank",
+  "tags": [
+   "Management change"
+  ],
+  "impact": "Medium",
+  "headline": "Indian Bank: new exchange filing (Management change)",
+  "detail": "Filed with NSE on Mon 21 Dec at 19:12 IST. Subject: Change in Directors/KMP/SMP/Auditor/RTA.",
+  "watch": "The filing itself, for the terms and dates.",
+  "source": "NSE corporate filing",
+  "source_url": "https://nsearchives.nseindia.in/corporate/xbrl/CIM_2540_WebXMLFile_20261221_191210649.xml",
+  "last": 873.95,
+  "prev": 927.35,
+  "pct": -5.76,
+  "auto": true
+ },
+ {
+  "symbol": "RVNL",
+  "name": "Rail Vikas Nigam",
+  "tags": [
+   "Corporate action"
+  ],
+  "impact": "Medium",
+  "headline": "Rail Vikas Nigam: new exchange filing (Corporate action)",
+  "detail": "Filed with NSE on Mon 21 Dec at 17:14 IST. Subject: Board Meeting Intimation.",
+  "watch": "The filing itself, for the terms and dates.",
+  "source": "NSE corporate filing",
+  "source_url": "https://nsearchives.nseindia.in/corporate/xbrl/PRIOR_INTIMATION_17412_WebXMLFile_20261221_171439615.xml",
+  "last": 181.9,
+  "prev": 185.6,
+  "pct": -1.99,
+  "auto": true
+ },
+ {
+  "symbol": "LODHA",
+  "name": "Lodha Developers",
+  "tags": [
+   "Long build-up"
+  ],
+  "impact": "Medium",
+  "headline": "Lodha Developers: long build-up as open interest rises 7%",
+  "detail": "On Mon 21 Dec the near-month futures rose 1.7% while futures open interest grew 6.7%.",
+  "watch": "Whether open interest keeps rising in the same direction.",
+  "source": "NSE F&O bhavcopy",
+  "source_url": "https://www.nseindia.com/all-reports-derivatives",
+  "last": 1250.0,
+  "prev": 1230.0,
+  "pct": 1.63,
   "auto": true
  },
  {
@@ -91,99 +244,65 @@
    "Long build-up"
   ],
   "impact": "Medium",
-  "headline": "Acutaas Chemicals: long build-up as open interest rises 14%",
-  "detail": "On Fri 18 Dec the near-month futures rose 1.8% while futures open interest grew 14.1%.",
+  "headline": "Acutaas Chemicals: long build-up as open interest rises 7%",
+  "detail": "On Mon 21 Dec the near-month futures rose 1.6% while futures open interest grew 6.6%.",
   "watch": "Whether open interest keeps rising in the same direction.",
   "source": "NSE F&O bhavcopy",
   "source_url": "https://www.nseindia.com/all-reports-derivatives",
-  "last": 4253.6,
-  "prev": 4208.0,
-  "pct": 1.08,
+  "last": 4356.1,
+  "prev": 4253.6,
+  "pct": 2.41,
   "auto": true
  },
  {
-  "symbol": "BSE",
-  "name": "BSE",
+  "symbol": "HAL",
+  "name": "Hindustan Aeronautics",
   "tags": [
    "Long build-up"
   ],
   "impact": "Medium",
-  "headline": "BSE: long build-up as open interest rises 7%",
-  "detail": "On Fri 18 Dec the near-month futures rose 9.3% while futures open interest grew 7.1%.",
+  "headline": "Hindustan Aeronautics: long build-up as open interest rises 5%",
+  "detail": "On Mon 21 Dec the near-month futures rose 3.8% while futures open interest grew 5.0%.",
   "watch": "Whether open interest keeps rising in the same direction.",
   "source": "NSE F&O bhavcopy",
   "source_url": "https://www.nseindia.com/all-reports-derivatives",
-  "last": 4317.1,
-  "prev": 3953.0,
-  "pct": 9.21,
+  "last": 5762.5,
+  "prev": 5561.5,
+  "pct": 3.61,
   "auto": true
  },
  {
-  "symbol": "COFORGE",
-  "name": "Coforge",
-  "tags": [
-   "Long build-up"
-  ],
-  "impact": "Medium",
-  "headline": "Coforge: long build-up as open interest rises 7%",
-  "detail": "On Fri 18 Dec the near-month futures rose 2.0% while futures open interest grew 6.5%.",
-  "watch": "Whether open interest keeps rising in the same direction.",
-  "source": "NSE F&O bhavcopy",
-  "source_url": "https://www.nseindia.com/all-reports-derivatives",
-  "last": 2330.0,
-  "prev": 2258.0,
-  "pct": 3.19,
-  "auto": true
- },
- {
-  "symbol": "WAAREEENER",
-  "name": "Waaree Energies",
+  "symbol": "ADANIENT",
+  "name": "Adani Enterprises",
   "tags": [
    "Short build-up"
   ],
   "impact": "Medium",
-  "headline": "Waaree Energies: short build-up as open interest rises 25%",
-  "detail": "On Fri 18 Dec the near-month futures fell 9.4% while futures open interest grew 25.4%.",
+  "headline": "Adani Enterprises: short build-up as open interest rises 53%",
+  "detail": "On Mon 21 Dec the near-month futures fell 5.4% while futures open interest grew 53.0%.",
   "watch": "Whether open interest keeps rising in the same direction.",
   "source": "NSE F&O bhavcopy",
   "source_url": "https://www.nseindia.com/all-reports-derivatives",
-  "last": 2119.0,
-  "prev": 2310.2,
-  "pct": -8.28,
+  "last": 2265.8,
+  "prev": 2385.8,
+  "pct": -5.03,
   "auto": true
  },
  {
-  "symbol": "RADICO",
-  "name": "Radico Khaitan",
+  "symbol": "CUB",
+  "name": "City Union Bank",
   "tags": [
    "Short build-up"
   ],
   "impact": "Medium",
-  "headline": "Radico Khaitan: short build-up as open interest rises 13%",
-  "detail": "On Fri 18 Dec the near-month futures fell 3.2% while futures open interest grew 13.2%.",
+  "headline": "City Union Bank: short build-up as open interest rises 14%",
+  "detail": "On Mon 21 Dec the near-month futures fell 7.3% while futures open interest grew 14.5%.",
   "watch": "Whether open interest keeps rising in the same direction.",
   "source": "NSE F&O bhavcopy",
   "source_url": "https://www.nseindia.com/all-reports-derivatives",
-  "last": 4270.0,
-  "prev": 4422.4,
-  "pct": -3.45,
-  "auto": true
- },
- {
-  "symbol": "TATAELXSI",
-  "name": "Tata Elxsi",
-  "tags": [
-   "Short build-up"
-  ],
-  "impact": "Medium",
-  "headline": "Tata Elxsi: short build-up as open interest rises 9%",
-  "detail": "On Fri 18 Dec the near-month futures fell 2.0% while futures open interest grew 9.2%.",
-  "watch": "Whether open interest keeps rising in the same direction.",
-  "source": "NSE F&O bhavcopy",
-  "source_url": "https://www.nseindia.com/all-reports-derivatives",
-  "last": 3760.0,
-  "prev": 3798.3,
-  "pct": -1.01,
+  "last": 193.0,
+  "prev": 209.0,
+  "pct": -7.66,
   "auto": true
  }
 ]
