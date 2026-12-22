@@ -2,142 +2,142 @@
  "deriv": {
   "nifty": {
    "name": "NIFTY 50",
-   "expiry": "Tue 22 Dec 2026 (weekly)",
-   "spot": 25562.55,
+   "expiry": "Tue 29 Dec 2026 (monthly)",
+   "spot": 25465.2,
    "fut": {
     "label": "NIFTY Dec futures",
-    "last": 25597.4,
-    "prev": 25821.1,
-    "oi": 12009010
+    "last": 25499.9,
+    "prev": 25597.4,
+    "oi": 11652745
    },
-   "pcr": 0.6,
-   "pcr_note": "strikes 24,000–27,100",
+   "pcr": 0.82,
+   "pcr_note": "strikes 23,900–27,000",
    "max_pain": 25600,
    "rows": [
     {
+     "strike": 24400,
+     "ce": 82485,
+     "pe": 1316770
+    },
+    {
      "strike": 24500,
-     "ce": 35555,
-     "pe": 6083610
+     "ce": 892125,
+     "pe": 7011615
     },
     {
      "strike": 24600,
-     "ce": 16575,
-     "pe": 2873585
+     "ce": 107250,
+     "pe": 1664780
     },
     {
      "strike": 24700,
-     "ce": 27235,
-     "pe": 2824445
+     "ce": 113555,
+     "pe": 2288195
     },
     {
      "strike": 24800,
-     "ce": 31005,
-     "pe": 4159350
+     "ce": 309530,
+     "pe": 4079205
     },
     {
      "strike": 24900,
-     "ce": 20670,
-     "pe": 3180190
+     "ce": 83200,
+     "pe": 1798225
     },
     {
      "strike": 25000,
-     "ce": 158535,
-     "pe": 9854325
+     "ce": 2616420,
+     "pe": 8046305
     },
     {
      "strike": 25100,
-     "ce": 26845,
-     "pe": 4699890
+     "ce": 237185,
+     "pe": 2849470
     },
     {
      "strike": 25200,
-     "ce": 91910,
-     "pe": 8877310
+     "ce": 804310,
+     "pe": 3329430
     },
     {
      "strike": 25300,
-     "ce": 268385,
-     "pe": 7736820
+     "ce": 2601365,
+     "pe": 4533165
     },
     {
      "strike": 25400,
-     "ce": 768820,
-     "pe": 7230665
+     "ce": 4936620,
+     "pe": 5749770
     },
     {
      "strike": 25500,
-     "ce": 4207840,
-     "pe": 10128950
+     "ce": 8579935,
+     "pe": 9795305
     },
     {
      "strike": 25600,
-     "ce": 15417350,
-     "pe": 7949110
+     "ce": 5846880,
+     "pe": 3762070
     },
     {
      "strike": 25700,
-     "ce": 12711465,
-     "pe": 2917330
+     "ce": 8502390,
+     "pe": 3525730
     },
     {
      "strike": 25800,
-     "ce": 14089075,
-     "pe": 3127150
+     "ce": 6981130,
+     "pe": 3793985
     },
     {
      "strike": 25900,
-     "ce": 12288185,
-     "pe": 1061060
+     "ce": 5492760,
+     "pe": 1476215
     },
     {
      "strike": 26000,
-     "ce": 19910475,
-     "pe": 1515605
+     "ce": 14889575,
+     "pe": 6304750
     },
     {
      "strike": 26100,
-     "ce": 11294920,
-     "pe": 317265
+     "ce": 3772665,
+     "pe": 1140945
     },
     {
      "strike": 26200,
-     "ce": 11049350,
-     "pe": 241215
+     "ce": 4797520,
+     "pe": 731380
     },
     {
      "strike": 26300,
-     "ce": 7948265,
-     "pe": 171860
+     "ce": 2746185,
+     "pe": 414895
     },
     {
      "strike": 26400,
-     "ce": 5243810,
-     "pe": 62855
+     "ce": 2922075,
+     "pe": 101400
     },
     {
      "strike": 26500,
-     "ce": 12914915,
-     "pe": 305825
+     "ce": 6591910,
+     "pe": 1642680
     },
     {
      "strike": 26600,
-     "ce": 4682080,
-     "pe": 30290
+     "ce": 3018210,
+     "pe": 54210
     },
     {
      "strike": 26700,
-     "ce": 4758390,
-     "pe": 14560
+     "ce": 3371225,
+     "pe": 23010
     },
     {
      "strike": 26800,
-     "ce": 4957290,
-     "pe": 5070
-    },
-    {
-     "strike": 26900,
-     "ce": 3031860,
-     "pe": 5200
+     "ce": 3894670,
+     "pe": 98215
     }
    ],
    "step": 100
@@ -145,101 +145,101 @@
   "bank": {
    "name": "BANK NIFTY",
    "expiry": "Tue 29 Dec 2026 (monthly)",
-   "spot": 62906.95,
+   "spot": 62739.0,
    "fut": {
     "label": "BANK NIFTY Dec futures",
-    "last": 63050.4,
-    "prev": 64111.6,
-    "oi": 1524090
+    "last": 62872.8,
+    "prev": 63050.4,
+    "oi": 1400550
    },
-   "pcr": 0.96,
+   "pcr": 0.93,
    "pcr_note": "strikes 59,000–66,500",
    "max_pain": 63500,
    "rows": [
     {
      "strike": 59000,
-     "ce": 61470,
-     "pe": 656730
+     "ce": 58170,
+     "pe": 700200
     },
     {
      "strike": 59500,
-     "ce": 32550,
-     "pe": 316890
+     "ce": 30150,
+     "pe": 278640
     },
     {
      "strike": 60000,
-     "ce": 180630,
-     "pe": 879000
+     "ce": 155310,
+     "pe": 865140
     },
     {
      "strike": 60500,
-     "ce": 13080,
-     "pe": 349200
+     "ce": 11520,
+     "pe": 393300
     },
     {
      "strike": 61000,
-     "ce": 130410,
-     "pe": 755970
+     "ce": 130440,
+     "pe": 710310
     },
     {
      "strike": 61500,
-     "ce": 49860,
-     "pe": 511110
+     "ce": 54510,
+     "pe": 497970
     },
     {
      "strike": 62000,
-     "ce": 144450,
-     "pe": 772410
+     "ce": 226380,
+     "pe": 858450
     },
     {
      "strike": 62500,
-     "ce": 129240,
-     "pe": 415320
+     "ce": 311100,
+     "pe": 420720
     },
     {
      "strike": 63000,
-     "ce": 881160,
-     "pe": 921270
+     "ce": 864330,
+     "pe": 705600
     },
     {
      "strike": 63500,
-     "ce": 868710,
-     "pe": 563010
+     "ce": 859170,
+     "pe": 416910
     },
     {
      "strike": 64000,
-     "ce": 1199910,
-     "pe": 643080
+     "ce": 1168650,
+     "pe": 503100
     },
     {
      "strike": 64500,
-     "ce": 738090,
-     "pe": 282570
+     "ce": 741450,
+     "pe": 227640
     },
     {
      "strike": 65000,
-     "ce": 1653960,
-     "pe": 786360
+     "ce": 1531110,
+     "pe": 765330
     },
     {
      "strike": 65500,
-     "ce": 613950,
-     "pe": 38040
+     "ce": 602310,
+     "pe": 35910
     },
     {
      "strike": 66000,
-     "ce": 1794390,
-     "pe": 711360
+     "ce": 1372770,
+     "pe": 509460
     },
     {
      "strike": 66500,
-     "ce": 450360,
-     "pe": 7230
+     "ce": 395040,
+     "pe": 5700
     }
    ],
    "step": 500
   },
-  "as_of": "21 Dec 2026 close"
+  "as_of": "22 Dec 2026 close"
  },
  "vix": [
   {
@@ -438,13 +438,18 @@
    "date": "2026-12-21",
    "fii": -9429.67,
    "dii": 7654.64
+  },
+  {
+   "date": "2026-12-22",
+   "fii": -2534.31,
+   "dii": 3331.44
   }
  ],
  "flows_src": {
-  "name": "December totals through 21 Dec (NSE provisional)",
+  "name": "December totals through 22 Dec (NSE provisional)",
   "url": "https://www.nseindia.com/reports/fii-dii",
-  "mtd_fii": -289.56,
-  "mtd_dii": 32460.85
+  "mtd_fii": -2823.87,
+  "mtd_dii": 35792.29
  },
  "movers": [
   {
@@ -753,57 +758,57 @@
    "id": "us10y",
    "group": "Global macro",
    "name": "US 10-year yield (%)",
-   "level": 5.01,
-   "change": 0.031,
-   "change_pct": 0.62,
+   "level": 5.016,
+   "change": 0.006,
+   "change_pct": 0.12,
    "good_when": "none",
-   "as_of": "22 Dec, 01:29 IST",
+   "as_of": "23 Dec, 00:27 IST",
    "note": "Latest quote from Yahoo Finance. Change is versus the previous close.",
    "source": "Yahoo Finance",
    "source_url": "https://finance.yahoo.com/quote/%5ETNX/",
-   "quote_at": "2026-12-21T19:59:52+00:00"
+   "quote_at": "2026-12-22T18:57:14+00:00"
   },
   {
    "id": "dxy",
    "group": "Global macro",
    "name": "US dollar index",
-   "level": 106.152,
-   "change": -0.004,
-   "change_pct": -0.0,
+   "level": 106.114,
+   "change": -0.042,
+   "change_pct": -0.04,
    "good_when": "down",
-   "as_of": "22 Dec, 17:21 IST",
+   "as_of": "23 Dec, 00:32 IST",
    "note": "Latest quote from Yahoo Finance. Change is versus the previous close.",
    "source": "Yahoo Finance",
    "source_url": "https://finance.yahoo.com/quote/DX-Y.NYB/",
-   "quote_at": "2026-12-22T11:51:04+00:00"
+   "quote_at": "2026-12-22T19:02:22+00:00"
   },
   {
    "id": "gold",
    "group": "Global macro",
    "name": "Gold futures ($/oz)",
-   "level": 3602.9,
-   "change": -33.0,
-   "change_pct": -0.91,
+   "level": 3608.0,
+   "change": -27.9,
+   "change_pct": -0.77,
    "good_when": "none",
-   "as_of": "22 Dec, 17:20 IST",
+   "as_of": "23 Dec, 00:32 IST",
    "note": "Latest quote from Yahoo Finance. Change is versus the previous close.",
    "source": "Yahoo Finance",
    "source_url": "https://finance.yahoo.com/quote/GC%3DF/",
-   "quote_at": "2026-12-22T11:50:24+00:00"
+   "quote_at": "2026-12-22T19:02:20+00:00"
   },
   {
    "id": "usvix",
    "group": "Global macro",
    "name": "US VIX",
-   "level": 17.73,
-   "change": 0.73,
-   "change_pct": 4.29,
+   "level": 17.16,
+   "change": -0.23,
+   "change_pct": -1.32,
    "good_when": "down",
-   "as_of": "22 Dec, 17:16 IST",
+   "as_of": "23 Dec, 00:27 IST",
    "note": "Latest quote from Yahoo Finance. Change is versus the previous close.",
    "source": "Yahoo Finance",
    "source_url": "https://finance.yahoo.com/quote/%5EVIX/",
-   "quote_at": "2026-12-22T11:46:01+00:00"
+   "quote_at": "2026-12-22T18:57:16+00:00"
   },
   {
    "id": "es-dec",
@@ -811,11 +816,11 @@
    "name": "S&P 500 futures",
    "good_when": "up",
    "note": "Latest quote from Yahoo Finance. Change is versus the previous close.",
-   "level": 7388.25,
-   "change": -26.5,
-   "change_pct": -0.36,
-   "as_of": "22 Dec, 17:20 IST",
-   "quote_at": "2026-12-22T11:50:54+00:00",
+   "level": 7382.25,
+   "change": -32.5,
+   "change_pct": -0.44,
+   "as_of": "23 Dec, 00:32 IST",
+   "quote_at": "2026-12-22T19:02:23+00:00",
    "source": "Yahoo Finance",
    "source_url": "https://finance.yahoo.com/quote/ES%3DF/"
   },
@@ -825,11 +830,11 @@
    "name": "Nasdaq-100 futures",
    "good_when": "up",
    "note": "Latest quote from Yahoo Finance. Change is versus the previous close.",
-   "level": 27841.5,
-   "change": -336.0,
-   "change_pct": -1.19,
-   "as_of": "22 Dec, 17:21 IST",
-   "quote_at": "2026-12-22T11:51:04+00:00",
+   "level": 27788.5,
+   "change": -389.0,
+   "change_pct": -1.38,
+   "as_of": "23 Dec, 00:32 IST",
+   "quote_at": "2026-12-22T19:02:22+00:00",
    "source": "Yahoo Finance",
    "source_url": "https://finance.yahoo.com/quote/NQ%3DF/"
   },
@@ -839,11 +844,11 @@
    "name": "Dow futures",
    "good_when": "up",
    "note": "Latest quote from Yahoo Finance. Change is versus the previous close.",
-   "level": 50261.0,
-   "change": 54.0,
-   "change_pct": 0.11,
-   "as_of": "22 Dec, 17:20 IST",
-   "quote_at": "2026-12-22T11:50:56+00:00",
+   "level": 50162.0,
+   "change": -45.0,
+   "change_pct": -0.09,
+   "as_of": "23 Dec, 00:32 IST",
+   "quote_at": "2026-12-22T19:02:21+00:00",
    "source": "Yahoo Finance",
    "source_url": "https://finance.yahoo.com/quote/YM%3DF/"
   }

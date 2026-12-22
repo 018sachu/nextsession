@@ -1,17 +1,16 @@
 [
  {
-  "id": "r-ad-code-dec18",
-  "date": "2026-12-18",
-  "type": "Circular",
-  "title": "SEBI sets one advertising code for brokers, funds and advisers",
-  "summary": "A common code will apply to advertising by stock brokers, depository participants, investment advisers, research analysts, online bond platforms, portfolio managers and mutual funds. Celebrity advertisements need prior approval from the supervisory body, and other advertisements must be reported to it within three working days of issue.",
-  "affects": "Listed brokers and asset managers, depositories and exchanges, which supervise broker advertising",
-  "effective": "8 Apr 2027",
-  "impact": "Background",
-  "source": "SEBI circular HO/38/14/(8)2026-MIRSD-POD/I/28230/2026, 18 Dec",
-  "source_url": "https://www.sebi.gov.in/legal/circulars/dec-2026/common-advertisement-code-for-specified-sebi-regulated-entities_106360.html",
-  "alt_source": "TaxGuru, summary and circular text",
-  "alt_url": "https://taxguru.in/sebi/common-advertisement-code-sebi-regulated-entities.html"
+  "id": "a-714ee652ce",
+  "date": "2026-12-22",
+  "type": "Press release",
+  "title": "Key decisions taken in the SEBI Board Meeting dated 22nd December, 2026",
+  "summary": "New from SEBI. Open the source for the full text.",
+  "affects": "Brokers, exchanges and F&O traders",
+  "effective": "See the source",
+  "impact": "High",
+  "source": "SEBI press release, 22 Dec",
+  "source_url": "https://www.sebi.gov.in/media-and-notifications/press-releases/dec-2026/key-decisions-taken-in-the-sebi-board-meeting-dated-22nd-december-2026_106422.html",
+  "auto": true
  },
  {
   "id": "nse-kyc-extension-dec17",

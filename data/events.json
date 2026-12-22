@@ -1,60 +1,5 @@
 [
  {
-  "id": "e-nifty-dec22",
-  "date": "2026-12-22",
-  "day": "Tue 22 Dec",
-  "time_ist": "15:30",
-  "event": "Nifty weekly expiry",
-  "affects": "Nifty options",
-  "priority": "High",
-  "source": "NSE index-derivatives expiry trading hours",
-  "source_url": "https://nsearchives.nseindia.com/web/mediaattachment/2026-11/FAQs_for_CM_and_FO_FOR_CAS_2.0_20261109152618.pdf#page=5"
- },
- {
-  "id": "e-vaml-buyback-dec22",
-  "date": "2026-12-22",
-  "day": "Tue 22 Dec",
-  "time_ist": "Board meeting",
-  "event": "Vedanta Aluminium Metal board to consider a share buyback",
-  "affects": "Vedanta Aluminium Metal (VAML) equity",
-  "priority": "Medium",
-  "source": "Vedanta Aluminium Metal’s NSE filing, 17 Dec at 21:49:08 IST",
-  "source_url": "https://nsearchives.nseindia.in/corporate/VAML_17122026214854_VAMLPriorIntimationofBoardMeetingsigned.pdf"
- },
- {
-  "id": "e-sammaancap-ncd-dec22",
-  "date": "2026-12-22",
-  "day": "Tue 22 Dec",
-  "time_ist": "Effective date",
-  "event": "NSE suspends four Sammaan Capital debentures at maturity",
-  "affects": "Only ISINs INE148I07LE8, INE148I07LD0, INE148I07LB4 and INE148I07LC2 are covered by this circular.",
-  "priority": "Medium",
-  "source": "NSE circular CML78061, 18 Dec",
-  "source_url": "https://nsearchives.nseindia.com/content/circulars/CML78061.pdf"
- },
- {
-  "id": "e-gail-fo-dec22",
-  "date": "2026-12-22",
-  "day": "Tue 22 Dec",
-  "time_ist": "Effective from ex-date",
-  "event": "NSE adjusts GAIL futures and options for the ₹5 interim dividend",
-  "affects": "GAIL equity derivatives. NSE says revised contract details are due on 21 December.",
-  "priority": "Medium",
-  "source": "NSE F&O circular NSE/FAOP/78038",
-  "source_url": "https://nsearchives.nseindia.in/content/circulars/FAOP78038.pdf"
- },
- {
-  "id": "e-sebi-board-dec22",
-  "date": "2026-12-22",
-  "day": "Tue 22 Dec",
-  "time_ist": "Reported date",
-  "event": "SEBI board meeting (reported, not confirmed by SEBI): FPI disclosure relief, SME IPO reforms, tighter tracking of issue proceeds and exchange governance may be taken up",
-  "affects": "FPI flows, SME IPOs, BSE, MCX and CDSL",
-  "priority": "Medium",
-  "source": "Business Standard, 18 Dec at 19:26 IST, citing unnamed people",
-  "source_url": "https://www.business-standard.com/markets/news/sebi-board-to-take-up-fpi-relief-sme-ipo-reforms-fund-use-norms-on-dec-22-126121801126_1.html"
- },
- {
   "id": "e-us-pce-gdp-dec23",
   "date": "2026-12-23",
   "day": "Wed 23 Dec",
@@ -99,7 +44,7 @@
   "source_url": "https://nsearchives.nseindia.com/content/circulars/FAOP78078.pdf"
  },
  {
-  "id": "a-fx-35",
+  "id": "a-fx-36",
   "date": "2026-12-24",
   "day": "Thu 24 Dec",
   "time_ist": "06:35",
@@ -141,6 +86,17 @@
   "priority": "Medium",
   "source": "MoSPI advance release calendar",
   "source_url": "https://mospi.gov.in/uploads/documents/releaseCalender/1796812454321-ARC%202026-27%20updated%20till%20November%202026.pdf"
+ },
+ {
+  "id": "a-exp-nifty",
+  "date": "2026-12-29",
+  "day": "Tue 29 Dec",
+  "time_ist": "15:30",
+  "event": "Nifty weekly expiry",
+  "affects": "Index options and futures",
+  "priority": "High",
+  "source": "NSE F&O contract file",
+  "source_url": "https://www.nseindia.com/all-reports-derivatives"
  },
  {
   "id": "a-exp-bank",
