@@ -1,5 +1,22 @@
 [
  {
+  "symbol": "LT",
+  "name": "Larsen & Toubro",
+  "tags": [
+   "Deal"
+  ],
+  "impact": "High",
+  "headline": "Larsen & Toubro: new exchange filing (Deal)",
+  "detail": "Filed with NSE on Wed 23 Dec at 11:09 IST. Subject: Acquisition (including agreement to acquire)-XBRL.",
+  "watch": "The filing itself, for the terms and dates.",
+  "source": "NSE corporate filing",
+  "source_url": "https://nsearchives.nseindia.in/corporate/xbrl/REG30_Restructuring_2203_WebXMLFile_20261223_110900413.xml",
+  "last": 4259.0,
+  "prev": 4290.0,
+  "pct": -0.72,
+  "auto": true
+ },
+ {
   "symbol": "AMBUJACEM",
   "name": "Ambuja Cements",
   "tags": [
@@ -82,6 +99,57 @@
   "last": 153.4,
   "prev": 153.94,
   "pct": -0.35,
+  "auto": true
+ },
+ {
+  "symbol": "IOC",
+  "name": "Indian Oil Corporation",
+  "tags": [
+   "Corporate action"
+  ],
+  "impact": "Medium",
+  "headline": "Indian Oil Corporation: new exchange filing (Corporate action)",
+  "detail": "Filed with NSE on Wed 23 Dec at 11:07 IST. Subject: Record Date.",
+  "watch": "The filing itself, for the terms and dates.",
+  "source": "NSE corporate filing",
+  "source_url": "https://nsearchives.nseindia.in/corporate/IOC_23122026110657_Outcome_of_BM_Int_Dividend_2026_27_S.pdf",
+  "last": 145.09,
+  "prev": 144.0,
+  "pct": 0.76,
+  "auto": true
+ },
+ {
+  "symbol": "RVNL",
+  "name": "Rail Vikas Nigam",
+  "tags": [
+   "Regulatory"
+  ],
+  "impact": "Medium",
+  "headline": "Rail Vikas Nigam: new exchange filing (Regulatory)",
+  "detail": "Filed with NSE on Wed 23 Dec at 11:00 IST. Subject: Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company.",
+  "watch": "The filing itself, for the terms and dates.",
+  "source": "NSE corporate filing",
+  "source_url": "https://nsearchives.nseindia.in/corporate/RVNL_23122026110044_Coveringletter_final.pdf",
+  "last": 181.6,
+  "prev": 181.9,
+  "pct": -0.16,
+  "auto": true
+ },
+ {
+  "symbol": "BPCL",
+  "name": "Bharat Petroleum Corporation",
+  "tags": [
+   "Regulatory"
+  ],
+  "impact": "Medium",
+  "headline": "Bharat Petroleum Corporation: new exchange filing (Regulatory)",
+  "detail": "Filed with NSE on Wed 23 Dec at 10:10 IST. Subject: Press Release.",
+  "watch": "The filing itself, for the terms and dates.",
+  "source": "NSE corporate filing",
+  "source_url": "https://nsearchives.nseindia.in/corporate/BPCL26_23122026100727_SEintimationpressrelease23122026sd.pdf",
+  "last": 296.05,
+  "prev": 297.0,
+  "pct": -0.32,
   "auto": true
  },
  {
