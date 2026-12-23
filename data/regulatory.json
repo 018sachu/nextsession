@@ -1,5 +1,18 @@
 [
  {
+  "id": "a-688182e138",
+  "date": "2026-12-23",
+  "type": "Circular",
+  "title": "Framework for deployment of funds by Clearing Corporations",
+  "summary": "New from SEBI. Open the source for the full text.",
+  "affects": "See the source",
+  "effective": "See the source",
+  "impact": "Medium",
+  "source": "SEBI circular, 23 Dec",
+  "source_url": "https://www.sebi.gov.in/legal/circulars/dec-2026/framework-for-deployment-of-funds-by-clearing-corporations_106454.html",
+  "auto": true
+ },
+ {
   "id": "a-714ee652ce",
   "date": "2026-12-22",
   "type": "Press release",
@@ -147,17 +160,5 @@
   "source_url": "https://www.corplawupdates.in/updates/sebi-consultation-paper-additional-disclosure-framework-fpis",
   "alt_source": "Business Standard",
   "alt_url": "https://www.business-standard.com/markets/news/sebi-board-to-take-up-fpi-relief-sme-ipo-reforms-fund-use-norms-on-dec-22-126121801126_1.html"
- },
- {
-  "id": "r3",
-  "date": "2026-11-20",
-  "type": "Consultation paper",
-  "title": "Governance norms for exchanges, clearing corporations and depositories",
-  "summary": "Proposes capping a managing director's tenure at 12 years and lowering the age limit for public-interest directors to 70. Comments closed on 11 December 2026.",
-  "affects": "Listed market infrastructure: BSE, MCX, CDSL",
-  "effective": "Proposal (comments closed 11 Dec)",
-  "impact": "Medium",
-  "source": "Corplaw Updates",
-  "source_url": "https://www.corplawupdates.in/updates/sebi-consultation-paper-mii-governance-tenure-caps"
  }
 ]

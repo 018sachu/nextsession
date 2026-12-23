@@ -1,19 +1,72 @@
 [
  {
-  "symbol": "LT",
-  "name": "Larsen & Toubro",
+  "symbol": "TCS",
+  "name": "Tata Consultancy Services",
   "tags": [
-   "Deal"
+   "Results",
+   "Corporate action"
   ],
   "impact": "High",
-  "headline": "Larsen & Toubro: new exchange filing (Deal)",
-  "detail": "Filed with NSE on Wed 23 Dec at 11:09 IST. Subject: Acquisition (including agreement to acquire)-XBRL.",
+  "headline": "Tata Consultancy Services: new exchange filing (Results)",
+  "detail": "Filed with NSE on Wed 23 Dec at 17:20 IST. Subject: Board Meeting Intimation. Filed with NSE on Wed 23 Dec at 16:49 IST. Subject: Record Date.",
   "watch": "The filing itself, for the terms and dates.",
   "source": "NSE corporate filing",
-  "source_url": "https://nsearchives.nseindia.in/corporate/xbrl/REG30_Restructuring_2203_WebXMLFile_20261223_110900413.xml",
-  "last": 4259.0,
-  "prev": 4290.0,
-  "pct": -0.72,
+  "source_url": "https://nsearchives.nseindia.in/corporate/xbrl/PRIOR_INTIMATION_2212_WebXMLFile_20261223_172003476.xml",
+  "last": 2500.0,
+  "prev": 2533.0,
+  "pct": -1.3,
+  "auto": true
+ },
+ {
+  "symbol": "HYUNDAI",
+  "name": "Hyundai Motor India",
+  "tags": [
+   "Management change",
+   "Results"
+  ],
+  "impact": "High",
+  "headline": "Hyundai Motor India: new exchange filing (Management change)",
+  "detail": "Filed with NSE on Wed 23 Dec at 17:18 IST. Subject: Resignation of Director/KMP/SMP. Filed with NSE on Wed 23 Dec at 16:24 IST. Subject: Outcome of Board Meeting.",
+  "watch": "The filing itself, for the terms and dates.",
+  "source": "NSE corporate filing",
+  "source_url": "https://nsearchives.nseindia.in/corporate/HYUNDAI_ROID_106259_KMP_Doc.zip",
+  "last": 1839.4,
+  "prev": 1833.3,
+  "pct": 0.33,
+  "auto": true
+ },
+ {
+  "symbol": "NAVINFLUOR",
+  "name": "Navin Fluorine International",
+  "tags": [
+   "Results"
+  ],
+  "impact": "High",
+  "headline": "Navin Fluorine International: new exchange filing (Results)",
+  "detail": "Filed with NSE on Wed 23 Dec at 17:08 IST. Subject: Board Meeting Intimation.",
+  "watch": "The filing itself, for the terms and dates.",
+  "source": "NSE corporate filing",
+  "source_url": "https://nsearchives.nseindia.in/corporate/xbrl/PRIOR_INTIMATION_2606_WebXMLFile_20261223_170848433.xml",
+  "last": 11778.0,
+  "prev": 11636.0,
+  "pct": 1.22,
+  "auto": true
+ },
+ {
+  "symbol": "ICICIGI",
+  "name": "ICICI Lombard General Insurance Company",
+  "tags": [
+   "Results"
+  ],
+  "impact": "High",
+  "headline": "ICICI Lombard General Insurance Company: new exchange filing (Results)",
+  "detail": "Filed with NSE on Wed 23 Dec at 16:26 IST. Subject: Board Meeting Intimation.",
+  "watch": "The filing itself, for the terms and dates.",
+  "source": "NSE corporate filing",
+  "source_url": "https://nsearchives.nseindia.in/corporate/xbrl/PRIOR_INTIMATION_15479_WebXMLFile_20261223_162616841.xml",
+  "last": 1664.5,
+  "prev": 1655.4,
+  "pct": 0.55,
   "auto": true
  },
  {
@@ -28,9 +81,9 @@
   "watch": "Whether open interest falls below 80% of the market-wide limit, which ends the ban.",
   "source": "NSE securities-in-ban list",
   "source_url": "https://nsearchives.nseindia.com/content/fo/fo_secban.csv",
-  "last": 323.7,
-  "prev": 324.25,
-  "pct": -0.17,
+  "last": 330.0,
+  "prev": 323.7,
+  "pct": 1.95,
   "auto": true
  },
  {
@@ -45,9 +98,9 @@
   "watch": "Whether open interest falls below 80% of the market-wide limit, which ends the ban.",
   "source": "NSE securities-in-ban list",
   "source_url": "https://nsearchives.nseindia.com/content/fo/fo_secban.csv",
-  "last": 149.51,
-  "prev": 152.85,
-  "pct": -2.19,
+  "last": 151.99,
+  "prev": 149.51,
+  "pct": 1.66,
   "auto": true
  },
  {
@@ -62,9 +115,9 @@
   "watch": "Whether open interest falls below 80% of the market-wide limit, which ends the ban.",
   "source": "NSE securities-in-ban list",
   "source_url": "https://nsearchives.nseindia.com/content/fo/fo_secban.csv",
-  "last": 2588.0,
-  "prev": 2632.0,
-  "pct": -1.67,
+  "last": 2694.0,
+  "prev": 2588.0,
+  "pct": 4.1,
   "auto": true
  },
  {
@@ -79,9 +132,9 @@
   "watch": "Whether open interest falls below 80% of the market-wide limit, which ends the ban.",
   "source": "NSE securities-in-ban list",
   "source_url": "https://nsearchives.nseindia.com/content/fo/fo_secban.csv",
-  "last": 239.0,
-  "prev": 246.9,
-  "pct": -3.2,
+  "last": 257.65,
+  "prev": 239.0,
+  "pct": 7.8,
   "auto": true
  },
  {
@@ -96,26 +149,9 @@
   "watch": "Whether open interest falls below 80% of the market-wide limit, which ends the ban.",
   "source": "NSE securities-in-ban list",
   "source_url": "https://nsearchives.nseindia.com/content/fo/fo_secban.csv",
-  "last": 153.4,
-  "prev": 153.94,
-  "pct": -0.35,
-  "auto": true
- },
- {
-  "symbol": "IOC",
-  "name": "Indian Oil Corporation",
-  "tags": [
-   "Corporate action"
-  ],
-  "impact": "Medium",
-  "headline": "Indian Oil Corporation: new exchange filing (Corporate action)",
-  "detail": "Filed with NSE on Wed 23 Dec at 11:07 IST. Subject: Record Date.",
-  "watch": "The filing itself, for the terms and dates.",
-  "source": "NSE corporate filing",
-  "source_url": "https://nsearchives.nseindia.in/corporate/IOC_23122026110657_Outcome_of_BM_Int_Dividend_2026_27_S.pdf",
-  "last": 145.09,
-  "prev": 144.0,
-  "pct": 0.76,
+  "last": 153.5,
+  "prev": 153.4,
+  "pct": 0.07,
   "auto": true
  },
  {
@@ -126,30 +162,30 @@
   ],
   "impact": "Medium",
   "headline": "Rail Vikas Nigam: new exchange filing (Regulatory)",
-  "detail": "Filed with NSE on Wed 23 Dec at 11:00 IST. Subject: Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company.",
+  "detail": "Filed with NSE on Wed 23 Dec at 18:08 IST. Subject: Pendency of any litigation(s) or dispute(s)-(Sub-para 8-Para B).",
   "watch": "The filing itself, for the terms and dates.",
   "source": "NSE corporate filing",
-  "source_url": "https://nsearchives.nseindia.in/corporate/RVNL_23122026110044_Coveringletter_final.pdf",
-  "last": 181.6,
-  "prev": 181.9,
-  "pct": -0.16,
+  "source_url": "https://nsearchives.nseindia.in/corporate/xbrl/REG30_PARA_B_17412_WebXMLFile_20261223_180840403.xml",
+  "last": 184.08,
+  "prev": 181.6,
+  "pct": 1.37,
   "auto": true
  },
  {
-  "symbol": "BPCL",
-  "name": "Bharat Petroleum Corporation",
+  "symbol": "OIL",
+  "name": "Oil India",
   "tags": [
-   "Regulatory"
+   "Management change"
   ],
   "impact": "Medium",
-  "headline": "Bharat Petroleum Corporation: new exchange filing (Regulatory)",
-  "detail": "Filed with NSE on Wed 23 Dec at 10:10 IST. Subject: Press Release.",
+  "headline": "Oil India: new exchange filing (Management change)",
+  "detail": "Filed with NSE on Wed 23 Dec at 16:50 IST. Subject: Change in Directors/KMP/SMP/Auditor/RTA.",
   "watch": "The filing itself, for the terms and dates.",
   "source": "NSE corporate filing",
-  "source_url": "https://nsearchives.nseindia.in/corporate/BPCL26_23122026100727_SEintimationpressrelease23122026sd.pdf",
-  "last": 296.05,
-  "prev": 297.0,
-  "pct": -0.32,
+  "source_url": "https://nsearchives.nseindia.in/corporate/xbrl/CIM_2906_WebXMLFile_20261223_165040917.xml",
+  "last": 418.5,
+  "prev": 415.5,
+  "pct": 0.72,
   "auto": true
  },
  {
@@ -164,9 +200,9 @@
   "watch": "Whether open interest keeps rising in the same direction.",
   "source": "NSE F&O bhavcopy",
   "source_url": "https://www.nseindia.com/all-reports-derivatives",
-  "last": 5473.0,
-  "prev": 5545.0,
-  "pct": -1.3,
+  "last": 5412.5,
+  "prev": 5473.0,
+  "pct": -1.11,
   "auto": true
  },
  {
@@ -181,9 +217,9 @@
   "watch": "Whether open interest keeps rising in the same direction.",
   "source": "NSE F&O bhavcopy",
   "source_url": "https://www.nseindia.com/all-reports-derivatives",
-  "last": 2160.0,
-  "prev": 2205.0,
-  "pct": -2.04,
+  "last": 2159.9,
+  "prev": 2160.0,
+  "pct": -0.0,
   "auto": true
  },
  {
@@ -198,9 +234,9 @@
   "watch": "Whether open interest keeps rising in the same direction.",
   "source": "NSE F&O bhavcopy",
   "source_url": "https://www.nseindia.com/all-reports-derivatives",
-  "last": 90.55,
-  "prev": 93.13,
-  "pct": -2.77,
+  "last": 91.96,
+  "prev": 90.55,
+  "pct": 1.56,
   "auto": true
  }
 ]
