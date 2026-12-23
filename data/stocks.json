@@ -1,83 +1,13 @@
 [
  {
-  "symbol": "TCS",
-  "name": "Tata Consultancy Services",
-  "tags": [
-   "Results",
-   "Corporate action"
-  ],
-  "impact": "High",
-  "headline": "Tata Consultancy Services: new exchange filing (Results)",
-  "detail": "Filed with NSE on Wed 23 Dec at 17:20 IST. Subject: Board Meeting Intimation. Filed with NSE on Wed 23 Dec at 16:49 IST. Subject: Record Date.",
-  "watch": "The filing itself, for the terms and dates.",
-  "source": "NSE corporate filing",
-  "source_url": "https://nsearchives.nseindia.in/corporate/xbrl/PRIOR_INTIMATION_2212_WebXMLFile_20261223_172003476.xml",
-  "last": 2500.0,
-  "prev": 2533.0,
-  "pct": -1.3,
-  "auto": true
- },
- {
-  "symbol": "HYUNDAI",
-  "name": "Hyundai Motor India",
-  "tags": [
-   "Management change",
-   "Results"
-  ],
-  "impact": "High",
-  "headline": "Hyundai Motor India: new exchange filing (Management change)",
-  "detail": "Filed with NSE on Wed 23 Dec at 17:18 IST. Subject: Resignation of Director/KMP/SMP. Filed with NSE on Wed 23 Dec at 16:24 IST. Subject: Outcome of Board Meeting.",
-  "watch": "The filing itself, for the terms and dates.",
-  "source": "NSE corporate filing",
-  "source_url": "https://nsearchives.nseindia.in/corporate/HYUNDAI_ROID_106259_KMP_Doc.zip",
-  "last": 1839.4,
-  "prev": 1833.3,
-  "pct": 0.33,
-  "auto": true
- },
- {
-  "symbol": "NAVINFLUOR",
-  "name": "Navin Fluorine International",
-  "tags": [
-   "Results"
-  ],
-  "impact": "High",
-  "headline": "Navin Fluorine International: new exchange filing (Results)",
-  "detail": "Filed with NSE on Wed 23 Dec at 17:08 IST. Subject: Board Meeting Intimation.",
-  "watch": "The filing itself, for the terms and dates.",
-  "source": "NSE corporate filing",
-  "source_url": "https://nsearchives.nseindia.in/corporate/xbrl/PRIOR_INTIMATION_2606_WebXMLFile_20261223_170848433.xml",
-  "last": 11778.0,
-  "prev": 11636.0,
-  "pct": 1.22,
-  "auto": true
- },
- {
-  "symbol": "ICICIGI",
-  "name": "ICICI Lombard General Insurance Company",
-  "tags": [
-   "Results"
-  ],
-  "impact": "High",
-  "headline": "ICICI Lombard General Insurance Company: new exchange filing (Results)",
-  "detail": "Filed with NSE on Wed 23 Dec at 16:26 IST. Subject: Board Meeting Intimation.",
-  "watch": "The filing itself, for the terms and dates.",
-  "source": "NSE corporate filing",
-  "source_url": "https://nsearchives.nseindia.in/corporate/xbrl/PRIOR_INTIMATION_15479_WebXMLFile_20261223_162616841.xml",
-  "last": 1664.5,
-  "prev": 1655.4,
-  "pct": 0.55,
-  "auto": true
- },
- {
   "symbol": "AMBUJACEM",
   "name": "Ambuja Cements",
   "tags": [
    "In F&O ban"
   ],
   "impact": "Medium",
-  "headline": "Ambuja Cements: in the F&O ban for Wed 23 Dec",
-  "detail": "NSE's list for 23 Dec 2026 allows only trades that reduce existing positions in this stock's futures and options.",
+  "headline": "Ambuja Cements: in the F&O ban for Thu 24 Dec",
+  "detail": "NSE's list for 24 Dec 2026 allows only trades that reduce existing positions in this stock's futures and options.",
   "watch": "Whether open interest falls below 80% of the market-wide limit, which ends the ban.",
   "source": "NSE securities-in-ban list",
   "source_url": "https://nsearchives.nseindia.com/content/fo/fo_secban.csv",
@@ -93,8 +23,8 @@
    "In F&O ban"
   ],
   "impact": "Medium",
-  "headline": "Bandhan Bank: in the F&O ban for Wed 23 Dec",
-  "detail": "NSE's list for 23 Dec 2026 allows only trades that reduce existing positions in this stock's futures and options.",
+  "headline": "Bandhan Bank: in the F&O ban for Thu 24 Dec",
+  "detail": "NSE's list for 24 Dec 2026 allows only trades that reduce existing positions in this stock's futures and options.",
   "watch": "Whether open interest falls below 80% of the market-wide limit, which ends the ban.",
   "source": "NSE securities-in-ban list",
   "source_url": "https://nsearchives.nseindia.com/content/fo/fo_secban.csv",
@@ -110,8 +40,8 @@
    "In F&O ban"
   ],
   "impact": "Medium",
-  "headline": "Kaynes Technology India: in the F&O ban for Wed 23 Dec",
-  "detail": "NSE's list for 23 Dec 2026 allows only trades that reduce existing positions in this stock's futures and options.",
+  "headline": "Kaynes Technology India: in the F&O ban for Thu 24 Dec",
+  "detail": "NSE's list for 24 Dec 2026 allows only trades that reduce existing positions in this stock's futures and options.",
   "watch": "Whether open interest falls below 80% of the market-wide limit, which ends the ban.",
   "source": "NSE securities-in-ban list",
   "source_url": "https://nsearchives.nseindia.com/content/fo/fo_secban.csv",
@@ -127,8 +57,8 @@
    "In F&O ban"
   ],
   "impact": "Medium",
-  "headline": "Manappuram Finance: in the F&O ban for Wed 23 Dec",
-  "detail": "NSE's list for 23 Dec 2026 allows only trades that reduce existing positions in this stock's futures and options.",
+  "headline": "Manappuram Finance: in the F&O ban for Thu 24 Dec",
+  "detail": "NSE's list for 24 Dec 2026 allows only trades that reduce existing positions in this stock's futures and options.",
   "watch": "Whether open interest falls below 80% of the market-wide limit, which ends the ban.",
   "source": "NSE securities-in-ban list",
   "source_url": "https://nsearchives.nseindia.com/content/fo/fo_secban.csv",
@@ -144,99 +74,14 @@
    "In F&O ban"
   ],
   "impact": "Medium",
-  "headline": "Steel Authority of India: in the F&O ban for Wed 23 Dec",
-  "detail": "NSE's list for 23 Dec 2026 allows only trades that reduce existing positions in this stock's futures and options.",
+  "headline": "Steel Authority of India: in the F&O ban for Thu 24 Dec",
+  "detail": "NSE's list for 24 Dec 2026 allows only trades that reduce existing positions in this stock's futures and options.",
   "watch": "Whether open interest falls below 80% of the market-wide limit, which ends the ban.",
   "source": "NSE securities-in-ban list",
   "source_url": "https://nsearchives.nseindia.com/content/fo/fo_secban.csv",
   "last": 153.5,
   "prev": 153.4,
   "pct": 0.07,
-  "auto": true
- },
- {
-  "symbol": "RVNL",
-  "name": "Rail Vikas Nigam",
-  "tags": [
-   "Regulatory"
-  ],
-  "impact": "Medium",
-  "headline": "Rail Vikas Nigam: new exchange filing (Regulatory)",
-  "detail": "Filed with NSE on Wed 23 Dec at 18:08 IST. Subject: Pendency of any litigation(s) or dispute(s)-(Sub-para 8-Para B).",
-  "watch": "The filing itself, for the terms and dates.",
-  "source": "NSE corporate filing",
-  "source_url": "https://nsearchives.nseindia.in/corporate/xbrl/REG30_PARA_B_17412_WebXMLFile_20261223_180840403.xml",
-  "last": 184.08,
-  "prev": 181.6,
-  "pct": 1.37,
-  "auto": true
- },
- {
-  "symbol": "OIL",
-  "name": "Oil India",
-  "tags": [
-   "Management change"
-  ],
-  "impact": "Medium",
-  "headline": "Oil India: new exchange filing (Management change)",
-  "detail": "Filed with NSE on Wed 23 Dec at 16:50 IST. Subject: Change in Directors/KMP/SMP/Auditor/RTA.",
-  "watch": "The filing itself, for the terms and dates.",
-  "source": "NSE corporate filing",
-  "source_url": "https://nsearchives.nseindia.in/corporate/xbrl/CIM_2906_WebXMLFile_20261223_165040917.xml",
-  "last": 418.5,
-  "prev": 415.5,
-  "pct": 0.72,
-  "auto": true
- },
- {
-  "symbol": "INDIGO",
-  "name": "InterGlobe Aviation",
-  "tags": [
-   "Short build-up"
-  ],
-  "impact": "Medium",
-  "headline": "InterGlobe Aviation: short build-up as open interest rises 7%",
-  "detail": "On Tue 22 Dec the near-month futures fell 1.6% while futures open interest grew 7.2%.",
-  "watch": "Whether open interest keeps rising in the same direction.",
-  "source": "NSE F&O bhavcopy",
-  "source_url": "https://www.nseindia.com/all-reports-derivatives",
-  "last": 5412.5,
-  "prev": 5473.0,
-  "pct": -1.11,
-  "auto": true
- },
- {
-  "symbol": "ATHERENERG",
-  "name": "Ather Energy",
-  "tags": [
-   "Short build-up"
-  ],
-  "impact": "Medium",
-  "headline": "Ather Energy: short build-up as open interest rises 7%",
-  "detail": "On Tue 22 Dec the near-month futures fell 1.7% while futures open interest grew 7.2%.",
-  "watch": "Whether open interest keeps rising in the same direction.",
-  "source": "NSE F&O bhavcopy",
-  "source_url": "https://www.nseindia.com/all-reports-derivatives",
-  "last": 2159.9,
-  "prev": 2160.0,
-  "pct": -0.0,
-  "auto": true
- },
- {
-  "symbol": "GMRAIRPORT",
-  "name": "GMR AIRPORTS LIMITED",
-  "tags": [
-   "Short build-up"
-  ],
-  "impact": "Medium",
-  "headline": "GMR AIRPORTS LIMITED: short build-up as open interest rises 7%",
-  "detail": "On Tue 22 Dec the near-month futures fell 3.0% while futures open interest grew 6.6%.",
-  "watch": "Whether open interest keeps rising in the same direction.",
-  "source": "NSE F&O bhavcopy",
-  "source_url": "https://www.nseindia.com/all-reports-derivatives",
-  "last": 91.96,
-  "prev": 90.55,
-  "pct": 1.56,
   "auto": true
  }
 ]

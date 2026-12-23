@@ -1,50 +1,6 @@
 [
  {
-  "id": "e-us-pce-gdp-dec23",
-  "date": "2026-12-23",
-  "day": "Wed 23 Dec",
-  "time_ist": "19:00",
-  "event": "US November PCE inflation and third estimate of Q3 GDP",
-  "affects": "Dollar, US Treasury yields and global risk appetite",
-  "priority": "High",
-  "source": "US Bureau of Economic Analysis release schedule",
-  "source_url": "https://www.bea.gov/news/schedule"
- },
- {
-  "id": "e-ioc-dividend-dec23",
-  "date": "2026-12-23",
-  "day": "Wed 23 Dec",
-  "time_ist": "Board meeting",
-  "event": "Indian Oil board to consider an FY27 interim dividend",
-  "affects": "Indian Oil",
-  "priority": "Medium",
-  "source": "Indian Oil NSE filing, 17 Dec at 12:14 IST",
-  "source_url": "https://nsearchives.nseindia.in/corporate/IOC_17122026121407_2026_12_17_Reg_29_Intimation_of_Board_Meeting_Int_Div_26_27_S.pdf"
- },
- {
-  "id": "e-svatantra-list",
-  "date": "2026-12-23",
-  "day": "Wed 23 Dec",
-  "time_ist": "Listing day (tentative)",
-  "event": "Svatantra Microfin due to list on NSE and BSE",
-  "affects": "Primary market, NBFCs",
-  "priority": "Background",
-  "source": "Univest",
-  "source_url": "https://univest.in/blogs/svatantra-microfin-initial-public-offering-day-1-subscription-16-december-2026"
- },
- {
-  "id": "e-bosch-record-dec23",
-  "date": "2026-12-23",
-  "day": "Wed 23 Dec",
-  "time_ist": "Record date",
-  "event": "Bosch 5-for-1 split and 3-for-1 bonus take effect with NSE F&O adjustments",
-  "affects": "NSE applies a combined adjustment factor of 20. Revised lots are 500 for December expiry and 300 from January 2027. NSE plans to publish revised strikes the preceding day.",
-  "priority": "Medium",
-  "source": "NSE circular FAOP78078, 18 Dec",
-  "source_url": "https://nsearchives.nseindia.com/content/circulars/FAOP78078.pdf"
- },
- {
-  "id": "a-fx-35",
+  "id": "a-fx-36",
   "date": "2026-12-24",
   "day": "Thu 24 Dec",
   "time_ist": "06:35",
