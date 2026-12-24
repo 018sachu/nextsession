@@ -3,15 +3,15 @@
   "id": "gift",
   "group": "India pre-open",
   "name": "GIFT Nifty (Dec futures)",
-  "level": 25344.5,
-  "change": 40.0,
-  "change_pct": 0.16,
+  "level": 25387.5,
+  "change": 83.0,
+  "change_pct": 0.33,
   "good_when": "up",
-  "as_of": "25 Dec, 00:53 IST (NSE IX last trade)",
+  "as_of": "25 Dec, 02:09 IST (NSE IX last trade)",
   "note": "Last traded price of the GIFT Nifty Dec 2026 futures contract on NSE IX; change is versus the contract's previous close of 25,304.50. GIFT futures typically trade at a premium to the Nifty cash index.",
   "source": "NSE IX",
   "source_url": "https://www.nseix.com/derivative-watch",
-  "quote_at": "2026-12-25T00:53:04+05:30"
+  "quote_at": "2026-12-25T02:09:17+05:30"
  },
  {
   "id": "spx",

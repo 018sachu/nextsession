@@ -768,15 +768,15 @@
    "id": "us10y",
    "group": "Global macro",
    "name": "US 10-year yield (%)",
-   "level": 5.03,
-   "change": 0.002,
-   "change_pct": 0.04,
+   "level": 5.028,
+   "change": 0.0,
+   "change_pct": 0.0,
    "good_when": "none",
-   "as_of": "25 Dec, 00:45 IST",
+   "as_of": "25 Dec, 01:29 IST",
    "note": "Latest quote from Yahoo Finance. Change is versus the previous close.",
    "source": "Yahoo Finance",
    "source_url": "https://finance.yahoo.com/quote/%5ETNX/",
-   "quote_at": "2026-12-24T19:15:34+00:00"
+   "quote_at": "2026-12-24T19:59:54+00:00"
   },
   {
    "id": "dxy",
@@ -786,11 +786,11 @@
    "change": -0.301,
    "change_pct": -0.28,
    "good_when": "down",
-   "as_of": "25 Dec, 00:50 IST",
+   "as_of": "25 Dec, 01:59 IST",
    "note": "Latest quote from Yahoo Finance. Change is versus the previous close.",
    "source": "Yahoo Finance",
    "source_url": "https://finance.yahoo.com/quote/DX-Y.NYB/",
-   "quote_at": "2026-12-24T19:20:33+00:00"
+   "quote_at": "2026-12-24T20:29:19+00:00"
   },
   {
    "id": "gold",
