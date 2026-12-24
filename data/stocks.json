@@ -83,5 +83,22 @@
   "prev": 153.4,
   "pct": 0.07,
   "auto": true
+ },
+ {
+  "symbol": "BOSCHLTD",
+  "name": "Bosch",
+  "tags": [
+   "Corporate action"
+  ],
+  "impact": "Medium",
+  "headline": "Bosch: new exchange filing (Corporate action)",
+  "detail": "Filed with NSE on Thu 24 Dec at 08:38 IST. Subject: General Updates.",
+  "watch": "The filing itself, for the terms and dates.",
+  "source": "NSE corporate filing",
+  "source_url": "https://nsearchives.nseindia.in/corporate/BOSCHLTD2024_24122026083757_Letter2SEintimationofallotment.pdf",
+  "last": 3270.0,
+  "prev": 54735.0,
+  "pct": -94.03,
+  "auto": true
  }
 ]
