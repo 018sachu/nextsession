@@ -1,27 +1,5 @@
 [
  {
-  "id": "a-fx-36",
-  "date": "2026-12-24",
-  "day": "Thu 24 Dec",
-  "time_ist": "09:14",
-  "event": "Japan: BOJ Gov Ueda Speaks",
-  "affects": "Global cues and foreign flows",
-  "priority": "High",
-  "source": "Forex Factory calendar",
-  "source_url": "https://www.forexfactory.com/calendar"
- },
- {
-  "id": "e-us-halfday-dec24",
-  "date": "2026-12-24",
-  "day": "Thu 24 Dec",
-  "time_ist": "23:30 close",
-  "event": "NYSE and Nasdaq equity markets close early for Christmas Eve",
-  "affects": "US cash market liquidity and volumes",
-  "priority": "Medium",
-  "source": "NYSE and Nasdaq trading calendars",
-  "source_url": "https://www.nyse.com/trade/hours-calendars"
- },
- {
   "id": "e-christmas",
   "date": "2026-12-25",
   "day": "Fri 25 Dec",
