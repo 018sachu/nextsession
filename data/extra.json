@@ -786,11 +786,11 @@
    "change": -0.301,
    "change_pct": -0.28,
    "good_when": "down",
-   "as_of": "25 Dec, 01:59 IST",
+   "as_of": "25 Dec, 03:30 IST",
    "note": "Latest quote from Yahoo Finance. Change is versus the previous close.",
    "source": "Yahoo Finance",
    "source_url": "https://finance.yahoo.com/quote/DX-Y.NYB/",
-   "quote_at": "2026-12-24T20:29:19+00:00"
+   "quote_at": "2026-12-24T22:00:02+00:00"
   },
   {
    "id": "gold",
