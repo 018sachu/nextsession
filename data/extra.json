@@ -783,14 +783,14 @@
    "group": "Global macro",
    "name": "US dollar index",
    "level": 106.064,
-   "change": -0.301,
-   "change_pct": -0.28,
+   "change": 0.0,
+   "change_pct": 0.0,
    "good_when": "down",
-   "as_of": "25 Dec, 03:30 IST",
+   "as_of": "25 Dec, 04:34 IST",
    "note": "Latest quote from Yahoo Finance. Change is versus the previous close.",
    "source": "Yahoo Finance",
    "source_url": "https://finance.yahoo.com/quote/DX-Y.NYB/",
-   "quote_at": "2026-12-24T22:00:02+00:00"
+   "quote_at": "2026-12-24T23:04:34+00:00"
   },
   {
    "id": "gold",
