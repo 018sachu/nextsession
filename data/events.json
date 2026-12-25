@@ -1,16 +1,5 @@
 [
  {
-  "id": "e-christmas",
-  "date": "2026-12-25",
-  "day": "Fri 25 Dec",
-  "time_ist": "Closed",
-  "event": "NSE holiday: Christmas",
-  "affects": "All segments",
-  "priority": "Medium",
-  "source": "NSE circular FAOP71777",
-  "source_url": "https://nsearchives.nseindia.com/content/circulars/FAOP71777.pdf"
- },
- {
   "id": "e-india-iip-dec28",
   "date": "2026-12-28",
   "day": "Mon 28 Dec",
