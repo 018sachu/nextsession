@@ -3,17 +3,17 @@
   "session": "Mon 28 Dec 2026",
   "session_date": "2026-12-28",
   "run": "Weekend brief",
-  "prepared_at": "Fri 25 Dec 2026, 15:05 IST",
+  "prepared_at": "Fri 25 Dec 2026, 22:20 IST",
   "next_refresh": "Prices several times a day; news about seven times on trading days",
   "calendar_note": "The next NSE trading session is Monday 28 December.",
   "calendar_source": "NSE trading holidays 2026 (circular FAOP71777)",
   "calendar_url": "https://archives.nseindia.com/content/circulars/FAOP71777.pdf",
   "headline": "Nifty slips 0.96% with IT weakest; foreign funds sell ₹1,855 crore",
-  "stock_news_updated_at": "Fri 25 Dec 2026, 15:05 IST",
-  "news_tried_at": "2026-12-25T09:35:01+00:00",
-  "news_at": "2026-12-25T09:35:01+00:00",
-  "news_by": "headlines",
-  "news_updated_at": "Fri 25 Dec 2026, 15:05 IST",
+  "stock_news_updated_at": "Fri 25 Dec 2026, 22:20 IST",
+  "news_tried_at": "2026-12-25T16:50:14+00:00",
+  "news_at": "2026-12-25T16:50:14+00:00",
+  "news_by": "gemini",
+  "news_updated_at": "Fri 25 Dec 2026, 22:20 IST",
   "ban_note": ""
  }
 ]
