@@ -175,11 +175,11 @@
   "change": 0.103,
   "change_pct": 0.11,
   "good_when": "down",
-  "as_of": "25 Dec, 09:00 IST",
+  "as_of": "26 Dec, 09:00 IST",
   "note": "Latest quote from Yahoo Finance. Change is versus the previous close.",
   "source": "Yahoo Finance",
   "source_url": "https://finance.yahoo.com/quote/INR%3DX/",
-  "quote_at": "2026-12-25T03:30:19+00:00"
+  "quote_at": "2026-12-26T03:30:17+00:00"
  },
  {
   "id": "fii",

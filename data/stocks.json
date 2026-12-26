@@ -1,22 +1,5 @@
 [
  {
-  "symbol": "MOTHERSON",
-  "name": "Samvardhana Motherson International",
-  "tags": [
-   "Deal"
-  ],
-  "impact": "High",
-  "headline": "Samvardhana Motherson International: new exchange filing (Deal)",
-  "detail": "Filed with NSE on Fri 25 Dec at 14:48 IST. Subject: Sale or disposal-XBRL.",
-  "watch": "The filing itself, for the terms and dates.",
-  "source": "NSE corporate filing",
-  "source_url": "https://nsearchives.nseindia.in/corporate/xbrl/REG30_Restructuring_1385_WebXMLFile_20261225_144856540.xml",
-  "last": 164.0,
-  "prev": 165.6,
-  "pct": -0.97,
-  "auto": true
- },
- {
   "symbol": "AMBUJACEM",
   "name": "Ambuja Cements",
   "tags": [
@@ -99,74 +82,6 @@
   "last": 153.25,
   "prev": 153.5,
   "pct": -0.16,
-  "auto": true
- },
- {
-  "symbol": "INOXWIND",
-  "name": "Inox Wind",
-  "tags": [
-   "Order win"
-  ],
-  "impact": "Medium",
-  "headline": "Inox Wind: new exchange filing (Order win)",
-  "detail": "Filed with NSE on Fri 25 Dec at 19:32 IST. Subject: Bagging/Receiving of orders/contracts (Sub-para 4-Para B).",
-  "watch": "The filing itself, for the terms and dates.",
-  "source": "NSE corporate filing",
-  "source_url": "https://nsearchives.nseindia.in/corporate/xbrl/REG30_PARA_B_11855_WebXMLFile_20261225_193254776.xml",
-  "last": 52.83,
-  "prev": 50.86,
-  "pct": 3.87,
-  "auto": true
- },
- {
-  "symbol": "ASIANPAINT",
-  "name": "Asian Paints",
-  "tags": [
-   "Regulatory"
-  ],
-  "impact": "Medium",
-  "headline": "Asian Paints: new exchange filing (Regulatory)",
-  "detail": "Filed with NSE on Fri 25 Dec at 15:22 IST. Subject: Action(s) taken or orders passed.",
-  "watch": "The filing itself, for the terms and dates.",
-  "source": "NSE corporate filing",
-  "source_url": "https://nsearchives.nseindia.in/corporate/ASIANPAINT_25122026152138_Reg30IntimationPenaltyOrderSigned.pdf",
-  "last": 2470.0,
-  "prev": 2515.0,
-  "pct": -1.79,
-  "auto": true
- },
- {
-  "symbol": "ACUTAAS",
-  "name": "Acutaas Chemicals",
-  "tags": [
-   "Regulatory"
-  ],
-  "impact": "Medium",
-  "headline": "Acutaas Chemicals: new exchange filing (Regulatory)",
-  "detail": "Filed with NSE on Fri 25 Dec at 14:08 IST. Subject: Action(s) initiated or orders passed.",
-  "watch": "The filing itself, for the terms and dates.",
-  "source": "NSE corporate filing",
-  "source_url": "https://nsearchives.nseindia.in/corporate/AMIORG_25122026140752_Intimation_SCNswSigned.pdf",
-  "last": 4540.0,
-  "prev": 4525.0,
-  "pct": 0.33,
-  "auto": true
- },
- {
-  "symbol": "DRREDDY",
-  "name": "Dr. Reddy's Laboratories",
-  "tags": [
-   "Management change"
-  ],
-  "impact": "Medium",
-  "headline": "Dr. Reddy's Laboratories: new exchange filing (Management change)",
-  "detail": "Filed with NSE on Fri 25 Dec at 12:04 IST. Subject: Resignation of Director/KMP/SMP.",
-  "watch": "The filing itself, for the terms and dates.",
-  "source": "NSE corporate filing",
-  "source_url": "https://nsearchives.nseindia.in/corporate/DRREDDY_ROID_106327_KMP_Doc.zip",
-  "last": 1329.5,
-  "prev": 1345.0,
-  "pct": -1.15,
   "auto": true
  },
  {
