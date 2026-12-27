@@ -31,5 +31,16 @@
   "priority": "High",
   "source": "NSE F&O contract file",
   "source_url": "https://www.nseindia.com/all-reports-derivatives"
+ },
+ {
+  "id": "a-fx-19",
+  "date": "2026-12-31",
+  "day": "Thu 31 Dec",
+  "time_ist": "00:30",
+  "event": "US: FOMC Meeting Minutes",
+  "affects": "Global cues and foreign flows",
+  "priority": "High",
+  "source": "Forex Factory calendar",
+  "source_url": "https://www.forexfactory.com/calendar"
  }
 ]
