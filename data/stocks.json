@@ -1,5 +1,56 @@
 [
  {
+  "symbol": "YESBANK",
+  "name": "Yes Bank",
+  "tags": [
+   "Deal"
+  ],
+  "impact": "High",
+  "headline": "Yes Bank: new exchange filing (Deal)",
+  "detail": "Filed with NSE on Mon 28 Dec at 12:28 IST. Subject: News Verification.",
+  "watch": "The filing itself, for the terms and dates.",
+  "source": "NSE corporate filing",
+  "source_url": "https://nsearchives.nseindia.in/corporate/YESBANK_28122026122716_NSE_Response_signed.pdf",
+  "last": 19.69,
+  "prev": 18.47,
+  "pct": 6.61,
+  "auto": true
+ },
+ {
+  "symbol": "DRREDDY",
+  "name": "Dr. Reddy's Laboratories",
+  "tags": [
+   "Results"
+  ],
+  "impact": "High",
+  "headline": "Dr. Reddy's Laboratories: new exchange filing (Results)",
+  "detail": "Filed with NSE on Mon 28 Dec at 12:25 IST. Subject: Reply to Clarification- Financial results.",
+  "watch": "The filing itself, for the terms and dates.",
+  "source": "NSE corporate filing",
+  "source_url": "https://nsearchives.nseindia.in/corporate/DRREDDY_28122026121542_Clarification_NSE_Final.pdf",
+  "last": 1329.5,
+  "prev": 1345.0,
+  "pct": -1.15,
+  "auto": true
+ },
+ {
+  "symbol": "MFSL",
+  "name": "Max Financial Services",
+  "tags": [
+   "Results"
+  ],
+  "impact": "High",
+  "headline": "Max Financial Services: new exchange filing (Results)",
+  "detail": "Filed with NSE on Mon 28 Dec at 12:14 IST. Subject: Board Meeting Intimation.",
+  "watch": "The filing itself, for the terms and dates.",
+  "source": "NSE corporate filing",
+  "source_url": "https://nsearchives.nseindia.in/corporate/xbrl/PRIOR_INTIMATION_1193_WebXMLFile_20261228_121438819.xml",
+  "last": 1420.0,
+  "prev": 1410.9,
+  "pct": 0.64,
+  "auto": true
+ },
+ {
   "symbol": "AMBUJACEM",
   "name": "Ambuja Cements",
   "tags": [
