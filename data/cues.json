@@ -3,15 +3,15 @@
   "id": "gift",
   "group": "India pre-open",
   "name": "GIFT Nifty (Dec futures)",
-  "level": 25397.5,
-  "change": -49.5,
-  "change_pct": -0.19,
+  "level": 25398.5,
+  "change": -2.0,
+  "change_pct": -0.01,
   "good_when": "up",
-  "as_of": "26 Dec, 02:44 IST (NSE IX last trade)",
-  "note": "Last traded price of the GIFT Nifty Dec 2026 futures contract on NSE IX; change is versus the contract's previous close of 25,447.00. GIFT futures typically trade at a premium to the Nifty cash index.",
+  "as_of": "28 Dec, 05:43 IST (NSE IX last trade)",
+  "note": "Last traded price of the GIFT Nifty Dec 2026 futures contract on NSE IX; change is versus the contract's previous close of 25,400.50. GIFT futures typically trade at a premium to the Nifty cash index.",
   "source": "NSE IX",
   "source_url": "https://www.nseix.com/derivative-watch",
-  "quote_at": "2026-12-26T02:44:31+05:30"
+  "quote_at": "2026-12-28T05:43:39+05:30"
  },
  {
   "id": "spx",
@@ -157,15 +157,15 @@
   "id": "brent",
   "group": "Commodities & FX",
   "name": "Brent crude",
-  "level": 88.22,
-  "change": -0.23,
-  "change_pct": -0.26,
+  "level": 87.36,
+  "change": -0.86,
+  "change_pct": -0.97,
   "good_when": "down",
-  "as_of": "25 Dec, 00:13 IST",
+  "as_of": "28 Dec, 05:31 IST",
   "note": "Latest quote from Yahoo Finance. Change is versus the previous close.",
   "source": "Yahoo Finance",
   "source_url": "https://finance.yahoo.com/quote/BZ%3DF/",
-  "quote_at": "2026-12-24T18:43:37+00:00"
+  "quote_at": "2026-12-28T00:01:13+00:00"
  },
  {
   "id": "usdinr",
