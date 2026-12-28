@@ -1,53 +1,71 @@
 [
  {
-  "symbol": "YESBANK",
-  "name": "Yes Bank",
+  "symbol": "KARURVYSYA",
+  "name": "Karur Vysya Bank",
+  "tags": [
+   "Management change",
+   "Results"
+  ],
+  "impact": "High",
+  "headline": "Karur Vysya Bank: new exchange filing (Management change)",
+  "detail": "Filed with NSE on Mon 28 Dec at 21:34 IST. Subject: Change in Directors/KMP/SMP/Auditor/RTA. Filed with NSE on Mon 28 Dec at 21:33 IST. Subject: Outcome of Board Meeting.",
+  "watch": "The filing itself, for the terms and dates.",
+  "source": "NSE corporate filing",
+  "source_url": "https://nsearchives.nseindia.in/corporate/xbrl/CIM_539_WebXMLFile_20261228_213432547.xml",
+  "last": 313.8,
+  "prev": 308.4,
+  "pct": 1.75,
+  "auto": true
+ },
+ {
+  "symbol": "BLUESTARCO",
+  "name": "Blue Star",
+  "tags": [
+   "Results"
+  ],
+  "impact": "High",
+  "headline": "Blue Star: new exchange filing (Results)",
+  "detail": "Filed with NSE on Mon 28 Dec at 17:40 IST. Subject: Board Meeting Intimation.",
+  "watch": "The filing itself, for the terms and dates.",
+  "source": "NSE corporate filing",
+  "source_url": "https://nsearchives.nseindia.in/corporate/xbrl/PRIOR_INTIMATION_1898_WebXMLFile_20261228_174040589.xml",
+  "last": 1640.0,
+  "prev": 1615.0,
+  "pct": 1.55,
+  "auto": true
+ },
+ {
+  "symbol": "BHARATFORG",
+  "name": "Bharat Forge",
   "tags": [
    "Deal"
   ],
   "impact": "High",
-  "headline": "Yes Bank: new exchange filing (Deal)",
-  "detail": "Filed with NSE on Mon 28 Dec at 12:28 IST. Subject: News Verification.",
+  "headline": "Bharat Forge: new exchange filing (Deal)",
+  "detail": "Filed with NSE on Mon 28 Dec at 17:12 IST. Subject: Acquisition.",
   "watch": "The filing itself, for the terms and dates.",
   "source": "NSE corporate filing",
-  "source_url": "https://nsearchives.nseindia.in/corporate/YESBANK_28122026122716_NSE_Response_signed.pdf",
-  "last": 19.69,
-  "prev": 18.47,
-  "pct": 6.61,
+  "source_url": "https://nsearchives.nseindia.in/corporate/ANILSHINDE_28122026171218_SEIntimationInvestmentBFGH.pdf",
+  "last": 1863.2,
+  "prev": 1840.9,
+  "pct": 1.21,
   "auto": true
  },
  {
-  "symbol": "DRREDDY",
-  "name": "Dr. Reddy's Laboratories",
+  "symbol": "AUROPHARMA",
+  "name": "Aurobindo Pharma",
   "tags": [
-   "Results"
+   "Deal"
   ],
   "impact": "High",
-  "headline": "Dr. Reddy's Laboratories: new exchange filing (Results)",
-  "detail": "Filed with NSE on Mon 28 Dec at 12:25 IST. Subject: Reply to Clarification- Financial results.",
+  "headline": "Aurobindo Pharma: new exchange filing (Deal)",
+  "detail": "Filed with NSE on Mon 28 Dec at 16:04 IST. Subject: Update-Acquisition (including agreement to acquire)-XBRL.",
   "watch": "The filing itself, for the terms and dates.",
   "source": "NSE corporate filing",
-  "source_url": "https://nsearchives.nseindia.in/corporate/DRREDDY_28122026121542_Clarification_NSE_Final.pdf",
-  "last": 1329.5,
-  "prev": 1345.0,
-  "pct": -1.15,
-  "auto": true
- },
- {
-  "symbol": "MFSL",
-  "name": "Max Financial Services",
-  "tags": [
-   "Results"
-  ],
-  "impact": "High",
-  "headline": "Max Financial Services: new exchange filing (Results)",
-  "detail": "Filed with NSE on Mon 28 Dec at 12:14 IST. Subject: Board Meeting Intimation.",
-  "watch": "The filing itself, for the terms and dates.",
-  "source": "NSE corporate filing",
-  "source_url": "https://nsearchives.nseindia.in/corporate/xbrl/PRIOR_INTIMATION_1193_WebXMLFile_20261228_121438819.xml",
-  "last": 1420.0,
-  "prev": 1410.9,
-  "pct": 0.64,
+  "source_url": "https://nsearchives.nseindia.in/corporate/xbrl/REG30_Restructuring_934_WebXMLFile_20261228_160418832.xml",
+  "last": 1931.1,
+  "prev": 1928.5,
+  "pct": 0.13,
   "auto": true
  },
  {
@@ -57,14 +75,14 @@
    "In F&O ban"
   ],
   "impact": "Medium",
-  "headline": "Ambuja Cements: in the F&O ban for Mon 28 Dec",
-  "detail": "NSE's list for 28 Dec 2026 allows only trades that reduce existing positions in this stock's futures and options.",
+  "headline": "Ambuja Cements: in the F&O ban for Tue 29 Dec",
+  "detail": "NSE's list for 29 Dec 2026 allows only trades that reduce existing positions in this stock's futures and options.",
   "watch": "Whether open interest falls below 80% of the market-wide limit, which ends the ban.",
   "source": "NSE securities-in-ban list",
   "source_url": "https://nsearchives.nseindia.com/content/fo/fo_secban.csv",
-  "last": 327.9,
-  "prev": 330.0,
-  "pct": -0.64,
+  "last": 331.7,
+  "prev": 327.9,
+  "pct": 1.16,
   "auto": true
  },
  {
@@ -74,14 +92,14 @@
    "In F&O ban"
   ],
   "impact": "Medium",
-  "headline": "Bandhan Bank: in the F&O ban for Mon 28 Dec",
-  "detail": "NSE's list for 28 Dec 2026 allows only trades that reduce existing positions in this stock's futures and options.",
+  "headline": "Bandhan Bank: in the F&O ban for Tue 29 Dec",
+  "detail": "NSE's list for 29 Dec 2026 allows only trades that reduce existing positions in this stock's futures and options.",
   "watch": "Whether open interest falls below 80% of the market-wide limit, which ends the ban.",
   "source": "NSE securities-in-ban list",
   "source_url": "https://nsearchives.nseindia.com/content/fo/fo_secban.csv",
-  "last": 152.8,
-  "prev": 151.99,
-  "pct": 0.53,
+  "last": 150.49,
+  "prev": 152.8,
+  "pct": -1.51,
   "auto": true
  },
  {
@@ -91,14 +109,14 @@
    "In F&O ban"
   ],
   "impact": "Medium",
-  "headline": "Kaynes Technology India: in the F&O ban for Mon 28 Dec",
-  "detail": "NSE's list for 28 Dec 2026 allows only trades that reduce existing positions in this stock's futures and options.",
+  "headline": "Kaynes Technology India: in the F&O ban for Tue 29 Dec",
+  "detail": "NSE's list for 29 Dec 2026 allows only trades that reduce existing positions in this stock's futures and options.",
   "watch": "Whether open interest falls below 80% of the market-wide limit, which ends the ban.",
   "source": "NSE securities-in-ban list",
   "source_url": "https://nsearchives.nseindia.com/content/fo/fo_secban.csv",
-  "last": 2709.0,
-  "prev": 2694.0,
-  "pct": 0.56,
+  "last": 2724.0,
+  "prev": 2709.0,
+  "pct": 0.55,
   "auto": true
  },
  {
@@ -108,14 +126,14 @@
    "In F&O ban"
   ],
   "impact": "Medium",
-  "headline": "Manappuram Finance: in the F&O ban for Mon 28 Dec",
-  "detail": "NSE's list for 28 Dec 2026 allows only trades that reduce existing positions in this stock's futures and options.",
+  "headline": "Manappuram Finance: in the F&O ban for Tue 29 Dec",
+  "detail": "NSE's list for 29 Dec 2026 allows only trades that reduce existing positions in this stock's futures and options.",
   "watch": "Whether open interest falls below 80% of the market-wide limit, which ends the ban.",
   "source": "NSE securities-in-ban list",
   "source_url": "https://nsearchives.nseindia.com/content/fo/fo_secban.csv",
-  "last": 260.0,
-  "prev": 257.65,
-  "pct": 0.91,
+  "last": 255.95,
+  "prev": 260.0,
+  "pct": -1.56,
   "auto": true
  },
  {
@@ -125,99 +143,116 @@
    "In F&O ban"
   ],
   "impact": "Medium",
-  "headline": "Steel Authority of India: in the F&O ban for Mon 28 Dec",
-  "detail": "NSE's list for 28 Dec 2026 allows only trades that reduce existing positions in this stock's futures and options.",
+  "headline": "Steel Authority of India: in the F&O ban for Tue 29 Dec",
+  "detail": "NSE's list for 29 Dec 2026 allows only trades that reduce existing positions in this stock's futures and options.",
   "watch": "Whether open interest falls below 80% of the market-wide limit, which ends the ban.",
   "source": "NSE securities-in-ban list",
   "source_url": "https://nsearchives.nseindia.com/content/fo/fo_secban.csv",
-  "last": 153.25,
-  "prev": 153.5,
-  "pct": -0.16,
+  "last": 149.8,
+  "prev": 153.25,
+  "pct": -2.25,
   "auto": true
  },
  {
-  "symbol": "UJJIVANSFB",
-  "name": "Ujjivan Small Finance Bank",
+  "symbol": "KOTAKBANK",
+  "name": "Kotak Mahindra Bank",
+  "tags": [
+   "Management change"
+  ],
+  "impact": "Medium",
+  "headline": "Kotak Mahindra Bank: new exchange filing (Management change)",
+  "detail": "Filed with NSE on Mon 28 Dec at 20:14 IST. Subject: Change in Directors/KMP/SMP/Auditor/RTA.",
+  "watch": "The filing itself, for the terms and dates.",
+  "source": "NSE corporate filing",
+  "source_url": "https://nsearchives.nseindia.in/corporate/xbrl/CIM_1118_WebXMLFile_20261228_201450702.xml",
+  "last": 516.75,
+  "prev": 510.0,
+  "pct": 1.32,
+  "auto": true
+ },
+ {
+  "symbol": "PERSISTENT",
+  "name": "Persistent Systems",
+  "tags": [
+   "Management change"
+  ],
+  "impact": "Medium",
+  "headline": "Persistent Systems: new exchange filing (Management change)",
+  "detail": "Filed with NSE on Mon 28 Dec at 19:02 IST. Subject: Change in Directors/KMP/SMP/Auditor/RTA.",
+  "watch": "The filing itself, for the terms and dates.",
+  "source": "NSE corporate filing",
+  "source_url": "https://nsearchives.nseindia.in/corporate/xbrl/CIM_3142_WebXMLFile_20261228_190258124.xml",
+  "last": 6108.0,
+  "prev": 6035.0,
+  "pct": 1.21,
+  "auto": true
+ },
+ {
+  "symbol": "ADANIENT",
+  "name": "Adani Enterprises",
+  "tags": [
+   "Fund raising"
+  ],
+  "impact": "Medium",
+  "headline": "Adani Enterprises: new exchange filing (Fund raising)",
+  "detail": "Filed with NSE on Mon 28 Dec at 17:21 IST. Subject: Updates.",
+  "watch": "The filing itself, for the terms and dates.",
+  "source": "NSE corporate filing",
+  "source_url": "https://nsearchives.nseindia.in/corporate/ADANIENT_28122026172044_Intimationconversion_PPtoFP_28122026.pdf",
+  "last": 2263.5,
+  "prev": 2286.8,
+  "pct": -1.02,
+  "auto": true
+ },
+ {
+  "symbol": "YESBANK",
+  "name": "Yes Bank",
   "tags": [
    "Long build-up"
   ],
   "impact": "Medium",
-  "headline": "Ujjivan Small Finance Bank: long build-up as open interest rises 6%",
-  "detail": "On Thu 24 Dec the near-month futures rose 4.9% while futures open interest grew 5.6%.",
+  "headline": "Yes Bank: long build-up as open interest rises 5%",
+  "detail": "On Mon 28 Dec the near-month futures rose 7.5% while futures open interest grew 5.2%.",
   "watch": "Whether open interest keeps rising in the same direction.",
   "source": "NSE F&O bhavcopy",
   "source_url": "https://www.nseindia.com/all-reports-derivatives",
-  "last": 53.25,
-  "prev": 51.1,
-  "pct": 4.21,
+  "last": 21.2,
+  "prev": 19.69,
+  "pct": 7.67,
   "auto": true
  },
  {
-  "symbol": "INDUSINDBK",
-  "name": "IndusInd Bank",
-  "tags": [
-   "Long build-up"
-  ],
-  "impact": "Medium",
-  "headline": "IndusInd Bank: long build-up as open interest rises 5%",
-  "detail": "On Thu 24 Dec the near-month futures rose 2.5% while futures open interest grew 5.4%.",
-  "watch": "Whether open interest keeps rising in the same direction.",
-  "source": "NSE F&O bhavcopy",
-  "source_url": "https://www.nseindia.com/all-reports-derivatives",
-  "last": 1015.2,
-  "prev": 993.35,
-  "pct": 2.2,
-  "auto": true
- },
- {
-  "symbol": "BLUESTARCO",
-  "name": "Blue Star",
+  "symbol": "SYRMA",
+  "name": "Syrma SGS Technology",
   "tags": [
    "Short build-up"
   ],
   "impact": "Medium",
-  "headline": "Blue Star: short build-up as open interest rises 8%",
-  "detail": "On Thu 24 Dec the near-month futures fell 1.5% while futures open interest grew 7.6%.",
+  "headline": "Syrma SGS Technology: short build-up as open interest rises 13%",
+  "detail": "On Mon 28 Dec the near-month futures fell 4.3% while futures open interest grew 13.1%.",
   "watch": "Whether open interest keeps rising in the same direction.",
   "source": "NSE F&O bhavcopy",
   "source_url": "https://www.nseindia.com/all-reports-derivatives",
-  "last": 1615.0,
-  "prev": 1637.2,
-  "pct": -1.36,
+  "last": 1623.9,
+  "prev": 1683.0,
+  "pct": -3.51,
   "auto": true
  },
  {
-  "symbol": "ASTRAL",
-  "name": "Astral",
+  "symbol": "SBICARD",
+  "name": "SBI Cards and Payment Services",
   "tags": [
    "Short build-up"
   ],
   "impact": "Medium",
-  "headline": "Astral: short build-up as open interest rises 7%",
-  "detail": "On Thu 24 Dec the near-month futures fell 3.0% while futures open interest grew 6.7%.",
+  "headline": "SBI Cards and Payment Services: short build-up as open interest rises 13%",
+  "detail": "On Mon 28 Dec the near-month futures fell 1.6% while futures open interest grew 12.5%.",
   "watch": "Whether open interest keeps rising in the same direction.",
   "source": "NSE F&O bhavcopy",
   "source_url": "https://www.nseindia.com/all-reports-derivatives",
-  "last": 1132.0,
-  "prev": 1167.7,
-  "pct": -3.06,
-  "auto": true
- },
- {
-  "symbol": "UNITDSPR",
-  "name": "United Spirits",
-  "tags": [
-   "Short build-up"
-  ],
-  "impact": "Medium",
-  "headline": "United Spirits: short build-up as open interest rises 6%",
-  "detail": "On Thu 24 Dec the near-month futures fell 4.0% while futures open interest grew 5.7%.",
-  "watch": "Whether open interest keeps rising in the same direction.",
-  "source": "NSE F&O bhavcopy",
-  "source_url": "https://www.nseindia.com/all-reports-derivatives",
-  "last": 1335.8,
-  "prev": 1390.7,
-  "pct": -3.95,
+  "last": 529.65,
+  "prev": 537.9,
+  "pct": -1.53,
   "auto": true
  }
 ]

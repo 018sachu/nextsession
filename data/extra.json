@@ -3,141 +3,141 @@
   "nifty": {
    "name": "NIFTY 50",
    "expiry": "Tue 29 Dec 2026 (monthly)",
-   "spot": 25280.4,
+   "spot": 25390.65,
    "fut": {
     "label": "NIFTY Dec futures",
-    "last": 25309.8,
-    "prev": 25502.2,
-    "oi": 8544705
+    "last": 25368.8,
+    "prev": 25309.8,
+    "oi": 6248970
    },
-   "pcr": 0.72,
-   "pcr_note": "strikes 23,700–26,800",
+   "pcr": 0.95,
+   "pcr_note": "strikes 23,800–26,900",
    "max_pain": 25400,
    "rows": [
     {
-     "strike": 24200,
-     "ce": 94965,
-     "pe": 2538185
-    },
-    {
      "strike": 24300,
-     "ce": 67665,
-     "pe": 4285320
+     "ce": 61880,
+     "pe": 4125095
     },
     {
      "strike": 24400,
-     "ce": 77350,
-     "pe": 4631705
+     "ce": 66105,
+     "pe": 3613870
     },
     {
      "strike": 24500,
-     "ce": 780975,
-     "pe": 10004410
+     "ce": 576030,
+     "pe": 8085220
     },
     {
      "strike": 24600,
-     "ce": 99125,
-     "pe": 2639650
+     "ce": 82225,
+     "pe": 3757455
     },
     {
      "strike": 24700,
-     "ce": 109525,
-     "pe": 3706430
+     "ce": 92235,
+     "pe": 5474820
     },
     {
      "strike": 24800,
-     "ce": 266955,
-     "pe": 6700265
+     "ce": 233675,
+     "pe": 8026850
     },
     {
      "strike": 24900,
-     "ce": 118625,
-     "pe": 5539235
+     "ce": 104065,
+     "pe": 6429605
     },
     {
      "strike": 25000,
-     "ce": 2454445,
-     "pe": 10757965
+     "ce": 1701160,
+     "pe": 14337655
     },
     {
      "strike": 25100,
-     "ce": 522405,
-     "pe": 3753230
+     "ce": 761085,
+     "pe": 7351435
     },
     {
      "strike": 25200,
-     "ce": 1873235,
-     "pe": 5711680
+     "ce": 2915445,
+     "pe": 14201980
     },
     {
      "strike": 25300,
-     "ce": 7606430,
-     "pe": 5822180
+     "ce": 7667595,
+     "pe": 12897755
     },
     {
      "strike": 25400,
-     "ce": 15513030,
-     "pe": 6790810
+     "ce": 12404535,
+     "pe": 6844890
     },
     {
      "strike": 25500,
-     "ce": 16612310,
-     "pe": 7363720
+     "ce": 16116750,
+     "pe": 5550935
     },
     {
      "strike": 25600,
-     "ce": 9721335,
-     "pe": 2694575
+     "ce": 10510110,
+     "pe": 1487850
     },
     {
      "strike": 25700,
-     "ce": 8029125,
-     "pe": 2401100
+     "ce": 10127910,
+     "pe": 1625910
     },
     {
      "strike": 25800,
-     "ce": 10511085,
-     "pe": 2851680
+     "ce": 11266840,
+     "pe": 1518725
     },
     {
      "strike": 25900,
-     "ce": 6919835,
-     "pe": 1186445
+     "ce": 6057935,
+     "pe": 614445
     },
     {
      "strike": 26000,
-     "ce": 19743565,
-     "pe": 4425200
+     "ce": 16565420,
+     "pe": 2784530
     },
     {
      "strike": 26100,
-     "ce": 6570655,
-     "pe": 789360
+     "ce": 4378140,
+     "pe": 602810
     },
     {
      "strike": 26200,
-     "ce": 7509190,
-     "pe": 444080
+     "ce": 5594680,
+     "pe": 234390
     },
     {
      "strike": 26300,
-     "ce": 5548855,
-     "pe": 377455
+     "ce": 4459910,
+     "pe": 200135
     },
     {
      "strike": 26400,
-     "ce": 3942185,
-     "pe": 83980
+     "ce": 2645565,
+     "pe": 56680
     },
     {
      "strike": 26500,
-     "ce": 13966745,
-     "pe": 1401400
+     "ce": 7869745,
+     "pe": 344435
     },
     {
      "strike": 26600,
-     "ce": 4252430,
-     "pe": 47970
+     "ce": 2710110,
+     "pe": 29835
+    },
+    {
+     "strike": 26700,
+     "ce": 2829255,
+     "pe": 17225
     }
    ],
    "step": 100
@@ -145,107 +145,103 @@
   "bank": {
    "name": "BANK NIFTY",
    "expiry": "Tue 29 Dec 2026 (monthly)",
-   "spot": 62977.1,
+   "spot": 63391.75,
    "fut": {
     "label": "BANK NIFTY Dec futures",
-    "last": 62990.0,
-    "prev": 62973.4,
-    "oi": 1096470
+    "last": 63331.0,
+    "prev": 62990.0,
+    "oi": 897570
    },
-   "pcr": 1.0,
-   "pcr_note": "strikes 59,000–66,500",
+   "pcr": 1.1,
+   "pcr_note": "strikes 59,500–67,000",
    "max_pain": 63500,
    "rows": [
     {
-     "strike": 59000,
-     "ce": 49260,
-     "pe": 527700
-    },
-    {
      "strike": 59500,
-     "ce": 29010,
-     "pe": 320010
+     "ce": 27000,
+     "pe": 222480
     },
     {
      "strike": 60000,
-     "ce": 145440,
-     "pe": 891270
+     "ce": 126750,
+     "pe": 863310
     },
     {
      "strike": 60500,
-     "ce": 10350,
-     "pe": 485970
+     "ce": 8100,
+     "pe": 498150
     },
     {
      "strike": 61000,
-     "ce": 126150,
-     "pe": 688020
+     "ce": 123540,
+     "pe": 916020
     },
     {
      "strike": 61500,
-     "ce": 48480,
-     "pe": 695910
+     "ce": 40560,
+     "pe": 698700
     },
     {
      "strike": 62000,
-     "ce": 189840,
-     "pe": 859170
+     "ce": 151860,
+     "pe": 1232730
     },
     {
      "strike": 62500,
-     "ce": 238380,
-     "pe": 552870
+     "ce": 306210,
+     "pe": 1055550
     },
     {
      "strike": 63000,
-     "ce": 920760,
-     "pe": 930870
+     "ce": 778320,
+     "pe": 1296120
     },
     {
      "strike": 63500,
-     "ce": 842250,
-     "pe": 412860
+     "ce": 810090,
+     "pe": 453810
     },
     {
      "strike": 64000,
-     "ce": 1139520,
-     "pe": 392250
+     "ce": 1283820,
+     "pe": 340440
     },
     {
      "strike": 64500,
-     "ce": 823470,
-     "pe": 189630
+     "ce": 816750,
+     "pe": 183300
     },
     {
      "strike": 65000,
-     "ce": 1410000,
-     "pe": 691470
+     "ce": 1353420,
+     "pe": 652320
     },
     {
      "strike": 65500,
-     "ce": 545280,
-     "pe": 33960
+     "ce": 651480,
+     "pe": 30480
     },
     {
      "strike": 66000,
-     "ce": 879900,
-     "pe": 155610
+     "ce": 714060,
+     "pe": 118590
     },
     {
      "strike": 66500,
-     "ce": 452070,
-     "pe": 5670
+     "ce": 271260,
+     "pe": 5040
+    },
+    {
+     "strike": 67000,
+     "ce": 375720,
+     "pe": 34920
     }
    ],
    "step": 500
   },
-  "as_of": "24 Dec 2026 close"
+  "as_of": "28 Dec 2026 close"
  },
  "vix": [
-  {
-   "date": "2026-11-12",
-   "close": 16.62
-  },
   {
    "date": "2026-11-13",
    "close": 15.5
@@ -361,6 +357,10 @@
   {
    "date": "2026-12-24",
    "close": 12.66
+  },
+  {
+   "date": "2026-12-28",
+   "close": 12.95
   }
  ],
  "flows": [
@@ -453,314 +453,319 @@
    "date": "2026-12-24",
    "fii": -1855.15,
    "dii": 2211.2
+  },
+  {
+   "date": "2026-12-28",
+   "fii": 1297.94,
+   "dii": -441.85
   }
  ],
  "flows_src": {
-  "name": "December totals through 24 Dec (NSE provisional)",
+  "name": "December totals through 28 Dec (NSE provisional)",
   "url": "https://www.nseindia.com/reports/fii-dii",
-  "mtd_fii": -4664.69,
-  "mtd_dii": 38163.99
+  "mtd_fii": -3366.75,
+  "mtd_dii": 37722.14
  },
  "movers": [
   {
    "symbol": "ADANIENT",
-   "last": 2286.8,
-   "prev": 2260.0,
-   "pct": 1.19
+   "last": 2263.5,
+   "prev": 2286.8,
+   "pct": -1.02
   },
   {
    "symbol": "ADANIPORTS",
-   "last": 1797.3,
-   "prev": 1823.9,
-   "pct": -1.46
+   "last": 1835.8,
+   "prev": 1797.3,
+   "pct": 2.14
   },
   {
    "symbol": "APOLLOHOSP",
-   "last": 9457.5,
-   "prev": 9484.5,
-   "pct": -0.28
+   "last": 9483.5,
+   "prev": 9457.5,
+   "pct": 0.27
   },
   {
    "symbol": "ASIANPAINT",
-   "last": 2470.0,
-   "prev": 2515.0,
-   "pct": -1.79
+   "last": 2477.9,
+   "prev": 2470.0,
+   "pct": 0.32
   },
   {
    "symbol": "AXISBANK",
-   "last": 1393.3,
-   "prev": 1401.1,
-   "pct": -0.56
+   "last": 1394.0,
+   "prev": 1393.3,
+   "pct": 0.05
   },
   {
    "symbol": "BAJAJ-AUTO",
-   "last": 10385.0,
-   "prev": 10350.0,
-   "pct": 0.34
+   "last": 10340.0,
+   "prev": 10385.0,
+   "pct": -0.43
   },
   {
    "symbol": "BAJAJFINSV",
-   "last": 1823.7,
-   "prev": 1825.9,
-   "pct": -0.12
+   "last": 1825.0,
+   "prev": 1823.7,
+   "pct": 0.07
   },
   {
    "symbol": "BAJFINANCE",
-   "last": 1075.0,
-   "prev": 1087.0,
-   "pct": -1.1
+   "last": 1089.7,
+   "prev": 1075.0,
+   "pct": 1.37
   },
   {
    "symbol": "BEL",
-   "last": 412.4,
-   "prev": 423.95,
-   "pct": -2.72
+   "last": 413.8,
+   "prev": 412.4,
+   "pct": 0.34
   },
   {
    "symbol": "BHARTIARTL",
-   "last": 1940.0,
-   "prev": 1990.0,
-   "pct": -2.51
+   "last": 1946.4,
+   "prev": 1940.0,
+   "pct": 0.33
   },
   {
    "symbol": "BSE",
-   "last": 4251.0,
-   "prev": 4312.1,
-   "pct": -1.42
+   "last": 4222.5,
+   "prev": 4251.0,
+   "pct": -0.67
   },
   {
    "symbol": "CIPLA",
-   "last": 1536.6,
-   "prev": 1564.5,
-   "pct": -1.78
+   "last": 1538.9,
+   "prev": 1536.6,
+   "pct": 0.15
   },
   {
    "symbol": "COALINDIA",
-   "last": 383.0,
-   "prev": 382.4,
-   "pct": 0.16
+   "last": 384.75,
+   "prev": 383.0,
+   "pct": 0.46
   },
   {
    "symbol": "DRREDDY",
-   "last": 1329.5,
-   "prev": 1345.0,
-   "pct": -1.15
+   "last": 1358.5,
+   "prev": 1329.5,
+   "pct": 2.18
   },
   {
    "symbol": "EICHERMOT",
-   "last": 8335.0,
-   "prev": 8404.0,
-   "pct": -0.82
+   "last": 8439.5,
+   "prev": 8335.0,
+   "pct": 1.25
   },
   {
    "symbol": "ETERNAL",
-   "last": 407.15,
-   "prev": 410.5,
-   "pct": -0.82
+   "last": 412.15,
+   "prev": 407.15,
+   "pct": 1.23
   },
   {
    "symbol": "GRASIM",
-   "last": 3123.4,
-   "prev": 3103.0,
-   "pct": 0.66
+   "last": 3126.9,
+   "prev": 3123.4,
+   "pct": 0.11
   },
   {
    "symbol": "HCLTECH",
-   "last": 1394.0,
-   "prev": 1425.0,
-   "pct": -2.18
+   "last": 1410.0,
+   "prev": 1394.0,
+   "pct": 1.15
   },
   {
    "symbol": "HDFCBANK",
-   "last": 859.8,
-   "prev": 865.0,
-   "pct": -0.6
+   "last": 857.55,
+   "prev": 859.8,
+   "pct": -0.26
   },
   {
    "symbol": "HDFCLIFE",
-   "last": 583.15,
-   "prev": 587.3,
-   "pct": -0.71
+   "last": 589.9,
+   "prev": 583.15,
+   "pct": 1.16
   },
   {
    "symbol": "HINDALCO",
-   "last": 919.55,
-   "prev": 917.75,
-   "pct": 0.2
+   "last": 918.0,
+   "prev": 919.55,
+   "pct": -0.17
   },
   {
    "symbol": "HINDUNILVR",
-   "last": 2125.0,
-   "prev": 2189.0,
-   "pct": -2.92
+   "last": 2149.0,
+   "prev": 2125.0,
+   "pct": 1.13
   },
   {
    "symbol": "ICICIBANK",
-   "last": 1630.0,
-   "prev": 1632.1,
-   "pct": -0.13
+   "last": 1646.0,
+   "prev": 1630.0,
+   "pct": 0.98
   },
   {
    "symbol": "INDIGO",
-   "last": 5300.0,
-   "prev": 5412.5,
-   "pct": -2.08
+   "last": 5293.0,
+   "prev": 5300.0,
+   "pct": -0.13
   },
   {
    "symbol": "INFY",
-   "last": 1083.5,
-   "prev": 1106.0,
-   "pct": -2.03
+   "last": 1093.3,
+   "prev": 1083.5,
+   "pct": 0.9
   },
   {
    "symbol": "ITC",
-   "last": 296.5,
-   "prev": 303.9,
-   "pct": -2.44
+   "last": 297.2,
+   "prev": 296.5,
+   "pct": 0.24
   },
   {
    "symbol": "JIOFIN",
-   "last": 203.1,
-   "prev": 204.5,
-   "pct": -0.68
+   "last": 203.8,
+   "prev": 203.1,
+   "pct": 0.34
   },
   {
    "symbol": "JSWSTEEL",
-   "last": 1309.4,
-   "prev": 1307.2,
-   "pct": 0.17
+   "last": 1309.9,
+   "prev": 1309.4,
+   "pct": 0.04
   },
   {
    "symbol": "KOTAKBANK",
-   "last": 510.0,
-   "prev": 510.6,
-   "pct": -0.12
+   "last": 516.75,
+   "prev": 510.0,
+   "pct": 1.32
   },
   {
    "symbol": "LT",
    "last": 4220.0,
-   "prev": 4285.4,
-   "pct": -1.53
+   "prev": 4220.0,
+   "pct": 0.0
   },
   {
    "symbol": "M&M",
-   "last": 3442.0,
-   "prev": 3504.6,
-   "pct": -1.79
+   "last": 3452.0,
+   "prev": 3442.0,
+   "pct": 0.29
   },
   {
    "symbol": "MARUTI",
-   "last": 13231.0,
-   "prev": 13450.0,
-   "pct": -1.63
+   "last": 13150.0,
+   "prev": 13231.0,
+   "pct": -0.61
   },
   {
    "symbol": "MAXHEALTH",
-   "last": 1095.2,
-   "prev": 1109.0,
-   "pct": -1.24
+   "last": 1120.4,
+   "prev": 1095.2,
+   "pct": 2.3
   },
   {
    "symbol": "NESTLEIND",
-   "last": 1281.5,
-   "prev": 1294.1,
-   "pct": -0.97
+   "last": 1293.4,
+   "prev": 1281.5,
+   "pct": 0.93
   },
   {
    "symbol": "NTPC",
-   "last": 316.2,
-   "prev": 319.4,
-   "pct": -1.0
+   "last": 319.0,
+   "prev": 316.2,
+   "pct": 0.89
   },
   {
    "symbol": "ONGC",
-   "last": 216.54,
-   "prev": 217.89,
-   "pct": -0.62
+   "last": 217.0,
+   "prev": 216.54,
+   "pct": 0.21
   },
   {
    "symbol": "POWERGRID",
-   "last": 267.8,
-   "prev": 268.2,
-   "pct": -0.15
+   "last": 269.7,
+   "prev": 267.8,
+   "pct": 0.71
   },
   {
    "symbol": "RELIANCE",
-   "last": 1228.8,
-   "prev": 1235.0,
-   "pct": -0.5
+   "last": 1230.4,
+   "prev": 1228.8,
+   "pct": 0.13
   },
   {
    "symbol": "SBILIFE",
-   "last": 1739.5,
-   "prev": 1743.9,
-   "pct": -0.25
+   "last": 1734.5,
+   "prev": 1739.5,
+   "pct": -0.29
   },
   {
    "symbol": "SBIN",
-   "last": 1092.0,
-   "prev": 1091.8,
-   "pct": 0.02
+   "last": 1101.8,
+   "prev": 1092.0,
+   "pct": 0.9
   },
   {
    "symbol": "SHRIRAMFIN",
-   "last": 872.3,
-   "prev": 874.3,
-   "pct": -0.23
+   "last": 862.0,
+   "prev": 872.3,
+   "pct": -1.18
   },
   {
    "symbol": "SUNPHARMA",
-   "last": 2130.5,
-   "prev": 2154.0,
-   "pct": -1.09
+   "last": 2149.0,
+   "prev": 2130.5,
+   "pct": 0.87
   },
   {
    "symbol": "TATACONSUM",
-   "last": 1140.0,
-   "prev": 1159.7,
-   "pct": -1.7
+   "last": 1124.8,
+   "prev": 1140.0,
+   "pct": -1.33
   },
   {
    "symbol": "TATASTEEL",
-   "last": 158.41,
-   "prev": 159.32,
-   "pct": -0.57
+   "last": 158.56,
+   "prev": 158.41,
+   "pct": 0.09
   },
   {
    "symbol": "TCS",
-   "last": 2474.9,
-   "prev": 2500.0,
-   "pct": -1.0
+   "last": 2492.4,
+   "prev": 2474.9,
+   "pct": 0.71
   },
   {
    "symbol": "TECHM",
-   "last": 890.7,
-   "prev": 924.1,
-   "pct": -3.61
+   "last": 904.2,
+   "prev": 890.7,
+   "pct": 1.52
   },
   {
    "symbol": "TITAN",
-   "last": 4776.0,
-   "prev": 4845.0,
-   "pct": -1.42
+   "last": 4791.9,
+   "prev": 4776.0,
+   "pct": 0.33
   },
   {
    "symbol": "TMPV",
-   "last": 249.75,
-   "prev": 253.0,
-   "pct": -1.28
+   "last": 249.6,
+   "prev": 249.75,
+   "pct": -0.06
   },
   {
    "symbol": "TRENT",
    "last": 3211.0,
-   "prev": 3203.5,
-   "pct": 0.23
+   "prev": 3211.0,
+   "pct": 0.0
   },
   {
    "symbol": "ULTRACEMCO",
-   "last": 11797.0,
-   "prev": 11930.0,
-   "pct": -1.11
+   "last": 11823.0,
+   "prev": 11797.0,
+   "pct": 0.22
   }
  ],
  "extra_cues": [
@@ -768,57 +773,57 @@
    "id": "us10y",
    "group": "Global macro",
    "name": "US 10-year yield (%)",
-   "level": 5.028,
-   "change": 0.0,
-   "change_pct": 0.0,
+   "level": 5.036,
+   "change": 0.008,
+   "change_pct": 0.16,
    "good_when": "none",
-   "as_of": "25 Dec, 01:29 IST",
+   "as_of": "28 Dec, 22:55 IST",
    "note": "Latest quote from Yahoo Finance. Change is versus the previous close.",
    "source": "Yahoo Finance",
    "source_url": "https://finance.yahoo.com/quote/%5ETNX/",
-   "quote_at": "2026-12-24T19:59:54+00:00"
+   "quote_at": "2026-12-28T17:25:03+00:00"
   },
   {
    "id": "dxy",
    "group": "Global macro",
    "name": "US dollar index",
-   "level": 106.237,
-   "change": 0.173,
-   "change_pct": 0.16,
+   "level": 106.465,
+   "change": 0.401,
+   "change_pct": 0.38,
    "good_when": "down",
-   "as_of": "28 Dec, 12:19 IST",
+   "as_of": "28 Dec, 23:00 IST",
    "note": "Latest quote from Yahoo Finance. Change is versus the previous close.",
    "source": "Yahoo Finance",
    "source_url": "https://finance.yahoo.com/quote/DX-Y.NYB/",
-   "quote_at": "2026-12-28T06:49:23+00:00"
+   "quote_at": "2026-12-28T17:30:09+00:00"
   },
   {
    "id": "gold",
    "group": "Global macro",
    "name": "Gold futures ($/oz)",
-   "level": 3621.6,
-   "change": -25.1,
-   "change_pct": -0.69,
+   "level": 3603.4,
+   "change": -43.3,
+   "change_pct": -1.19,
    "good_when": "none",
-   "as_of": "28 Dec, 12:19 IST",
+   "as_of": "28 Dec, 23:00 IST",
    "note": "Latest quote from Yahoo Finance. Change is versus the previous close.",
    "source": "Yahoo Finance",
    "source_url": "https://finance.yahoo.com/quote/GC%3DF/",
-   "quote_at": "2026-12-28T06:49:01+00:00"
+   "quote_at": "2026-12-28T17:30:05+00:00"
   },
   {
    "id": "usvix",
    "group": "Global macro",
    "name": "US VIX",
-   "level": 14.82,
-   "change": -0.86,
-   "change_pct": -5.48,
+   "level": 15.89,
+   "change": 1.07,
+   "change_pct": 7.22,
    "good_when": "down",
-   "as_of": "24 Dec, 23:45 IST",
+   "as_of": "28 Dec, 22:55 IST",
    "note": "Latest quote from Yahoo Finance. Change is versus the previous close.",
    "source": "Yahoo Finance",
    "source_url": "https://finance.yahoo.com/quote/%5EVIX/",
-   "quote_at": "2026-12-24T18:15:00+00:00"
+   "quote_at": "2026-12-28T17:25:01+00:00"
   },
   {
    "id": "es-dec",
@@ -826,11 +831,11 @@
    "name": "S&P 500 futures",
    "good_when": "up",
    "note": "Latest quote from Yahoo Finance. Change is versus the previous close.",
-   "level": 7469.5,
-   "change": -24.75,
-   "change_pct": -0.33,
-   "as_of": "28 Dec, 12:19 IST",
-   "quote_at": "2026-12-28T06:49:21+00:00",
+   "level": 7467.5,
+   "change": -26.75,
+   "change_pct": -0.36,
+   "as_of": "28 Dec, 23:00 IST",
+   "quote_at": "2026-12-28T17:30:10+00:00",
    "source": "Yahoo Finance",
    "source_url": "https://finance.yahoo.com/quote/ES%3DF/"
   },
@@ -840,11 +845,11 @@
    "name": "Nasdaq-100 futures",
    "good_when": "up",
    "note": "Latest quote from Yahoo Finance. Change is versus the previous close.",
-   "level": 28066.75,
-   "change": -205.75,
+   "level": 28066.5,
+   "change": -206.0,
    "change_pct": -0.73,
-   "as_of": "28 Dec, 12:19 IST",
-   "quote_at": "2026-12-28T06:49:20+00:00",
+   "as_of": "28 Dec, 23:00 IST",
+   "quote_at": "2026-12-28T17:30:10+00:00",
    "source": "Yahoo Finance",
    "source_url": "https://finance.yahoo.com/quote/NQ%3DF/"
   },
@@ -854,11 +859,11 @@
    "name": "Dow futures",
    "good_when": "up",
    "note": "Latest quote from Yahoo Finance. Change is versus the previous close.",
-   "level": 50828.0,
-   "change": -52.0,
-   "change_pct": -0.1,
-   "as_of": "28 Dec, 12:19 IST",
-   "quote_at": "2026-12-28T06:49:02+00:00",
+   "level": 50870.0,
+   "change": -10.0,
+   "change_pct": -0.02,
+   "as_of": "28 Dec, 23:00 IST",
+   "quote_at": "2026-12-28T17:30:05+00:00",
    "source": "Yahoo Finance",
    "source_url": "https://finance.yahoo.com/quote/YM%3DF/"
   }
