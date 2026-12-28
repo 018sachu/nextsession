@@ -1,16 +1,5 @@
 [
  {
-  "id": "e-india-iip-dec28",
-  "date": "2026-12-28",
-  "day": "Mon 28 Dec",
-  "time_ist": "Release day",
-  "event": "India publishes the November Index of Industrial Production",
-  "affects": "Industrials, banks and domestic growth expectations",
-  "priority": "Medium",
-  "source": "MoSPI advance release calendar",
-  "source_url": "https://mospi.gov.in/uploads/documents/releaseCalender/1796812454321-ARC%202026-27%20updated%20till%20November%202026.pdf"
- },
- {
   "id": "a-exp-nifty",
   "date": "2026-12-29",
   "day": "Tue 29 Dec",
