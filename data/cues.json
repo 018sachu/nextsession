@@ -35,11 +35,11 @@
   "change": -154.3,
   "change_pct": -0.61,
   "good_when": "up",
-  "as_of": "30 Dec, 03:20 IST (close)",
+  "as_of": "30 Dec, 03:45 IST (close)",
   "note": "Regular-session index reading. Change is versus the previous close.",
   "source": "Yahoo Finance",
   "source_url": "https://finance.yahoo.com/quote/%5EIXIC/",
-  "quote_at": "2026-12-29T21:50:29+00:00"
+  "quote_at": "2026-12-29T22:15:59+00:00"
  },
  {
   "id": "dji",
@@ -157,15 +157,15 @@
   "id": "brent",
   "group": "Commodities & FX",
   "name": "Brent crude",
-  "level": 86.87,
-  "change": -1.12,
-  "change_pct": -1.27,
+  "level": 86.92,
+  "change": -1.07,
+  "change_pct": -1.22,
   "good_when": "down",
-  "as_of": "30 Dec, 03:10 IST",
+  "as_of": "30 Dec, 03:29 IST",
   "note": "Latest quote from Yahoo Finance. Change is versus the previous close.",
   "source": "Yahoo Finance",
   "source_url": "https://finance.yahoo.com/quote/BZ%3DF/",
-  "quote_at": "2026-12-29T21:40:20+00:00"
+  "quote_at": "2026-12-29T21:59:56+00:00"
  },
  {
   "id": "usdinr",
