@@ -1,5 +1,39 @@
 [
  {
+  "symbol": "JSWSTEEL",
+  "name": "JSW Steel",
+  "tags": [
+   "Results"
+  ],
+  "impact": "High",
+  "headline": "JSW Steel: new exchange filing (Results)",
+  "detail": "Filed with NSE on Tue 29 Dec at 11:28 IST. Subject: Board Meeting Intimation.",
+  "watch": "The filing itself, for the terms and dates.",
+  "source": "NSE corporate filing",
+  "source_url": "https://nsearchives.nseindia.in/corporate/xbrl/PRIOR_INTIMATION_2266_WebXMLFile_20261229_112853174.xml",
+  "last": 1309.9,
+  "prev": 1309.4,
+  "pct": 0.04,
+  "auto": true
+ },
+ {
+  "symbol": "BHARATFORG",
+  "name": "Bharat Forge",
+  "tags": [
+   "Deal"
+  ],
+  "impact": "High",
+  "headline": "Bharat Forge: new exchange filing (Deal)",
+  "detail": "Filed with NSE on Tue 29 Dec at 10:37 IST. Subject: Acquisition (including agreement to acquire)-XBRL.",
+  "watch": "The filing itself, for the terms and dates.",
+  "source": "NSE corporate filing",
+  "source_url": "https://nsearchives.nseindia.in/corporate/xbrl/REG30_Restructuring_201_WebXMLFile_20261229_103740830.xml",
+  "last": 1863.2,
+  "prev": 1840.9,
+  "pct": 1.21,
+  "auto": true
+ },
+ {
   "symbol": "AMBUJACEM",
   "name": "Ambuja Cements",
   "tags": [
@@ -82,6 +116,23 @@
   "last": 149.8,
   "prev": 153.25,
   "pct": -2.25,
+  "auto": true
+ },
+ {
+  "symbol": "ASIANPAINT",
+  "name": "Asian Paints",
+  "tags": [
+   "Regulatory"
+  ],
+  "impact": "Medium",
+  "headline": "Asian Paints: new exchange filing (Regulatory)",
+  "detail": "Filed with NSE on Tue 29 Dec at 13:41 IST. Subject: Action(s) taken or orders passed.",
+  "watch": "The filing itself, for the terms and dates.",
+  "source": "NSE corporate filing",
+  "source_url": "https://nsearchives.nseindia.in/corporate/ASIANPAINT_29122026134034_Reg30IntimationPenaltyOrderHaryana_Signed.pdf",
+  "last": 2477.9,
+  "prev": 2470.0,
+  "pct": 0.32,
   "auto": true
  },
  {
