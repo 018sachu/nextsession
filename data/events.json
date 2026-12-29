@@ -1,27 +1,5 @@
 [
  {
-  "id": "a-exp-nifty",
-  "date": "2026-12-29",
-  "day": "Tue 29 Dec",
-  "time_ist": "15:30",
-  "event": "Nifty weekly expiry",
-  "affects": "Index options and futures",
-  "priority": "High",
-  "source": "NSE F&O contract file",
-  "source_url": "https://www.nseindia.com/all-reports-derivatives"
- },
- {
-  "id": "a-exp-bank",
-  "date": "2026-12-29",
-  "day": "Tue 29 Dec",
-  "time_ist": "15:30",
-  "event": "Bank Nifty monthly expiry",
-  "affects": "Index options and futures",
-  "priority": "High",
-  "source": "NSE F&O contract file",
-  "source_url": "https://www.nseindia.com/all-reports-derivatives"
- },
- {
   "id": "a-fx-20",
   "date": "2026-12-31",
   "day": "Thu 31 Dec",
@@ -31,5 +9,27 @@
   "priority": "High",
   "source": "Forex Factory calendar",
   "source_url": "https://www.forexfactory.com/calendar"
+ },
+ {
+  "id": "a-exp-nifty",
+  "date": "2027-01-05",
+  "day": "Tue 5 Jan",
+  "time_ist": "15:30",
+  "event": "Nifty weekly expiry",
+  "affects": "Index options and futures",
+  "priority": "High",
+  "source": "NSE F&O contract file",
+  "source_url": "https://www.nseindia.com/all-reports-derivatives"
+ },
+ {
+  "id": "a-exp-bank",
+  "date": "2027-01-25",
+  "day": "Mon 25 Jan",
+  "time_ist": "15:30",
+  "event": "Bank Nifty monthly expiry",
+  "affects": "Index options and futures",
+  "priority": "High",
+  "source": "NSE F&O contract file",
+  "source_url": "https://www.nseindia.com/all-reports-derivatives"
  }
 ]

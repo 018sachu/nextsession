@@ -1,5 +1,18 @@
 [
  {
+  "id": "a-a107b751d4",
+  "date": "2026-12-29",
+  "type": "Circular",
+  "title": "Advertisement Code for Online Bond Platform Providers (OBPPs)",
+  "summary": "New from SEBI. Open the source for the full text.",
+  "affects": "See the source",
+  "effective": "See the source",
+  "impact": "Medium",
+  "source": "SEBI circular, 29 Dec",
+  "source_url": "https://www.sebi.gov.in/legal/circulars/dec-2026/advertisement-code-for-online-bond-platform-providers-obpps-_106527.html",
+  "auto": true
+ },
+ {
   "id": "a-688182e138",
   "date": "2026-12-23",
   "type": "Circular",
@@ -120,18 +133,6 @@
   "source_url": "https://www.businesstoday.in/markets/stocks/story/bse-gets-sebi-nod-to-launch-derivatives-on-msci-bse-india-index-570889-2026-12-03",
   "alt_source": "Angel One",
   "alt_url": "https://www.angelone.in/news/stocks/bse-share-price-gains-nearly-2-receives-sebi-approval-to-launch-msci-bse-india-index-derivatives"
- },
- {
-  "id": "r-mii-subs-1dec",
-  "date": "2026-12-01",
-  "type": "Circular",
-  "title": "Technology and cyber rules extended to exchange subsidiaries",
-  "summary": "Subsidiaries of exchanges, clearing corporations and depositories must follow the parent’s IT and cybersecurity framework if they carry out the parent’s regulated work, handle its data or share its infrastructure. Only those caught by the shared-infrastructure test alone can seek an exemption.",
-  "affects": "BSE, MCX, CDSL and other market infrastructure institutions",
-  "effective": "1 Apr 2027",
-  "impact": "Medium",
-  "source": "Corplaw Updates",
-  "source_url": "https://www.corplawupdates.in/updates/sebi-technology-governance-framework-mii-subsidiaries-2026"
  },
  {
   "id": "r1",
