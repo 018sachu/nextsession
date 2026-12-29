@@ -17,43 +17,43 @@
   "id": "spx",
   "group": "US markets",
   "name": "S&P 500",
-  "level": 7398.94,
-  "change": -20.03,
-  "change_pct": -0.27,
+  "level": 7393.4,
+  "change": -25.57,
+  "change_pct": -0.34,
   "good_when": "up",
-  "as_of": "29 Dec, 22:15 IST (session quote)",
+  "as_of": "30 Dec, 03:06 IST (close)",
   "note": "Regular-session index reading. Change is versus the previous close.",
   "source": "Yahoo Finance",
   "source_url": "https://finance.yahoo.com/quote/%5EGSPC/",
-  "quote_at": "2026-12-29T16:45:19+00:00"
+  "quote_at": "2026-12-29T21:36:57+00:00"
  },
  {
   "id": "ixic",
   "group": "US markets",
   "name": "Nasdaq Composite",
-  "level": 24927.3,
-  "change": -163.33,
-  "change_pct": -0.65,
+  "level": 24936.33,
+  "change": -154.3,
+  "change_pct": -0.61,
   "good_when": "up",
-  "as_of": "30 Dec, 02:16 IST (session quote)",
+  "as_of": "30 Dec, 03:20 IST (close)",
   "note": "Regular-session index reading. Change is versus the previous close.",
   "source": "Yahoo Finance",
   "source_url": "https://finance.yahoo.com/quote/%5EIXIC/",
-  "quote_at": "2026-12-29T20:46:28+00:00"
+  "quote_at": "2026-12-29T21:50:29+00:00"
  },
  {
   "id": "dji",
   "group": "US markets",
   "name": "Dow Jones",
-  "level": 50465.27,
-  "change": -16.65,
-  "change_pct": -0.03,
+  "level": 50455.94,
+  "change": -25.98,
+  "change_pct": -0.05,
   "good_when": "up",
-  "as_of": "30 Dec, 02:16 IST (session quote)",
+  "as_of": "30 Dec, 03:07 IST (close)",
   "note": "Regular-session index reading. Change is versus the previous close.",
   "source": "Yahoo Finance",
   "source_url": "https://finance.yahoo.com/quote/%5EDJI/",
-  "quote_at": "2026-12-29T20:46:28+00:00"
+  "quote_at": "2026-12-29T21:37:02+00:00"
  },
  {
   "id": "ftse",
@@ -157,15 +157,15 @@
   "id": "brent",
   "group": "Commodities & FX",
   "name": "Brent crude",
-  "level": 86.92,
-  "change": -1.07,
-  "change_pct": -1.22,
+  "level": 86.87,
+  "change": -1.12,
+  "change_pct": -1.27,
   "good_when": "down",
-  "as_of": "30 Dec, 02:06 IST",
+  "as_of": "30 Dec, 03:10 IST",
   "note": "Latest quote from Yahoo Finance. Change is versus the previous close.",
   "source": "Yahoo Finance",
   "source_url": "https://finance.yahoo.com/quote/BZ%3DF/",
-  "quote_at": "2026-12-29T20:36:11+00:00"
+  "quote_at": "2026-12-29T21:40:20+00:00"
  },
  {
   "id": "usdinr",
@@ -175,11 +175,11 @@
   "change": 0.087,
   "change_pct": 0.09,
   "good_when": "down",
-  "as_of": "30 Dec, 01:28 IST",
+  "as_of": "30 Dec, 03:18 IST",
   "note": "Latest quote from Yahoo Finance. Change is versus the previous close.",
   "source": "Yahoo Finance",
   "source_url": "https://finance.yahoo.com/quote/INR%3DX/",
-  "quote_at": "2026-12-29T19:58:34+00:00"
+  "quote_at": "2026-12-29T21:48:14+00:00"
  },
  {
   "id": "fii",
