@@ -156,7 +156,7 @@ Business Standard) that still opens when sebi.gov.in is down. In
 - Keep roughly the last 30 days and at most 12 items, dropping the oldest
   Background ones first. Add each upcoming effective date or comment deadline
   that matters to `events.json`. If a new High item could move markets in
-  the target session, also make it one of the top-5 stories.
+  the target session, also make it one of the top-10 stories.
 
 ## 2c. F&O stocks in focus (`stocks.json`)
 
@@ -197,13 +197,13 @@ last, prev, pct}`. Tags are short labels such as `Deal`, `Results`,
 outcomes, results surprises, regulatory action). Write `detail` in your own
 words: what happened, with dates and figures from the source. Never call a
 direction or give a trade idea; `watch` says what to look for, not what to do.
-If a High stock also matters for the index, it can be one of the top-5 stories.
+If a High stock also matters for the index, it can be one of the top-10 stories.
 
 ## 3. Stories (`stories.json`)
 
 Rebuild the list for the target session:
 
-- `section: "top"`, `rank` 1–5: the five things most likely to move NIFTY or
+- `section: "top"`, `rank` 1–10: the ten things most likely to move NIFTY or
   BANK NIFTY in the target session. Rank by impact, then timing.
 - `section: "background"`: 1–4 lower-priority items.
 - Each `{id, section, rank, priority, headline, what, who, why, watch,
@@ -215,7 +215,7 @@ Rebuild the list for the target session:
   its source. No predictions of where the market will go and no buy/sell
   calls; this is information, not advice.
 - On the pre-open run, put anything new since the evening brief in the top
-  five if it ranks there, and set `updated` to the time you checked.
+  ten if it ranks there, and set `updated` to the time you checked.
 
 Write the page's main headline in `brief.json → headline` (section 4) on every
 run. The lede sentence and every figure are generated from data automatically.

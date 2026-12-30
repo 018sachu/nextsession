@@ -393,7 +393,7 @@ footer a:hover{color:var(--g)}
   </div></div>
   <div class="band"><div class="wrap two">
     <div>
-      <h2>Top 5 things to know</h2>
+      <h2 id="tophead">Top 10 news</h2>
       <p class="sub">Ranked by likely impact on NIFTY and BANK NIFTY, then by timing. <span id="newsat"></span></p>
       <ol class="top" id="toplist"></ol>
     </div>
@@ -627,6 +627,8 @@ const ro = new ResizeObserver(() => { chart(figN, D.nifty.slice(-30), LN, true);
 ro.observe(figN); ro.observe(figB);
 
 const card = (s, i, num) => `<li id="story-${esc(s.id)}">${num ? `<span class="n">${i + 1}</span>` : '<span></span>'}<div><h3>${esc(s.headline)}<span class="chip ${esc(s.priority)}">${esc(s.priority)}</span></h3><dl class="w">${[['What happened', s.what], ['Who is affected', s.who], ['Why it matters', s.why], ['When to watch', s.watch]].filter((x) => x[1]).map(([k, v]) => `<dt>${k}</dt><dd>${esc(v)}</dd>`).join('')}</dl><div class="src">Source: ${link(s.source_url, s.source)} · Event: ${esc(s.event_time)} · Updated: ${esc(s.updated)}</div></div></li>`;
+const topCount = D.stories.filter((s) => s.section === 'top').length;
+if (topCount) $('tophead').textContent = topCount > 1 ? `Top ${topCount} news` : 'Top news';
 $('toplist').innerHTML = D.stories.filter((s) => s.section === 'top').sort((a, c) => a.rank - c.rank).map((s, i) => card(s, i, true)).join('') || '<li><span></span><p class="sub">No fresh headlines right now. Prices and positioning on this page are still current.</p></li>';
 $('bglist').innerHTML = D.stories.filter((s) => s.section === 'background').sort((a, c) => a.rank - c.rank).map((s, i) => card(s, i, false)).join('');
 

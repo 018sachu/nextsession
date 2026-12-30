@@ -6,7 +6,7 @@
 <meta name="description" content="NextSession: a pre-open briefing for NIFTY and BANK NIFTY traders. Overnight cues, key levels, F&amp;O positioning, flows and the week's events.">
 <link rel="canonical" href="https://brief.nextsession.in/">
 <meta name="referrer" content="no-referrer">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-hd0W3zxOIlev8SL3To7Ym4zZv7WQFsJ9FnbZAnm3OWE='; style-src 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'none'; base-uri 'none'; form-action 'none'; object-src 'none'; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-Bo4NjjN2BHxK08ascH2Nzx2byzKuHhmFLBMFB+m/zAY='; style-src 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'none'; base-uri 'none'; form-action 'none'; object-src 'none'; upgrade-insecure-requests">
 <title>NextSession · Pre-open briefing</title>
 <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%2230%22%20height%3D%2230%22%20viewBox%3D%220%200%2030%2030%22%3E%3Crect%20width%3D%2230%22%20height%3D%2230%22%20rx%3D%228%22%20fill%3D%22%23e6f5c8%22/%3E%3Cpath%20d%3D%22M6%2020l6-6%204%204%208-9%22%20fill%3D%22none%22%20stroke%3D%22%2300463c%22%20stroke-width%3D%223%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22/%3E%3Ccircle%20cx%3D%2224%22%20cy%3D%229%22%20r%3D%222.6%22%20fill%3D%22%23ff6f59%22/%3E%3C/svg%3E">
 <style>
@@ -393,7 +393,7 @@ footer a:hover{color:var(--g)}
   </div></div>
   <div class="band"><div class="wrap two">
     <div>
-      <h2>Top 5 things to know</h2>
+      <h2 id="tophead">Top 10 news</h2>
       <p class="sub">Ranked by likely impact on NIFTY and BANK NIFTY, then by timing. <span id="newsat"></span></p>
       <ol class="top" id="toplist"></ol>
     </div>
@@ -568,7 +568,7 @@ const cls = (v, inv) => v == null || v === 0 ? '' : ((v > 0) !== !!inv ? 'up' : 
 
 const b = D.brief[0];
 const evs = D.events.slice().sort((a, c) => a.date.localeCompare(c.date));
-const pageUpdated = "Wed 30 Dec 2026, 08:28 IST"; // 6b83628642473d8377349e88076c29343cdf9b04bef1188238401d2a3e4b476a
+const pageUpdated = "Wed 30 Dec 2026, 15:28 IST"; // 805b4ea00e28575565100b4aed2c8ceb73898f86bbbb737ea796a1a08e329574
 $('prep').textContent = pageUpdated;
 const newsAt = b.news_updated_at || D.stories.map((s) => s.updated).sort((a, c) => (Date.parse(String(c).replace(' IST', '')) || 0) - (Date.parse(String(a).replace(' IST', '')) || 0))[0];
 if (newsAt) $('newsat').textContent = 'News as of ' + newsAt + '.';
@@ -627,6 +627,8 @@ const ro = new ResizeObserver(() => { chart(figN, D.nifty.slice(-30), LN, true);
 ro.observe(figN); ro.observe(figB);
 
 const card = (s, i, num) => `<li id="story-${esc(s.id)}">${num ? `<span class="n">${i + 1}</span>` : '<span></span>'}<div><h3>${esc(s.headline)}<span class="chip ${esc(s.priority)}">${esc(s.priority)}</span></h3><dl class="w">${[['What happened', s.what], ['Who is affected', s.who], ['Why it matters', s.why], ['When to watch', s.watch]].filter((x) => x[1]).map(([k, v]) => `<dt>${k}</dt><dd>${esc(v)}</dd>`).join('')}</dl><div class="src">Source: ${link(s.source_url, s.source)} · Event: ${esc(s.event_time)} · Updated: ${esc(s.updated)}</div></div></li>`;
+const topCount = D.stories.filter((s) => s.section === 'top').length;
+if (topCount) $('tophead').textContent = topCount > 1 ? `Top ${topCount} news` : 'Top news';
 $('toplist').innerHTML = D.stories.filter((s) => s.section === 'top').sort((a, c) => a.rank - c.rank).map((s, i) => card(s, i, true)).join('') || '<li><span></span><p class="sub">No fresh headlines right now. Prices and positioning on this page are still current.</p></li>';
 $('bglist').innerHTML = D.stories.filter((s) => s.section === 'background').sort((a, c) => a.rank - c.rank).map((s, i) => card(s, i, false)).join('');
 
