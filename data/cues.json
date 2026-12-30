@@ -3,43 +3,43 @@
   "id": "gift",
   "group": "India pre-open",
   "name": "GIFT Nifty (Jan futures)",
-  "level": 25259.5,
-  "change": 55.0,
-  "change_pct": 0.22,
+  "level": 25286.5,
+  "change": 82.0,
+  "change_pct": 0.33,
   "good_when": "up",
-  "as_of": "30 Dec, 23:28 IST (NSE IX last trade)",
+  "as_of": "31 Dec, 01:44 IST (NSE IX last trade)",
   "note": "Last traded price of the GIFT Nifty Jan 2027 futures contract on NSE IX; change is versus the contract's previous close of 25,204.50. GIFT futures typically trade at a premium to the Nifty cash index.",
   "source": "NSE IX",
   "source_url": "https://www.nseix.com/derivative-watch",
-  "quote_at": "2026-12-30T23:28:40+05:30"
+  "quote_at": "2026-12-31T01:44:08+05:30"
  },
  {
   "id": "spx",
   "group": "US markets",
   "name": "S&P 500",
-  "level": 7329.7,
-  "change": -63.7,
-  "change_pct": -0.86,
+  "level": 7308.91,
+  "change": -84.49,
+  "change_pct": -1.14,
   "good_when": "up",
-  "as_of": "30 Dec, 23:29 IST (session quote)",
+  "as_of": "31 Dec, 01:44 IST (session quote)",
   "note": "Regular-session index reading. Change is versus the previous close.",
   "source": "Yahoo Finance",
   "source_url": "https://finance.yahoo.com/quote/%5EGSPC/",
-  "quote_at": "2026-12-30T17:59:31+00:00"
+  "quote_at": "2026-12-30T20:14:11+00:00"
  },
  {
   "id": "ixic",
   "group": "US markets",
   "name": "Nasdaq Composite",
-  "level": 24687.97,
-  "change": -248.36,
-  "change_pct": -1.0,
+  "level": 24623.22,
+  "change": -313.11,
+  "change_pct": -1.26,
   "good_when": "up",
-  "as_of": "30 Dec, 23:29 IST (session quote)",
+  "as_of": "31 Dec, 01:44 IST (session quote)",
   "note": "Regular-session index reading. Change is versus the previous close.",
   "source": "Yahoo Finance",
   "source_url": "https://finance.yahoo.com/quote/%5EIXIC/",
-  "quote_at": "2026-12-30T17:59:29+00:00"
+  "quote_at": "2026-12-30T20:14:09+00:00"
  },
  {
   "id": "dji",
@@ -157,15 +157,15 @@
   "id": "brent",
   "group": "Commodities & FX",
   "name": "Brent crude",
-  "level": 84.94,
-  "change": -2.24,
-  "change_pct": -2.57,
+  "level": 84.61,
+  "change": -2.57,
+  "change_pct": -2.95,
   "good_when": "down",
-  "as_of": "30 Dec, 22:34 IST",
+  "as_of": "31 Dec, 00:34 IST",
   "note": "Latest quote from Yahoo Finance. Change is versus the previous close.",
   "source": "Yahoo Finance",
   "source_url": "https://finance.yahoo.com/quote/BZ%3DF/",
-  "quote_at": "2026-12-30T17:04:05+00:00"
+  "quote_at": "2026-12-30T19:04:24+00:00"
  },
  {
   "id": "usdinr",
@@ -175,11 +175,11 @@
   "change": 0.108,
   "change_pct": 0.12,
   "good_when": "down",
-  "as_of": "30 Dec, 23:28 IST",
+  "as_of": "31 Dec, 01:34 IST",
   "note": "Latest quote from Yahoo Finance. Change is versus the previous close.",
   "source": "Yahoo Finance",
   "source_url": "https://finance.yahoo.com/quote/INR%3DX/",
-  "quote_at": "2026-12-30T17:58:53+00:00"
+  "quote_at": "2026-12-30T20:04:02+00:00"
  },
  {
   "id": "fii",
