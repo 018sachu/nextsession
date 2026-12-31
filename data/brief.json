@@ -3,17 +3,17 @@
   "session": "Thu 31 Dec 2026",
   "session_date": "2026-12-31",
   "run": "Pre-open refresh",
-  "prepared_at": "Thu 31 Dec 2026, 14:36 IST",
+  "prepared_at": "Thu 31 Dec 2026, 15:36 IST",
   "next_refresh": "Prices several times a day; news hourly in market hours",
   "calendar_note": "The next NSE trading session is Thursday 31 December.",
   "calendar_source": "NSE trading holidays 2026 (circular FAOP71777)",
   "calendar_url": "https://archives.nseindia.com/content/circulars/FAOP71777.pdf",
-  "headline": "Rupee drops to 93.83 against dollar amid oil and fed pressure",
-  "stock_news_updated_at": "Thu 31 Dec 2026, 14:36 IST",
-  "news_tried_at": "2026-12-31T09:06:06+00:00",
-  "news_at": "2026-12-31T09:06:06+00:00",
+  "headline": "Rupee touches 93.83 against dollar amid oil and Fed pressure",
+  "stock_news_updated_at": "Thu 31 Dec 2026, 15:36 IST",
+  "news_tried_at": "2026-12-31T10:06:04+00:00",
+  "news_at": "2026-12-31T10:06:04+00:00",
   "news_by": "gemini",
-  "news_updated_at": "Thu 31 Dec 2026, 14:36 IST",
+  "news_updated_at": "Thu 31 Dec 2026, 15:36 IST",
   "ban_note": ""
  }
 ]

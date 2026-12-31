@@ -1,5 +1,39 @@
 [
  {
+  "symbol": "JSWENERGY",
+  "name": "JSW Energy",
+  "tags": [
+   "Deal"
+  ],
+  "impact": "High",
+  "headline": "JSW Energy: new exchange filing (Deal)",
+  "detail": "Filed with NSE on Thu 31 Dec at 15:13 IST. Subject: Acquisition of 'to be incorporated companies'-XBRL.",
+  "watch": "The filing itself, for the terms and dates.",
+  "source": "NSE corporate filing",
+  "source_url": "https://nsearchives.nseindia.in/corporate/xbrl/REG30_Restructuring_3013_WebXMLFile_20261231_151351643.xml",
+  "last": 477.8,
+  "prev": 482.25,
+  "pct": -0.92,
+  "auto": true
+ },
+ {
+  "symbol": "YESBANK",
+  "name": "Yes Bank",
+  "tags": [
+   "Deal"
+  ],
+  "impact": "High",
+  "headline": "Yes Bank: new exchange filing (Deal)",
+  "detail": "Filed with NSE on Thu 31 Dec at 15:03 IST. Subject: Amalgamation OR Merger-XBRL.",
+  "watch": "The filing itself, for the terms and dates.",
+  "source": "NSE corporate filing",
+  "source_url": "https://nsearchives.nseindia.in/corporate/xbrl/REG30_Restructuring_2304_WebXMLFile_20261231_150358294.xml",
+  "last": 22.02,
+  "prev": 21.21,
+  "pct": 3.82,
+  "auto": true
+ },
+ {
   "symbol": "TECHM",
   "name": "Tech Mahindra",
   "tags": [
@@ -48,6 +82,23 @@
   "last": 140.5,
   "prev": 150.6,
   "pct": -6.71,
+  "auto": true
+ },
+ {
+  "symbol": "OIL",
+  "name": "Oil India",
+  "tags": [
+   "Management change"
+  ],
+  "impact": "Medium",
+  "headline": "Oil India: new exchange filing (Management change)",
+  "detail": "Filed with NSE on Thu 31 Dec at 15:27 IST. Subject: Change in Directors/KMP/SMP/Auditor/RTA.",
+  "watch": "The filing itself, for the terms and dates.",
+  "source": "NSE corporate filing",
+  "source_url": "https://nsearchives.nseindia.in/corporate/xbrl/CIM_2906_WebXMLFile_20261231_152726542.xml",
+  "last": 427.8,
+  "prev": 424.0,
+  "pct": 0.9,
   "auto": true
  },
  {
