@@ -3,17 +3,17 @@
   "session": "Thu 31 Dec 2026",
   "session_date": "2026-12-31",
   "run": "Pre-open refresh",
-  "prepared_at": "Thu 31 Dec 2026, 12:05 IST",
+  "prepared_at": "Thu 31 Dec 2026, 12:35 IST",
   "next_refresh": "Prices several times a day; news hourly in market hours",
   "calendar_note": "The next NSE trading session is Thursday 31 December.",
   "calendar_source": "NSE trading holidays 2026 (circular FAOP71777)",
   "calendar_url": "https://archives.nseindia.com/content/circulars/FAOP71777.pdf",
-  "headline": "Fed minutes point to more rate hikes as inflation stays high",
-  "stock_news_updated_at": "Thu 31 Dec 2026, 12:05 IST",
-  "news_tried_at": "2026-12-31T06:35:54+00:00",
-  "news_at": "2026-12-31T06:35:54+00:00",
+  "headline": "Indices tumble as Nifty drops below 25,100",
+  "stock_news_updated_at": "Thu 31 Dec 2026, 12:35 IST",
+  "news_tried_at": "2026-12-31T07:05:48+00:00",
+  "news_at": "2026-12-31T07:05:48+00:00",
   "news_by": "gemini",
-  "news_updated_at": "Thu 31 Dec 2026, 12:05 IST",
+  "news_updated_at": "Thu 31 Dec 2026, 12:35 IST",
   "ban_note": ""
  }
 ]
