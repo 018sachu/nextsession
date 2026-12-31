@@ -11,9 +11,9 @@
   "watch": "The filing itself, for the terms and dates.",
   "source": "NSE corporate filing",
   "source_url": "https://nsearchives.nseindia.in/corporate/xbrl/REG30_Restructuring_3013_WebXMLFile_20261231_151351643.xml",
-  "last": 477.8,
-  "prev": 482.25,
-  "pct": -0.92,
+  "last": 487.6,
+  "prev": 477.8,
+  "pct": 2.05,
   "auto": true
  },
  {
@@ -28,9 +28,9 @@
   "watch": "The filing itself, for the terms and dates.",
   "source": "NSE corporate filing",
   "source_url": "https://nsearchives.nseindia.in/corporate/xbrl/REG30_Restructuring_2304_WebXMLFile_20261231_150358294.xml",
-  "last": 22.02,
-  "prev": 21.21,
-  "pct": 3.82,
+  "last": 21.02,
+  "prev": 22.02,
+  "pct": -4.54,
   "auto": true
  },
  {
@@ -45,9 +45,9 @@
   "watch": "The filing itself, for the terms and dates.",
   "source": "NSE corporate filing",
   "source_url": "https://nsearchives.nseindia.in/corporate/xbrl/PRIOR_INTIMATION_2421_WebXMLFile_20261231_140326206.xml",
-  "last": 906.35,
-  "prev": 905.3,
-  "pct": 0.12,
+  "last": 918.0,
+  "prev": 906.35,
+  "pct": 1.29,
   "auto": true
  },
  {
@@ -62,9 +62,9 @@
   "watch": "The filing itself, for the terms and dates.",
   "source": "NSE corporate filing",
   "source_url": "https://nsearchives.nseindia.in/corporate/xbrl/REG30_Restructuring_3661_WebXMLFile_20261231_120410593.xml",
-  "last": 1634.6,
-  "prev": 1648.0,
-  "pct": -0.81,
+  "last": 1670.0,
+  "prev": 1634.6,
+  "pct": 2.17,
   "auto": true
  },
  {
@@ -79,9 +79,9 @@
   "watch": "Whether open interest falls below 80% of the market-wide limit, which ends the ban.",
   "source": "NSE securities-in-ban list",
   "source_url": "https://nsearchives.nseindia.com/content/fo/fo_secban.csv",
-  "last": 140.5,
-  "prev": 150.6,
-  "pct": -6.71,
+  "last": 145.9,
+  "prev": 140.5,
+  "pct": 3.84,
   "auto": true
  },
  {
@@ -96,9 +96,9 @@
   "watch": "The filing itself, for the terms and dates.",
   "source": "NSE corporate filing",
   "source_url": "https://nsearchives.nseindia.in/corporate/xbrl/CIM_2906_WebXMLFile_20261231_152726542.xml",
-  "last": 427.8,
-  "prev": 424.0,
-  "pct": 0.9,
+  "last": 427.9,
+  "prev": 427.8,
+  "pct": 0.02,
   "auto": true
  },
  {
@@ -113,9 +113,9 @@
   "watch": "The filing itself, for the terms and dates.",
   "source": "NSE corporate filing",
   "source_url": "https://nsearchives.nseindia.in/corporate/ULTRACEMCO1_31122026143813_GST_order.pdf",
-  "last": 11995.0,
-  "prev": 11715.0,
-  "pct": 2.39,
+  "last": 11590.0,
+  "prev": 11995.0,
+  "pct": -3.38,
   "auto": true
  },
  {
@@ -130,9 +130,9 @@
   "watch": "The filing itself, for the terms and dates.",
   "source": "NSE corporate filing",
   "source_url": "https://nsearchives.nseindia.in/corporate/xbrl/REG30_PARA_B_1606_WebXMLFile_20261231_140617884.xml",
-  "last": 1612.0,
-  "prev": 1642.1,
-  "pct": -1.83,
+  "last": 1623.8,
+  "prev": 1612.0,
+  "pct": 0.73,
   "auto": true
  },
  {
@@ -147,9 +147,9 @@
   "watch": "The filing itself, for the terms and dates.",
   "source": "NSE corporate filing",
   "source_url": "https://nsearchives.nseindia.in/corporate/xbrl/REG30_PARA_B_20044_WebXMLFile_20261231_131329001.xml",
-  "last": 5043.4,
-  "prev": 5074.4,
-  "pct": -0.61,
+  "last": 5075.0,
+  "prev": 5043.4,
+  "pct": 0.63,
   "auto": true
  },
  {
@@ -164,9 +164,9 @@
   "watch": "Whether open interest keeps rising in the same direction.",
   "source": "NSE F&O bhavcopy",
   "source_url": "https://www.nseindia.com/all-reports-derivatives",
-  "last": 2402.3,
-  "prev": 2362.9,
-  "pct": 1.67,
+  "last": 2414.5,
+  "prev": 2402.3,
+  "pct": 0.51,
   "auto": true
  },
  {
@@ -181,9 +181,9 @@
   "watch": "Whether open interest keeps rising in the same direction.",
   "source": "NSE F&O bhavcopy",
   "source_url": "https://www.nseindia.com/all-reports-derivatives",
-  "last": 149.0,
-  "prev": 145.12,
-  "pct": 2.67,
+  "last": 148.5,
+  "prev": 149.0,
+  "pct": -0.34,
   "auto": true
  },
  {
@@ -198,9 +198,9 @@
   "watch": "Whether open interest keeps rising in the same direction.",
   "source": "NSE F&O bhavcopy",
   "source_url": "https://www.nseindia.com/all-reports-derivatives",
-  "last": 4200.0,
-  "prev": 4468.3,
-  "pct": -6.0,
+  "last": 4255.0,
+  "prev": 4200.0,
+  "pct": 1.31,
   "auto": true
  },
  {
@@ -215,9 +215,9 @@
   "watch": "Whether open interest keeps rising in the same direction.",
   "source": "NSE F&O bhavcopy",
   "source_url": "https://www.nseindia.com/all-reports-derivatives",
-  "last": 2328.0,
-  "prev": 2584.9,
-  "pct": -9.94,
+  "last": 2311.0,
+  "prev": 2328.0,
+  "pct": -0.73,
   "auto": true
  },
  {
@@ -232,9 +232,9 @@
   "watch": "Whether open interest keeps rising in the same direction.",
   "source": "NSE F&O bhavcopy",
   "source_url": "https://www.nseindia.com/all-reports-derivatives",
-  "last": 13947.0,
-  "prev": 14725.0,
-  "pct": -5.28,
+  "last": 14449.0,
+  "prev": 13947.0,
+  "pct": 3.6,
   "auto": true
  }
 ]
