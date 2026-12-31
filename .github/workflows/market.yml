@@ -3,9 +3,10 @@
 # Fills NextSession's market data (indices, charts, VIX, options, futures, movers, stock prices) from NSE's
 # public end-of-day files, rebuilds index.html and pushes. Replaces the Kite connector, whose login expired daily.
 #
-# Polls NSE, GIFT Nifty and global indices every 15 minutes and keeps the two targeted NSE evening checks.
-# GitHub drops many scheduled runs when it is busy (an hourly schedule fired about 4 times a day), so the
-# frequent schedule, on minutes away from the top of the hour, is what keeps the cues current.
+# The main timer is a Cloudflare Worker (nextsession-timer) that starts this workflow at :35 past the hour, 06:35 to
+# 20:35 and 22:35 IST on weekdays, 10:35 and 19:35 at weekends. GitHub drops most scheduled runs (about 4 a day fire),
+# so the schedule below is only a backup: it skips itself if the site was updated recently. That also keeps the site
+# under Cloudflare Pages' 500 builds a month.
 # A push to main also triggers a refresh. Pushes made by this job don't trigger it again (GitHub doesn't for GITHUB_TOKEN).
 name: market data
 
@@ -46,10 +47,16 @@ jobs:
       - name: Update market data and publish
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          EVENT: ${{ github.event_name }}
           NEWS: ${{ inputs.news && '--news' || '' }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if [ "$EVENT" = schedule ]; then
+            age=$(( ($(date +%s) - $(git log -1 --format=%ct origin/main)) / 60 ))
+            need=50; [ "$(TZ=Asia/Kolkata date +%-H)" -lt 5 ] && need=240   # overnight, only if the evening runs were missed
+            if [ "$age" -lt "$need" ]; then echo "updated $age minutes ago; backup run not needed"; exit 0; fi
+          fi
           for attempt in 1 2 3; do
             git fetch -q origin main && git reset -q --hard origin/main   # start from the latest briefing
             # one source failing must not stop the others; health.yml reports anything that stays stale

@@ -20,7 +20,8 @@ with the owner (design, fixes, questions).
 - `template.html`: layout, CSS and the single inline script (`__DATA__` / `__EXTRA__` placeholders).
 - `build.py`: template + `data/*.json` -> `index.html`, and `_headers` with the CSP hash of that script.
 - `data/`: brief.json, stories.json, cues.json, events.json, regulatory.json, stocks.json, market.json, extra.json.
-- `market_data.py` + `.github/workflows/market.yml`: NSE end-of-day numbers, every 15 min and after the close.
+- `market_data.py` + `.github/workflows/market.yml`: NSE end-of-day numbers. Started hourly by the Cloudflare Worker
+  `nextsession-timer` (its GitHub token is a Worker secret, never in this repo); GitHub's own schedule is only a backup.
 - `auto_brief.py`: everything else (news via Gemini's free tier, ban list, flows, SEBI, calendar, headline). It leaves
   stories alone for 18 hours after a person or another tool edits them. `health.py`: stale-data check.
   `global_cues.py`: overnight cues.

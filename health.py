@@ -24,7 +24,9 @@ def problems(now):
         if have < d.isoformat():
             out.append(f"{label}: last data is {have}, expected {d}")
     news = b.get("news_at")
-    if news and now - datetime.fromisoformat(news) > timedelta(hours=20):
+    trading_day = now.weekday() < 5 and now.date().isoformat() not in hol
+    limit = 5 if trading_day and now.hour >= 10 else 20   # news slots are at most 4 hours apart on trading days
+    if news and now - datetime.fromisoformat(news) > timedelta(hours=limit):
         out.append(f"News: last updated {b.get('news_updated_at')}")
     if news and b.get("news_by") != "gemini":
         out.append("Gemini summaries failed on the last news update, so plain headlines are showing")

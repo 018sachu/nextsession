@@ -47,7 +47,7 @@ UA = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.3
       "Accept": "*/*", "Accept-Language": "en-IN,en;q=0.9"}
 MAX_BYTES = 8_000_000
 
-SLOTS_TRADING = ["06:30", "08:30", "12:30", "14:30", "17:30", "20:45", "22:45"]
+SLOTS_TRADING = ["06:30", "08:30", "12:30", "14:30", "17:30", "20:30", "22:30"]   # the Cloudflare timer starts a run at :35
 SLOTS_CLOSED = ["10:00", "19:00"]
 OTHER_WRITER_HOURS = 18   # leave stories written by a person or another tool alone for this long
 TOP_STORIES = 10          # length of the ranked news list
@@ -126,7 +126,19 @@ def inr(v: float) -> str:
 
 # ------------------------------------------------------------------ trading days
 # Used until NSE's own list has been read once; later years come from data/holidays.json.
-KNOWN_HOLIDAYS = {"2026-12-25": "Christmas", "2027-01-26": "Republic Day"}
+KNOWN_HOLIDAYS = {  # 2027 weekdays: NSE circular NSE/CMTR/78111, 22 Dec 2026
+    "2026-12-25": "Christmas",
+    "2027-01-26": "Republic Day",
+    "2027-03-10": "Id-Ul-Fitr (Ramadan Eid)",
+    "2027-03-22": "Holi",
+    "2027-03-26": "Good Friday",
+    "2027-04-14": "Dr. Babasaheb Ambedkar Jayanti",
+    "2027-04-15": "Ram Navami",
+    "2027-04-19": "Mahavir Jayanti",
+    "2027-05-17": "Bakri Id",
+    "2027-06-16": "Muharram",
+    "2027-10-29": "Diwali Laxmi Pujan (Muhurat trading only)",
+}
 
 
 def holidays() -> dict[str, str]:
@@ -414,7 +426,24 @@ TOPICS = [  # (points, words, who it touches); the first match gives "who"
 NOISE = re.compile(r"stocks? to buy|buy or sell|target price|multibagger|should you|recommend|top picks?|hot stocks?|"
                    r"penny stock|horoscope|live updates?|photos?|webinar|expert view|brokerage radar|technical (view|call)|"
                    r"early trade|opening bell|before the .{0,20}trading session|downgrade|upgrades? to|price target|gainers|laggards|"
-                   r"under ₹|portfolio|buy range|\bhere'?s why you\b|stocks? to watch|trade setup|price prediction", re.I)
+                   r"under ₹|portfolio|buy range|\bhere'?s why you\b|stocks? to watch|trade setup|price prediction|"
+                   r"sensex today|market live", re.I)
+# Previews of a market open, which are out of date once that open has passed
+PREVIEW = re.compile(r"(set|likely|poised|expected|seen|tipped) to (open|start|begin)|may (open|see|start)\b.*\b(open|start|beginning)|"
+                     r"(positive|negative|flat|weak|muted|firm|higher|lower|cautious|tepid|gap-?(up|down)) (open|opening|start|beginning)\b|"
+                     r"gift nifty|pre-?open", re.I)
+MARKET = re.compile(r"nifty|sensex|market|shares|stocks|equit|indices|benchmark", re.I)
+
+
+def past_preview(item, now, hol):
+    """True for 'market set to open higher' stories once the 09:15 open they were about has happened."""
+    if not (PREVIEW.search(item["title"]) and MARKET.search(item["title"])):
+        return False
+    t = item["when"].astimezone(IST)
+    opening = t.replace(hour=9, minute=15, second=0, microsecond=0)
+    while opening <= t or not is_trading(opening.date(), hol):
+        opening += timedelta(days=1)
+    return opening <= now
 
 
 def score(item, now):
@@ -463,14 +492,15 @@ def article_text(u) -> str:
     return clean(body, 3500)
 
 
-def headlines(now, hours):
+def headlines(now, hours, hol):
     items, ok = [], 0
     for f in NEWS_FEEDS:
         got = feed(*f)
         ok += got is not None
         items += got or []
     seen, out = [], []
-    items = [i for i in items if timedelta(minutes=-10) <= now - i["when"] <= timedelta(hours=hours) and not NOISE.search(i["title"])]
+    items = [i for i in items if timedelta(minutes=-10) <= now - i["when"] <= timedelta(hours=hours) and not NOISE.search(i["title"])
+             and not past_preview(i, now, hol)]
     for i in sorted(items, key=lambda i: -score(i, now)):
         words = {w for w in re.findall(r"[a-z0-9]+", i["title"].lower()) if len(w) > 3}
         if not words or score(i, now) <= 0 or any(len(words & s) >= 0.5 * min(len(words), len(s)) for s in seen):
@@ -856,7 +886,7 @@ def main() -> int:
     if due:
         b["news_tried_at"] = now.isoformat(timespec="seconds")
         symbols = set((ROOT / "fo_symbols.txt").read_text(encoding="utf-8").split())
-        ok, items = safely("headlines", headlines, now, 24 if is_trading(t.date(), hol) and t.weekday() else 72) or (0, [])
+        ok, items = safely("headlines", headlines, now, 24 if is_trading(t.date(), hol) and t.weekday() else 72, hol) or (0, [])
         if ok and len(items) >= 3:
             new, by_ai = build_stories(items, now)
             stories = new
