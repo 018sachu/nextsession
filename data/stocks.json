@@ -1,155 +1,19 @@
 [
  {
-  "symbol": "PRESTIGE",
-  "name": "Prestige Estates Projects",
-  "tags": [
-   "Deal"
-  ],
-  "impact": "High",
-  "headline": "Prestige Estates Projects: new exchange filing (Deal)",
-  "detail": "Filed with NSE on Wed 30 Dec at 21:56 IST. Subject: Acquisition.",
-  "watch": "The filing itself, for the terms and dates.",
-  "source": "NSE corporate filing",
-  "source_url": "https://nsearchives.nseindia.in/corporate/PRESTIGE_30122026215545_Intimation_30122026.pdf",
-  "last": 1634.6,
-  "prev": 1648.0,
-  "pct": -0.81,
-  "auto": true
- },
- {
-  "symbol": "POWERGRID",
-  "name": "Power Grid Corporation of India",
-  "tags": [
-   "Deal"
-  ],
-  "impact": "High",
-  "headline": "Power Grid Corporation of India: new exchange filing (Deal)",
-  "detail": "Filed with NSE on Wed 30 Dec at 18:53 IST. Subject: Acquisition.",
-  "watch": "The filing itself, for the terms and dates.",
-  "source": "NSE corporate filing",
-  "source_url": "https://nsearchives.nseindia.in/corporate/POWERGRID1_30122026185204_BSENSEReg30Acq30122026_F.pdf",
-  "last": 273.7,
-  "prev": 266.7,
-  "pct": 2.62,
-  "auto": true
- },
- {
-  "symbol": "RECLTD",
-  "name": "REC",
-  "tags": [
-   "Deal"
-  ],
-  "impact": "High",
-  "headline": "REC: new exchange filing (Deal)",
-  "detail": "Filed with NSE on Wed 30 Dec at 17:42 IST. Subject: Sale or disposal-XBRL.",
-  "watch": "The filing itself, for the terms and dates.",
-  "source": "NSE corporate filing",
-  "source_url": "https://nsearchives.nseindia.in/corporate/xbrl/REG30_Restructuring_2733_WebXMLFile_20261230_174208349.xml",
-  "last": 275.0,
-  "prev": 279.5,
-  "pct": -1.61,
-  "auto": true
- },
- {
-  "symbol": "JSWSTEEL",
-  "name": "JSW Steel",
-  "tags": [
-   "Deal"
-  ],
-  "impact": "High",
-  "headline": "JSW Steel: new exchange filing (Deal)",
-  "detail": "Filed with NSE on Wed 30 Dec at 16:28 IST. Subject: Allotment of Securities.",
-  "watch": "The filing itself, for the terms and dates.",
-  "source": "NSE corporate filing",
-  "source_url": "https://nsearchives.nseindia.in/corporate/jessydenny_30122026162610_Intimation_of_Share_Allotment.pdf",
-  "last": 1286.8,
-  "prev": 1318.9,
-  "pct": -2.43,
-  "auto": true
- },
- {
-  "symbol": "YESBANK",
-  "name": "Yes Bank",
-  "tags": [
-   "Results"
-  ],
-  "impact": "High",
-  "headline": "Yes Bank: new exchange filing (Results)",
-  "detail": "Filed with NSE on Wed 30 Dec at 15:18 IST. Subject: Outcome of Board Meeting.",
-  "watch": "The filing itself, for the terms and dates.",
-  "source": "NSE corporate filing",
-  "source_url": "https://nsearchives.nseindia.in/corporate/YESBANK_30122026151815_YBLSEIntimationoutcome.pdf",
-  "last": 22.02,
-  "prev": 21.21,
-  "pct": 3.82,
-  "auto": true
- },
- {
-  "symbol": "WAAREEENER",
-  "name": "Waaree Energies",
-  "tags": [
-   "Deal"
-  ],
-  "impact": "High",
-  "headline": "Waaree Energies: new exchange filing (Deal)",
-  "detail": "Filed with NSE on Wed 30 Dec at 12:29 IST. Subject: Sale or disposal-XBRL.",
-  "watch": "The filing itself, for the terms and dates.",
-  "source": "NSE corporate filing",
-  "source_url": "https://nsearchives.nseindia.in/corporate/xbrl/REG30_Restructuring_20023_WebXMLFile_20261230_122958389.xml",
-  "last": 1862.9,
-  "prev": 1915.5,
-  "pct": -2.75,
-  "auto": true
- },
- {
   "symbol": "SAIL",
   "name": "Steel Authority of India",
   "tags": [
    "In F&O ban"
   ],
   "impact": "Medium",
-  "headline": "Steel Authority of India: in the F&O ban for Wed 30 Dec",
-  "detail": "NSE's list for 30 Dec 2026 allows only trades that reduce existing positions in this stock's futures and options.",
+  "headline": "Steel Authority of India: in the F&O ban for Thu 31 Dec",
+  "detail": "NSE's list for 31 Dec 2026 allows only trades that reduce existing positions in this stock's futures and options.",
   "watch": "Whether open interest falls below 80% of the market-wide limit, which ends the ban.",
   "source": "NSE securities-in-ban list",
   "source_url": "https://nsearchives.nseindia.com/content/fo/fo_secban.csv",
   "last": 140.5,
   "prev": 150.6,
   "pct": -6.71,
-  "auto": true
- },
- {
-  "symbol": "BHEL",
-  "name": "Bharat Heavy Electricals",
-  "tags": [
-   "Order win"
-  ],
-  "impact": "Medium",
-  "headline": "Bharat Heavy Electricals: new exchange filing (Order win)",
-  "detail": "Filed with NSE on Wed 30 Dec at 17:28 IST. Subject: Bagging/Receiving of orders/contracts (Sub-para 4-Para B).",
-  "watch": "The filing itself, for the terms and dates.",
-  "source": "NSE corporate filing",
-  "source_url": "https://nsearchives.nseindia.in/corporate/xbrl/REG30_PARA_B_1252_WebXMLFile_20261230_172801269.xml",
-  "last": 426.0,
-  "prev": 454.0,
-  "pct": -6.17,
-  "auto": true
- },
- {
-  "symbol": "ASIANPAINT",
-  "name": "Asian Paints",
-  "tags": [
-   "Regulatory"
-  ],
-  "impact": "Medium",
-  "headline": "Asian Paints: new exchange filing (Regulatory)",
-  "detail": "Filed with NSE on Wed 30 Dec at 17:09 IST. Subject: Action(s) taken or orders passed.",
-  "watch": "The filing itself, for the terms and dates.",
-  "source": "NSE corporate filing",
-  "source_url": "https://nsearchives.nseindia.in/corporate/ASIANPAINT_30122026170906_SE_Intimation_-_Reg_30_-_imposition_of_fine_-_Karnataka-_final.pdf",
-  "last": 2419.9,
-  "prev": 2450.0,
-  "pct": -1.23,
   "auto": true
  },
  {
