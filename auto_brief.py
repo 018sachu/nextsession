@@ -347,9 +347,11 @@ NEWS_FEEDS = [
     ("Economic Times", "https://economictimes.indiatimes.com/markets/stocks/rssfeeds/2146842.cms", ("indiatimes.com",)),
     ("Mint", "https://www.livemint.com/rss/markets", ("livemint.com",)),
     ("BusinessLine", "https://www.thehindubusinessline.com/markets/feeder/default.rss", ("thehindubusinessline.com",)),
-    ("Business Standard", "https://www.business-standard.com/rss/markets-106.rss", ("business-standard.com",)),
     ("CNBC-TV18", "https://www.cnbctv18.com/commonfeeds/v1/cne/rss/market.xml", ("cnbctv18.com",)),
-    ("RBI", "https://www.rbi.org.in/pressreleases_rss.xml", ("rbi.org.in",)),
+    # Business Standard and RBI refuse automated requests, so banking, RBI and economy news comes from these instead
+    ("BusinessLine", "https://www.thehindubusinessline.com/money-and-banking/feeder/default.rss", ("thehindubusinessline.com",)),
+    ("Economic Times", "https://economictimes.indiatimes.com/news/economy/rssfeeds/1373380680.cms", ("indiatimes.com",)),
+    ("CNBC-TV18", "https://www.cnbctv18.com/commonfeeds/v1/cne/rss/economy.xml", ("cnbctv18.com",)),
 ]
 SEBI_FEED = "https://www.sebi.gov.in/sebirss.xml"
 NSE_FILINGS = "https://nsearchives.nseindia.com/content/RSS/Online_announcements.xml"

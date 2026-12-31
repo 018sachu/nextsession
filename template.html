@@ -578,9 +578,14 @@ if (b.headline) $('hero').textContent = b.headline; // written by each briefing 
 const idx = Object.fromEntries(D.indices.map((r) => [r.symbol, r]));
 const cue = Object.fromEntries(D.cues.map((r) => [r.id, r]));
 const n = idx['NIFTY 50'];
+const lastBar = D.nifty[D.nifty.length - 1].date;
+const live = D.live && D.live.date > lastBar ? D.live : null; // today's prices, until NSE's close for today is in
+const now = (s) => live ? live.rows[s] : idx[s];
+const at = live ? ' · ' + live.time : '';
+const dir = (p) => p === 0 ? 'unchanged' : (p > 0 ? 'up ' : 'down ') + pct(p).replace(/^[+−-]/, '');
 const secs = D.indices.filter((r) => !['NIFTY 50', 'NIFTY BANK', 'INDIA VIX'].includes(r.symbol)).sort((a, c) => c.pct - a.pct);
 const nm = (s) => ({'NIFTY IT':'IT','NIFTY AUTO':'Auto','NIFTY FMCG':'FMCG','NIFTY METAL':'Metal','NIFTY PHARMA':'Pharma','NIFTY ENERGY':'Energy','NIFTY REALTY':'Realty','NIFTY PSU BANK':'PSU Bank','NIFTY FIN SERVICE':'Fin services','NIFTY MIDCAP 100':'Midcap 100'}[s] || s);
-$('lede').textContent = `NIFTY 50 ${n.pct >= 0 ? 'rose' : 'fell'} ${pct(n.pct).replace(/^[+−-]/, '')} in the last session to ${f2(n.last)}, with ${nm(secs[secs.length-1].symbol)} the weakest sector (${pct(secs[secs.length-1].pct)}) and ${nm(secs[0].symbol)} the strongest (${pct(secs[0].pct)}). GIFT Nifty was last at ${f2(cue.gift.level)}; that contract usually trades 85–105 points above spot.`;
+$('lede').textContent = (live ? `NIFTY 50 was ${dir(now('NIFTY 50').pct)} at ${f2(now('NIFTY 50').last)} and BANK NIFTY ${dir(now('NIFTY BANK').pct)} at ${f2(now('NIFTY BANK').last)} at ${live.time} IST on ${new Date(live.date + 'T00:00:00Z').toLocaleDateString('en-IN', {weekday: 'long', timeZone: 'UTC'})}. ` : '') + `NIFTY 50 ${n.pct >= 0 ? 'rose' : 'fell'} ${pct(n.pct).replace(/^[+−-]/, '')} ${live ? 'on ' + new Date(lastBar + 'T00:00:00Z').toLocaleDateString('en-IN', {weekday: 'long', timeZone: 'UTC'}) : 'in the last session'} to ${f2(n.last)}, with ${nm(secs[secs.length-1].symbol)} the weakest sector (${pct(secs[secs.length-1].pct)}) and ${nm(secs[0].symbol)} the strongest (${pct(secs[0].pct)}). GIFT Nifty was last at ${f2(cue.gift.level)}; that contract usually trades 85–105 points above spot.`;
 
 // levels from completed candles
 const lv = (rows) => { const p = rows[rows.length - 1]; const P = (p.high + p.low + p.close) / 3; const l5 = rows.slice(-5), l20 = rows.slice(-20);
@@ -590,9 +595,9 @@ $('lvlsess').textContent = new Date(LN.session + 'T00:00:00Z').toLocaleDateStrin
 $('lvlbody').innerHTML = [['Prev high','high'],['Prev low','low'],['Prev close','close'],['R1','r1'],['Pivot','pivot'],['S1','s1'],['5-day high','hi5'],['5-day low','lo5'],['20-day average','sma20']].map(([l, k]) => `<tr><td>${l}</td><td class="num">${f2(LN[k])}</td><td class="num">${f2(LB[k])}</td></tr>`).join('');
 
 $('figs').innerHTML = [
-  ['NIFTY 50', f2(n.last), n.pct, false, 'vs prev close'],
-  ['BANK NIFTY', f2(idx['NIFTY BANK'].last), idx['NIFTY BANK'].pct, false],
-  ['India VIX', f2(idx['INDIA VIX'].last), idx['INDIA VIX'].pct, true],
+  ['NIFTY 50' + at, f2(now('NIFTY 50').last), now('NIFTY 50').pct, false],
+  ['BANK NIFTY' + at, f2(now('NIFTY BANK').last), now('NIFTY BANK').pct, false],
+  ['India VIX' + at, f2(now('INDIA VIX').last), now('INDIA VIX').pct, true],
   ['GIFT Nifty', f2(cue.gift.level), cue.gift.change_pct, false],
   ['Brent, $/bbl', f2(cue.brent.level), cue.brent.change_pct, true],
   ['USD/INR', f2(cue.usdinr.level), cue.usdinr.change_pct, true]
@@ -648,13 +653,12 @@ $('evlist').innerHTML = evs.map((r) => `<li class="${r.date === b.session_date ?
 $('soon').innerHTML = evs.filter((r) => r.date >= b.session_date).slice(0, 4).map((r) => `<a class="card" href="#calendar"><span class="lab">${esc(r.day)} · ${esc(r.time_ist)}</span><h3>${esc(r.event)}</h3><span class="chip ${esc(r.priority)}" style="margin:0">${esc(r.priority)}</span></a>`).join('');
 
 // ticker
-const tk = [['NIFTY 50', n.last, n.pct, false], ['BANK NIFTY', idx['NIFTY BANK'].last, idx['NIFTY BANK'].pct, false], ['India VIX', idx['INDIA VIX'].last, idx['INDIA VIX'].pct, true]]
+const tk = [['NIFTY 50', now('NIFTY 50').last, now('NIFTY 50').pct, false], ['BANK NIFTY', now('NIFTY BANK').last, now('NIFTY BANK').pct, false], ['India VIX', now('INDIA VIX').last, now('INDIA VIX').pct, true]]
   .concat(D.cues.filter((r) => r.change_pct != null).map((r) => [r.name.replace(' ($/bbl)', ''), r.level, r.change_pct, r.good_when === 'down']));
 const one = tk.map(([k, v, c, inv]) => `<span><b>${esc(k)}</b>${v == null ? '' : f2(v) + ' '}<span class="${cls(c, inv)}">${pct(c)}</span></span>`).join('');
 $('ticker').innerHTML = one + one;
-const lastBar = D.nifty[D.nifty.length - 1].date;
 const closeLbl = new Date(lastBar + 'T00:00:00Z').toLocaleDateString('en-IN', {weekday: 'short', day: 'numeric', month: 'short', timeZone: 'UTC'});
-$('legal').textContent = 'Prices as of the ' + closeLbl.replace(',', '') + ' close (NSE end-of-day data). Market information only, not investment advice. Prices can move sharply before the open.';
+$('legal').textContent = (live ? 'NIFTY 50, BANK NIFTY and India VIX as of ' + live.time + ' IST (Yahoo Finance, may be delayed). Other prices' : 'Prices') + ' as of the ' + closeLbl.replace(',', '') + ' close (NSE end-of-day data). Market information only, not investment advice. Prices can move sharply before the open.';
 
 // footer
 const seen = new Set(); const fs = [];

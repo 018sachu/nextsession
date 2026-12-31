@@ -28,6 +28,8 @@ BROWSER_HEADERS = {
 }
 INDIA = ZoneInfo("Asia/Kolkata")
 CUES = Path(__file__).resolve().parent / "data" / "cues.json"
+MARKET = CUES.with_name("market.json")
+INDIAN = {"NIFTY 50": "^NSEI", "NIFTY BANK": "^NSEBANK", "INDIA VIX": "^INDIAVIX"}
 
 
 def fetch_quote(symbol):
@@ -130,11 +132,48 @@ def update_gift(row, quote, now):
     )
 
 
+def live_row(result, now):
+    """(quote, time) for an Indian index if it has traded today, or None."""
+    meta = result["meta"]
+    stamp = datetime.fromtimestamp(meta["regularMarketTime"], timezone.utc).astimezone(INDIA)
+    start = meta.get("currentTradingPeriod", {}).get("regular", {}).get("start")
+    if stamp > now or stamp.date() != now.astimezone(INDIA).date() or (start and meta["regularMarketTime"] < start):
+        return None
+    price, prev = float(meta["regularMarketPrice"]), previous_session_close(result, INDIA, stamp.date())
+    if not prev or not all(math.isfinite(v) and v > 0 for v in (price, prev)) or abs(price / prev - 1) > (0.25 if prev > 1000 else 2):
+        return None
+    return {"last": round(price, 2), "pct": round((price / prev - 1) * 100, 2)}, stamp
+
+
+def update_live(now):
+    """Today's NIFTY 50, BANK NIFTY and India VIX, kept beside NSE's closing data. The page uses them only until today's close arrives."""
+    rows, times = {}, []
+    for symbol, yahoo in INDIAN.items():
+        result = fetch_quote(yahoo)
+        try:
+            got = live_row(result, now) if result else None
+        except (KeyError, OSError, OverflowError, TypeError, ValueError) as error:
+            print(f"{yahoo}: invalid quote: {error}", file=sys.stderr)
+            continue
+        if got:
+            rows[symbol] = got[0]
+            times.append(got[1])
+    if len(rows) < len(INDIAN):   # all three or none, so the page never mixes today's prices with yesterday's
+        return
+    at = min(times)
+    market = json.loads(MARKET.read_text(encoding="utf-8"))
+    market["live"] = {"date": at.date().isoformat(), "time": f"{at:%H:%M}", "rows": rows}
+    temporary = MARKET.with_suffix(".tmp")
+    temporary.write_text(json.dumps(market, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    temporary.replace(MARKET)
+
+
 def main():
     original = CUES.read_text(encoding="utf-8")
     rows = json.loads(original)
     updated = False
     now = datetime.now(timezone.utc)
+    update_live(now)
     for row in rows:
         if row["id"] == "gift":
             quote = fetch_gift()
