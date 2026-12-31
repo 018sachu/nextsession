@@ -1,0 +1,23 @@
+# Run by hand (Actions -> "test backup AI keys" -> Run workflow) to check that OpenRouter and Groq can stand in for Gemini.
+# Sends each one today's real headlines and prints how many usable summaries come back. Never changes the site.
+name: test backup AI keys
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python3 test_keys.py
+        env:
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
