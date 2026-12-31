@@ -717,14 +717,18 @@ def openrouter_models():
         price, can = m.get("pricing") or {}, m.get("supported_parameters") or []
         if (re.fullmatch(r"[\w./-]+:free", m.get("id", "")) and price.get("prompt") == price.get("completion") == "0"
                 and (m.get("context_length") or 0) >= 60_000 and "response_format" in can
-                and not re.search(r"code|coder|guard|safe|vision|-vl|math|tool", m["id"])):
+                and not re.search(r"code|coder|guard|safe|vision|-vl|math|tool", m["id"])
+                and not any(float(size) < 20 for size in re.findall(r"-(\d+(?:\.\d+)?)b\b", m["id"]))):   # too small to write well
             out.append(("structured_outputs" in can, m.get("created") or 0, m["id"]))
-    return [(model, schema) for schema, _, model in sorted(out, reverse=True)][:3]
+    return [(model, schema) for schema, _, model in sorted(out, reverse=True)][:8]
 
 
 def ask_openrouter(items):
     key = os.environ.get("OPENROUTER_API_KEY", "").strip()
+    stop = time.monotonic() + 300   # free models are often busy (HTTP 429, answered at once), so try several, for 5 minutes at most
     for model, schema in openrouter_models() if key and items else []:
+        if time.monotonic() > stop:
+            break
         good = ask_chat("OpenRouter", OPENROUTER, key, model, items, schema=schema, max_tokens=16_000)
         if good:
             return good
