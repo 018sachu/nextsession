@@ -432,6 +432,8 @@ NOISE = re.compile(r"stocks? to buy|buy or sell|target price|multibagger|should 
                    r"early trade|opening bell|before the .{0,20}trading session|downgrade|upgrades? to|price target|gainers|laggards|"
                    r"under ₹|portfolio|buy range|\bhere'?s why you\b|stocks? to watch|trade setup|price prediction|"
                    r"sensex today|market live|"
+                   # round-ups of many stories have no single event to explain
+                   r"^top stories|top stories:|news (wrap|round-?up)|morning (brief|digest)|evening (brief|digest)|newsletter|"
                    # year-end look-backs are not news
                    r"year[- ]?end(er)?\b.*\b(review|recap|special)|(year in review|recap|look(ing)? back|rewind)\b.*\b20\d\d|\b20\d\d (review|recap|rewind|in review)|"
                    r"how 20\d\d (changed|shaped|was)|decoding 20\d\d|\bin \d+ charts", re.I)
@@ -440,6 +442,17 @@ PREVIEW = re.compile(r"(set|likely|poised|expected|seen|tipped) to (open|start|b
                      r"(positive|negative|flat|weak|muted|firm|higher|lower|cautious|tepid|gap-?(up|down)) (open|opening|start|beginning)\b|"
                      r"gift nifty|pre-?open", re.I)
 MARKET = re.compile(r"nifty|sensex|market|shares|stocks|equit|indices|benchmark", re.I)
+
+
+MOVE = re.compile(r"\b(nifty|sensex|indices|benchmarks?|d-street|dalal street|(indian )?(shares|stocks|equities|markets?))\b.*\b(tumble|slump|fall|fell|drop|slip|sink|"
+                  r"slide|plunge|crash|end|close|settle|finish|gain|rise|rose|rall|jump|surge|climb|advance|extend|snap)\w*", re.I)
+
+
+def old_move(title, when, now, hol):
+    """True in market hours for 'Nifty falls' stories written before today's 09:15 open: they describe the previous session."""
+    t = now.astimezone(IST)
+    opening = t.replace(hour=9, minute=15, second=0, microsecond=0)
+    return is_trading(t.date(), hol) and t >= opening > when and bool(MOVE.search(title)) and not re.search(r"\b(us|wall street|asian?|global|europe\w*|dow|nasdaq)\b", title, re.I)
 
 
 def past_preview(item, now, hol):
@@ -519,7 +532,7 @@ def headlines(now, hours, hol):
         items += got or []
     seen, out = [], []
     items = [i for i in items if timedelta(minutes=-10) <= now - i["when"] <= timedelta(hours=hours) and not NOISE.search(i["title"])
-             and not past_preview(i, now, hol)]
+             and not past_preview(i, now, hol) and not old_move(i["title"], i["when"], now, hol)]
     for i in sorted(items, key=lambda i: -score(i, now)):
         words = {w for w in re.findall(r"[a-z0-9]+", i["title"].lower()) if len(w) > 3}
         if not words or score(i, now) <= 0 or any(len(words & s) >= 0.5 * min(len(words), len(s)) for s in seen):
@@ -922,9 +935,12 @@ def live_headline(stories, market, now, hol):
     t = now.astimezone(IST)
     if not is_trading(t.date(), hol) or t.hour < 6 or market["nifty"][-1]["date"] >= t.date().isoformat():
         return None
-    top = min((s for s in stories if s["section"] == "top"), key=lambda s: s["rank"], default=None)
-    made = parse_stamp(top.get("updated")) if top else None
-    return top["headline"] if made and made.date() == t.date() else None
+    for s in sorted((s for s in stories if s["section"] == "top"), key=lambda s: s["rank"]):
+        made = parse_stamp(s.get("updated"))
+        m = re.match(re.escape(day_label(t.date())) + r", (\d\d):(\d\d) IST", s.get("event_time", ""))   # published today
+        if made and made.date() == t.date() and m and not old_move(s["headline"], t.replace(hour=int(m[1]), minute=int(m[2]), second=0), now, hol):
+            return s["headline"]
+    return None
 
 
 def make_headline(market, flows):
