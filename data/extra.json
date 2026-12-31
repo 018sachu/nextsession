@@ -797,15 +797,15 @@
    "id": "dxy",
    "group": "Global macro",
    "name": "US dollar index",
-   "level": 107.048,
-   "change": 0.048,
-   "change_pct": 0.04,
+   "level": 107.05,
+   "change": 0.05,
+   "change_pct": 0.05,
    "good_when": "down",
-   "as_of": "31 Dec, 12:27 IST",
+   "as_of": "31 Dec, 12:28 IST",
    "note": "Latest quote from Yahoo Finance. Change is versus the previous close.",
    "source": "Yahoo Finance",
    "source_url": "https://finance.yahoo.com/quote/DX-Y.NYB/",
-   "quote_at": "2026-12-31T06:57:13+00:00"
+   "quote_at": "2026-12-31T06:58:58+00:00"
   },
   {
    "id": "gold",
