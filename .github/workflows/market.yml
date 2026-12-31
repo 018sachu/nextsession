@@ -47,6 +47,8 @@ jobs:
       - name: Update market data and publish
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }} # backup if Gemini fails; optional
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }} # second backup; optional
           EVENT: ${{ github.event_name }}
           NEWS: ${{ inputs.news && '--news' || '' }}
         run: |

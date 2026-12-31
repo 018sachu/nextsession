@@ -13,7 +13,8 @@ Part of **https://nextsession.in**, the homepage for the market tools (Pre-open 
 - `data/*.json`: the numbers and stories for each brief.
 - `build.py`: rebuilds `index.html` from the template and data.
 - `auto_brief.py`: news, F&O ban list, OI build-up, filings, SEBI items, FII/DII, commodities, calendar and headline.
-  Gemini's free tier (`GEMINI_API_KEY` secret) writes the news summaries; without it the page shows plain headlines.
+  Gemini's free tier (`GEMINI_API_KEY` secret) writes the news summaries; OpenRouter and Groq
+  (`OPENROUTER_API_KEY`, `GROQ_API_KEY`) are free backups; without any of them the page shows plain headlines.
 - `health.py` + `.github/workflows/health.yml`: fails, so GitHub emails the owner, when data goes stale.
 - `RUNBOOK.md`: how an assistant updated the brief by hand or on a schedule. Retired, kept for manual use.
 - `market_data.py` + `.github/workflows/market.yml`: fill index levels, charts, VIX, options, futures,

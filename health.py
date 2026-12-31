@@ -28,8 +28,8 @@ def problems(now):
     limit = 5 if trading_day and now.hour >= 10 else 20   # news slots are at most 4 hours apart on trading days
     if news and now - datetime.fromisoformat(news) > timedelta(hours=limit):
         out.append(f"News: last updated {b.get('news_updated_at')}")
-    if news and b.get("news_by") != "gemini":
-        out.append("Gemini summaries failed on the last news update, so plain headlines are showing")
+    if news and b.get("news_by") == "headlines":
+        out.append("Gemini and its backups failed on the last news update, so plain headlines are showing")
     for r in load("cues.json") + extra["extra_cues"]:
         q = r.get("quote_at")
         if q and now - datetime.fromisoformat(q) > timedelta(days=4):

@@ -9,7 +9,8 @@ News slots: F&O ban list, OI build-up, company filings, SEBI items, market headl
 
 Every figure and every link comes from the source, never from the AI. Gemini (free tier, GEMINI_API_KEY) only
 picks headlines and explains them; an explanation with a number that isn't in the source item is thrown away.
-Without a key, or if Gemini fails, the page shows the plain headlines. A source that fails keeps its last good data.
+If Gemini fails, OpenRouter's free models (OPENROUTER_API_KEY) and then Groq (GROQ_API_KEY) are tried, with the
+same checks. Without a key, or if all of them fail, the page shows the plain headlines. A source that fails keeps its last good data.
 
 Feeds and replies are untrusted text: markup is stripped, links must be https on the feed's own site, and
 anything build.py would reject is dropped here, so one odd headline can't stop the site from updating.
@@ -47,7 +48,8 @@ UA = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.3
       "Accept": "*/*", "Accept-Language": "en-IN,en;q=0.9"}
 MAX_BYTES = 8_000_000
 
-SLOTS_TRADING = ["06:30", "08:30", "12:30", "14:30", "17:30", "20:30", "22:30"]   # the Cloudflare timer starts a run at :35
+SLOTS_TRADING = ["06:30", "08:30", "09:30", "10:30", "11:30", "12:30", "13:30", "14:30", "15:30",   # hourly in market hours
+                 "17:30", "20:30", "22:30"]   # the Cloudflare timer starts a run at :35
 SLOTS_CLOSED = ["10:00", "19:00"]
 OTHER_WRITER_HOURS = 18   # leave stories written by a person or another tool alone for this long
 TOP_STORIES = 10          # length of the ranked news list
@@ -427,7 +429,10 @@ NOISE = re.compile(r"stocks? to buy|buy or sell|target price|multibagger|should 
                    r"penny stock|horoscope|live updates?|photos?|webinar|expert view|brokerage radar|technical (view|call)|"
                    r"early trade|opening bell|before the .{0,20}trading session|downgrade|upgrades? to|price target|gainers|laggards|"
                    r"under ₹|portfolio|buy range|\bhere'?s why you\b|stocks? to watch|trade setup|price prediction|"
-                   r"sensex today|market live", re.I)
+                   r"sensex today|market live|"
+                   # year-end look-backs are not news
+                   r"year[- ]?end(er)?\b.*\b(review|recap|special)|(year in review|recap|look(ing)? back|rewind)\b.*\b20\d\d|\b20\d\d (review|recap|rewind|in review)|"
+                   r"how 20\d\d (changed|shaped|was)|decoding 20\d\d|\bin \d+ charts", re.I)
 # Previews of a market open, which are out of date once that open has passed
 PREVIEW = re.compile(r"(set|likely|poised|expected|seen|tipped) to (open|start|begin)|may (open|see|start)\b.*\b(open|start|beginning)|"
                      r"(positive|negative|flat|weak|muted|firm|higher|lower|cautious|tepid|gap-?(up|down)) (open|opening|start|beginning)\b|"
@@ -444,6 +449,18 @@ def past_preview(item, now, hol):
     while opening <= t or not is_trading(opening.date(), hol):
         opening += timedelta(days=1)
     return opening <= now
+
+
+def news_hours(now, hol) -> float:
+    """How far back to look. In market hours: only since the previous session's 15:30 close."""
+    t = now.astimezone(IST)
+    if is_trading(t.date(), hol) and "09:15" <= t.strftime("%H:%M") < "15:30":
+        d = t.date() - timedelta(days=1)
+        while not is_trading(d, hol):
+            d -= timedelta(days=1)
+        close = datetime(d.year, d.month, d.day, 15, 30, tzinfo=IST)
+        return min(72, (t - close).total_seconds() / 3600)
+    return 24 if is_trading(t.date(), hol) and t.weekday() else 72
 
 
 def score(item, now):
@@ -580,7 +597,7 @@ def check_pick(p, items):
         return None
     extra = numbers(written) - numbers(source)
     if extra:
-        log(f"Gemini: dropped an explanation with unsupported numbers {sorted(extra)}")
+        log(f"AI: dropped an explanation with unsupported numbers {sorted(extra)}")
         return None
     plain = lambda x: re.findall(r"[a-z0-9]+", x.lower())   # noqa: E731
     low = " " + " ".join(plain(source)) + " "
@@ -599,18 +616,30 @@ def check_pick(p, items):
             "what": t["what"], "who": t["who"], "why": t["why"], "watch": t["watch"]}
 
 
+def checked(picks, items):
+    """The picks that pass check_pick, one per article."""
+    if isinstance(picks, dict):
+        picks = picks.get("picks")
+    good, used = [], set()
+    for p in picks if isinstance(picks, list) else []:
+        s = check_pick(p, items)
+        if s and s["item"]["url"] not in used:
+            used.add(s["item"]["url"])
+            good.append(s)
+    return good
+
+
 def ask_gemini(items):
     key = os.environ.get("GEMINI_API_KEY", "").strip()
     if not key or not items:
         log("Gemini: no key set" if not key else "Gemini: nothing to summarise")
         return None
-    listing = [{"id": i, "title": x["title"], "text": x.get("body") or x["text"], "source": x["source"],
-                "published": x["when"].astimezone(IST).strftime("%d %b %H:%M IST")} for i, x in enumerate(items)]
-    body = json.dumps({"contents": [{"role": "user", "parts": [{"text": PROMPT + json.dumps(listing, ensure_ascii=False)}]}],
+    body = json.dumps({"contents": [{"role": "user", "parts": [{"text": PROMPT + listing(items)}]}],
                        "generationConfig": {"temperature": 0.2, "responseMimeType": "application/json",
                                             "responseSchema": SCHEMA}}).encode()
     models = gemini_models(key)
-    for n, model in enumerate(models + models):   # a second round, because "busy" errors usually pass quickly
+    backup = any(os.environ.get(k, "").strip() for k in ("OPENROUTER_API_KEY", "GROQ_API_KEY"))
+    for n, model in enumerate(models if backup else models + models):   # with no backup, a second round: "busy" errors usually pass quickly
         if n and n == len(models):
             time.sleep(30)
         if not re.fullmatch(r"[\w.-]+", model):
@@ -623,17 +652,93 @@ def ask_gemini(items):
         except (KeyError, IndexError, TypeError, ValueError):
             log(f"Gemini: no usable answer from {model}")
             continue
-        good, used = [], set()
-        for p in picks if isinstance(picks, list) else []:
-            s = check_pick(p, items)
-            if s and s["item"]["url"] not in used:
-                used.add(s["item"]["url"])
-                good.append(s)
+        good = checked(picks, items)
         if len(good) >= 3:
             log(f"Gemini: {len(good)} summaries from {model}")
             return good
         log(f"Gemini: only {len(good)} usable summaries from {model}")
     return None
+
+
+# ------------------------------------------------------------------ backups, used only when Gemini gives nothing usable
+OPENROUTER = "https://openrouter.ai/api/v1"
+GROQ = "https://api.groq.com/openai/v1"
+STRICT = {"type": "object", "additionalProperties": False, "required": ["picks"], "properties": {"picks": {
+    "type": "array", "items": {"type": "object", "additionalProperties": False, "required": list(FIELDS), "properties": {
+        **{k: {"type": "string"} for k in FIELDS}, "id": {"type": "integer"},
+        "section": {"type": "string", "enum": ["top", "background"]},
+        "priority": {"type": "string", "enum": ["High", "Medium", "Background"]}}}}}}
+
+
+def listing(items, chars=None) -> str:
+    return json.dumps([{"id": i, "title": x["title"], "text": (x.get("body") or x["text"])[:chars], "source": x["source"],
+                        "published": x["when"].astimezone(IST).strftime("%d %b %H:%M IST")} for i, x in enumerate(items)],
+                      ensure_ascii=False)
+
+
+def ask_chat(name, base, key, model, items, chars=None, schema=True, timeout=150, **options):
+    """One request to an OpenAI-style chat API. Returns the checked picks, or None if fewer than 3 are usable."""
+    form = {"type": "json_schema", "json_schema": {"name": "picks", "strict": True, "schema": STRICT}} if schema else {"type": "json_object"}
+    prompt = PROMPT.replace("ITEMS:", 'Reply with only a JSON object: {"picks": [ ... ]}, one entry per pick with the fields above.\n\nITEMS:')
+    body = json.dumps({"model": model, "messages": [{"role": "user", "content": prompt + listing(items, chars)}],
+                       "temperature": 0.2, "response_format": form, **options}).encode()
+    j = fetch_json(f"{base}/chat/completions", body=body, timeout=timeout,
+                   headers={"Authorization": f"Bearer {key}", "Content-Type": "application/json"})
+    try:
+        text = j["choices"][0]["message"]["content"].strip()
+        picks = json.loads(re.sub(r"^```(?:json)?\s*|\s*```$", "", text))
+    except (AttributeError, KeyError, IndexError, TypeError, ValueError):
+        log(f"{name}: no usable answer from {model}")
+        return None
+    good = checked(picks, items)
+    log(f"{name}: {len(good)} usable summaries from {model}")
+    return good if len(good) >= 3 else None
+
+
+def openrouter_models():
+    """Free models that can return JSON and hold the whole request, newest first. Read live, because the free list keeps changing."""
+    out = []
+    for m in (fetch_json(f"{OPENROUTER}/models") or {}).get("data", []):
+        price, can = m.get("pricing") or {}, m.get("supported_parameters") or []
+        if (re.fullmatch(r"[\w./-]+:free", m.get("id", "")) and price.get("prompt") == price.get("completion") == "0"
+                and (m.get("context_length") or 0) >= 60_000 and "response_format" in can
+                and not re.search(r"code|coder|guard|safe|vision|-vl|math|tool", m["id"])):
+            out.append(("structured_outputs" in can, m.get("created") or 0, m["id"]))
+    return [(model, schema) for schema, _, model in sorted(out, reverse=True)][:3]
+
+
+def ask_openrouter(items):
+    key = os.environ.get("OPENROUTER_API_KEY", "").strip()
+    for model, schema in openrouter_models() if key and items else []:
+        good = ask_chat("OpenRouter", OPENROUTER, key, model, items, schema=schema, max_tokens=16_000)
+        if good:
+            return good
+    return None
+
+
+def ask_groq(items):
+    """Groq's free plan takes 8,000 tokens a minute, prompt and answer together, so it gets the top 6 stories, shortened."""
+    key = os.environ.get("GROQ_API_KEY", "").strip()
+    if not key or not items:
+        return None
+    for model in ("openai/gpt-oss-120b", "openai/gpt-oss-20b"):   # each has its own allowance
+        good = ask_chat("Groq", GROQ, key, model, items[:6], chars=1500, timeout=90, max_completion_tokens=4000, reasoning_effort="low")
+        if good:
+            return good
+    return None
+
+
+def ask_ai(items):
+    """(picks, who wrote them) from the first service that gives a usable answer, or (None, "headlines")."""
+    for name, ask in (("gemini", ask_gemini), ("openrouter", ask_openrouter), ("groq", ask_groq)):
+        try:
+            picks = ask(items)
+        except Exception as e:  # noqa: BLE001  (one service misbehaving must not stop the next)
+            log(f"{name}: {type(e).__name__}")
+            picks = None
+        if picks:
+            return picks, name
+    return None, "headlines"
 
 
 def build_stories(items, now):
@@ -643,7 +748,7 @@ def build_stories(items, now):
         except Exception as e:  # noqa: BLE001
             log(f"article: {type(e).__name__}: {e}")
     log(f"articles read in full: {sum(len(i.get('body', '')) > 300 for i in items[:READ_ITEMS])} of {len(items[:READ_ITEMS])}")
-    picks = ask_gemini(items[:READ_ITEMS])
+    picks, writer = ask_ai(items[:READ_ITEMS])
     by_ai = picks is not None
     picks = picks or []
     used = {p["item"]["url"] for p in picks}
@@ -667,7 +772,7 @@ def build_stories(items, now):
                         "priority": s["priority"], "headline": s["headline"], "what": s["what"], "who": s["who"],
                         "why": s["why"], "watch": s["watch"], "symbols": "", "source": it["source"], "source_url": it["url"],
                         "event_time": f"{day_label(t)}, {t:%H:%M} IST (published)", "updated": stamp, "auto": True})
-    return out, by_ai
+    return out, writer
 
 
 # ------------------------------------------------------------------ F&O stocks in focus
@@ -810,6 +915,16 @@ def update_events(events, extra, hol, now, news_run):
 
 
 # ------------------------------------------------------------------ headline, timing
+def live_headline(stories, market, now, hol):
+    """From 06:00 on a trading day until that day's closing prices arrive, yesterday's move is old news: lead with the top story."""
+    t = now.astimezone(IST)
+    if not is_trading(t.date(), hol) or t.hour < 6 or market["nifty"][-1]["date"] >= t.date().isoformat():
+        return None
+    top = min((s for s in stories if s["section"] == "top"), key=lambda s: s["rank"], default=None)
+    made = parse_stamp(top.get("updated")) if top else None
+    return top["headline"] if made and made.date() == t.date() else None
+
+
 def make_headline(market, flows):
     idx = {r["symbol"]: r for r in market["indices"]}
     n = idx["NIFTY 50"]
@@ -886,11 +1001,11 @@ def main() -> int:
     if due:
         b["news_tried_at"] = now.isoformat(timespec="seconds")
         symbols = set((ROOT / "fo_symbols.txt").read_text(encoding="utf-8").split())
-        ok, items = safely("headlines", headlines, now, 24 if is_trading(t.date(), hol) and t.weekday() else 72, hol) or (0, [])
+        ok, items = safely("headlines", headlines, now, news_hours(now, hol), hol) or (0, [])
         if ok and len(items) >= 3:
-            new, by_ai = build_stories(items, now)
+            new, writer = build_stories(items, now)
             stories = new
-            b.update(news_at=now.isoformat(timespec="seconds"), news_by="gemini" if by_ai else "headlines",
+            b.update(news_at=now.isoformat(timespec="seconds"), news_by=writer,
                      news_updated_at=f"{t:{STAMP}} IST", prepared_at=f"{t:{STAMP}} IST")
         else:
             log(f"news: only {len(items)} items from {ok} feeds, keeping the last stories")
@@ -902,11 +1017,12 @@ def main() -> int:
         sebi = safely("SEBI", update_sebi, load("regulatory.json"), now)
         if sebi:
             save("regulatory.json", sebi)
-        b["next_refresh"] = "Prices several times a day; news about seven times on trading days"
+        b["next_refresh"] = "Prices several times a day; news hourly in market hours"
         b["calendar_note"] = f"The next NSE trading session is {session:%A} {session.day} {session:%B}."
 
     if b.get("news_at") and (force or not other):   # every run, so it follows the closing prices as soon as NSE publishes them
-        b["headline"] = safely("headline", make_headline, load("market.json"), extra["flows"]) or b["headline"]
+        b["headline"] = (safely("live headline", live_headline, stories, load("market.json"), now, hol)
+                         or safely("headline", make_headline, load("market.json"), extra["flows"]) or b["headline"])
     listed = parse_stamp(b.get("stock_news_updated_at"))
     if listed and now - listed > timedelta(hours=STORY_MAX_HOURS):
         save("stocks.json", [])
