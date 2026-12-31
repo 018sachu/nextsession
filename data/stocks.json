@@ -1,70 +1,53 @@
 [
  {
-  "symbol": "JSWENERGY",
-  "name": "JSW Energy",
-  "tags": [
-   "Deal"
-  ],
-  "impact": "High",
-  "headline": "JSW Energy: new exchange filing (Deal)",
-  "detail": "Filed with NSE on Thu 31 Dec at 15:13 IST. Subject: Acquisition of 'to be incorporated companies'-XBRL.",
-  "watch": "The filing itself, for the terms and dates.",
-  "source": "NSE corporate filing",
-  "source_url": "https://nsearchives.nseindia.in/corporate/xbrl/REG30_Restructuring_3013_WebXMLFile_20261231_151351643.xml",
-  "last": 487.6,
-  "prev": 477.8,
-  "pct": 2.05,
-  "auto": true
- },
- {
-  "symbol": "YESBANK",
-  "name": "Yes Bank",
-  "tags": [
-   "Deal"
-  ],
-  "impact": "High",
-  "headline": "Yes Bank: new exchange filing (Deal)",
-  "detail": "Filed with NSE on Thu 31 Dec at 15:03 IST. Subject: Amalgamation OR Merger-XBRL.",
-  "watch": "The filing itself, for the terms and dates.",
-  "source": "NSE corporate filing",
-  "source_url": "https://nsearchives.nseindia.in/corporate/xbrl/REG30_Restructuring_2304_WebXMLFile_20261231_150358294.xml",
-  "last": 21.02,
-  "prev": 22.02,
-  "pct": -4.54,
-  "auto": true
- },
- {
-  "symbol": "TECHM",
-  "name": "Tech Mahindra",
+  "symbol": "ASIANPAINT",
+  "name": "Asian Paints",
   "tags": [
    "Results"
   ],
   "impact": "High",
-  "headline": "Tech Mahindra: new exchange filing (Results)",
-  "detail": "Filed with NSE on Thu 31 Dec at 14:03 IST. Subject: Board Meeting Intimation.",
+  "headline": "Asian Paints: new exchange filing (Results)",
+  "detail": "Filed with NSE on Thu 31 Dec at 17:20 IST. Subject: Board Meeting Intimation.",
   "watch": "The filing itself, for the terms and dates.",
   "source": "NSE corporate filing",
-  "source_url": "https://nsearchives.nseindia.in/corporate/xbrl/PRIOR_INTIMATION_2421_WebXMLFile_20261231_140326206.xml",
-  "last": 918.0,
-  "prev": 906.35,
+  "source_url": "https://nsearchives.nseindia.in/corporate/xbrl/PRIOR_INTIMATION_288_WebXMLFile_20261231_172041550.xml",
+  "last": 2451.1,
+  "prev": 2419.9,
   "pct": 1.29,
   "auto": true
  },
  {
-  "symbol": "PRESTIGE",
-  "name": "Prestige Estates Projects",
+  "symbol": "LLOYDSME",
+  "name": "Lloyds Metals And Energy",
   "tags": [
    "Deal"
   ],
   "impact": "High",
-  "headline": "Prestige Estates Projects: new exchange filing (Deal)",
-  "detail": "Filed with NSE on Thu 31 Dec at 12:04 IST. Subject: Acquisition of 'to be incorporated companies'-XBRL.",
+  "headline": "Lloyds Metals And Energy: new exchange filing (Deal)",
+  "detail": "Filed with NSE on Thu 31 Dec at 17:03 IST. Subject: Acquisition (including agreement to acquire)-XBRL.",
   "watch": "The filing itself, for the terms and dates.",
   "source": "NSE corporate filing",
-  "source_url": "https://nsearchives.nseindia.in/corporate/xbrl/REG30_Restructuring_3661_WebXMLFile_20261231_120410593.xml",
-  "last": 1670.0,
-  "prev": 1634.6,
-  "pct": 2.17,
+  "source_url": "https://nsearchives.nseindia.in/corporate/xbrl/REG30_Restructuring_21270_WebXMLFile_20261231_170336083.xml",
+  "last": 1490.6,
+  "prev": 1445.9,
+  "pct": 3.09,
+  "auto": true
+ },
+ {
+  "symbol": "WIPRO",
+  "name": "Wipro",
+  "tags": [
+   "Deal"
+  ],
+  "impact": "High",
+  "headline": "Wipro: new exchange filing (Deal)",
+  "detail": "Filed with NSE on Thu 31 Dec at 16:27 IST. Subject: Amalgamation OR Merger-XBRL.",
+  "watch": "The filing itself, for the terms and dates.",
+  "source": "NSE corporate filing",
+  "source_url": "https://nsearchives.nseindia.in/corporate/xbrl/REG30_Restructuring_624_WebXMLFile_20261231_162739817.xml",
+  "last": 185.26,
+  "prev": 187.94,
+  "pct": -1.43,
   "auto": true
  },
  {
@@ -85,71 +68,88 @@
   "auto": true
  },
  {
-  "symbol": "OIL",
-  "name": "Oil India",
+  "symbol": "BANKINDIA",
+  "name": "Bank of India",
   "tags": [
    "Management change"
   ],
   "impact": "Medium",
-  "headline": "Oil India: new exchange filing (Management change)",
-  "detail": "Filed with NSE on Thu 31 Dec at 15:27 IST. Subject: Change in Directors/KMP/SMP/Auditor/RTA.",
+  "headline": "Bank of India: new exchange filing (Management change)",
+  "detail": "Filed with NSE on Thu 31 Dec at 17:34 IST. Subject: Change in Management.",
   "watch": "The filing itself, for the terms and dates.",
   "source": "NSE corporate filing",
-  "source_url": "https://nsearchives.nseindia.in/corporate/xbrl/CIM_2906_WebXMLFile_20261231_152726542.xml",
-  "last": 427.9,
-  "prev": 427.8,
-  "pct": 0.02,
+  "source_url": "https://nsearchives.nseindia.in/corporate/BANKINDIA2_31122026173401_SBRai.pdf",
+  "last": 160.2,
+  "prev": 157.47,
+  "pct": 1.73,
   "auto": true
  },
  {
-  "symbol": "ULTRACEMCO",
-  "name": "UltraTech Cement",
+  "symbol": "COCHINSHIP",
+  "name": "Cochin Shipyard",
+  "tags": [
+   "Management change"
+  ],
+  "impact": "Medium",
+  "headline": "Cochin Shipyard: new exchange filing (Management change)",
+  "detail": "Filed with NSE on Thu 31 Dec at 17:30 IST. Subject: Change in Directors/KMP/SMP/Auditor/RTA.",
+  "watch": "The filing itself, for the terms and dates.",
+  "source": "NSE corporate filing",
+  "source_url": "https://nsearchives.nseindia.in/corporate/xbrl/CIM_15406_WebXMLFile_20261231_173051410.xml",
+  "last": 1046.7,
+  "prev": 1060.3,
+  "pct": -1.28,
+  "auto": true
+ },
+ {
+  "symbol": "ADANIENSOL",
+  "name": "Adani Energy Solutions",
+  "tags": [
+   "Credit rating"
+  ],
+  "impact": "Medium",
+  "headline": "Adani Energy Solutions: new exchange filing (Credit rating)",
+  "detail": "Filed with NSE on Thu 31 Dec at 17:21 IST. Subject: Credit Rating.",
+  "watch": "The filing itself, for the terms and dates.",
+  "source": "NSE corporate filing",
+  "source_url": "https://nsearchives.nseindia.in/corporate/ADANITRANS_31122026172122_AESL_-_Credit_Rating_Intimation__002_.pdf",
+  "last": 1231.3,
+  "prev": 1204.0,
+  "pct": 2.27,
+  "auto": true
+ },
+ {
+  "symbol": "DABUR",
+  "name": "Dabur India",
+  "tags": [
+   "Management change"
+  ],
+  "impact": "Medium",
+  "headline": "Dabur India: new exchange filing (Management change)",
+  "detail": "Filed with NSE on Thu 31 Dec at 17:13 IST. Subject: Change in Management.",
+  "watch": "The filing itself, for the terms and dates.",
+  "source": "NSE corporate filing",
+  "source_url": "https://nsearchives.nseindia.in/corporate/DABURA_31122026171335_Completion_of_Tenure_of_Mukesh_Hari_Bhutani.pdf",
+  "last": 376.95,
+  "prev": 365.0,
+  "pct": 3.27,
+  "auto": true
+ },
+ {
+  "symbol": "RVNL",
+  "name": "Rail Vikas Nigam",
   "tags": [
    "Regulatory"
   ],
   "impact": "Medium",
-  "headline": "UltraTech Cement: new exchange filing (Regulatory)",
-  "detail": "Filed with NSE on Thu 31 Dec at 14:38 IST. Subject: Action(s) taken or orders passed.",
+  "headline": "Rail Vikas Nigam: new exchange filing (Regulatory)",
+  "detail": "Filed with NSE on Thu 31 Dec at 16:57 IST. Subject: Pendency of any litigation(s) or dispute(s)-(Sub-para 8-Para B).",
   "watch": "The filing itself, for the terms and dates.",
   "source": "NSE corporate filing",
-  "source_url": "https://nsearchives.nseindia.in/corporate/ULTRACEMCO1_31122026143813_GST_order.pdf",
-  "last": 11590.0,
-  "prev": 11995.0,
-  "pct": -3.38,
-  "auto": true
- },
- {
-  "symbol": "ICICIBANK",
-  "name": "ICICI Bank",
-  "tags": [
-   "Regulatory"
-  ],
-  "impact": "Medium",
-  "headline": "ICICI Bank: new exchange filing (Regulatory)",
-  "detail": "Filed with NSE on Thu 31 Dec at 14:06 IST. Subject: Pendency of any litigation(s) or dispute(s)-(Sub-para 8-Para B).",
-  "watch": "The filing itself, for the terms and dates.",
-  "source": "NSE corporate filing",
-  "source_url": "https://nsearchives.nseindia.in/corporate/xbrl/REG30_PARA_B_1606_WebXMLFile_20261231_140617884.xml",
-  "last": 1623.8,
-  "prev": 1612.0,
-  "pct": 0.73,
-  "auto": true
- },
- {
-  "symbol": "DATAPATTNS",
-  "name": "Data Patterns (India)",
-  "tags": [
-   "Order win"
-  ],
-  "impact": "Medium",
-  "headline": "Data Patterns (India): new exchange filing (Order win)",
-  "detail": "Filed with NSE on Thu 31 Dec at 13:13 IST. Subject: Bagging/Receiving of orders/contracts (Sub-para 4-Para B).",
-  "watch": "The filing itself, for the terms and dates.",
-  "source": "NSE corporate filing",
-  "source_url": "https://nsearchives.nseindia.in/corporate/xbrl/REG30_PARA_B_20044_WebXMLFile_20261231_131329001.xml",
-  "last": 5075.0,
-  "prev": 5043.4,
-  "pct": 0.63,
+  "source_url": "https://nsearchives.nseindia.in/corporate/xbrl/REG30_PARA_B_17412_WebXMLFile_20261231_165703312.xml",
+  "last": 173.9,
+  "prev": 172.75,
+  "pct": 0.67,
   "auto": true
  },
  {

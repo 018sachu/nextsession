@@ -243,10 +243,6 @@
  },
  "vix": [
   {
-   "date": "2026-11-17",
-   "close": 15.52
-  },
-  {
    "date": "2026-11-18",
    "close": 15.57
   },
@@ -361,6 +357,10 @@
   {
    "date": "2026-12-30",
    "close": 13.39
+  },
+  {
+   "date": "2026-12-31",
+   "close": 13.37
   }
  ],
  "flows": [
@@ -797,43 +797,43 @@
    "id": "dxy",
    "group": "Global macro",
    "name": "US dollar index",
-   "level": 107.019,
-   "change": 0.019,
-   "change_pct": 0.02,
+   "level": 107.07,
+   "change": 0.07,
+   "change_pct": 0.07,
    "good_when": "down",
-   "as_of": "31 Dec, 16:26 IST",
+   "as_of": "31 Dec, 17:26 IST",
    "note": "Latest quote from Yahoo Finance. Change is versus the previous close.",
    "source": "Yahoo Finance",
    "source_url": "https://finance.yahoo.com/quote/DX-Y.NYB/",
-   "quote_at": "2026-12-31T10:56:06+00:00"
+   "quote_at": "2026-12-31T11:56:02+00:00"
   },
   {
    "id": "gold",
    "group": "Global macro",
    "name": "Gold futures ($/oz)",
-   "level": 3574.9,
-   "change": 10.7,
-   "change_pct": 0.3,
+   "level": 3563.6,
+   "change": -0.6,
+   "change_pct": -0.02,
    "good_when": "none",
-   "as_of": "31 Dec, 15:34 IST",
+   "as_of": "31 Dec, 16:34 IST",
    "note": "Latest quote from Yahoo Finance. Change is versus the previous close.",
    "source": "Yahoo Finance",
    "source_url": "https://finance.yahoo.com/quote/GC%3DF/",
-   "quote_at": "2026-12-31T10:04:56+00:00"
+   "quote_at": "2026-12-31T11:04:57+00:00"
   },
   {
    "id": "usvix",
    "group": "Global macro",
    "name": "US VIX",
-   "level": 17.69,
-   "change": 0.87,
-   "change_pct": 5.17,
+   "level": 17.81,
+   "change": 0.99,
+   "change_pct": 5.89,
    "good_when": "down",
-   "as_of": "31 Dec, 16:21 IST",
+   "as_of": "31 Dec, 17:21 IST",
    "note": "Latest quote from Yahoo Finance. Change is versus the previous close.",
    "source": "Yahoo Finance",
    "source_url": "https://finance.yahoo.com/quote/%5EVIX/",
-   "quote_at": "2026-12-31T10:51:01+00:00"
+   "quote_at": "2026-12-31T11:51:01+00:00"
   },
   {
    "id": "es-dec",
@@ -841,11 +841,11 @@
    "name": "S&P 500 futures",
    "good_when": "up",
    "note": "Latest quote from Yahoo Finance. Change is versus the previous close.",
-   "level": 7367.25,
-   "change": -87.75,
-   "change_pct": -1.18,
-   "as_of": "31 Dec, 15:34 IST",
-   "quote_at": "2026-12-31T10:04:54+00:00",
+   "level": 7364.25,
+   "change": -90.75,
+   "change_pct": -1.22,
+   "as_of": "31 Dec, 16:34 IST",
+   "quote_at": "2026-12-31T11:04:58+00:00",
    "source": "Yahoo Finance",
    "source_url": "https://finance.yahoo.com/quote/ES%3DF/"
   },
@@ -855,11 +855,11 @@
    "name": "Nasdaq-100 futures",
    "good_when": "up",
    "note": "Latest quote from Yahoo Finance. Change is versus the previous close.",
-   "level": 27741.0,
-   "change": -279.75,
-   "change_pct": -1.0,
-   "as_of": "31 Dec, 15:34 IST",
-   "quote_at": "2026-12-31T10:04:59+00:00",
+   "level": 27711.0,
+   "change": -309.75,
+   "change_pct": -1.11,
+   "as_of": "31 Dec, 16:34 IST",
+   "quote_at": "2026-12-31T11:04:58+00:00",
    "source": "Yahoo Finance",
    "source_url": "https://finance.yahoo.com/quote/NQ%3DF/"
   },
@@ -869,11 +869,11 @@
    "name": "Dow futures",
    "good_when": "up",
    "note": "Latest quote from Yahoo Finance. Change is versus the previous close.",
-   "level": 50108.0,
-   "change": -704.0,
-   "change_pct": -1.39,
-   "as_of": "31 Dec, 15:34 IST",
-   "quote_at": "2026-12-31T10:04:52+00:00",
+   "level": 50087.0,
+   "change": -725.0,
+   "change_pct": -1.43,
+   "as_of": "31 Dec, 16:34 IST",
+   "quote_at": "2026-12-31T11:04:30+00:00",
    "source": "Yahoo Finance",
    "source_url": "https://finance.yahoo.com/quote/YM%3DF/"
   }
