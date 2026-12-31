@@ -3,15 +3,15 @@
   "id": "gift",
   "group": "India pre-open",
   "name": "GIFT Nifty (Jan futures)",
-  "level": 25245.0,
-  "change": -12.5,
-  "change_pct": -0.05,
+  "level": 25272.5,
+  "change": 15.0,
+  "change_pct": 0.06,
   "good_when": "up",
-  "as_of": "31 Dec, 12:55 IST (NSE IX last trade)",
+  "as_of": "31 Dec, 13:00 IST (NSE IX last trade)",
   "note": "Last traded price of the GIFT Nifty Jan 2027 futures contract on NSE IX; change is versus the contract's previous close of 25,257.50. GIFT futures typically trade at a premium to the Nifty cash index.",
   "source": "NSE IX",
   "source_url": "https://www.nseix.com/derivative-watch",
-  "quote_at": "2026-12-31T12:55:59+05:30"
+  "quote_at": "2026-12-31T13:00:59+05:30"
  },
  {
   "id": "spx",
@@ -171,15 +171,15 @@
   "id": "usdinr",
   "group": "Commodities & FX",
   "name": "USD/INR",
-  "level": 93.68,
-  "change": 0.005,
+  "level": 93.682,
+  "change": 0.007,
   "change_pct": 0.01,
   "good_when": "down",
-  "as_of": "31 Dec, 12:55 IST",
+  "as_of": "31 Dec, 13:00 IST",
   "note": "Latest quote from Yahoo Finance. Change is versus the previous close.",
   "source": "Yahoo Finance",
   "source_url": "https://finance.yahoo.com/quote/INR%3DX/",
-  "quote_at": "2026-12-31T07:25:34+00:00"
+  "quote_at": "2026-12-31T07:30:50+00:00"
  },
  {
   "id": "fii",
