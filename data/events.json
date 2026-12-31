@@ -1,16 +1,5 @@
 [
  {
-  "id": "a-fx-20",
-  "date": "2026-12-31",
-  "day": "Thu 31 Dec",
-  "time_ist": "00:30",
-  "event": "US: FOMC Meeting Minutes",
-  "affects": "Global cues and foreign flows",
-  "priority": "High",
-  "source": "Forex Factory calendar",
-  "source_url": "https://www.forexfactory.com/calendar"
- },
- {
   "id": "a-exp-nifty",
   "date": "2027-01-05",
   "day": "Tue 5 Jan",
