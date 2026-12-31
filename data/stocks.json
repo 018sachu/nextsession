@@ -1,5 +1,22 @@
 [
  {
+  "symbol": "PRESTIGE",
+  "name": "Prestige Estates Projects",
+  "tags": [
+   "Deal"
+  ],
+  "impact": "High",
+  "headline": "Prestige Estates Projects: new exchange filing (Deal)",
+  "detail": "Filed with NSE on Thu 31 Dec at 12:04 IST. Subject: Acquisition of 'to be incorporated companies'-XBRL.",
+  "watch": "The filing itself, for the terms and dates.",
+  "source": "NSE corporate filing",
+  "source_url": "https://nsearchives.nseindia.in/corporate/xbrl/REG30_Restructuring_3661_WebXMLFile_20261231_120410593.xml",
+  "last": 1634.6,
+  "prev": 1648.0,
+  "pct": -0.81,
+  "auto": true
+ },
+ {
   "symbol": "SAIL",
   "name": "Steel Authority of India",
   "tags": [
