@@ -1,5 +1,22 @@
 [
  {
+  "symbol": "TECHM",
+  "name": "Tech Mahindra",
+  "tags": [
+   "Results"
+  ],
+  "impact": "High",
+  "headline": "Tech Mahindra: new exchange filing (Results)",
+  "detail": "Filed with NSE on Thu 31 Dec at 14:03 IST. Subject: Board Meeting Intimation.",
+  "watch": "The filing itself, for the terms and dates.",
+  "source": "NSE corporate filing",
+  "source_url": "https://nsearchives.nseindia.in/corporate/xbrl/PRIOR_INTIMATION_2421_WebXMLFile_20261231_140326206.xml",
+  "last": 906.35,
+  "prev": 905.3,
+  "pct": 0.12,
+  "auto": true
+ },
+ {
   "symbol": "PRESTIGE",
   "name": "Prestige Estates Projects",
   "tags": [
@@ -31,6 +48,40 @@
   "last": 140.5,
   "prev": 150.6,
   "pct": -6.71,
+  "auto": true
+ },
+ {
+  "symbol": "ULTRACEMCO",
+  "name": "UltraTech Cement",
+  "tags": [
+   "Regulatory"
+  ],
+  "impact": "Medium",
+  "headline": "UltraTech Cement: new exchange filing (Regulatory)",
+  "detail": "Filed with NSE on Thu 31 Dec at 14:38 IST. Subject: Action(s) taken or orders passed.",
+  "watch": "The filing itself, for the terms and dates.",
+  "source": "NSE corporate filing",
+  "source_url": "https://nsearchives.nseindia.in/corporate/ULTRACEMCO1_31122026143813_GST_order.pdf",
+  "last": 11995.0,
+  "prev": 11715.0,
+  "pct": 2.39,
+  "auto": true
+ },
+ {
+  "symbol": "ICICIBANK",
+  "name": "ICICI Bank",
+  "tags": [
+   "Regulatory"
+  ],
+  "impact": "Medium",
+  "headline": "ICICI Bank: new exchange filing (Regulatory)",
+  "detail": "Filed with NSE on Thu 31 Dec at 14:06 IST. Subject: Pendency of any litigation(s) or dispute(s)-(Sub-para 8-Para B).",
+  "watch": "The filing itself, for the terms and dates.",
+  "source": "NSE corporate filing",
+  "source_url": "https://nsearchives.nseindia.in/corporate/xbrl/REG30_PARA_B_1606_WebXMLFile_20261231_140617884.xml",
+  "last": 1612.0,
+  "prev": 1642.1,
+  "pct": -1.83,
   "auto": true
  },
  {
