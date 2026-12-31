@@ -3,15 +3,15 @@
   "id": "gift",
   "group": "India pre-open",
   "name": "GIFT Nifty (Jan futures)",
-  "level": 25320.0,
-  "change": 3.0,
-  "change_pct": 0.01,
+  "level": 25336.0,
+  "change": 19.0,
+  "change_pct": 0.08,
   "good_when": "up",
-  "as_of": "31 Dec, 19:33 IST (NSE IX last trade)",
+  "as_of": "31 Dec, 20:35 IST (NSE IX last trade)",
   "note": "Last traded price of the GIFT Nifty Jan 2027 futures contract on NSE IX; change is versus the contract's previous close of 25,317.00. GIFT futures typically trade at a premium to the Nifty cash index.",
   "source": "NSE IX",
   "source_url": "https://www.nseix.com/derivative-watch",
-  "quote_at": "2026-12-31T19:33:57+05:30"
+  "quote_at": "2026-12-31T20:35:52+05:30"
  },
  {
   "id": "spx",
@@ -31,15 +31,15 @@
   "id": "ixic",
   "group": "US markets",
   "name": "Nasdaq Composite",
-  "level": 24729.82,
-  "change": -206.51,
-  "change_pct": -0.83,
+  "level": 24598.25,
+  "change": -131.57,
+  "change_pct": -0.53,
   "good_when": "up",
-  "as_of": "31 Dec, 03:45 IST (close)",
+  "as_of": "31 Dec, 20:35 IST (session quote)",
   "note": "Regular-session index reading. Change is versus the previous close.",
   "source": "Yahoo Finance",
   "source_url": "https://finance.yahoo.com/quote/%5EIXIC/",
-  "quote_at": "2026-12-30T22:15:59+00:00"
+  "quote_at": "2026-12-31T15:05:54+00:00"
  },
  {
   "id": "dji",
@@ -91,8 +91,8 @@
   "level": 8377.92,
   "change": -27.09,
   "change_pct": -0.32,
-  "as_of": "31 Dec, 19:21 IST (session quote)",
-  "quote_at": "2026-12-31T13:51:00+00:00",
+  "as_of": "31 Dec, 20:20 IST (session quote)",
+  "quote_at": "2026-12-31T14:50:45+00:00",
   "note": "Regular-session index reading. Change is versus the previous close.",
   "source": "Yahoo Finance",
   "source_url": "https://finance.yahoo.com/quote/%5EFCHI/"
@@ -157,15 +157,15 @@
   "id": "brent",
   "group": "Commodities & FX",
   "name": "Brent crude",
-  "level": 89.03,
-  "change": 4.71,
-  "change_pct": 5.59,
+  "level": 88.99,
+  "change": 4.67,
+  "change_pct": 5.54,
   "good_when": "down",
-  "as_of": "31 Dec, 18:34 IST",
+  "as_of": "31 Dec, 19:34 IST",
   "note": "Latest quote from Yahoo Finance. Change is versus the previous close.",
   "source": "Yahoo Finance",
   "source_url": "https://finance.yahoo.com/quote/BZ%3DF/",
-  "quote_at": "2026-12-31T13:04:39+00:00"
+  "quote_at": "2026-12-31T14:04:55+00:00"
  },
  {
   "id": "usdinr",
