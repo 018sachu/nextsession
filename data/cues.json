@@ -21,11 +21,11 @@
   "change": -65.83,
   "change_pct": -0.9,
   "good_when": "up",
-  "as_of": "1 Jan, 02:50 IST (close)",
+  "as_of": "1 Jan, 03:00 IST (close)",
   "note": "Regular-session index reading. Change is versus the previous close.",
   "source": "Yahoo Finance",
   "source_url": "https://finance.yahoo.com/quote/%5EGSPC/",
-  "quote_at": "2026-12-31T21:20:01+00:00"
+  "quote_at": "2026-12-31T21:30:26+00:00"
  },
  {
   "id": "ixic",
@@ -35,11 +35,11 @@
   "change": -236.65,
   "change_pct": -0.96,
   "good_when": "up",
-  "as_of": "1 Jan, 02:54 IST (close)",
+  "as_of": "1 Jan, 03:45 IST (close)",
   "note": "Regular-session index reading. Change is versus the previous close.",
   "source": "Yahoo Finance",
   "source_url": "https://finance.yahoo.com/quote/%5EIXIC/",
-  "quote_at": "2026-12-31T21:24:02+00:00"
+  "quote_at": "2026-12-31T22:15:59+00:00"
  },
  {
   "id": "dji",
@@ -49,11 +49,11 @@
   "change": -441.73,
   "change_pct": -0.88,
   "good_when": "up",
-  "as_of": "1 Jan, 02:50 IST (close)",
+  "as_of": "1 Jan, 03:00 IST (close)",
   "note": "Regular-session index reading. Change is versus the previous close.",
   "source": "Yahoo Finance",
   "source_url": "https://finance.yahoo.com/quote/%5EDJI/",
-  "quote_at": "2026-12-31T21:20:01+00:00"
+  "quote_at": "2026-12-31T21:30:41+00:00"
  },
  {
   "id": "ftse",
@@ -157,15 +157,15 @@
   "id": "brent",
   "group": "Commodities & FX",
   "name": "Brent crude",
-  "level": 90.16,
-  "change": 5.84,
-  "change_pct": 6.93,
+  "level": 90.26,
+  "change": 5.94,
+  "change_pct": 7.04,
   "good_when": "down",
-  "as_of": "1 Jan, 02:33 IST",
+  "as_of": "1 Jan, 03:29 IST",
   "note": "Latest quote from Yahoo Finance. Change is versus the previous close.",
   "source": "Yahoo Finance",
   "source_url": "https://finance.yahoo.com/quote/BZ%3DF/",
-  "quote_at": "2026-12-31T21:03:13+00:00"
+  "quote_at": "2026-12-31T21:59:50+00:00"
  },
  {
   "id": "usdinr",
