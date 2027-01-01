@@ -1,5 +1,18 @@
 [
  {
+  "id": "a-c25c3c7841",
+  "date": "2027-01-01",
+  "type": "Circular",
+  "title": "Removal of Additional Disclosure Framework",
+  "summary": "New from SEBI. Open the source for the full text.",
+  "affects": "See the source",
+  "effective": "See the source",
+  "impact": "Medium",
+  "source": "SEBI circular, 1 Jan",
+  "source_url": "https://www.sebi.gov.in/legal/circulars/jan-2027/removal-of-additional-disclosure-framework_106609.html",
+  "auto": true
+ },
+ {
   "id": "a-a107b751d4",
   "date": "2026-12-29",
   "type": "Circular",
@@ -119,20 +132,6 @@
   "source_url": "https://taxguru.in/sebi/sebi-proposes-review-financial-disincentives-error-account-transactions.html",
   "alt_source": "Corplaw Updates",
   "alt_url": "https://www.corplawupdates.in/category/sebi"
- },
- {
-  "id": "bse-msci-3dec",
-  "date": "2026-12-03",
-  "type": "Press release",
-  "title": "SEBI approves BSE's derivatives on the MSCI BSE India Index",
-  "summary": "BSE disclosed SEBI approval to launch cash-settled monthly index futures and options on the MSCI BSE India Index, which covers 165 large and mid-cap companies; contracts expire on the last Thursday of the month, with the launch date still to be announced.",
-  "affects": "BSE, index derivatives traders, brokers",
-  "effective": "Launch date to be announced",
-  "impact": "Medium",
-  "source": "Business Today",
-  "source_url": "https://www.businesstoday.in/markets/stocks/story/bse-gets-sebi-nod-to-launch-derivatives-on-msci-bse-india-index-570889-2026-12-03",
-  "alt_source": "Angel One",
-  "alt_url": "https://www.angelone.in/news/stocks/bse-share-price-gains-nearly-2-receives-sebi-approval-to-launch-msci-bse-india-index-derivatives"
  },
  {
   "id": "r1",
