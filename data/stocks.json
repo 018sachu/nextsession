@@ -34,6 +34,74 @@
   "auto": true
  },
  {
+  "symbol": "TITAN",
+  "name": "Titan Company",
+  "tags": [
+   "Management change"
+  ],
+  "impact": "Medium",
+  "headline": "Titan Company: new exchange filing (Management change)",
+  "detail": "Filed with NSE on Fri 1 Jan at 11:19 IST. Subject: Change in Management.",
+  "watch": "The filing itself, for the terms and dates.",
+  "source": "NSE corporate filing",
+  "source_url": "https://nsearchives.nseindia.in/corporate/Titan002_01012027111917_NESretiresd.pdf",
+  "last": 4721.0,
+  "prev": 4795.2,
+  "pct": -1.55,
+  "auto": true
+ },
+ {
+  "symbol": "HINDPETRO",
+  "name": "Hindustan Petroleum Corporation",
+  "tags": [
+   "Management change"
+  ],
+  "impact": "Medium",
+  "headline": "Hindustan Petroleum Corporation: new exchange filing (Management change)",
+  "detail": "Filed with NSE on Fri 1 Jan at 11:02 IST. Subject: Change in Directors/KMP/SMP/Auditor/RTA.",
+  "watch": "The filing itself, for the terms and dates.",
+  "source": "NSE corporate filing",
+  "source_url": "https://nsearchives.nseindia.in/corporate/xbrl/CIM_221_WebXMLFile_20270101_110201093.xml",
+  "last": 396.0,
+  "prev": 394.95,
+  "pct": 0.27,
+  "auto": true
+ },
+ {
+  "symbol": "IOC",
+  "name": "Indian Oil Corporation",
+  "tags": [
+   "Management change"
+  ],
+  "impact": "Medium",
+  "headline": "Indian Oil Corporation: new exchange filing (Management change)",
+  "detail": "Filed with NSE on Fri 1 Jan at 10:48 IST. Subject: Change in Directors/KMP/SMP/Auditor/RTA.",
+  "watch": "The filing itself, for the terms and dates.",
+  "source": "NSE corporate filing",
+  "source_url": "https://nsearchives.nseindia.in/corporate/xbrl/CIM_854_WebXMLFile_20270101_104809655.xml",
+  "last": 147.3,
+  "prev": 146.57,
+  "pct": 0.5,
+  "auto": true
+ },
+ {
+  "symbol": "BPCL",
+  "name": "Bharat Petroleum Corporation",
+  "tags": [
+   "Management change"
+  ],
+  "impact": "Medium",
+  "headline": "Bharat Petroleum Corporation: new exchange filing (Management change)",
+  "detail": "Filed with NSE on Fri 1 Jan at 10:46 IST. Subject: Change in Management.",
+  "watch": "The filing itself, for the terms and dates.",
+  "source": "NSE corporate filing",
+  "source_url": "https://nsearchives.nseindia.in/corporate/BPCL26_01012027104516_Changeinseniormgmt_31122026sd.pdf",
+  "last": 295.0,
+  "prev": 296.0,
+  "pct": -0.34,
+  "auto": true
+ },
+ {
   "symbol": "LLOYDSME",
   "name": "Lloyds Metals And Energy",
   "tags": [
