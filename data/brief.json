@@ -3,17 +3,17 @@
   "session": "Fri 1 Jan 2027",
   "session_date": "2027-01-01",
   "run": "Pre-open refresh",
-  "prepared_at": "Fri 01 Jan 2027, 13:36 IST",
+  "prepared_at": "Fri 01 Jan 2027, 14:35 IST",
   "next_refresh": "Prices several times a day; news hourly in market hours",
   "calendar_note": "The next NSE trading session is Friday 1 January.",
   "calendar_source": "NSE trading holidays 2026 (circular FAOP71777)",
   "calendar_url": "https://archives.nseindia.com/content/circulars/FAOP71777.pdf",
-  "headline": "RBI governor rules out near-term rate cuts amid persistent inflation",
-  "stock_news_updated_at": "Fri 01 Jan 2027, 13:36 IST",
-  "news_tried_at": "2027-01-01T08:06:05+00:00",
-  "news_at": "2027-01-01T08:06:05+00:00",
+  "headline": "Brent crude crosses ninety dollars as Middle East war tensions mount",
+  "stock_news_updated_at": "Fri 01 Jan 2027, 14:35 IST",
+  "news_tried_at": "2027-01-01T09:05:56+00:00",
+  "news_at": "2027-01-01T09:05:56+00:00",
   "news_by": "gemini",
-  "news_updated_at": "Fri 01 Jan 2027, 13:36 IST",
+  "news_updated_at": "Fri 01 Jan 2027, 14:35 IST",
   "ban_note": ""
  }
 ]
