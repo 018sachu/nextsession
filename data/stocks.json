@@ -1,5 +1,22 @@
 [
  {
+  "symbol": "JSWENERGY",
+  "name": "JSW Energy",
+  "tags": [
+   "Deal"
+  ],
+  "impact": "High",
+  "headline": "JSW Energy: new exchange filing (Deal)",
+  "detail": "Filed with NSE on Fri 1 Jan at 16:07 IST. Subject: Record Date.",
+  "watch": "The filing itself, for the terms and dates.",
+  "source": "NSE corporate filing",
+  "source_url": "https://nsearchives.nseindia.in/corporate/KRUTIKAJSWEL_01012027160534_LettertoBSENSEEffectiveDateandRecordDate.pdf",
+  "last": 485.55,
+  "prev": 487.6,
+  "pct": -0.42,
+  "auto": true
+ },
+ {
   "symbol": "SAIL",
   "name": "Steel Authority of India",
   "tags": [
@@ -11,9 +28,43 @@
   "watch": "Whether open interest falls below 80% of the market-wide limit, which ends the ban.",
   "source": "NSE securities-in-ban list",
   "source_url": "https://nsearchives.nseindia.com/content/fo/fo_secban.csv",
-  "last": 145.9,
-  "prev": 140.5,
-  "pct": 3.84,
+  "last": 143.9,
+  "prev": 145.9,
+  "pct": -1.37,
+  "auto": true
+ },
+ {
+  "symbol": "BPCL",
+  "name": "Bharat Petroleum Corporation",
+  "tags": [
+   "Management change"
+  ],
+  "impact": "Medium",
+  "headline": "Bharat Petroleum Corporation: new exchange filing (Management change)",
+  "detail": "Filed with NSE on Fri 1 Jan at 17:28 IST. Subject: Change in Directors/KMP/SMP/Auditor/RTA.",
+  "watch": "The filing itself, for the terms and dates.",
+  "source": "NSE corporate filing",
+  "source_url": "https://nsearchives.nseindia.in/corporate/xbrl/CIM_199_WebXMLFile_20270101_172810830.xml",
+  "last": 288.8,
+  "prev": 295.0,
+  "pct": -2.1,
+  "auto": true
+ },
+ {
+  "symbol": "NYKAA",
+  "name": "FSN E-Commerce Ventures",
+  "tags": [
+   "Management change"
+  ],
+  "impact": "Medium",
+  "headline": "FSN E-Commerce Ventures: new exchange filing (Management change)",
+  "detail": "Filed with NSE on Fri 1 Jan at 16:07 IST. Subject: Resignation of Director/KMP/SMP.",
+  "watch": "The filing itself, for the terms and dates.",
+  "source": "NSE corporate filing",
+  "source_url": "https://nsearchives.nseindia.in/corporate/NYKAA_ROID_106683_KMP_Doc.zip",
+  "last": 388.25,
+  "prev": 385.6,
+  "pct": 0.69,
   "auto": true
  },
  {
@@ -28,9 +79,9 @@
   "watch": "The filing itself, for the terms and dates.",
   "source": "NSE corporate filing",
   "source_url": "https://nsearchives.nseindia.in/corporate/xbrl/CIM_5846_WebXMLFile_20270101_143844183.xml",
-  "last": 69.45,
-  "prev": 68.2,
-  "pct": 1.83,
+  "last": 69.66,
+  "prev": 69.45,
+  "pct": 0.3,
   "auto": true
  },
  {
@@ -45,9 +96,9 @@
   "watch": "The filing itself, for the terms and dates.",
   "source": "NSE corporate filing",
   "source_url": "https://nsearchives.nseindia.in/corporate/xbrl/CIM_1600_WebXMLFile_20270101_135015252.xml",
-  "last": 160.2,
-  "prev": 157.47,
-  "pct": 1.73,
+  "last": 160.55,
+  "prev": 160.2,
+  "pct": 0.22,
   "auto": true
  },
  {
@@ -62,9 +113,9 @@
   "watch": "The filing itself, for the terms and dates.",
   "source": "NSE corporate filing",
   "source_url": "https://nsearchives.nseindia.in/corporate/LIC_BOARD_01012027133237_Final_Disc_Appt_KMP_AA_01012027.pdf",
-  "last": 390.25,
-  "prev": 388.5,
-  "pct": 0.45,
+  "last": 390.9,
+  "prev": 390.25,
+  "pct": 0.17,
   "auto": true
  },
  {
@@ -79,9 +130,9 @@
   "watch": "The filing itself, for the terms and dates.",
   "source": "NSE corporate filing",
   "source_url": "https://nsearchives.nseindia.in/corporate/xbrl/CIM_2733_WebXMLFile_20270101_131810926.xml",
-  "last": 277.5,
-  "prev": 275.0,
-  "pct": 0.91,
+  "last": 279.3,
+  "prev": 277.5,
+  "pct": 0.65,
   "auto": true
  },
  {
@@ -96,60 +147,9 @@
   "watch": "The filing itself, for the terms and dates.",
   "source": "NSE corporate filing",
   "source_url": "https://nsearchives.nseindia.in/corporate/xbrl/REG30_PARA_B_17412_WebXMLFile_20270101_130941911.xml",
-  "last": 173.9,
-  "prev": 172.75,
-  "pct": 0.67,
-  "auto": true
- },
- {
-  "symbol": "BEL",
-  "name": "Bharat Electronics",
-  "tags": [
-   "Management change"
-  ],
-  "impact": "Medium",
-  "headline": "Bharat Electronics: new exchange filing (Management change)",
-  "detail": "Filed with NSE on Fri 1 Jan at 12:28 IST. Subject: Change in Directors/KMP/SMP/Auditor/RTA.",
-  "watch": "The filing itself, for the terms and dates.",
-  "source": "NSE corporate filing",
-  "source_url": "https://nsearchives.nseindia.in/corporate/xbrl/CIM_1254_WebXMLFile_20270101_122847438.xml",
-  "last": 406.3,
-  "prev": 401.2,
-  "pct": 1.27,
-  "auto": true
- },
- {
-  "symbol": "NTPC",
-  "name": "NTPC",
-  "tags": [
-   "Management change"
-  ],
-  "impact": "Medium",
-  "headline": "NTPC: new exchange filing (Management change)",
-  "detail": "Filed with NSE on Fri 1 Jan at 12:18 IST. Subject: Change in Directors/KMP/SMP/Auditor/RTA.",
-  "watch": "The filing itself, for the terms and dates.",
-  "source": "NSE corporate filing",
-  "source_url": "https://nsearchives.nseindia.in/corporate/xbrl/CIM_2249_WebXMLFile_20270101_121814731.xml",
-  "last": 316.0,
-  "prev": 312.3,
-  "pct": 1.18,
-  "auto": true
- },
- {
-  "symbol": "TITAN",
-  "name": "Titan Company",
-  "tags": [
-   "Management change"
-  ],
-  "impact": "Medium",
-  "headline": "Titan Company: new exchange filing (Management change)",
-  "detail": "Filed with NSE on Fri 1 Jan at 11:19 IST. Subject: Change in Management.",
-  "watch": "The filing itself, for the terms and dates.",
-  "source": "NSE corporate filing",
-  "source_url": "https://nsearchives.nseindia.in/corporate/Titan002_01012027111917_NESretiresd.pdf",
-  "last": 4721.0,
-  "prev": 4795.2,
-  "pct": -1.55,
+  "last": 173.5,
+  "prev": 173.9,
+  "pct": -0.23,
   "auto": true
  },
  {
@@ -164,9 +164,9 @@
   "watch": "Whether open interest keeps rising in the same direction.",
   "source": "NSE F&O bhavcopy",
   "source_url": "https://www.nseindia.com/all-reports-derivatives",
-  "last": 1490.6,
-  "prev": 1445.9,
-  "pct": 3.09,
+  "last": 1453.1,
+  "prev": 1490.6,
+  "pct": -2.52,
   "auto": true
  },
  {
@@ -181,9 +181,9 @@
   "watch": "Whether open interest keeps rising in the same direction.",
   "source": "NSE F&O bhavcopy",
   "source_url": "https://www.nseindia.com/all-reports-derivatives",
-  "last": 14449.0,
-  "prev": 13947.0,
-  "pct": 3.6,
+  "last": 14470.0,
+  "prev": 14449.0,
+  "pct": 0.15,
   "auto": true
  },
  {
@@ -198,9 +198,9 @@
   "watch": "Whether open interest keeps rising in the same direction.",
   "source": "NSE F&O bhavcopy",
   "source_url": "https://www.nseindia.com/all-reports-derivatives",
-  "last": 721.0,
-  "prev": 745.0,
-  "pct": -3.22,
+  "last": 730.0,
+  "prev": 721.0,
+  "pct": 1.25,
   "auto": true
  },
  {
@@ -215,9 +215,9 @@
   "watch": "Whether open interest keeps rising in the same direction.",
   "source": "NSE F&O bhavcopy",
   "source_url": "https://www.nseindia.com/all-reports-derivatives",
-  "last": 575.15,
-  "prev": 579.65,
-  "pct": -0.78,
+  "last": 584.6,
+  "prev": 575.15,
+  "pct": 1.64,
   "auto": true
  },
  {
@@ -232,9 +232,9 @@
   "watch": "Whether open interest keeps rising in the same direction.",
   "source": "NSE F&O bhavcopy",
   "source_url": "https://www.nseindia.com/all-reports-derivatives",
-  "last": 694.75,
-  "prev": 715.0,
-  "pct": -2.83,
+  "last": 695.0,
+  "prev": 694.75,
+  "pct": 0.04,
   "auto": true
  }
 ]
