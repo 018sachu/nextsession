@@ -34,6 +34,40 @@
   "auto": true
  },
  {
+  "symbol": "BEL",
+  "name": "Bharat Electronics",
+  "tags": [
+   "Management change"
+  ],
+  "impact": "Medium",
+  "headline": "Bharat Electronics: new exchange filing (Management change)",
+  "detail": "Filed with NSE on Fri 1 Jan at 12:28 IST. Subject: Change in Directors/KMP/SMP/Auditor/RTA.",
+  "watch": "The filing itself, for the terms and dates.",
+  "source": "NSE corporate filing",
+  "source_url": "https://nsearchives.nseindia.in/corporate/xbrl/CIM_1254_WebXMLFile_20270101_122847438.xml",
+  "last": 406.3,
+  "prev": 401.2,
+  "pct": 1.27,
+  "auto": true
+ },
+ {
+  "symbol": "NTPC",
+  "name": "NTPC",
+  "tags": [
+   "Management change"
+  ],
+  "impact": "Medium",
+  "headline": "NTPC: new exchange filing (Management change)",
+  "detail": "Filed with NSE on Fri 1 Jan at 12:18 IST. Subject: Change in Directors/KMP/SMP/Auditor/RTA.",
+  "watch": "The filing itself, for the terms and dates.",
+  "source": "NSE corporate filing",
+  "source_url": "https://nsearchives.nseindia.in/corporate/xbrl/CIM_2249_WebXMLFile_20270101_121814731.xml",
+  "last": 316.0,
+  "prev": 312.3,
+  "pct": 1.18,
+  "auto": true
+ },
+ {
   "symbol": "TITAN",
   "name": "Titan Company",
   "tags": [
