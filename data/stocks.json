@@ -1,22 +1,5 @@
 [
  {
-  "symbol": "AMBUJACEM",
-  "name": "Ambuja Cements",
-  "tags": [
-   "Deal"
-  ],
-  "impact": "High",
-  "headline": "Ambuja Cements: new exchange filing (Deal)",
-  "detail": "Filed with NSE on Fri 1 Jan at 02:03 IST. Subject: Amalgamation/Merger.",
-  "watch": "The filing itself, for the terms and dates.",
-  "source": "NSE corporate filing",
-  "source_url": "https://nsearchives.nseindia.in/corporate/AMBUJACEM_01012027020206_ACL_Effectiveness.pdf",
-  "last": 320.0,
-  "prev": 320.7,
-  "pct": -0.22,
-  "auto": true
- },
- {
   "symbol": "SAIL",
   "name": "Steel Authority of India",
   "tags": [
@@ -31,6 +14,74 @@
   "last": 145.9,
   "prev": 140.5,
   "pct": 3.84,
+  "auto": true
+ },
+ {
+  "symbol": "BANKINDIA",
+  "name": "Bank of India",
+  "tags": [
+   "Management change"
+  ],
+  "impact": "Medium",
+  "headline": "Bank of India: new exchange filing (Management change)",
+  "detail": "Filed with NSE on Fri 1 Jan at 13:37 IST. Subject: Change in Management.",
+  "watch": "The filing itself, for the terms and dates.",
+  "source": "NSE corporate filing",
+  "source_url": "https://nsearchives.nseindia.in/corporate/BANKINDIA6_01012027133657_SKM_36727010107190.pdf",
+  "last": 160.2,
+  "prev": 157.47,
+  "pct": 1.73,
+  "auto": true
+ },
+ {
+  "symbol": "LICI",
+  "name": "Life Insurance Corporation Of India",
+  "tags": [
+   "Management change"
+  ],
+  "impact": "Medium",
+  "headline": "Life Insurance Corporation Of India: new exchange filing (Management change)",
+  "detail": "Filed with NSE on Fri 1 Jan at 13:33 IST. Subject: Change in Management.",
+  "watch": "The filing itself, for the terms and dates.",
+  "source": "NSE corporate filing",
+  "source_url": "https://nsearchives.nseindia.in/corporate/LIC_BOARD_01012027133237_Final_Disc_Appt_KMP_AA_01012027.pdf",
+  "last": 390.25,
+  "prev": 388.5,
+  "pct": 0.45,
+  "auto": true
+ },
+ {
+  "symbol": "RECLTD",
+  "name": "REC",
+  "tags": [
+   "Management change"
+  ],
+  "impact": "Medium",
+  "headline": "REC: new exchange filing (Management change)",
+  "detail": "Filed with NSE on Fri 1 Jan at 13:18 IST. Subject: Change in Directors/KMP/SMP/Auditor/RTA.",
+  "watch": "The filing itself, for the terms and dates.",
+  "source": "NSE corporate filing",
+  "source_url": "https://nsearchives.nseindia.in/corporate/xbrl/CIM_2733_WebXMLFile_20270101_131810926.xml",
+  "last": 277.5,
+  "prev": 275.0,
+  "pct": 0.91,
+  "auto": true
+ },
+ {
+  "symbol": "RVNL",
+  "name": "Rail Vikas Nigam",
+  "tags": [
+   "Order win"
+  ],
+  "impact": "Medium",
+  "headline": "Rail Vikas Nigam: new exchange filing (Order win)",
+  "detail": "Filed with NSE on Fri 1 Jan at 13:09 IST. Subject: Bagging/Receiving of orders/contracts (Sub-para 4-Para B).",
+  "watch": "The filing itself, for the terms and dates.",
+  "source": "NSE corporate filing",
+  "source_url": "https://nsearchives.nseindia.in/corporate/xbrl/REG30_PARA_B_17412_WebXMLFile_20270101_130941911.xml",
+  "last": 173.9,
+  "prev": 172.75,
+  "pct": 0.67,
   "auto": true
  },
  {
@@ -99,40 +150,6 @@
   "last": 396.0,
   "prev": 394.95,
   "pct": 0.27,
-  "auto": true
- },
- {
-  "symbol": "IOC",
-  "name": "Indian Oil Corporation",
-  "tags": [
-   "Management change"
-  ],
-  "impact": "Medium",
-  "headline": "Indian Oil Corporation: new exchange filing (Management change)",
-  "detail": "Filed with NSE on Fri 1 Jan at 10:48 IST. Subject: Change in Directors/KMP/SMP/Auditor/RTA.",
-  "watch": "The filing itself, for the terms and dates.",
-  "source": "NSE corporate filing",
-  "source_url": "https://nsearchives.nseindia.in/corporate/xbrl/CIM_854_WebXMLFile_20270101_104809655.xml",
-  "last": 147.3,
-  "prev": 146.57,
-  "pct": 0.5,
-  "auto": true
- },
- {
-  "symbol": "BPCL",
-  "name": "Bharat Petroleum Corporation",
-  "tags": [
-   "Management change"
-  ],
-  "impact": "Medium",
-  "headline": "Bharat Petroleum Corporation: new exchange filing (Management change)",
-  "detail": "Filed with NSE on Fri 1 Jan at 10:46 IST. Subject: Change in Management.",
-  "watch": "The filing itself, for the terms and dates.",
-  "source": "NSE corporate filing",
-  "source_url": "https://nsearchives.nseindia.in/corporate/BPCL26_01012027104516_Changeinseniormgmt_31122026sd.pdf",
-  "last": 295.0,
-  "prev": 296.0,
-  "pct": -0.34,
   "auto": true
  },
  {
