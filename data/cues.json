@@ -3,15 +3,15 @@
   "id": "gift",
   "group": "India pre-open",
   "name": "GIFT Nifty (Jan futures)",
-  "level": 25335.0,
-  "change": 127.5,
-  "change_pct": 0.51,
+  "level": 25334.5,
+  "change": -22.0,
+  "change_pct": -0.09,
   "good_when": "up",
-  "as_of": "1 Jan, 15:35 IST (NSE IX last trade)",
-  "note": "Last traded price of the GIFT Nifty Jan 2027 futures contract on NSE IX; change is versus the contract's previous close of 25,207.50. GIFT futures typically trade at a premium to the Nifty cash index.",
+  "as_of": "1 Jan, 15:39 IST (NSE IX last trade)",
+  "note": "Last traded price of the GIFT Nifty Jan 2027 futures contract on NSE IX; change is versus the contract's previous close of 25,356.50. GIFT futures typically trade at a premium to the Nifty cash index.",
   "source": "NSE IX",
   "source_url": "https://www.nseix.com/derivative-watch",
-  "quote_at": "2027-01-01T15:35:49+05:30"
+  "quote_at": "2027-01-01T15:39:55+05:30"
  },
  {
   "id": "spx",
