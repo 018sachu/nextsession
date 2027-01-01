@@ -40,8 +40,8 @@
    "In F&O ban"
   ],
   "impact": "Medium",
-  "headline": "Steel Authority of India: in the F&O ban for Fri 1 Jan",
-  "detail": "NSE's list for 1 Jan 2027 allows only trades that reduce existing positions in this stock's futures and options.",
+  "headline": "Steel Authority of India: in the F&O ban for Mon 4 Jan",
+  "detail": "NSE's list for 4 Jan 2027 allows only trades that reduce existing positions in this stock's futures and options.",
   "watch": "Whether open interest falls below 80% of the market-wide limit, which ends the ban.",
   "source": "NSE securities-in-ban list",
   "source_url": "https://nsearchives.nseindia.com/content/fo/fo_secban.csv",
@@ -153,88 +153,37 @@
   "auto": true
  },
  {
-  "symbol": "LLOYDSME",
-  "name": "Lloyds Metals And Energy",
+  "symbol": "CUPID",
+  "name": "Cupid",
   "tags": [
    "Long build-up"
   ],
   "impact": "Medium",
-  "headline": "Lloyds Metals And Energy: long build-up as open interest rises 25%",
-  "detail": "On Thu 31 Dec the near-month futures rose 2.6% while futures open interest grew 25.0%.",
+  "headline": "Cupid: long build-up as open interest rises 38%",
+  "detail": "On Fri 1 Jan the near-month futures rose 6.1% while futures open interest grew 38.0%.",
   "watch": "Whether open interest keeps rising in the same direction.",
   "source": "NSE F&O bhavcopy",
   "source_url": "https://www.nseindia.com/all-reports-derivatives",
-  "last": 1453.1,
-  "prev": 1490.6,
-  "pct": -2.52,
+  "last": 210.21,
+  "prev": 198.15,
+  "pct": 6.09,
   "auto": true
  },
  {
-  "symbol": "APARINDS",
-  "name": "Apar Industries",
+  "symbol": "EICHERMOT",
+  "name": "Eicher Motors",
   "tags": [
    "Long build-up"
   ],
   "impact": "Medium",
-  "headline": "Apar Industries: long build-up as open interest rises 5%",
-  "detail": "On Thu 31 Dec the near-month futures rose 2.6% while futures open interest grew 5.1%.",
+  "headline": "Eicher Motors: long build-up as open interest rises 7%",
+  "detail": "On Fri 1 Jan the near-month futures rose 4.2% while futures open interest grew 7.2%.",
   "watch": "Whether open interest keeps rising in the same direction.",
   "source": "NSE F&O bhavcopy",
   "source_url": "https://www.nseindia.com/all-reports-derivatives",
-  "last": 14470.0,
-  "prev": 14449.0,
-  "pct": 0.15,
-  "auto": true
- },
- {
-  "symbol": "LENSKART",
-  "name": "Lenskart Solutions",
-  "tags": [
-   "Short build-up"
-  ],
-  "impact": "Medium",
-  "headline": "Lenskart Solutions: short build-up as open interest rises 51%",
-  "detail": "On Thu 31 Dec the near-month futures fell 1.7% while futures open interest grew 51.4%.",
-  "watch": "Whether open interest keeps rising in the same direction.",
-  "source": "NSE F&O bhavcopy",
-  "source_url": "https://www.nseindia.com/all-reports-derivatives",
-  "last": 730.0,
-  "prev": 721.0,
-  "pct": 1.25,
-  "auto": true
- },
- {
-  "symbol": "TDPOWERSYS",
-  "name": "TD Power Systems",
-  "tags": [
-   "Short build-up"
-  ],
-  "impact": "Medium",
-  "headline": "TD Power Systems: short build-up as open interest rises 21%",
-  "detail": "On Thu 31 Dec the near-month futures fell 2.1% while futures open interest grew 21.5%.",
-  "watch": "Whether open interest keeps rising in the same direction.",
-  "source": "NSE F&O bhavcopy",
-  "source_url": "https://www.nseindia.com/all-reports-derivatives",
-  "last": 584.6,
-  "prev": 575.15,
-  "pct": 1.64,
-  "auto": true
- },
- {
-  "symbol": "KALYANKJIL",
-  "name": "Kalyan Jewellers India",
-  "tags": [
-   "Short build-up"
-  ],
-  "impact": "Medium",
-  "headline": "Kalyan Jewellers India: short build-up as open interest rises 7%",
-  "detail": "On Thu 31 Dec the near-month futures fell 4.2% while futures open interest grew 7.0%.",
-  "watch": "Whether open interest keeps rising in the same direction.",
-  "source": "NSE F&O bhavcopy",
-  "source_url": "https://www.nseindia.com/all-reports-derivatives",
-  "last": 695.0,
-  "prev": 694.75,
-  "pct": 0.04,
+  "last": 8846.0,
+  "prev": 8485.5,
+  "pct": 4.25,
   "auto": true
  }
 ]
