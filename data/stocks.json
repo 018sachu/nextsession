@@ -17,6 +17,23 @@
   "auto": true
  },
  {
+  "symbol": "NBCC",
+  "name": "NBCC (India)",
+  "tags": [
+   "Management change"
+  ],
+  "impact": "Medium",
+  "headline": "NBCC (India): new exchange filing (Management change)",
+  "detail": "Filed with NSE on Fri 1 Jan at 14:38 IST. Subject: Change in Directors/KMP/SMP/Auditor/RTA.",
+  "watch": "The filing itself, for the terms and dates.",
+  "source": "NSE corporate filing",
+  "source_url": "https://nsearchives.nseindia.in/corporate/xbrl/CIM_5846_WebXMLFile_20270101_143844183.xml",
+  "last": 69.45,
+  "prev": 68.2,
+  "pct": 1.83,
+  "auto": true
+ },
+ {
   "symbol": "BANKINDIA",
   "name": "Bank of India",
   "tags": [
@@ -133,23 +150,6 @@
   "last": 4721.0,
   "prev": 4795.2,
   "pct": -1.55,
-  "auto": true
- },
- {
-  "symbol": "HINDPETRO",
-  "name": "Hindustan Petroleum Corporation",
-  "tags": [
-   "Management change"
-  ],
-  "impact": "Medium",
-  "headline": "Hindustan Petroleum Corporation: new exchange filing (Management change)",
-  "detail": "Filed with NSE on Fri 1 Jan at 11:02 IST. Subject: Change in Directors/KMP/SMP/Auditor/RTA.",
-  "watch": "The filing itself, for the terms and dates.",
-  "source": "NSE corporate filing",
-  "source_url": "https://nsearchives.nseindia.in/corporate/xbrl/CIM_221_WebXMLFile_20270101_110201093.xml",
-  "last": 396.0,
-  "prev": 394.95,
-  "pct": 0.27,
   "auto": true
  },
  {
