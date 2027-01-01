@@ -215,8 +215,8 @@
   "change": null,
   "change_pct": null,
   "good_when": "none",
-  "as_of": "31 Dec 2026 close (NSE F&O bhavcopy)",
-  "note": "Max pain for the Tue 5 Jan 2027 (weekly) Nifty expiry, calculated from exchange open interest. Put-call ratio 0.76 for strikes 23,800–26,900.",
+  "as_of": "1 Jan 2027 close (NSE F&O bhavcopy)",
+  "note": "Max pain for the Tue 5 Jan 2027 (weekly) Nifty expiry, calculated from exchange open interest. Put-call ratio 0.84 for strikes 23,700–26,800.",
   "source": "NSE F&O bhavcopy",
   "source_url": "https://www.nseindia.com/all-reports-derivatives"
  }
