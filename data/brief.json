@@ -3,17 +3,17 @@
   "session": "Mon 4 Jan 2027",
   "session_date": "2027-01-04",
   "run": "Weekend brief",
-  "prepared_at": "Sat 02 Jan 2027, 10:36 IST",
+  "prepared_at": "Sat 02 Jan 2027, 19:35 IST",
   "next_refresh": "Prices several times a day; news hourly in market hours",
   "calendar_note": "The next NSE trading session is Monday 4 January.",
   "calendar_source": "NSE trading holidays 2026 (circular FAOP71777)",
   "calendar_url": "https://archives.nseindia.com/content/circulars/FAOP71777.pdf",
   "headline": "Nifty slips 0.14% with realty weakest; foreign funds sell ₹684 crore",
-  "stock_news_updated_at": "Sat 02 Jan 2027, 10:36 IST",
-  "news_tried_at": "2027-01-02T05:06:02+00:00",
-  "news_at": "2027-01-02T05:06:02+00:00",
+  "stock_news_updated_at": "Sat 02 Jan 2027, 19:35 IST",
+  "news_tried_at": "2027-01-02T14:05:59+00:00",
+  "news_at": "2027-01-02T14:05:59+00:00",
   "news_by": "gemini",
-  "news_updated_at": "Sat 02 Jan 2027, 10:36 IST",
+  "news_updated_at": "Sat 02 Jan 2027, 19:35 IST",
   "ban_note": ""
  }
 ]

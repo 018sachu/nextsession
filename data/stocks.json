@@ -1,5 +1,58 @@
 [
  {
+  "symbol": "ADANIPORTS",
+  "name": "Adani Ports and Special Economic Zone",
+  "tags": [
+   "Management change",
+   "Results"
+  ],
+  "impact": "High",
+  "headline": "Adani Ports and Special Economic Zone: new exchange filing (Management change)",
+  "detail": "Filed with NSE on Sat 2 Jan at 19:21 IST. Subject: Change in Directors/KMP/SMP/Auditor/RTA. Filed with NSE on Sat 2 Jan at 19:14 IST. Subject: Outcome of Board Meeting.",
+  "watch": "The filing itself, for the terms and dates.",
+  "source": "NSE corporate filing",
+  "source_url": "https://nsearchives.nseindia.in/corporate/xbrl/CIM_2683_WebXMLFile_20270102_192126351.xml",
+  "last": 1817.9,
+  "prev": 1858.0,
+  "pct": -2.16,
+  "auto": true
+ },
+ {
+  "symbol": "CUPID",
+  "name": "Cupid",
+  "tags": [
+   "Results",
+   "Long build-up"
+  ],
+  "impact": "High",
+  "headline": "Cupid: new exchange filing (Results)",
+  "detail": "Filed with NSE on Sat 2 Jan at 13:44 IST. Subject: Outcome of Board Meeting. On Fri 1 Jan the near-month futures rose 6.1% while futures open interest grew 38.0%.",
+  "watch": "The filing itself, for the terms and dates.",
+  "source": "NSE corporate filing",
+  "source_url": "https://nsearchives.nseindia.in/corporate/CUPID_02012027134418_Outcome_of_BM_02012027.pdf",
+  "last": 210.21,
+  "prev": 198.15,
+  "pct": 6.09,
+  "auto": true
+ },
+ {
+  "symbol": "ALKEM",
+  "name": "Alkem Laboratories",
+  "tags": [
+   "Deal"
+  ],
+  "impact": "High",
+  "headline": "Alkem Laboratories: new exchange filing (Deal)",
+  "detail": "Filed with NSE on Sat 2 Jan at 12:13 IST. Subject: Acquisition of 'to be incorporated companies'-XBRL.",
+  "watch": "The filing itself, for the terms and dates.",
+  "source": "NSE corporate filing",
+  "source_url": "https://nsearchives.nseindia.in/corporate/xbrl/REG30_Restructuring_13311_WebXMLFile_20270102_121336359.xml",
+  "last": 5275.0,
+  "prev": 5304.5,
+  "pct": -0.56,
+  "auto": true
+ },
+ {
   "symbol": "SAIL",
   "name": "Steel Authority of India",
   "tags": [
@@ -17,6 +70,23 @@
   "auto": true
  },
  {
+  "symbol": "LT",
+  "name": "Larsen & Toubro",
+  "tags": [
+   "Management change"
+  ],
+  "impact": "Medium",
+  "headline": "Larsen & Toubro: new exchange filing (Management change)",
+  "detail": "Filed with NSE on Sat 2 Jan at 15:37 IST. Subject: Change in Directors/KMP/SMP/Auditor/RTA.",
+  "watch": "The filing itself, for the terms and dates.",
+  "source": "NSE corporate filing",
+  "source_url": "https://nsearchives.nseindia.in/corporate/xbrl/CIM_2203_WebXMLFile_20270102_153756239.xml",
+  "last": 4193.5,
+  "prev": 4200.0,
+  "pct": -0.15,
+  "auto": true
+ },
+ {
   "symbol": "COCHINSHIP",
   "name": "Cochin Shipyard",
   "tags": [
@@ -31,23 +101,6 @@
   "last": 1044.5,
   "prev": 1046.7,
   "pct": -0.21,
-  "auto": true
- },
- {
-  "symbol": "CUPID",
-  "name": "Cupid",
-  "tags": [
-   "Long build-up"
-  ],
-  "impact": "Medium",
-  "headline": "Cupid: long build-up as open interest rises 38%",
-  "detail": "On Fri 1 Jan the near-month futures rose 6.1% while futures open interest grew 38.0%.",
-  "watch": "Whether open interest keeps rising in the same direction.",
-  "source": "NSE F&O bhavcopy",
-  "source_url": "https://www.nseindia.com/all-reports-derivatives",
-  "last": 210.21,
-  "prev": 198.15,
-  "pct": 6.09,
   "auto": true
  },
  {
